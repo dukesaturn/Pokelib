@@ -1,0 +1,67 @@
+{
+  "id": "caterpie",
+  "dex": 10,
+  "malePercent": 50,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "bug"
+  ],
+  "heightDm": 3,
+  "weightHg": 29,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseStats": {
+    "hp": 45,
+    "attack": 30,
+    "defense": 35,
+    "spAttack": 20,
+    "spDefense": 20,
+    "speed": 45
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 39,
+  "catchRate": 255,
+  "evYield": {
+    "hp": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "string_shot"
+    }
+  ],
+  "evolutions": [
+    {
+      "to": "metapod",
+      "level": 7
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 5,
+      "weight": 20,
+      "timeOfDay": "day"
+    },
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 4,
+      "weight": 25,
+      "timeOfDay": [
+        "day",
+        "dawn"
+      ]
+    }
+  ]
+}

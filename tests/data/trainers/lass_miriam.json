@@ -1,0 +1,48 @@
+{
+  "id": "lass_miriam",
+  "nameKey": "trainer.name.lass_miriam",
+  "class": "lass",
+  "gender": "female",
+  "ai": "greedy",
+  "reward": 320,
+  "party": [
+    {
+      "species": "oddish",
+      "level": 14,
+      "moves": [
+        "absorb",
+        "acid",
+        "sleep_powder"
+      ],
+      "gender": "female"
+    },
+    {
+      "species": "vulpix",
+      "level": 14,
+      "nature": "timid",
+      "moves": [
+        "ember",
+        "quick_attack",
+        "will_o_wisp"
+      ],
+      "ability": "flame_body",
+      "gender": "female"
+    },
+    {
+      "species": "zubat",
+      "level": 13,
+      "moves": [
+        "bite",
+        "wing_attack",
+        "leech_life"
+      ]
+    }
+  ],
+  "bag": {
+    "potion": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.lass_miriam.intro",
+    "defeat": "trainer.dialogue.lass_miriam.defeat"
+  }
+}

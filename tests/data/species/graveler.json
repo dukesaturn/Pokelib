@@ -1,0 +1,65 @@
+{
+  "id": "graveler",
+  "dex": 75,
+  "malePercent": 50,
+  "abilities": [
+    "sturdy"
+  ],
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "heightDm": 10,
+  "weightHg": 1050,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseStats": {
+    "hp": 55,
+    "attack": 95,
+    "defense": 115,
+    "spAttack": 45,
+    "spDefense": 45,
+    "speed": 35
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 137,
+  "catchRate": 120,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "rock_throw"
+    },
+    {
+      "level": 25,
+      "move": "rock_slide"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "golem",
+      "trade": true
+    }
+  ]
+}

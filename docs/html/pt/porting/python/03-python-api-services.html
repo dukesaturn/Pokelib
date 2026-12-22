@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API Python: serviços · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇵🇹 Português</summary><ul><li><a href="../../../en/porting/python/03-python-api-services.html">🇬🇧 English</a></li><li><a href="../../../it/porting/python/03-python-api-services.html">🇮🇹 Italiano</a></li><li><a href="../../../fr/porting/python/03-python-api-services.html">🇫🇷 Français</a></li><li><a href="../../../es/porting/python/03-python-api-services.html">🇪🇸 Español</a></li><li><strong>🇵🇹 Português</strong></li><li><a href="../../../de/porting/python/03-python-api-services.html">🇩🇪 Deutsch</a></li><li><a href="../../../ja/porting/python/03-python-api-services.html">🇯🇵 日本語</a></li><li><a href="../../../zh/porting/python/03-python-api-services.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Documentação do Pokélib</a></li>
+<li><a href="../../01-architecture.html">Arquitetura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../guide/10-world.html">10. O mundo</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Documentação do Pokélib para Python</a></li>
+<li><a href="../../porting/python/01-python.html">Python</a></li>
+<li><a class="cur" href="../../porting/python/03-python-api-services.html">API Python: serviços</a></li>
+<li><a href="../../porting/python/04-python-api-model.html">API Python: modelos</a></li>
+<li><a href="../../porting/python/05-python-api-data.html">API Python: dados, valores e enums</a></li>
+<li><a href="../../porting/python/06-python-examples.html">Python: exemplos e testes</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. O mundo</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. Referência</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. Referência</a></li>
+<li><a href="../../reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="api-python-serviços">API Python: serviços</h1>
+<p>voltar ao <a href="01-python.html">guia Python</a></p>
+<!-- Gerado por scripts/build_python_api.py a partir de porting/Python/pokelib/_native.pyi. Não edite à mão. -->
+
+<p>Todos os serviços da biblioteca, com cada membro que o pacote Python expõe. A coluna <strong>C++</strong> é o correspondente na biblioteca; a semântica está descrita na <a href="reference/00-index.html">referência</a>, com link em cada serviço. Um traço indica que o membro existe só em Python (ele adapta um idioma do C++).</p>
+<p><strong>Como ler as tabelas.</strong> Os tipos são tipos do Python; <code>X or None</code> significa o valor ou <code>None</code>. Os parâmetros podem ser passados por nome, com os nomes indicados. Os membros <code>propriedade</code> são lidos sem parênteses; <code>propriedade (l/e)</code> podem ser atribuídos. As listas e estruturas retornadas pelas propriedades são cópias.</p>
+<h2 id="classes-para-estender">Classes para estender</h2>
+<p>Elas são definidas em Python (<code>pokelib/__init__.py</code>). Estenda-as e passe uma instância ao serviço correspondente. Os métodos não marcados como <strong>abstrato</strong> têm um comportamento padrão que você pode manter.</p>
+<h3 id="battlecontroller">BattleController</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>choose_action(battle)</code></td>
+<td>abstrato</td>
+<td>Chamado quando o lado do jogador precisa agir. Recebe a vista <code>Battle</code>, retorna um <code>BattleAction</code>.</td>
+</tr>
+<tr>
+<td><code>choose_switch(battle)</code></td>
+<td>abstrato</td>
+<td>Chamado depois que um Pokémon é nocauteado. Retorna o índice da equipe a enviar.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleobserver">BattleObserver</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>on_event(event)</code></td>
+<td>abstrato</td>
+<td>Uma chamada por <code>BattleEvent</code>; para o texto, use <code>describe_battle_event(event, game.localization)</code>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleai">BattleAI</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>choose_action(battle, side, slot)</code></td>
+<td>abstrato</td>
+<td>Como o do controller, para uma posição de um lado.</td>
+</tr>
+<tr>
+<td><code>choose_switch(battle, side)</code></td>
+<td>abstrato</td>
+<td>Como o do controller, para um lado.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="gameevent">GameEvent</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id()</code></td>
+<td>abstrato</td>
+<td>O id do evento que a classe implementa (<code>"level_up"</code>, um seu...).</td>
+</tr>
+<tr>
+<td><code>run(context)</code></td>
+<td>abstrato</td>
+<td>Recebe um <code>EventContext</code> com <code>game</code>, <code>player</code>, <code>subject</code>, <code>index</code>, <code>amount</code>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="descriptiveevent">DescriptiveEvent</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id()</code></td>
+<td>abstrato</td>
+<td>O id da cena.</td>
+</tr>
+<tr>
+<td><code>prepare(context)</code></td>
+<td>padrão</td>
+<td>Roda primeiro: para o mundo e monta a cena.</td>
+</tr>
+<tr>
+<td><code>run(context)</code></td>
+<td>abstrato</td>
+<td>A cena em si.</td>
+</tr>
+<tr>
+<td><code>finish(context)</code></td>
+<td>padrão</td>
+<td>Roda por último: devolve o controle.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="statuseffect">StatusEffect</h3>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id()</code></td>
+<td>abstrato</td>
+<td>O id do status ao qual o comportamento pertence (<code>"burn"</code>, um seu...).</td>
+</tr>
+<tr>
+<td><code>initial_counter(random, config)</code></td>
+<td>padrão</td>
+<td>O contador quando o status é aplicado (os turnos de sono, por exemplo).</td>
+</tr>
+<tr>
+<td><code>phase()</code></td>
+<td>padrão</td>
+<td><code>StatusPhase.BEFORE_FLINCH</code> ou <code>AFTER_FLINCH</code>: quando <code>before_action</code> roda.</td>
+</tr>
+<tr>
+<td><code>before_action(counter, random, config)</code></td>
+<td>padrão</td>
+<td>Roda antes de o Pokémon agir. Modifica <code>counter.value</code> e retorna um <code>StatusTurn</code>.</td>
+</tr>
+<tr>
+<td><code>residual_damage(counter, max_hp, config)</code></td>
+<td>padrão</td>
+<td>HP perdidos no fim do turno; pode mudar <code>counter.value</code>.</td>
+</tr>
+<tr>
+<td><code>modify_speed(speed)</code></td>
+<td>padrão</td>
+<td>Retorna a velocidade a usar.</td>
+</tr>
+<tr>
+<td><code>physical_attack_multiplier(config)</code></td>
+<td>padrão</td>
+<td>Multiplicador para os golpes físicos.</td>
+</tr>
+<tr>
+<td><code>catch_bonus(config)</code></td>
+<td>padrão</td>
+<td>Bônus da chance de captura.</td>
+</tr>
+<tr>
+<td><code>cured_by(cure)</code></td>
+<td>padrão</td>
+<td>Se a cura <code>cure</code> resolve este status.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="gamecontext">GameContext</h2>
+<p>O objeto que contém a biblioteca inteira. Cada serviço é uma propriedade somente leitura; dois métodos criam uma partida e abrem uma pasta de salvamentos.</p>
+<p><strong>Acesso:</strong> <code>create_game_context()</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#gamecontext"><code>IGameContext</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>battle_ais: BattleAIRegistry</code></td>
+<td>propriedade</td>
+<td><code>battleAis</code></td>
+<td>As IAs adversárias com nome; registre a sua com uma função que a cria.</td>
+</tr>
+<tr>
+<td><code>battle_engine: BattleEngine</code></td>
+<td>propriedade</td>
+<td><code>battleEngine</code></td>
+<td>Executa uma batalha inteira a partir de um <code>BattleSetup</code>, perguntando ao seu controller o que fazer.</td>
+</tr>
+<tr>
+<td><code>battle_sessions: BattleSessionService</code></td>
+<td>propriedade</td>
+<td><code>battleSessions</code></td>
+<td>Batalhas para jogos que rodam por quadros: rodam em uma thread interna e você chama <code>poll()</code> e <code>answer()</code> a cada quadro.</td>
+</tr>
+<tr>
+<td><code>breeding: BreedingService</code></td>
+<td>propriedade</td>
+<td><code>breeding</code></td>
+<td>A creche: compatibilidade, ovos e eclosão.</td>
+</tr>
+<tr>
+<td><code>center: CenterService</code></td>
+<td>propriedade</td>
+<td><code>center</code></td>
+<td>O Centro Pokémon: cura, PC e depósito de itens.</td>
+</tr>
+<tr>
+<td><code>clock: ClockService</code></td>
+<td>propriedade</td>
+<td><code>clock</code></td>
+<td>O relógio do jogo: dia, hora, minuto e período.</td>
+</tr>
+<tr>
+<td><code>data: DataRepository</code></td>
+<td>propriedade</td>
+<td><code>data</code></td>
+<td>Acesso somente leitura a todos os dados do jogo: espécies, golpes, itens, mapas, treinadores, missões, lojas e configuração.</td>
+</tr>
+<tr>
+<td><code>defeat: DefeatService</code></td>
+<td>propriedade</td>
+<td><code>defeat</code></td>
+<td>O que acontece quando o jogador perde: dinheiro perdido e onde ele acorda.</td>
+</tr>
+<tr>
+<td><code>descriptive_events: DescriptiveEventService</code></td>
+<td>propriedade</td>
+<td><code>descriptiveEvents</code></td>
+<td>Cenas que param o mundo (introdução, cerimônias): preparar, executar, encadear.</td>
+</tr>
+<tr>
+<td><code>encounters: EncounterService</code></td>
+<td>propriedade</td>
+<td><code>encounters</code></td>
+<td>Pokémon selvagens: tabelas de aparição, sorteio na grama, pesca e repelentes.</td>
+</tr>
+<tr>
+<td><code>events: EventService</code></td>
+<td>propriedade</td>
+<td><code>events</code></td>
+<td>As regras do jogo como eventos: adicionar, substituir, disparar e observar.</td>
+</tr>
+<tr>
+<td><code>evolutions: EvolutionService</code></td>
+<td>propriedade</td>
+<td><code>evolutions</code></td>
+<td>Verifica e aplica as evoluções dos Pokémon da equipe, disparando o evento <code>evolution</code>.</td>
+</tr>
+<tr>
+<td><code>exploration: ExplorationService</code></td>
+<td>propriedade</td>
+<td><code>exploration</code></td>
+<td>Uma chamada por tecla: <code>step</code> anda, <code>confirm</code> conversa, recolhe e entra. <code>view</code> diz o que desenhar.</td>
+</tr>
+<tr>
+<td><code>friendship: FriendshipService</code></td>
+<td>propriedade</td>
+<td><code>friendship</code></td>
+<td>Muda a amizade de um Pokémon da equipe e dispara <code>friendship_changed</code>.</td>
+</tr>
+<tr>
+<td><code>gifts: GiftService</code></td>
+<td>propriedade</td>
+<td><code>gifts</code></td>
+<td>Entrega um Pokémon ao jogador (na equipe, ou no PC se estiver cheia) e registra a escolha do inicial com o evento certo.</td>
+</tr>
+<tr>
+<td><code>interactions: InteractionService</code></td>
+<td>propriedade</td>
+<td><code>interactions</code></td>
+<td>O que acontece quando o jogador aperta o botão de ação diante de algo.</td>
+</tr>
+<tr>
+<td><code>item_service: ItemService</code></td>
+<td>propriedade</td>
+<td><code>itemService</code></td>
+<td>Usa itens nos Pokémon: poções, pedras evolutivas, TMs, PP e muito mais.</td>
+</tr>
+<tr>
+<td><code>localization: LocalizationService</code></td>
+<td>propriedade</td>
+<td><code>localization</code></td>
+<td>Os textos no idioma atual: <code>text(key, **params)</code> preenche os <code>{marcadores}</code>.</td>
+</tr>
+<tr>
+<td><code>obedience: ObedienceService</code></td>
+<td>propriedade</td>
+<td><code>obedience</code></td>
+<td>Até que nível os Pokémon do jogador obedecem, e se um deles obedece.</td>
+</tr>
+<tr>
+<td><code>pokedex: PokedexService</code></td>
+<td>propriedade</td>
+<td><code>pokedex</code></td>
+<td>Registra os Pokémon como vistos ou capturados e os conta.</td>
+</tr>
+<tr>
+<td><code>pokemon_factory: PokemonFactory</code></td>
+<td>propriedade</td>
+<td><code>pokemonFactory</code></td>
+<td>Cria Pokémon a partir de espécie e nível, de um <code>PokemonSpec</code> completo ou de um <code>PokemonState</code> salvo.</td>
+</tr>
+<tr>
+<td><code>pokemon_trade: PokemonTradeService</code></td>
+<td>propriedade</td>
+<td><code>pokemonTrade</code></td>
+<td>Troca dois Pokémon entre dois jogadores, incluindo as evoluções por troca.</td>
+</tr>
+<tr>
+<td><code>quests: QuestService</code></td>
+<td>propriedade</td>
+<td><code>quests</code></td>
+<td>As missões: status, metas, início, conclusão, avanço automático.</td>
+</tr>
+<tr>
+<td><code>random: Random</code></td>
+<td>propriedade</td>
+<td><code>random</code></td>
+<td>O gerador aleatório do contexto. Com <code>random_seed</code> a partida fica reproduzível.</td>
+</tr>
+<tr>
+<td><code>save_service: SaveService</code></td>
+<td>propriedade</td>
+<td><code>saveService</code></td>
+<td>Transforma um <code>Player</code> e um <code>GameState</code> em texto ou arquivo JSON, e vice-versa.</td>
+</tr>
+<tr>
+<td><code>shops: ShopService</code></td>
+<td>propriedade</td>
+<td><code>shops</code></td>
+<td>Comprar e vender na loja em que o jogador está.</td>
+</tr>
+<tr>
+<td><code>status_effects: StatusRegistry</code></td>
+<td>propriedade</td>
+<td><code>statusEffects</code></td>
+<td>O comportamento de cada status; adicione ou substitua com uma subclasse de <code>StatusEffect</code>.</td>
+</tr>
+<tr>
+<td><code>story: StoryService</code></td>
+<td>propriedade</td>
+<td><code>story</code></td>
+<td>As flags da história: definir, remover, ler e verificar um conjunto de condições.</td>
+</tr>
+<tr>
+<td><code>time_of_day: TimeOfDayService</code></td>
+<td>propriedade</td>
+<td><code>timeOfDay</code></td>
+<td>Os períodos do dia (amanhecer, dia, noite...) e a qual deles pertence uma hora.</td>
+</tr>
+<tr>
+<td><code>trainer_encounters: TrainerEncounterService</code></td>
+<td>propriedade</td>
+<td><code>trainerEncounters</code></td>
+<td>Os treinadores no mapa: quem avistou o jogador, se pode ser desafiado e a própria batalha.</td>
+</tr>
+<tr>
+<td><code>trainer_factory: TrainerFactory</code></td>
+<td>propriedade</td>
+<td><code>trainerFactory</code></td>
+<td>Cria o jogador e os treinadores NPC escritos nos dados.</td>
+</tr>
+<tr>
+<td><code>world: WorldService</code></td>
+<td>propriedade</td>
+<td><code>world</code></td>
+<td>O nível baixo do mundo: onde você está e se pode andar, entrar, sair, voar ou quebrar rochas.</td>
+</tr>
+<tr>
+<td><code>new_game(id: str, name: str) -&gt; GameState</code></td>
+<td>método</td>
+<td><code>newGame</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>save_slots(directory: str or PathLike) -&gt; SaveSlotService</code></td>
+<td>método</td>
+<td><code>saveSlots</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="datarepository">DataRepository</h2>
+<p>Acesso somente leitura a todos os dados do jogo: espécies, golpes, itens, mapas, treinadores, missões, lojas e configuração.</p>
+<p><strong>Acesso:</strong> <code>game.data</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#datarepository-data"><code>IDataRepository</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ability(id: str) -&gt; AbilityData</code></td>
+<td>método</td>
+<td><code>ability</code></td>
+</tr>
+<tr>
+<td><code>all_abilities() -&gt; list[AbilityData]</code></td>
+<td>método</td>
+<td><code>allAbilities</code></td>
+</tr>
+<tr>
+<td><code>all_buildings() -&gt; list[BuildingData]</code></td>
+<td>método</td>
+<td><code>allBuildings</code></td>
+</tr>
+<tr>
+<td><code>all_items() -&gt; list[ItemData]</code></td>
+<td>método</td>
+<td><code>allItems</code></td>
+</tr>
+<tr>
+<td><code>all_maps() -&gt; list[MapData]</code></td>
+<td>método</td>
+<td><code>allMaps</code></td>
+</tr>
+<tr>
+<td><code>all_moves() -&gt; list[MoveData]</code></td>
+<td>método</td>
+<td><code>allMoves</code></td>
+</tr>
+<tr>
+<td><code>all_quests() -&gt; list[QuestData]</code></td>
+<td>método</td>
+<td><code>allQuests</code></td>
+</tr>
+<tr>
+<td><code>all_shops() -&gt; list[ShopData]</code></td>
+<td>método</td>
+<td><code>allShops</code></td>
+</tr>
+<tr>
+<td><code>all_species() -&gt; list[SpeciesData]</code></td>
+<td>método</td>
+<td><code>allSpecies</code></td>
+</tr>
+<tr>
+<td><code>all_trainers() -&gt; list[TrainerData]</code></td>
+<td>método</td>
+<td><code>allTrainers</code></td>
+</tr>
+<tr>
+<td><code>battle_config() -&gt; BattleConfig</code></td>
+<td>método</td>
+<td><code>battleConfig</code></td>
+</tr>
+<tr>
+<td><code>building(id: str) -&gt; BuildingData</code></td>
+<td>método</td>
+<td><code>building</code></td>
+</tr>
+<tr>
+<td><code>find_ability(id: str) -&gt; AbilityData or None</code></td>
+<td>método</td>
+<td><code>findAbility</code></td>
+</tr>
+<tr>
+<td><code>find_building(id: str) -&gt; BuildingData or None</code></td>
+<td>método</td>
+<td><code>findBuilding</code></td>
+</tr>
+<tr>
+<td><code>find_growth_rate(id: str) -&gt; GrowthRate or None</code></td>
+<td>método</td>
+<td><code>findGrowthRate</code></td>
+</tr>
+<tr>
+<td><code>find_item(id: str) -&gt; ItemData or None</code></td>
+<td>método</td>
+<td><code>findItem</code></td>
+</tr>
+<tr>
+<td><code>find_map(id: str) -&gt; MapData or None</code></td>
+<td>método</td>
+<td><code>findMap</code></td>
+</tr>
+<tr>
+<td><code>find_move(id: str) -&gt; MoveData or None</code></td>
+<td>método</td>
+<td><code>findMove</code></td>
+</tr>
+<tr>
+<td><code>find_nature(id: str) -&gt; Nature or None</code></td>
+<td>método</td>
+<td><code>findNature</code></td>
+</tr>
+<tr>
+<td><code>find_quest(id: str) -&gt; QuestData or None</code></td>
+<td>método</td>
+<td><code>findQuest</code></td>
+</tr>
+<tr>
+<td><code>find_shop(id: str) -&gt; ShopData or None</code></td>
+<td>método</td>
+<td><code>findShop</code></td>
+</tr>
+<tr>
+<td><code>find_species(id: str) -&gt; SpeciesData or None</code></td>
+<td>método</td>
+<td><code>findSpecies</code></td>
+</tr>
+<tr>
+<td><code>find_species_by_dex(number: int) -&gt; SpeciesData or None</code></td>
+<td>método</td>
+<td><code>findSpeciesByDex</code></td>
+</tr>
+<tr>
+<td><code>find_trainer(id: str) -&gt; TrainerData or None</code></td>
+<td>método</td>
+<td><code>findTrainer</code></td>
+</tr>
+<tr>
+<td><code>game_config() -&gt; GameConfig</code></td>
+<td>método</td>
+<td><code>gameConfig</code></td>
+</tr>
+<tr>
+<td><code>growth_rate(id: str) -&gt; GrowthRate</code></td>
+<td>método</td>
+<td><code>growthRate</code></td>
+</tr>
+<tr>
+<td><code>growth_rates() -&gt; list[GrowthRate]</code></td>
+<td>método</td>
+<td><code>growthRates</code></td>
+</tr>
+<tr>
+<td><code>is_known_flag(flag: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>isKnownFlag</code></td>
+</tr>
+<tr>
+<td><code>item(id: str) -&gt; ItemData</code></td>
+<td>método</td>
+<td><code>item</code></td>
+</tr>
+<tr>
+<td><code>map(id: str) -&gt; MapData</code></td>
+<td>método</td>
+<td><code>map</code></td>
+</tr>
+<tr>
+<td><code>move(id: str) -&gt; MoveData</code></td>
+<td>método</td>
+<td><code>move</code></td>
+</tr>
+<tr>
+<td><code>nature(id: str) -&gt; Nature</code></td>
+<td>método</td>
+<td><code>nature</code></td>
+</tr>
+<tr>
+<td><code>natures() -&gt; list[Nature]</code></td>
+<td>método</td>
+<td><code>natures</code></td>
+</tr>
+<tr>
+<td><code>new_game_config() -&gt; NewGameConfig</code></td>
+<td>método</td>
+<td><code>newGameConfig</code></td>
+</tr>
+<tr>
+<td><code>quest(id: str) -&gt; QuestData</code></td>
+<td>método</td>
+<td><code>quest</code></td>
+</tr>
+<tr>
+<td><code>shop(id: str) -&gt; ShopData</code></td>
+<td>método</td>
+<td><code>shop</code></td>
+</tr>
+<tr>
+<td><code>species(id: str) -&gt; SpeciesData</code></td>
+<td>método</td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td><code>status_effects() -&gt; StatusRegistry</code></td>
+<td>método</td>
+<td><code>statusEffects</code></td>
+</tr>
+<tr>
+<td><code>trainer(id: str) -&gt; TrainerData</code></td>
+<td>método</td>
+<td><code>trainer</code></td>
+</tr>
+<tr>
+<td><code>types() -&gt; TypeChart</code></td>
+<td>método</td>
+<td><code>types</code></td>
+</tr>
+<tr>
+<td><code>world_config() -&gt; WorldConfig</code></td>
+<td>método</td>
+<td><code>worldConfig</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="localizationservice">LocalizationService</h2>
+<p>Os textos no idioma atual: <code>text(key, **params)</code> preenche os <code>{marcadores}</code>.</p>
+<p><strong>Acesso:</strong> <code>game.localization</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#localizationservice-localization"><code>ILocalizationService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>default_language: str</code></td>
+<td>propriedade</td>
+<td><code>defaultLanguage</code></td>
+</tr>
+<tr>
+<td><code>has(key: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>language_name(language: str) -&gt; str</code></td>
+<td>método</td>
+<td><code>languageName</code></td>
+</tr>
+<tr>
+<td><code>languages() -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>languages</code></td>
+</tr>
+<tr>
+<td><code>text(arg0: str) -&gt; str</code></td>
+<td>método</td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>language: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="random">Random</h2>
+<p>O gerador aleatório do contexto. Com <code>random_seed</code> a partida fica reproduzível.</p>
+<p><strong>Acesso:</strong> <code>game.random</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#random-random"><code>IRandom</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance(percent: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>chance</code></td>
+</tr>
+<tr>
+<td><code>next_double() -&gt; float</code></td>
+<td>método</td>
+<td><code>nextDouble</code></td>
+</tr>
+<tr>
+<td><code>next_int(min_inclusive: int, max_inclusive: int) -&gt; int</code></td>
+<td>método</td>
+<td><code>nextInt</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="saveservice">SaveService</h2>
+<p>Transforma um <code>Player</code> e um <code>GameState</code> em texto ou arquivo JSON, e vice-versa.</p>
+<p><strong>Acesso:</strong> <code>game.save_service</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#saveservice-save_service"><code>ISaveService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>describe(file: str or PathLike) -&gt; SaveSummary</code></td>
+<td>método</td>
+<td><code>describe</code></td>
+</tr>
+<tr>
+<td><code>deserialize(text: str) -&gt; Player</code></td>
+<td>método</td>
+<td><code>deserialize</code></td>
+</tr>
+<tr>
+<td><code>deserialize_state(text: str) -&gt; GameState</code></td>
+<td>método</td>
+<td><code>deserializeState</code></td>
+</tr>
+<tr>
+<td><code>load(file: str or PathLike) -&gt; Player</code></td>
+<td>método</td>
+<td><code>load</code></td>
+</tr>
+<tr>
+<td><code>load_state(file: str or PathLike) -&gt; GameState</code></td>
+<td>método</td>
+<td><code>loadState</code></td>
+</tr>
+<tr>
+<td><code>save(player: Player, file: str or PathLike) -&gt; None</code></td>
+<td>método</td>
+<td><code>save</code></td>
+</tr>
+<tr>
+<td><code>save(state: GameState, file: str or PathLike) -&gt; None</code></td>
+<td>método</td>
+<td><code>save</code></td>
+</tr>
+<tr>
+<td><code>save_game(state: GameState, file: str or PathLike) -&gt; None</code></td>
+<td>método</td>
+<td><code>saveGame</code></td>
+</tr>
+<tr>
+<td><code>serialize(player: Player) -&gt; str</code></td>
+<td>método</td>
+<td><code>serialize</code></td>
+</tr>
+<tr>
+<td><code>serialize(state: GameState) -&gt; str</code></td>
+<td>método</td>
+<td><code>serialize</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="saveslotservice">SaveSlotService</h2>
+<p>Os slots com nome em uma pasta: listar, salvar, carregar, excluir.</p>
+<p><strong>Acesso:</strong> <code>game.save_slots(directory)</code> · <strong>Classe C++:</strong> <a href="reference/01-context-data.html#saveslotservice-save_slotspasta"><code>ISaveSlotService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>directory: Path</code></td>
+<td>propriedade</td>
+<td><code>directory</code></td>
+</tr>
+<tr>
+<td><code>exists(slot: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>exists</code></td>
+</tr>
+<tr>
+<td><code>list() -&gt; list[SaveSlotInfo]</code></td>
+<td>método</td>
+<td><code>list</code></td>
+</tr>
+<tr>
+<td><code>load(slot: str) -&gt; GameState</code></td>
+<td>método</td>
+<td><code>load</code></td>
+</tr>
+<tr>
+<td><code>path(slot: str) -&gt; Path</code></td>
+<td>método</td>
+<td><code>path</code></td>
+</tr>
+<tr>
+<td><code>remove(slot: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>remove</code></td>
+</tr>
+<tr>
+<td><code>save(slot: str, state: GameState) -&gt; None</code></td>
+<td>método</td>
+<td><code>save</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemonfactory">PokemonFactory</h2>
+<p>Cria Pokémon a partir de espécie e nível, de um <code>PokemonSpec</code> completo ou de um <code>PokemonState</code> salvo.</p>
+<p><strong>Acesso:</strong> <code>game.pokemon_factory</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#pokemonfactory-pokemon_factory"><code>IPokemonFactory</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create(spec: PokemonSpec) -&gt; Pokemon</code></td>
+<td>método</td>
+<td><code>create</code></td>
+</tr>
+<tr>
+<td><code>create(species: str, level: int) -&gt; Pokemon</code></td>
+<td>método</td>
+<td><code>create</code></td>
+</tr>
+<tr>
+<td><code>restore(state: PokemonState) -&gt; Pokemon</code></td>
+<td>método</td>
+<td><code>restore</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trainerfactory">TrainerFactory</h2>
+<p>Cria o jogador e os treinadores NPC escritos nos dados.</p>
+<p><strong>Acesso:</strong> <code>game.trainer_factory</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#trainerfactory-trainer_factory"><code>ITrainerFactory</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create_npc(id: str) -&gt; Npc</code></td>
+<td>método</td>
+<td><code>createNpc</code></td>
+</tr>
+<tr>
+<td><code>create_player(id: str, name: str) -&gt; Player</code></td>
+<td>método</td>
+<td><code>createPlayer</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="evolutionservice">EvolutionService</h2>
+<p>Verifica e aplica as evoluções dos Pokémon da equipe, disparando o evento <code>evolution</code>.</p>
+<p><strong>Acesso:</strong> <code>game.evolutions</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#evolutionservice-evolutions"><code>IEvolutionService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>evolve(player: Player, party_index: int) -&gt; str or None</code></td>
+<td>método</td>
+<td><code>evolve</code></td>
+</tr>
+<tr>
+<td><code>evolve_to(player: Player, index: int, species: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>evolveTo</code></td>
+</tr>
+<tr>
+<td><code>pending(player: Player, party_index: int) -&gt; str or None</code></td>
+<td>método</td>
+<td><code>pending</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="friendshipservice">FriendshipService</h2>
+<p>Muda a amizade de um Pokémon da equipe e dispara <code>friendship_changed</code>.</p>
+<p><strong>Acesso:</strong> <code>game.friendship</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#friendshipservice-friendship"><code>IFriendshipService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>change(player: Player, party_index: int, delta: int) -&gt; int</code></td>
+<td>método</td>
+<td><code>change</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="giftservice">GiftService</h2>
+<p>Entrega um Pokémon ao jogador (na equipe, ou no PC se estiver cheia) e registra a escolha do inicial com o evento certo.</p>
+<p><strong>Acesso:</strong> <code>game.gifts</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#giftservice-gifts"><code>IGiftService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>choose_starter(player: Player, pokemon: Pokemon) -&gt; ReceiveDestination</code></td>
+<td>método</td>
+<td><code>chooseStarter</code></td>
+</tr>
+<tr>
+<td><code>give(player: Player, pokemon: Pokemon) -&gt; ReceiveDestination</code></td>
+<td>método</td>
+<td><code>give</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="itemservice">ItemService</h2>
+<p>Usa itens nos Pokémon: poções, pedras evolutivas, TMs, PP e muito mais.</p>
+<p><strong>Acesso:</strong> <code>game.item_service</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#itemservice-item_service"><code>IItemService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_use(item: ItemData, target: Pokemon, context: ItemUseContext or None = None) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canUse</code></td>
+</tr>
+<tr>
+<td><code>use(item: ItemData, target: Pokemon, context: ItemUseContext or None = None) -&gt; ItemUseResult</code></td>
+<td>método</td>
+<td><code>use</code></td>
+</tr>
+<tr>
+<td><code>use_from_bag(bag: Bag, item_id: str, target: Pokemon, context: ItemUseContext or None = None) -&gt; ItemUseResult</code></td>
+<td>método</td>
+<td><code>useFromBag</code></td>
+</tr>
+<tr>
+<td><code>use_on_party(player: Player, item_id: str, party_index: int, context: ItemUseContext or None = None) -&gt; ItemUseResult</code></td>
+<td>método</td>
+<td><code>useOnParty</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokedexservice">PokedexService</h2>
+<p>Registra os Pokémon como vistos ou capturados e os conta.</p>
+<p><strong>Acesso:</strong> <code>game.pokedex</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#pokedexservice-pokedex"><code>IPokedexService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>caught_count(player: Player) -&gt; int</code></td>
+<td>método</td>
+<td><code>caughtCount</code></td>
+</tr>
+<tr>
+<td><code>register_caught(player: Player, species: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>registerCaught</code></td>
+</tr>
+<tr>
+<td><code>register_seen(player: Player, species: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>registerSeen</code></td>
+</tr>
+<tr>
+<td><code>seen_count(player: Player) -&gt; int</code></td>
+<td>método</td>
+<td><code>seenCount</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="obedienceservice">ObedienceService</h2>
+<p>Até que nível os Pokémon do jogador obedecem, e se um deles obedece.</p>
+<p><strong>Acesso:</strong> <code>game.obedience</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#obedienceservice-obedience"><code>IObedienceService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level(player: Player) -&gt; int</code></td>
+<td>método</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>obeys(player: Player, pokemon: Pokemon) -&gt; bool</code></td>
+<td>método</td>
+<td><code>obeys</code></td>
+</tr>
+<tr>
+<td><code>raise_level(player: Player, level: int) -&gt; None</code></td>
+<td>método</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="breedingservice">BreedingService</h2>
+<p>A creche: compatibilidade, ovos e eclosão.</p>
+<p><strong>Acesso:</strong> <code>game.breeding</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#breedingservice-breeding"><code>IBreedingService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>collect_egg(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>collectEgg</code></td>
+</tr>
+<tr>
+<td><code>compatible(a: Pokemon, b: Pokemon) -&gt; bool</code></td>
+<td>método</td>
+<td><code>compatible</code></td>
+</tr>
+<tr>
+<td><code>deposit(player: Player, party_index: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>deposit</code></td>
+</tr>
+<tr>
+<td><code>egg_chance_percent(a: Pokemon, b: Pokemon) -&gt; int</code></td>
+<td>método</td>
+<td><code>eggChancePercent</code></td>
+</tr>
+<tr>
+<td><code>has_egg(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>hasEgg</code></td>
+</tr>
+<tr>
+<td><code>make_egg(player: Player, a: Pokemon, b: Pokemon) -&gt; Pokemon</code></td>
+<td>método</td>
+<td><code>makeEgg</code></td>
+</tr>
+<tr>
+<td><code>step(player: Player, steps: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>step</code></td>
+</tr>
+<tr>
+<td><code>step_eggs(player: Player, steps: int) -&gt; list[int]</code></td>
+<td>método</td>
+<td><code>stepEggs</code></td>
+</tr>
+<tr>
+<td><code>withdraw(player: Player, slot: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>withdraw</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemontradeservice">PokemonTradeService</h2>
+<p>Troca dois Pokémon entre dois jogadores, incluindo as evoluções por troca.</p>
+<p><strong>Acesso:</strong> <code>game.pokemon_trade</code> · <strong>Classe C++:</strong> <a href="reference/02-pokemon-trainers.html#pokemontradeservice-pokemon_trade"><code>IPokemonTradeService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_trade(first: Player, first_index: int, second: Player, second_index: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canTrade</code></td>
+</tr>
+<tr>
+<td><code>trade(first: Player, first_index: int, second: Player, second_index: int) -&gt; PokemonTradeResult</code></td>
+<td>método</td>
+<td><code>trade</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battleengine">BattleEngine</h2>
+<p>Executa uma batalha inteira a partir de um <code>BattleSetup</code>, perguntando ao seu controller o que fazer.</p>
+<p><strong>Acesso:</strong> <code>game.battle_engine</code> · <strong>Classe C++:</strong> <a href="reference/03-battle.html#battleengine-battle_engine"><code>IBattleEngine</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>run(setup: BattleSetup, controller: BattleController or NativeBattleController, observer: BattleObserver or NativeBattleObserver or None = None) -&gt; BattleOutcome</code></td>
+<td>método</td>
+<td><code>run</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="statusregistry">StatusRegistry</h2>
+<p>O comportamento de cada status; adicione ou substitua com uma subclasse de <code>StatusEffect</code>.</p>
+<p><strong>Acesso:</strong> <code>game.status_effects</code> · <strong>Classe C++:</strong> <a href="reference/03-battle.html#statusregistry-status_effects"><code>IStatusRegistry</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>add(effect: StatusEffect) -&gt; None</code></td>
+<td>método</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>has(id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>missing() -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>missing</code></td>
+</tr>
+<tr>
+<td><code>replace(effect: StatusEffect) -&gt; None</code></td>
+<td>método</td>
+<td><code>replace</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battleairegistry">BattleAIRegistry</h2>
+<p>As IAs adversárias com nome; registre a sua com uma função que a cria.</p>
+<p><strong>Acesso:</strong> <code>game.battle_ais</code> · <strong>Classe C++:</strong> <a href="reference/03-battle.html#battleairegistry-battle_ais"><code>IBattleAIRegistry</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>add(id: str, factory: Callable) -&gt; None</code></td>
+<td>método</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>create(id: str) -&gt; NativeBattleAI</code></td>
+<td>método</td>
+<td><code>create</code></td>
+</tr>
+<tr>
+<td><code>create_controller(id: str) -&gt; NativeBattleController</code></td>
+<td>método</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>has(id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>ids() -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>ids</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battlesessionservice">BattleSessionService</h2>
+<p>Batalhas para jogos que rodam por quadros: rodam em uma thread interna e você chama <code>poll()</code> e <code>answer()</code> a cada quadro.</p>
+<p><strong>Acesso:</strong> <code>game.battle_sessions</code> · <strong>Classe C++:</strong> <a href="reference/03-battle.html#battlesessionservice-battle_sessions"><code>IBattleSessionService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>menu(battle: Battle, slot: int = 0, forced_switch: bool = False) -&gt; BattleMenu</code></td>
+<td>método</td>
+<td><code>menu</code></td>
+</tr>
+<tr>
+<td><code>start(player: Player, foes: Sequence[Pokemon], fight: Callable[[NativeBattleController, NativeBattleObserver], BattleOutcome]) -&gt; BattleSession</code></td>
+<td>método</td>
+<td><code>start</code></td>
+</tr>
+<tr>
+<td><code>trainer(player: Player, trainer_id: str) -&gt; BattleSession</code></td>
+<td>método</td>
+<td><code>trainer</code></td>
+</tr>
+<tr>
+<td><code>wild(player: Player, wild: Pokemon or Sequence[Pokemon]) -&gt; BattleSession</code></td>
+<td>método</td>
+<td><code>wild</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battlesession">BattleSession</h2>
+<p>Uma batalha em andamento: <code>poll()</code> retorna o próximo <code>BattleStep</code>, <code>BattlePrompt</code>, <code>BattleFinished</code> ou <code>None</code>.</p>
+<p><strong>Classe C++:</strong> <code>IBattleSession</code></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>answer(action: BattleAction) -&gt; None</code></td>
+<td>método</td>
+<td><code>answer</code></td>
+</tr>
+<tr>
+<td><code>poll() -&gt; BattleStep or BattlePrompt or BattleFinished or None</code></td>
+<td>método</td>
+<td><code>poll</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="explorationservice">ExplorationService</h2>
+<p>Uma chamada por tecla: <code>step</code> anda, <code>confirm</code> conversa, recolhe e entra. <code>view</code> diz o que desenhar.</p>
+<p><strong>Acesso:</strong> <code>game.exploration</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#explorationservice-exploration"><code>IExplorationService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>confirm(state: GameState) -&gt; ConfirmResult</code></td>
+<td>método</td>
+<td><code>confirm</code></td>
+</tr>
+<tr>
+<td><code>finish_wild(player: Player, outcome: BattleOutcome, foes: Sequence[Pokemon]) -&gt; None</code></td>
+<td>método</td>
+<td><code>finishWild</code></td>
+</tr>
+<tr>
+<td><code>fly_to(player: Player, map: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>flyTo</code></td>
+</tr>
+<tr>
+<td><code>step(state: GameState, direction: Direction) -&gt; StepResult</code></td>
+<td>método</td>
+<td><code>step</code></td>
+</tr>
+<tr>
+<td><code>view(player: Player) -&gt; WorldView</code></td>
+<td>método</td>
+<td><code>view</code></td>
+</tr>
+<tr>
+<td><code>wild_battle(player: Player, wild: Pokemon or Sequence[Pokemon]) -&gt; BattleSetup</code></td>
+<td>método</td>
+<td><code>wildBattle</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worldservice">WorldService</h2>
+<p>O nível baixo do mundo: onde você está e se pode andar, entrar, sair, voar ou quebrar rochas.</p>
+<p><strong>Acesso:</strong> <code>game.world</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#worldservice-world"><code>IWorldService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_destroy(player: Player, direction: Direction or None = None) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canDestroy</code></td>
+</tr>
+<tr>
+<td><code>can_enter(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canEnter</code></td>
+</tr>
+<tr>
+<td><code>can_fly(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canFly</code></td>
+</tr>
+<tr>
+<td><code>can_leave(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canLeave</code></td>
+</tr>
+<tr>
+<td><code>check(player: Player, direction: Direction or None = None) -&gt; MoveCheck</code></td>
+<td>método</td>
+<td><code>check</code></td>
+</tr>
+<tr>
+<td><code>current_building(player: Player) -&gt; BuildingData or None</code></td>
+<td>método</td>
+<td><code>currentBuilding</code></td>
+</tr>
+<tr>
+<td><code>current_map(player: Player) -&gt; MapData</code></td>
+<td>método</td>
+<td><code>currentMap</code></td>
+</tr>
+<tr>
+<td><code>destroy(player: Player, direction: Direction or None = None) -&gt; None</code></td>
+<td>método</td>
+<td><code>destroy</code></td>
+</tr>
+<tr>
+<td><code>enter(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>enter</code></td>
+</tr>
+<tr>
+<td><code>fly_destinations(player: Player) -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>flyDestinations</code></td>
+</tr>
+<tr>
+<td><code>fly_to(player: Player, map: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>flyTo</code></td>
+</tr>
+<tr>
+<td><code>leave(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>leave</code></td>
+</tr>
+<tr>
+<td><code>location_exists(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>locationExists</code></td>
+</tr>
+<tr>
+<td><code>move(player: Player, direction: Direction) -&gt; MoveCheck</code></td>
+<td>método</td>
+<td><code>move</code></td>
+</tr>
+<tr>
+<td><code>move_to_start(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>moveToStart</code></td>
+</tr>
+<tr>
+<td><code>tile_at(player: Player, position: Position) -&gt; TileData</code></td>
+<td>método</td>
+<td><code>tileAt</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="encounterservice">EncounterService</h2>
+<p>Pokémon selvagens: tabelas de aparição, sorteio na grama, pesca e repelentes.</p>
+<p><strong>Acesso:</strong> <code>game.encounters</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#encounterservice-encounters"><code>IEncounterService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_fish(player: Player, rod: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canFish</code></td>
+</tr>
+<tr>
+<td><code>fish(player: Player, rod: str, hour: int) -&gt; Pokemon or None</code></td>
+<td>método</td>
+<td><code>fish</code></td>
+</tr>
+<tr>
+<td><code>fish(state: GameState, rod: str) -&gt; Pokemon or None</code></td>
+<td>método</td>
+<td><code>fish</code></td>
+</tr>
+<tr>
+<td><code>on_step(player: Player, hour: int) -&gt; Pokemon or None</code></td>
+<td>método</td>
+<td><code>onStep</code></td>
+</tr>
+<tr>
+<td><code>on_step(state: GameState) -&gt; Pokemon or None</code></td>
+<td>método</td>
+<td><code>onStep</code></td>
+</tr>
+<tr>
+<td><code>roll(map: str, kind: str, hour: int) -&gt; Pokemon or None</code></td>
+<td>método</td>
+<td><code>roll</code></td>
+</tr>
+<tr>
+<td><code>table(map: str, kind: str, hour: int) -&gt; list[EncounterEntry]</code></td>
+<td>método</td>
+<td><code>table</code></td>
+</tr>
+<tr>
+<td><code>use_repel(player: Player, item: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>useRepel</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="interactionservice">InteractionService</h2>
+<p>O que acontece quando o jogador aperta o botão de ação diante de algo.</p>
+<p><strong>Acesso:</strong> <code>game.interactions</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#interactionservice-interactions"><code>IInteractionService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>interact(player: Player, direction: Direction or None = None) -&gt; InteractionResult</code></td>
+<td>método</td>
+<td><code>interact</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="clockservice">ClockService</h2>
+<p>O relógio do jogo: dia, hora, minuto e período.</p>
+<p><strong>Acesso:</strong> <code>game.clock</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#clockservice-clock"><code>IClockService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>advance(state: GameState, real_seconds: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>advance</code></td>
+</tr>
+<tr>
+<td><code>day(state: GameState) -&gt; int</code></td>
+<td>método</td>
+<td><code>day</code></td>
+</tr>
+<tr>
+<td><code>hour(state: GameState) -&gt; int</code></td>
+<td>método</td>
+<td><code>hour</code></td>
+</tr>
+<tr>
+<td><code>minute(state: GameState) -&gt; int</code></td>
+<td>método</td>
+<td><code>minute</code></td>
+</tr>
+<tr>
+<td><code>period(state: GameState) -&gt; TimePeriod</code></td>
+<td>método</td>
+<td><code>period</code></td>
+</tr>
+<tr>
+<td><code>set_time(state: GameState, hour: int, minute: int = 0) -&gt; None</code></td>
+<td>método</td>
+<td><code>setTime</code></td>
+</tr>
+<tr>
+<td><code>skip_minutes(state: GameState, game_minutes: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>skipMinutes</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="timeofdayservice">TimeOfDayService</h2>
+<p>Os períodos do dia (amanhecer, dia, noite...) e a qual deles pertence uma hora.</p>
+<p><strong>Acesso:</strong> <code>game.time_of_day</code> · <strong>Classe C++:</strong> <a href="reference/04-world.html#timeofdayservice-time_of_day"><code>ITimeOfDayService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>matches(period_ids: Sequence[str], hour: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>matches</code></td>
+</tr>
+<tr>
+<td><code>period_at(hour: int) -&gt; TimePeriod</code></td>
+<td>método</td>
+<td><code>periodAt</code></td>
+</tr>
+<tr>
+<td><code>periods() -&gt; list[TimePeriod]</code></td>
+<td>método</td>
+<td><code>periods</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="storyservice">StoryService</h2>
+<p>As flags da história: definir, remover, ler e verificar um conjunto de condições.</p>
+<p><strong>Acesso:</strong> <code>game.story</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#storyservice-story"><code>IStoryService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clear(player: Player, flag: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>clear</code></td>
+</tr>
+<tr>
+<td><code>defeated_flag(id: str) -&gt; str</code></td>
+<td>método</td>
+<td><code>defeatedFlag</code></td>
+</tr>
+<tr>
+<td><code>has(player: Player, flag: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>satisfied(player: Player, requirements: Sequence[str]) -&gt; bool</code></td>
+<td>método</td>
+<td><code>satisfied</code></td>
+</tr>
+<tr>
+<td><code>set(player: Player, flag: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>set</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="questservice">QuestService</h2>
+<p>As missões: status, metas, início, conclusão, avanço automático.</p>
+<p><strong>Acesso:</strong> <code>game.quests</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#questservice-quests"><code>IQuestService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>active(player: Player) -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>active</code></td>
+</tr>
+<tr>
+<td><code>advance(player: Player) -&gt; QuestProgress</code></td>
+<td>método</td>
+<td><code>advance</code></td>
+</tr>
+<tr>
+<td><code>available(player: Player) -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>available</code></td>
+</tr>
+<tr>
+<td><code>complete(player: Player, id: str) -&gt; QuestReward</code></td>
+<td>método</td>
+<td><code>complete</code></td>
+</tr>
+<tr>
+<td><code>completed(player: Player) -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>completed</code></td>
+</tr>
+<tr>
+<td><code>grant_rewards(player: Player, id: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>grantRewards</code></td>
+</tr>
+<tr>
+<td><code>mark_started(player: Player, id: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>markStarted</code></td>
+</tr>
+<tr>
+<td><code>objectives(player: Player, id: str) -&gt; list[ObjectiveState]</code></td>
+<td>método</td>
+<td><code>objectives</code></td>
+</tr>
+<tr>
+<td><code>start(player: Player, id: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>start</code></td>
+</tr>
+<tr>
+<td><code>status(player: Player, id: str) -&gt; QuestStatus</code></td>
+<td>método</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="eventservice">EventService</h2>
+<p>As regras do jogo como eventos: adicionar, substituir, disparar e observar.</p>
+<p><strong>Acesso:</strong> <code>game.events</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#eventservice-events"><code>IEventService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>add(event: GameEvent) -&gt; None</code></td>
+<td>método</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>add_observer(callback: Callable) -&gt; int</code></td>
+<td>método</td>
+<td><code>addObserver</code></td>
+</tr>
+<tr>
+<td><code>has(id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>has_run(player: Player, id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>hasRun</code></td>
+</tr>
+<tr>
+<td><code>missing() -&gt; list[str]</code></td>
+<td>método</td>
+<td><code>missing</code></td>
+</tr>
+<tr>
+<td><code>on_interact(player: Player, direction: Direction or None = None) -&gt; str or None</code></td>
+<td>método</td>
+<td><code>onInteract</code></td>
+</tr>
+<tr>
+<td><code>on_step(player: Player) -&gt; str or None</code></td>
+<td>método</td>
+<td><code>onStep</code></td>
+</tr>
+<tr>
+<td><code>remove_observer(handle: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>removeObserver</code></td>
+</tr>
+<tr>
+<td><code>replace(event: GameEvent) -&gt; None</code></td>
+<td>método</td>
+<td><code>replace</code></td>
+</tr>
+<tr>
+<td><code>run(player: Player, event_id: str, subject: str = '', index: int or None = None, amount: int = 0) -&gt; None</code></td>
+<td>método</td>
+<td><code>run</code></td>
+</tr>
+<tr>
+<td><code>text_key(id: str) -&gt; str</code></td>
+<td>método</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="descriptiveeventservice">DescriptiveEventService</h2>
+<p>Cenas que param o mundo (introdução, cerimônias): preparar, executar, encadear.</p>
+<p><strong>Acesso:</strong> <code>game.descriptive_events</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#descriptiveeventservice-descriptive_events"><code>IDescriptiveEventService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>active: str or None</code></td>
+<td>propriedade</td>
+<td><code>active</code></td>
+</tr>
+<tr>
+<td><code>frozen: bool</code></td>
+<td>propriedade</td>
+<td><code>frozen</code></td>
+</tr>
+<tr>
+<td><code>phase: DescriptivePhase</code></td>
+<td>propriedade</td>
+<td><code>phase</code></td>
+</tr>
+<tr>
+<td><code>add(event: DescriptiveEvent) -&gt; None</code></td>
+<td>método</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>cancel() -&gt; None</code></td>
+<td>método</td>
+<td><code>cancel</code></td>
+</tr>
+<tr>
+<td><code>execute(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>execute</code></td>
+</tr>
+<tr>
+<td><code>has(id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>has_next() -&gt; bool</code></td>
+<td>método</td>
+<td><code>hasNext</code></td>
+</tr>
+<tr>
+<td><code>has_run(player: Player, id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>hasRun</code></td>
+</tr>
+<tr>
+<td><code>start(player: Player, id: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>start</code></td>
+</tr>
+<tr>
+<td><code>start_next(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>startNext</code></td>
+</tr>
+<tr>
+<td><code>then(id: str) -&gt; None</code></td>
+<td>método</td>
+<td><code>then</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="shopservice">ShopService</h2>
+<p>Comprar e vender na loja em que o jogador está.</p>
+<p><strong>Acesso:</strong> <code>game.shops</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#shopservice-shops"><code>IShopService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>buy(player: Player, item: str, quantity: int) -&gt; TradeResult</code></td>
+<td>método</td>
+<td><code>buy</code></td>
+</tr>
+<tr>
+<td><code>can_buy(player: Player, item: str, quantity: int) -&gt; TradeResult</code></td>
+<td>método</td>
+<td><code>canBuy</code></td>
+</tr>
+<tr>
+<td><code>can_sell(player: Player, item: str, quantity: int) -&gt; TradeResult</code></td>
+<td>método</td>
+<td><code>canSell</code></td>
+</tr>
+<tr>
+<td><code>sell(player: Player, item: str, quantity: int) -&gt; TradeResult</code></td>
+<td>método</td>
+<td><code>sell</code></td>
+</tr>
+<tr>
+<td><code>sell_price(item: str) -&gt; int</code></td>
+<td>método</td>
+<td><code>sellPrice</code></td>
+</tr>
+<tr>
+<td><code>settle_purchase(player: Player, item: str, quantity: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>settlePurchase</code></td>
+</tr>
+<tr>
+<td><code>settle_sale(player: Player, item: str, quantity: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>settleSale</code></td>
+</tr>
+<tr>
+<td><code>shop_here(player: Player) -&gt; ShopData or None</code></td>
+<td>método</td>
+<td><code>shopHere</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="centerservice">CenterService</h2>
+<p>O Centro Pokémon: cura, PC e depósito de itens.</p>
+<p><strong>Acesso:</strong> <code>game.center</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#centerservice-center"><code>ICenterService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>box_contents(player: Player, box: int) -&gt; list[PcSlotView]</code></td>
+<td>método</td>
+<td><code>boxContents</code></td>
+</tr>
+<tr>
+<td><code>can_heal(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canHeal</code></td>
+</tr>
+<tr>
+<td><code>can_use_pc(player: Player) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canUsePc</code></td>
+</tr>
+<tr>
+<td><code>current_box(player: Player) -&gt; int</code></td>
+<td>método</td>
+<td><code>currentBox</code></td>
+</tr>
+<tr>
+<td><code>deposit(player: Player, party_index: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>deposit</code></td>
+</tr>
+<tr>
+<td><code>fetch(player: Player, box: int, slot: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>fetch</code></td>
+</tr>
+<tr>
+<td><code>heal(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>heal</code></td>
+</tr>
+<tr>
+<td><code>open_pc(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>openPc</code></td>
+</tr>
+<tr>
+<td><code>open_storage(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>openStorage</code></td>
+</tr>
+<tr>
+<td><code>receive_item(player: Player, item_id: str, quantity: int = 1) -&gt; ItemDestination</code></td>
+<td>método</td>
+<td><code>receiveItem</code></td>
+</tr>
+<tr>
+<td><code>restore(player: Player) -&gt; None</code></td>
+<td>método</td>
+<td><code>restore</code></td>
+</tr>
+<tr>
+<td><code>select_box(player: Player, box: int) -&gt; None</code></td>
+<td>método</td>
+<td><code>selectBox</code></td>
+</tr>
+<tr>
+<td><code>store(player: Player, party_index: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>store</code></td>
+</tr>
+<tr>
+<td><code>withdraw(player: Player, box: int, slot: int) -&gt; bool</code></td>
+<td>método</td>
+<td><code>withdraw</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="defeatservice">DefeatService</h2>
+<p>O que acontece quando o jogador perde: dinheiro perdido e onde ele acorda.</p>
+<p><strong>Acesso:</strong> <code>game.defeat</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#defeatservice-defeat"><code>IDefeatService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>handle_defeat(player: Player) -&gt; DefeatResult</code></td>
+<td>método</td>
+<td><code>handleDefeat</code></td>
+</tr>
+<tr>
+<td><code>resolve(player: Player, outcome: BattleOutcome) -&gt; DefeatResult or None</code></td>
+<td>método</td>
+<td><code>resolve</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trainerencounterservice">TrainerEncounterService</h2>
+<p>Os treinadores no mapa: quem avistou o jogador, se pode ser desafiado e a própria batalha.</p>
+<p><strong>Acesso:</strong> <code>game.trainer_encounters</code> · <strong>Classe C++:</strong> <a href="reference/05-story-places.html#trainerencounterservice-trainer_encounters"><code>ITrainerEncounterService</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membro</th>
+<th>Tipo</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_challenge(player: Player, id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>canChallenge</code></td>
+</tr>
+<tr>
+<td><code>challenge(player: Player, trainer_id: str, controller: BattleController or NativeBattleController, observer: BattleObserver or NativeBattleObserver or None = None) -&gt; BattleOutcome</code></td>
+<td>método</td>
+<td><code>challenge</code></td>
+</tr>
+<tr>
+<td><code>defeated(player: Player, id: str) -&gt; bool</code></td>
+<td>método</td>
+<td><code>defeated</code></td>
+</tr>
+<tr>
+<td><code>is_active(player: Player, placement: TrainerPlacement) -&gt; bool</code></td>
+<td>método</td>
+<td><code>isActive</code></td>
+</tr>
+<tr>
+<td><code>spotter(player: Player) -&gt; str or None</code></td>
+<td>método</td>
+<td><code>spotter</code></td>
+</tr>
+</tbody>
+</table>
+<div class="pager"><a href="../../porting/python/01-python.html">← Python</a><a href="../../porting/python/04-python-api-model.html">API Python: modelos →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

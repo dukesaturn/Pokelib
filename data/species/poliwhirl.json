@@ -1,0 +1,92 @@
+{
+  "id": "poliwhirl",
+  "dex": 61,
+  "malePercent": 50.0,
+  "abilities": [
+    "water_absorb",
+    "damp"
+  ],
+  "hiddenAbilities": [
+    "swift_swim"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 10,
+  "weightHg": 200,
+  "eggGroups": [
+    "water1"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 65,
+    "attack": 65,
+    "defense": 65,
+    "spAttack": 50,
+    "spDefense": 50,
+    "speed": 90
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 135,
+  "catchRate": 120,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "water_gun"
+    },
+    {
+      "level": 7,
+      "move": "hypnosis"
+    },
+    {
+      "level": 13,
+      "move": "water_gun"
+    },
+    {
+      "level": 19,
+      "move": "double_slap"
+    },
+    {
+      "level": 27,
+      "move": "rain_dance"
+    },
+    {
+      "level": 35,
+      "move": "body_slam"
+    },
+    {
+      "level": 43,
+      "move": "belly_drum"
+    },
+    {
+      "level": 51,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "poliwrath",
+      "item": "water_stone"
+    }
+  ]
+}

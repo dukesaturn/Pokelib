@@ -1,0 +1,33 @@
+{
+  "id": "verdant_flying_gym_inside",
+  "nameKey": "building.name.verdant_flying_gym",
+  "width": 16,
+  "height": 12,
+  "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "WW____________WW",
+    "W______________W",
+    "W______________W",
+    "WWWW________WWWW",
+    "W______________W",
+    "W______________W",
+    "WWWW________WWWW",
+    "W______________W",
+    "W_____W___W____W",
+    "WW____________WW",
+    "WWWWWWWWWWWWWWWW"
+  ],
+  "trainers": [
+    {
+      "trainer": "leader_gale",
+      "x": 8,
+      "y": 3,
+      "facing": "down",
+      "sight": 6,
+      "setsFlags": [
+        "beat_gale"
+      ],
+      "badge": "feather"
+    }
+  ]
+}

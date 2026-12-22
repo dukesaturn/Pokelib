@@ -1,0 +1,16 @@
+{
+  "id": "icicle_spear",
+  "type": "ice",
+  "category": "physical",
+  "power": 25,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

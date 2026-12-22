@@ -1,0 +1,87 @@
+{
+  "id": "sandslash",
+  "dex": 28,
+  "malePercent": 50.0,
+  "abilities": [
+    "sand_veil"
+  ],
+  "hiddenAbilities": [
+    "sand_rush"
+  ],
+  "types": [
+    "ground"
+  ],
+  "heightDm": 10,
+  "weightHg": 295,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 75,
+    "attack": 100,
+    "defense": 110,
+    "spAttack": 45,
+    "spDefense": 55,
+    "speed": 65
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 158,
+  "catchRate": 90,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "defense_curl"
+    },
+    {
+      "level": 1,
+      "move": "sand_attack"
+    },
+    {
+      "level": 6,
+      "move": "defense_curl"
+    },
+    {
+      "level": 11,
+      "move": "sand_attack"
+    },
+    {
+      "level": 17,
+      "move": "poison_sting"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 33,
+      "move": "swift"
+    },
+    {
+      "level": 42,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 52,
+      "move": "sand_tomb"
+    },
+    {
+      "level": 62,
+      "move": "sandstorm"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ]
+}

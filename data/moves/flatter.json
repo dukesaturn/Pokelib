@@ -1,0 +1,20 @@
+{
+  "id": "flatter",
+  "type": "dark",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 100
+    },
+    {
+      "type": "statStage",
+      "stat": "spAttack",
+      "stages": 1
+    }
+  ]
+}

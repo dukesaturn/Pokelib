@@ -1,0 +1,2056 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API Python : modèles · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../../en/porting/python/04-python-api-model.html">🇬🇧 English</a></li><li><a href="../../../it/porting/python/04-python-api-model.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../../es/porting/python/04-python-api-model.html">🇪🇸 Español</a></li><li><a href="../../../pt/porting/python/04-python-api-model.html">🇵🇹 Português</a></li><li><a href="../../../de/porting/python/04-python-api-model.html">🇩🇪 Deutsch</a></li><li><a href="../../../ja/porting/python/04-python-api-model.html">🇯🇵 日本語</a></li><li><a href="../../../zh/porting/python/04-python-api-model.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a class="cur" href="../../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. Référence</a></li>
+<li><a href="../../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../../reference/04-world.html">4. Monde</a></li>
+<li><a href="../../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="api-python--modèles">API Python : modèles</h1>
+<p>retour au <a href="01-python.html">guide Python</a></p>
+<!-- Généré par scripts/build_python_api.py à partir de porting/Python/pokelib/_native.pyi. Ne pas modifier à la main. -->
+
+<p>Les modèles : Pokémon, dresseurs, conteneurs, la vue du combat et les types valeur que tu construis et fais circuler.</p>
+<p><strong>Comment lire les tableaux.</strong> Les types sont des types Python ; <code>X or None</code> signifie la valeur ou <code>None</code>. Les paramètres peuvent se passer par nom avec les noms indiqués. Les membres <code>propriété</code> se lisent sans parenthèses ; <code>propriété (l/é)</code> peuvent être assignés. Les listes et structures renvoyées par les propriétés sont des copies.</p>
+<h2 id="pokemon">Pokemon</h2>
+<p>Un Pokémon : statistiques, capacités, statut, expérience, amitié, évolutions. Les getters sont des propriétés.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#pokemon"><code>Pokemon</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ability_id: str</code></td>
+<td>propriété</td>
+<td><code>abilityId</code></td>
+</tr>
+<tr>
+<td><code>base_species: SpeciesData</code></td>
+<td>propriété</td>
+<td><code>baseSpecies</code></td>
+</tr>
+<tr>
+<td><code>egg_steps: int</code></td>
+<td>propriété</td>
+<td><code>eggSteps</code></td>
+</tr>
+<tr>
+<td><code>evs: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété</td>
+<td><code>evs</code></td>
+</tr>
+<tr>
+<td><code>experience: int</code></td>
+<td>propriété</td>
+<td><code>experience</code></td>
+</tr>
+<tr>
+<td><code>experience_for_next_level: int</code></td>
+<td>propriété</td>
+<td><code>experienceForNextLevel</code></td>
+</tr>
+<tr>
+<td><code>friendship: int</code></td>
+<td>propriété</td>
+<td><code>friendship</code></td>
+</tr>
+<tr>
+<td><code>gender: Gender</code></td>
+<td>propriété</td>
+<td><code>gender</code></td>
+</tr>
+<tr>
+<td><code>held_item_id: str</code></td>
+<td>propriété</td>
+<td><code>heldItemId</code></td>
+</tr>
+<tr>
+<td><code>hp: int</code></td>
+<td>propriété</td>
+<td><code>hp</code></td>
+</tr>
+<tr>
+<td><code>is_battle_form: bool</code></td>
+<td>propriété</td>
+<td><code>isBattleForm</code></td>
+</tr>
+<tr>
+<td><code>is_egg: bool</code></td>
+<td>propriété</td>
+<td><code>isEgg</code></td>
+</tr>
+<tr>
+<td><code>is_fainted: bool</code></td>
+<td>propriété</td>
+<td><code>isFainted</code></td>
+</tr>
+<tr>
+<td><code>is_transformed: bool</code></td>
+<td>propriété</td>
+<td><code>isTransformed</code></td>
+</tr>
+<tr>
+<td><code>ivs: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété</td>
+<td><code>ivs</code></td>
+</tr>
+<tr>
+<td><code>level: int</code></td>
+<td>propriété</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>max_hp: int</code></td>
+<td>propriété</td>
+<td><code>maxHp</code></td>
+</tr>
+<tr>
+<td><code>max_level: int</code></td>
+<td>propriété</td>
+<td><code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>moves: list[MoveSlot]</code></td>
+<td>propriété</td>
+<td><code>moves</code></td>
+</tr>
+<tr>
+<td><code>nature: Nature</code></td>
+<td>propriété</td>
+<td><code>nature</code></td>
+</tr>
+<tr>
+<td><code>nickname: str</code></td>
+<td>propriété</td>
+<td><code>nickname</code></td>
+</tr>
+<tr>
+<td><code>original_trainer_id: str</code></td>
+<td>propriété</td>
+<td><code>originalTrainerId</code></td>
+</tr>
+<tr>
+<td><code>original_trainer_name: str</code></td>
+<td>propriété</td>
+<td><code>originalTrainerName</code></td>
+</tr>
+<tr>
+<td><code>original_trainer_number: str</code></td>
+<td>propriété</td>
+<td><code>originalTrainerNumber</code></td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>propriété</td>
+<td><code>ownerId</code></td>
+</tr>
+<tr>
+<td><code>pending_moves: list[str]</code></td>
+<td>propriété</td>
+<td><code>pendingMoves</code></td>
+</tr>
+<tr>
+<td><code>shiny: bool</code></td>
+<td>propriété</td>
+<td><code>shiny</code></td>
+</tr>
+<tr>
+<td><code>species: SpeciesData</code></td>
+<td>propriété</td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td><code>stats: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété</td>
+<td><code>stats</code></td>
+</tr>
+<tr>
+<td><code>status: Status</code></td>
+<td>propriété</td>
+<td><code>status</code></td>
+</tr>
+<tr>
+<td><code>status_counter: int</code></td>
+<td>propriété</td>
+<td><code>statusCounter</code></td>
+</tr>
+<tr>
+<td><code>total_evs: int</code></td>
+<td>propriété</td>
+<td><code>totalEvs</code></td>
+</tr>
+<tr>
+<td><code>transform_state: TransformState or None</code></td>
+<td>propriété</td>
+<td><code>transformState</code></td>
+</tr>
+<tr>
+<td><code>add_ev(stat: Stat, amount: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>addEv</code></td>
+</tr>
+<tr>
+<td><code>assume_form(form: SpeciesData) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>assumeForm</code></td>
+</tr>
+<tr>
+<td><code>can_forget_move(slot: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>canForgetMove</code></td>
+</tr>
+<tr>
+<td><code>can_have_status(status: Status) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>canHaveStatus</code></td>
+</tr>
+<tr>
+<td><code>can_learn_by_machine(move: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>canLearnByMachine</code></td>
+</tr>
+<tr>
+<td><code>change_friendship(delta: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>changeFriendship</code></td>
+</tr>
+<tr>
+<td><code>clear_status() -&gt; None</code></td>
+<td>méthode</td>
+<td><code>clearStatus</code></td>
+</tr>
+<tr>
+<td><code>copy() -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>discard_pending_move(move: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>discardPendingMove</code></td>
+</tr>
+<tr>
+<td><code>ev(stat: Stat) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>ev</code></td>
+</tr>
+<tr>
+<td><code>evolve_to(species: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>evolveTo</code></td>
+</tr>
+<tr>
+<td><code>friendship_evolution(period: str) -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>friendshipEvolution</code></td>
+</tr>
+<tr>
+<td><code>gain_experience(amount: int) -&gt; LevelUpResult</code></td>
+<td>méthode</td>
+<td><code>gainExperience</code></td>
+</tr>
+<tr>
+<td><code>has_free_move_slot() -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>hasFreeMoveSlot</code></td>
+</tr>
+<tr>
+<td><code>heal(amount: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>heal</code></td>
+</tr>
+<tr>
+<td><code>item_evolution(item: str) -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>itemEvolution</code></td>
+</tr>
+<tr>
+<td><code>knows_move(move: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>knowsMove</code></td>
+</tr>
+<tr>
+<td><code>learn_move(move: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>learnMove</code></td>
+</tr>
+<tr>
+<td><code>learn_pending_move(move: str, slot: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>learnPendingMove</code></td>
+</tr>
+<tr>
+<td><code>level_evolution() -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>levelEvolution</code></td>
+</tr>
+<tr>
+<td><code>override_move(slot: int, move: str, pp: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>overrideMove</code></td>
+</tr>
+<tr>
+<td><code>raise_max_pp(slot: int, max_ups: int, percent: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>raiseMaxPp</code></td>
+</tr>
+<tr>
+<td><code>relearnable_moves() -&gt; list[str]</code></td>
+<td>méthode</td>
+<td><code>relearnableMoves</code></td>
+</tr>
+<tr>
+<td><code>replace_move(slot: int, move: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>replaceMove</code></td>
+</tr>
+<tr>
+<td><code>restore_fully() -&gt; None</code></td>
+<td>méthode</td>
+<td><code>restoreFully</code></td>
+</tr>
+<tr>
+<td><code>restore_pp(slot: int, amount: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>restorePp</code></td>
+</tr>
+<tr>
+<td><code>revert_transform() -&gt; None</code></td>
+<td>méthode</td>
+<td><code>revertTransform</code></td>
+</tr>
+<tr>
+<td><code>revive(hp: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>revive</code></td>
+</tr>
+<tr>
+<td><code>set_held_item(item: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setHeldItem</code></td>
+</tr>
+<tr>
+<td><code>set_nickname(name: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setNickname</code></td>
+</tr>
+<tr>
+<td><code>set_original_trainer(name: str, number: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setOriginalTrainer</code></td>
+</tr>
+<tr>
+<td><code>set_owner(id: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setOwner</code></td>
+</tr>
+<tr>
+<td><code>set_status(status: Status, counter: int = 0) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>setStatus</code></td>
+</tr>
+<tr>
+<td><code>set_status_counter(counter: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setStatusCounter</code></td>
+</tr>
+<tr>
+<td><code>snapshot() -&gt; PokemonState</code></td>
+<td>méthode</td>
+<td><code>snapshot</code></td>
+</tr>
+<tr>
+<td><code>stat(stat: Stat) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>stat</code></td>
+</tr>
+<tr>
+<td><code>step_egg(steps: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>stepEgg</code></td>
+</tr>
+<tr>
+<td><code>take_damage(amount: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>takeDamage</code></td>
+</tr>
+<tr>
+<td><code>trade_evolution() -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>tradeEvolution</code></td>
+</tr>
+<tr>
+<td><code>transform_into(target: Pokemon, pp: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>transformInto</code></td>
+</tr>
+<tr>
+<td><code>use_pp(slot: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>usePp</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trainer">Trainer</h2>
+<p>Ce que joueurs et PNJ ont en commun : sac, argent et équipe.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#trainer-player-npc"><code>Trainer</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>able_count: int</code></td>
+<td>propriété</td>
+<td><code>ableCount</code></td>
+</tr>
+<tr>
+<td><code>bag: Bag</code></td>
+<td>propriété</td>
+<td><code>bag</code></td>
+</tr>
+<tr>
+<td><code>has_able_pokemon: bool</code></td>
+<td>propriété</td>
+<td><code>hasAblePokemon</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>propriété</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>money: int</code></td>
+<td>propriété</td>
+<td><code>money</code></td>
+</tr>
+<tr>
+<td><code>party: list[Pokemon]</code></td>
+<td>propriété</td>
+<td><code>party</code></td>
+</tr>
+<tr>
+<td><code>party_full: bool</code></td>
+<td>propriété</td>
+<td><code>partyFull</code></td>
+</tr>
+<tr>
+<td><code>add_money(amount: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>addMoney</code></td>
+</tr>
+<tr>
+<td><code>add_to_party(pokemon: Pokemon) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>addToParty</code></td>
+</tr>
+<tr>
+<td><code>first_able_index() -&gt; int or None</code></td>
+<td>méthode</td>
+<td><code>firstAbleIndex</code></td>
+</tr>
+<tr>
+<td><code>heal_all() -&gt; None</code></td>
+<td>méthode</td>
+<td><code>healAll</code></td>
+</tr>
+<tr>
+<td><code>party_member(index: int) -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td><code>partyMember</code></td>
+</tr>
+<tr>
+<td><code>remove_from_party(index: int) -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td><code>removeFromParty</code></td>
+</tr>
+<tr>
+<td><code>spend_money(amount: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>spendMoney</code></td>
+</tr>
+<tr>
+<td><code>swap_party(first: int, second: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>swapParty</code></td>
+</tr>
+<tr>
+<td><code>gender: Gender</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="player">Player</h2>
+<p>Le joueur : un <code>Trainer</code> plus Pokédex, PC, pension, badges, position, drapeaux.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#trainer-player-npc"><code>Player</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>badges: set[str]</code></td>
+<td>propriété</td>
+<td><code>badges</code></td>
+</tr>
+<tr>
+<td><code>day_care: DayCare</code></td>
+<td>propriété</td>
+<td><code>dayCare</code></td>
+</tr>
+<tr>
+<td><code>flags: set[str]</code></td>
+<td>propriété</td>
+<td><code>flags</code></td>
+</tr>
+<tr>
+<td><code>front: Position</code></td>
+<td>propriété</td>
+<td><code>front</code></td>
+</tr>
+<tr>
+<td><code>last_center: Location or None</code></td>
+<td>propriété (l/é)</td>
+<td><code>lastCenter</code></td>
+</tr>
+<tr>
+<td><code>name: str</code></td>
+<td>propriété</td>
+<td><code>name</code></td>
+</tr>
+<tr>
+<td><code>obedience_level: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>obedienceLevel</code></td>
+</tr>
+<tr>
+<td><code>pc: PcStorage</code></td>
+<td>propriété</td>
+<td><code>pc</code></td>
+</tr>
+<tr>
+<td><code>pc_items: Bag</code></td>
+<td>propriété</td>
+<td><code>pcItems</code></td>
+</tr>
+<tr>
+<td><code>pokedex: Pokedex</code></td>
+<td>propriété</td>
+<td><code>pokedex</code></td>
+</tr>
+<tr>
+<td><code>repel_steps: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>repelSteps</code></td>
+</tr>
+<tr>
+<td><code>tile_changes: list[TileChange]</code></td>
+<td>propriété</td>
+<td><code>tileChanges</code></td>
+</tr>
+<tr>
+<td><code>trainer_number: str</code></td>
+<td>propriété</td>
+<td><code>trainerNumber</code></td>
+</tr>
+<tr>
+<td><code>visited_maps: set[str]</code></td>
+<td>propriété</td>
+<td><code>visitedMaps</code></td>
+</tr>
+<tr>
+<td><code>add_badge(badge_id: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>addBadge</code></td>
+</tr>
+<tr>
+<td><code>change_tile(change: TileChange) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>changeTile</code></td>
+</tr>
+<tr>
+<td><code>clear_flag(flag: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>clearFlag</code></td>
+</tr>
+<tr>
+<td><code>deposit_to_pc(party_index: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>depositToPc</code></td>
+</tr>
+<tr>
+<td><code>has_badge(badge_id: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>hasBadge</code></td>
+</tr>
+<tr>
+<td><code>has_flag(flag: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>hasFlag</code></td>
+</tr>
+<tr>
+<td><code>has_visited(map_id: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>hasVisited</code></td>
+</tr>
+<tr>
+<td><code>mark_visited(map_id: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>markVisited</code></td>
+</tr>
+<tr>
+<td><code>receive_pokemon(pokemon: Pokemon) -&gt; ReceiveDestination</code></td>
+<td>méthode</td>
+<td><code>receivePokemon</code></td>
+</tr>
+<tr>
+<td><code>set_flag(flag: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setFlag</code></td>
+</tr>
+<tr>
+<td><code>set_trainer_number(number: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>setTrainerNumber</code></td>
+</tr>
+<tr>
+<td><code>withdraw_from_pc(box: int, slot: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>withdrawFromPc</code></td>
+</tr>
+<tr>
+<td><code>facing: Direction</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>location: Location</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="npc">Npc</h2>
+<p>Un dresseur construit à partir des données : classe, récompense, IA et dialogues.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#trainer-player-npc"><code>Npc</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>active_per_side: int or None</code></td>
+<td>propriété</td>
+<td><code>activePerSide</code></td>
+</tr>
+<tr>
+<td><code>ai_id: str</code></td>
+<td>propriété</td>
+<td><code>aiId</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>propriété</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>reward: int</code></td>
+<td>propriété</td>
+<td><code>reward</code></td>
+</tr>
+<tr>
+<td><code>trainer_class: str</code></td>
+<td>propriété</td>
+<td><code>trainerClass</code></td>
+</tr>
+<tr>
+<td><code>dialogue_key(line: str) -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>dialogueKey</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="bag">Bag</h2>
+<p>Les objets par poche, avec les limites de pile de la configuration.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#bag-pcstorage-daycare-pokedex"><code>Bag</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Bag(data: DataRepository, owner_id: str = '')</code></td>
+<td>constructeur</td>
+<td><code>Bag</code></td>
+</tr>
+<tr>
+<td><code>empty: bool</code></td>
+<td>propriété</td>
+<td><code>empty</code></td>
+</tr>
+<tr>
+<td><code>add(item_id: str, quantity: int = 1) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>can_add(item_id: str, quantity: int = 1) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>canAdd</code></td>
+</tr>
+<tr>
+<td><code>count(item: str) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>count</code></td>
+</tr>
+<tr>
+<td><code>entries() -&gt; list[BagEntry]</code></td>
+<td>méthode</td>
+<td><code>entries</code></td>
+</tr>
+<tr>
+<td><code>has(item: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>pocket(category: ItemCategory) -&gt; list[BagEntry]</code></td>
+<td>méthode</td>
+<td><code>pocket</code></td>
+</tr>
+<tr>
+<td><code>remove(item_id: str, quantity: int = 1) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>remove</code></td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pcstorage">PcStorage</h2>
+<p>Les boîtes du PC.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#bag-pcstorage-daycare-pokedex"><code>PcStorage</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PcStorage(data: DataRepository, owner_id: str = '')</code></td>
+<td>constructeur</td>
+<td><code>PcStorage</code></td>
+</tr>
+<tr>
+<td><code>box_count: int</code></td>
+<td>propriété</td>
+<td><code>boxCount</code></td>
+</tr>
+<tr>
+<td><code>box_size: int</code></td>
+<td>propriété</td>
+<td><code>boxSize</code></td>
+</tr>
+<tr>
+<td><code>count: int</code></td>
+<td>propriété</td>
+<td><code>count</code></td>
+</tr>
+<tr>
+<td><code>current_box: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>currentBox</code></td>
+</tr>
+<tr>
+<td><code>is_full: bool</code></td>
+<td>propriété</td>
+<td><code>isFull</code></td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>propriété</td>
+<td><code>ownerId</code></td>
+</tr>
+<tr>
+<td><code>at(box: int, slot: int) -&gt; Pokemon or None</code></td>
+<td>méthode</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>count_in_box(box: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>countInBox</code></td>
+</tr>
+<tr>
+<td><code>deposit(pokemon: Pokemon, box: int or None = None) -&gt; PcLocation or None</code></td>
+<td>méthode</td>
+<td><code>deposit</code></td>
+</tr>
+<tr>
+<td><code>deposit_at(pokemon: Pokemon, box: int, slot: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>depositAt</code></td>
+</tr>
+<tr>
+<td><code>withdraw(box: int, slot: int) -&gt; Pokemon or None</code></td>
+<td>méthode</td>
+<td><code>withdraw</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="daycare">DayCare</h2>
+<p>Les Pokémon laissés à la pension, les pas faits et l'œuf.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#bag-pcstorage-daycare-pokedex"><code>DayCare</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>capacity: int</code></td>
+<td>propriété</td>
+<td><code>capacity</code></td>
+</tr>
+<tr>
+<td><code>egg: Pokemon or None</code></td>
+<td>propriété</td>
+<td><code>egg</code></td>
+</tr>
+<tr>
+<td><code>empty: bool</code></td>
+<td>propriété</td>
+<td><code>empty</code></td>
+</tr>
+<tr>
+<td><code>full: bool</code></td>
+<td>propriété</td>
+<td><code>full</code></td>
+</tr>
+<tr>
+<td><code>has_egg: bool</code></td>
+<td>propriété</td>
+<td><code>hasEgg</code></td>
+</tr>
+<tr>
+<td><code>pokemon: list[Pokemon]</code></td>
+<td>propriété</td>
+<td><code>pokemon</code></td>
+</tr>
+<tr>
+<td><code>steps: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>steps</code></td>
+</tr>
+<tr>
+<td><code>add(pokemon: Pokemon) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>add</code></td>
+</tr>
+<tr>
+<td><code>set_egg(egg: Pokemon) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setEgg</code></td>
+</tr>
+<tr>
+<td><code>take(slot: int) -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td><code>take</code></td>
+</tr>
+<tr>
+<td><code>take_egg() -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td><code>takeEgg</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokedex">Pokedex</h2>
+<p>Les espèces vues et capturées.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#bag-pcstorage-daycare-pokedex"><code>Pokedex</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Pokedex(data: DataRepository, owner_id: str = '')</code></td>
+<td>constructeur</td>
+<td><code>Pokedex</code></td>
+</tr>
+<tr>
+<td><code>caught_count: int</code></td>
+<td>propriété</td>
+<td><code>caughtCount</code></td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>propriété</td>
+<td><code>ownerId</code></td>
+</tr>
+<tr>
+<td><code>seen_count: int</code></td>
+<td>propriété</td>
+<td><code>seenCount</code></td>
+</tr>
+<tr>
+<td><code>total_species: int</code></td>
+<td>propriété</td>
+<td><code>totalSpecies</code></td>
+</tr>
+<tr>
+<td><code>entries() -&gt; list[DexEntry]</code></td>
+<td>méthode</td>
+<td><code>entries</code></td>
+</tr>
+<tr>
+<td><code>mark_caught(species: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>markCaught</code></td>
+</tr>
+<tr>
+<td><code>mark_seen(species: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>markSeen</code></td>
+</tr>
+<tr>
+<td><code>status(species: str) -&gt; DexStatus</code></td>
+<td>méthode</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="gamestate">GameState</h2>
+<p>Une partie en cours : le joueur plus temps de jeu, horloge et réglages. C'est ce qu'on sauvegarde.</p>
+<p><strong>Classe C++:</strong> <a href="reference/06-models.html#gamestate"><code>GameState</code></a></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GameState(player: Player, game_seconds: int = 0)</code></td>
+<td>constructeur</td>
+<td><code>GameState</code></td>
+</tr>
+<tr>
+<td><code>game_seconds: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>gameSeconds</code></td>
+</tr>
+<tr>
+<td><code>play_time_seconds: int</code></td>
+<td>propriété</td>
+<td><code>playTimeSeconds</code></td>
+</tr>
+<tr>
+<td><code>player: Player</code></td>
+<td>propriété</td>
+<td><code>player</code></td>
+</tr>
+<tr>
+<td><code>settings: dict[str, str]</code></td>
+<td>propriété</td>
+<td><code>settings</code></td>
+</tr>
+<tr>
+<td><code>add_play_time(seconds: int) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>addPlayTime</code></td>
+</tr>
+<tr>
+<td><code>clear_setting(key: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>clearSetting</code></td>
+</tr>
+<tr>
+<td><code>set_setting(key: str, value: str) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setSetting</code></td>
+</tr>
+<tr>
+<td><code>setting(key: str, fallback: str or None = None) -&gt; str or None</code></td>
+<td>méthode</td>
+<td><code>setting</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battle">Battle</h2>
+<p>Une vue en lecture seule du combat, valable seulement dans l'appel du controller ou de l'IA qui l'a reçue.</p>
+<p><strong>Classe C++:</strong> <code>Battle</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>acting_slot: int</code></td>
+<td>propriété</td>
+<td><code>actingSlot</code></td>
+</tr>
+<tr>
+<td><code>active_per_side: int</code></td>
+<td>propriété</td>
+<td><code>activePerSide</code></td>
+</tr>
+<tr>
+<td><code>finished: bool</code></td>
+<td>propriété</td>
+<td><code>finished</code></td>
+</tr>
+<tr>
+<td><code>history: BattleHistory</code></td>
+<td>propriété</td>
+<td><code>history</code></td>
+</tr>
+<tr>
+<td><code>kind: BattleKind</code></td>
+<td>propriété</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>log: list[BattleEvent]</code></td>
+<td>propriété</td>
+<td><code>log</code></td>
+</tr>
+<tr>
+<td><code>outcome: BattleOutcome</code></td>
+<td>propriété</td>
+<td><code>outcome</code></td>
+</tr>
+<tr>
+<td><code>pending_switch_slot: int or None</code></td>
+<td>propriété</td>
+<td><code>pendingSwitchSlot</code></td>
+</tr>
+<tr>
+<td><code>player: Player</code></td>
+<td>propriété</td>
+<td><code>player</code></td>
+</tr>
+<tr>
+<td><code>state: BattleState</code></td>
+<td>propriété</td>
+<td><code>state</code></td>
+</tr>
+<tr>
+<td><code>terrain: str</code></td>
+<td>propriété</td>
+<td><code>terrain</code></td>
+</tr>
+<tr>
+<td><code>terrain_turns_left: int</code></td>
+<td>propriété</td>
+<td><code>terrainTurnsLeft</code></td>
+</tr>
+<tr>
+<td><code>turn: int</code></td>
+<td>propriété</td>
+<td><code>turn</code></td>
+</tr>
+<tr>
+<td><code>weather: str</code></td>
+<td>propriété</td>
+<td><code>weather</code></td>
+</tr>
+<tr>
+<td><code>weather_turns_left: int</code></td>
+<td>propriété</td>
+<td><code>weatherTurnsLeft</code></td>
+</tr>
+<tr>
+<td><code>active(side: int, slot: int = 0) -&gt; Pokemon</code></td>
+<td>méthode</td>
+<td><code>active</code></td>
+</tr>
+<tr>
+<td><code>active_count(side: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>activeCount</code></td>
+</tr>
+<tr>
+<td><code>active_index(side: int, slot: int = 0) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>activeIndex</code></td>
+</tr>
+<tr>
+<td><code>first_able_index(side: int) -&gt; int or None</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>is_active(side: int, index: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>isActive</code></td>
+</tr>
+<tr>
+<td><code>is_trapped(side: int, slot: int) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>isTrapped</code></td>
+</tr>
+<tr>
+<td><code>party(side: int) -&gt; list[Pokemon]</code></td>
+<td>méthode</td>
+<td><code>party</code></td>
+</tr>
+<tr>
+<td><code>screen_multiplier(side: int, physical: bool) -&gt; float</code></td>
+<td>méthode</td>
+<td><code>screenMultiplier</code></td>
+</tr>
+<tr>
+<td><code>screen_turns_left(side: int, physical: bool) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>screenTurnsLeft</code></td>
+</tr>
+<tr>
+<td><code>stage(side: int, stat: StageStat, slot: int = 0) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>stage</code></td>
+</tr>
+<tr>
+<td><code>uid_at(side: int, slot: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>uidAt</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battlehistory">BattleHistory</h2>
+<p>Le registre des capacités utilisées, des changements et des K.O. du combat.</p>
+<p><strong>Classe C++:</strong> <code>BattleHistory</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>entries() -&gt; list[HistoryEntry]</code></td>
+<td>méthode</td>
+<td><code>entries</code></td>
+</tr>
+<tr>
+<td><code>last_move() -&gt; HistoryEntry or None</code></td>
+<td>méthode</td>
+<td><code>lastMove</code></td>
+</tr>
+<tr>
+<td><code>last_move_by(uid: int) -&gt; HistoryEntry or None</code></td>
+<td>méthode</td>
+<td><code>lastMoveBy</code></td>
+</tr>
+<tr>
+<td><code>moves_used_by(uid: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>movesUsedBy</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battlesetup">BattleSetup</h2>
+<p>Décrit un combat : construis-le avec <code>against_wild</code> ou <code>against_trainer</code> et passe-le au moteur.</p>
+<p><strong>Classe C++:</strong> <code>BattleSetup</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>against_trainer(player: Player, npc: Npc, *, active_per_side: int or None = None, weather: str = '', terrain: str = '') -&gt; BattleSetup</code></td>
+<td>méthode statique</td>
+<td><code>againstTrainer</code></td>
+</tr>
+<tr>
+<td><code>against_wild(player: Player, wild: Pokemon or Sequence[Pokemon], *, active_per_side: int or None = None, weather: str = '', terrain: str = '') -&gt; BattleSetup</code></td>
+<td>méthode statique</td>
+<td><code>againstWild</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="battleaction">BattleAction</h2>
+<p>Ce que répond un controller : combattre, changer, utiliser un objet, lancer une ball, fuir.</p>
+<p><strong>Classe C++:</strong> <code>BattleAction</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>index</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>at(side: int, slot: int) -&gt; BattleAction</code></td>
+<td>méthode</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>fight(move_slot: int) -&gt; BattleAction</code></td>
+<td>méthode statique</td>
+<td><code>fight</code></td>
+</tr>
+<tr>
+<td><code>from_slot(slot: int) -&gt; BattleAction</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>run() -&gt; BattleAction</code></td>
+<td>méthode statique</td>
+<td><code>run</code></td>
+</tr>
+<tr>
+<td><code>switch_to(party_index: int) -&gt; BattleAction</code></td>
+<td>méthode statique</td>
+<td><code>switchTo</code></td>
+</tr>
+<tr>
+<td><code>throw_ball(item_id: str) -&gt; BattleAction</code></td>
+<td>méthode statique</td>
+<td><code>throwBall</code></td>
+</tr>
+<tr>
+<td><code>use_item(item_id: str, party_index: int) -&gt; BattleAction</code></td>
+<td>méthode statique</td>
+<td><code>useItem</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>target: BattlePosition or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>type: BattleActionType</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="battleevent">BattleEvent</h2>
+<p>Quelque chose arrivé en combat, avec des paramètres nommés ; <code>describe_battle_event</code> le transforme en texte.</p>
+<p><strong>Classe C++:</strong> <code>BattleEvent</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BattleEvent(arg0: str)</code></td>
+<td>constructeur</td>
+<td><code>BattleEvent</code></td>
+</tr>
+<tr>
+<td><code>key: str</code></td>
+<td>propriété</td>
+<td><code>key</code></td>
+</tr>
+<tr>
+<td><code>params: dict[str, int or str]</code></td>
+<td>propriété</td>
+<td><code>params</code></td>
+</tr>
+<tr>
+<td><code>has(name: str) -&gt; bool</code></td>
+<td>méthode</td>
+<td><code>has</code></td>
+</tr>
+<tr>
+<td><code>number(name: str) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>number</code></td>
+</tr>
+<tr>
+<td><code>text(name: str) -&gt; str</code></td>
+<td>méthode</td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>with_param(name: str, value: int) -&gt; None</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>with_param(name: str, value: str) -&gt; None</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="battleposition">BattlePosition</h2>
+<p><strong>Classe C++:</strong> <code>BattlePosition</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BattlePosition(side: int = 0, slot: int = 0)</code></td>
+<td>constructeur</td>
+<td><code>BattlePosition</code></td>
+</tr>
+<tr>
+<td><code>side: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>side</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>__hash__: None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="moveslot">MoveSlot</h2>
+<p><strong>Classe C++:</strong> <code>MoveSlot</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MoveSlot(move_id: str, pp: int, max_pp: int, pp_ups: int = 0)</code></td>
+<td>constructeur</td>
+<td><code>MoveSlot</code></td>
+</tr>
+<tr>
+<td><code>max_pp: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>maxPp</code></td>
+</tr>
+<tr>
+<td><code>pp: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>pp</code></td>
+</tr>
+<tr>
+<td><code>pp_ups: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>ppUps</code></td>
+</tr>
+<tr>
+<td><code>move_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemonstate">PokemonState</h2>
+<p><strong>Classe C++:</strong> <code>PokemonState</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PokemonState()</code></td>
+<td>constructeur</td>
+<td><code>PokemonState</code></td>
+</tr>
+<tr>
+<td><code>egg_steps: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>eggSteps</code></td>
+</tr>
+<tr>
+<td><code>evs: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété (l/é)</td>
+<td><code>evs</code></td>
+</tr>
+<tr>
+<td><code>experience: int or None</code></td>
+<td>propriété (l/é)</td>
+<td><code>experience</code></td>
+</tr>
+<tr>
+<td><code>friendship: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>friendship</code></td>
+</tr>
+<tr>
+<td><code>hp: int or None</code></td>
+<td>propriété (l/é)</td>
+<td><code>hp</code></td>
+</tr>
+<tr>
+<td><code>ivs: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété (l/é)</td>
+<td><code>ivs</code></td>
+</tr>
+<tr>
+<td><code>level: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>moves: list[MoveSlot]</code></td>
+<td>propriété (l/é)</td>
+<td><code>moves</code></td>
+</tr>
+<tr>
+<td><code>pending_moves: list[str]</code></td>
+<td>propriété (l/é)</td>
+<td><code>pendingMoves</code></td>
+</tr>
+<tr>
+<td><code>status_counter: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>statusCounter</code></td>
+</tr>
+<tr>
+<td><code>ability_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>gender: Gender or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>held_item_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>nature_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>nickname: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_name: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_number: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>shiny: bool</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>status: Status</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="transformstate">TransformState</h2>
+<p><strong>Classe C++:</strong> <code>TransformState</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ability_id: str</code></td>
+<td>propriété</td>
+<td><code>abilityId</code></td>
+</tr>
+<tr>
+<td><code>battle_form: bool</code></td>
+<td>propriété</td>
+<td><code>battleForm</code></td>
+</tr>
+<tr>
+<td><code>moves: list[MoveSlot]</code></td>
+<td>propriété</td>
+<td><code>moves</code></td>
+</tr>
+<tr>
+<td><code>species: SpeciesData</code></td>
+<td>propriété</td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td><code>stats: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>propriété</td>
+<td><code>stats</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="levelupresult">LevelUpResult</h2>
+<p><strong>Classe C++:</strong> <code>LevelUpResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>learned_moves: list[str]</code></td>
+<td>propriété</td>
+<td><code>learnedMoves</code></td>
+</tr>
+<tr>
+<td><code>levels_gained: int</code></td>
+<td>propriété</td>
+<td><code>levelsGained</code></td>
+</tr>
+<tr>
+<td><code>new_level: int</code></td>
+<td>propriété</td>
+<td><code>newLevel</code></td>
+</tr>
+<tr>
+<td><code>pending_moves: list[str]</code></td>
+<td>propriété</td>
+<td><code>pendingMoves</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemonspec">PokemonSpec</h2>
+<p><strong>Classe C++:</strong> <code>PokemonSpec</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PokemonSpec()</code></td>
+<td>constructeur</td>
+<td><code>PokemonSpec</code></td>
+</tr>
+<tr>
+<td><code>egg_steps: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>eggSteps</code></td>
+</tr>
+<tr>
+<td><code>ivs: Annotated[list[int], 'FixedSize(6)'] or None</code></td>
+<td>propriété (l/é)</td>
+<td><code>ivs</code></td>
+</tr>
+<tr>
+<td><code>level: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>moves: list[str] or None</code></td>
+<td>propriété (l/é)</td>
+<td><code>moves</code></td>
+</tr>
+<tr>
+<td><code>ability_id: str or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>gender: Gender or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>held_item_id: str or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>nature_id: str or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>nickname: str or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_name: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>original_trainer_number: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>owner_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>shiny: bool or None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="position">Position</h2>
+<p><strong>Classe C++:</strong> <code>Position</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Position()</code></td>
+<td>constructeur</td>
+<td><code>Position</code></td>
+</tr>
+<tr>
+<td><code>x: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>x</code></td>
+</tr>
+<tr>
+<td><code>y: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>y</code></td>
+</tr>
+<tr>
+<td><code>step(direction: Direction) -&gt; Position</code></td>
+<td>méthode</td>
+<td><code>step</code></td>
+</tr>
+<tr>
+<td><code>__hash__: None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="location">Location</h2>
+<p><strong>Classe C++:</strong> <code>Location</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Location()</code></td>
+<td>constructeur</td>
+<td><code>Location</code></td>
+</tr>
+<tr>
+<td><code>in_building: bool</code></td>
+<td>propriété</td>
+<td><code>inBuilding</code></td>
+</tr>
+<tr>
+<td><code>__hash__: None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>building_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>map_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>position: Position</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>return_map_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>return_position: Position</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tilechange">TileChange</h2>
+<p><strong>Classe C++:</strong> <code>TileChange</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TileChange()</code></td>
+<td>constructeur</td>
+<td><code>TileChange</code></td>
+</tr>
+<tr>
+<td><code>__hash__: None</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>map_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>position: Position</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>tile_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="bagentry">BagEntry</h2>
+<p><strong>Classe C++:</strong> <code>BagEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BagEntry()</code></td>
+<td>constructeur</td>
+<td><code>BagEntry</code></td>
+</tr>
+<tr>
+<td><code>quantity: int</code></td>
+<td>propriété (l/é)</td>
+<td><code>quantity</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>constante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="typechart">TypeChart</h2>
+<p>Le tableau des efficacités des types.</p>
+<p><strong>Classe C++:</strong> <code>TypeChart</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TypeChart(ids: Sequence[str])</code></td>
+<td>constructeur</td>
+<td><code>TypeChart</code></td>
+</tr>
+<tr>
+<td><code>ids: list[str]</code></td>
+<td>propriété</td>
+<td><code>ids</code></td>
+</tr>
+<tr>
+<td><code>__len__() -&gt; int</code></td>
+<td>méthode</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>effectiveness(a: int, d: int) -&gt; float</code></td>
+<td>méthode</td>
+<td><code>effectiveness</code></td>
+</tr>
+<tr>
+<td><code>effectiveness(a: str, d: str) -&gt; float</code></td>
+<td>méthode</td>
+<td><code>effectiveness</code></td>
+</tr>
+<tr>
+<td><code>id(type_index: int) -&gt; str</code></td>
+<td>méthode</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>index_of(id: str) -&gt; int or None</code></td>
+<td>méthode</td>
+<td><code>indexOf</code></td>
+</tr>
+<tr>
+<td><code>set_effectiveness(attacker: int, defender: int, multiplier: float) -&gt; None</code></td>
+<td>méthode</td>
+<td><code>setEffectiveness</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="growthrate">GrowthRate</h2>
+<p>Une courbe d'expérience.</p>
+<p><strong>Classe C++:</strong> <code>GrowthRate</code></p>
+<table>
+<thead>
+<tr>
+<th>Membre</th>
+<th>Type</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GrowthRate(id: str, exp_by_level: Sequence[int])</code></td>
+<td>constructeur</td>
+<td><code>GrowthRate</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>propriété</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>max_level: int</code></td>
+<td>propriété</td>
+<td><code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>exp_for_level(level: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>expForLevel</code></td>
+</tr>
+<tr>
+<td><code>level_for_exp(total_exp: int) -&gt; int</code></td>
+<td>méthode</td>
+<td><code>levelForExp</code></td>
+</tr>
+</tbody>
+</table>
+<div class="pager"><a href="../../porting/python/03-python-api-services.html">← API Python : services</a><a href="../../porting/python/05-python-api-data.html">API Python : données, valeurs et enums →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "id": "elixir",
+  "category": "medicine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "restorePp",
+      "amount": 10,
+      "allMoves": true
+    }
+  ]
+}

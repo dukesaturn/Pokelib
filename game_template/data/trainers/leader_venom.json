@@ -1,0 +1,50 @@
+{
+  "id": "leader_venom",
+  "nameKey": "trainer.name.leader_venom",
+  "class": "gym_leader",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 2600,
+  "obedienceLevel": 45,
+  "party": [
+    {
+      "species": "arbok",
+      "level": 37,
+      "moves": [
+        "sludge_bomb",
+        "crunch",
+        "toxic",
+        "screech"
+      ]
+    },
+    {
+      "species": "golbat",
+      "level": 40,
+      "moves": [
+        "sludge_bomb",
+        "wing_attack",
+        "u_turn",
+        "toxic"
+      ]
+    },
+    {
+      "species": "gengar",
+      "level": 41,
+      "moves": [
+        "shadow_ball",
+        "sludge_bomb",
+        "hypnosis",
+        "toxic"
+      ]
+    }
+  ],
+  "bag": {
+    "full_heal": 2,
+    "hyper_potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_venom.intro",
+    "defeat": "trainer.dialogue.leader_venom.defeat",
+    "victory": "trainer.dialogue.leader_venom.victory"
+  }
+}

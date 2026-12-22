@@ -1,0 +1,10 @@
+{
+  "id": "wing_attack",
+  "type": "flying",
+  "category": "physical",
+  "power": 60,
+  "accuracy": 100,
+  "pp": 35,
+  "priority": 0,
+  "effects": []
+}

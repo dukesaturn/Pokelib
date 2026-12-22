@@ -1,0 +1,63 @@
+{
+  "id": "arbok",
+  "dex": 24,
+  "malePercent": 50,
+  "abilities": [
+    "poison_point"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 35,
+  "weightHg": 650,
+  "eggGroups": [
+    "field",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 95,
+    "defense": 69,
+    "spAttack": 65,
+    "spDefense": 79,
+    "speed": 80
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 157,
+  "catchRate": 90,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "poison_sting"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 22,
+      "move": "acid"
+    },
+    {
+      "level": 34,
+      "move": "crunch"
+    },
+    {
+      "level": 42,
+      "move": "sludge_bomb"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": []
+}

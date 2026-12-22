@@ -1,0 +1,93 @@
+{
+  "id": "lapras",
+  "dex": 131,
+  "malePercent": 50.0,
+  "abilities": [
+    "water_absorb",
+    "shell_armor"
+  ],
+  "hiddenAbilities": [
+    "hydration"
+  ],
+  "types": [
+    "water",
+    "ice"
+  ],
+  "heightDm": 25,
+  "weightHg": 2200,
+  "eggGroups": [
+    "monster",
+    "water1"
+  ],
+  "hatchSteps": 10200,
+  "baseStats": {
+    "hp": 130,
+    "attack": 85,
+    "defense": 80,
+    "spAttack": 85,
+    "spDefense": 95,
+    "speed": 60
+  },
+  "growthRate": "slow",
+  "baseExperience": 187,
+  "catchRate": 45,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "water_gun"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 13,
+      "move": "body_slam"
+    },
+    {
+      "level": 19,
+      "move": "confuse_ray"
+    },
+    {
+      "level": 31,
+      "move": "ice_beam"
+    },
+    {
+      "level": 37,
+      "move": "rain_dance"
+    },
+    {
+      "level": 49,
+      "move": "hydro_pump"
+    },
+    {
+      "level": 55,
+      "move": "sheer_cold"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 15,
+      "maxLevel": 18,
+      "weight": 8
+    }
+  ]
+}

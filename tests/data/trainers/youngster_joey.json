@@ -1,0 +1,35 @@
+{
+  "id": "youngster_joey",
+  "nameKey": "trainer.name.youngster_joey",
+  "class": "youngster",
+  "gender": "male",
+  "ai": "random",
+  "reward": 120,
+  "party": [
+    {
+      "species": "rattata",
+      "level": 5,
+      "moves": [
+        "tackle",
+        "quick_attack"
+      ],
+      "ability": "limber",
+      "gender": "male"
+    },
+    {
+      "species": "pidgey",
+      "level": 4,
+      "moves": [
+        "tackle",
+        "gust"
+      ]
+    }
+  ],
+  "bag": {
+    "potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.youngster_joey.intro",
+    "defeat": "trainer.dialogue.youngster_joey.defeat"
+  }
+}

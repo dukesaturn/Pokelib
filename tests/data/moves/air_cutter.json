@@ -1,0 +1,16 @@
+{
+  "id": "air_cutter",
+  "type": "flying",
+  "category": "special",
+  "power": 60,
+  "accuracy": 95,
+  "pp": 25,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "criticalStage",
+      "stage": 1
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "seel",
+  "dex": 86,
+  "malePercent": 50.0,
+  "abilities": [
+    "thick_fat",
+    "hydration"
+  ],
+  "hiddenAbilities": [
+    "ice_body"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 11,
+  "weightHg": 900,
+  "eggGroups": [
+    "water1",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 65,
+    "attack": 45,
+    "defense": 55,
+    "spAttack": 45,
+    "spDefense": 70,
+    "speed": 45
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 190,
+  "evYield": {
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 9,
+      "move": "growl"
+    },
+    {
+      "level": 17,
+      "move": "icy_wind"
+    },
+    {
+      "level": 21,
+      "move": "aurora_beam"
+    },
+    {
+      "level": 37,
+      "move": "take_down"
+    },
+    {
+      "level": 41,
+      "move": "ice_beam"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "dewgong",
+      "level": 34
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    },
+    {
+      "map": "snow_valley",
+      "kind": "water",
+      "minLevel": 9,
+      "maxLevel": 13,
+      "weight": 30
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "dewgong",
+  "dex": 87,
+  "malePercent": 50.0,
+  "abilities": [
+    "thick_fat",
+    "hydration"
+  ],
+  "hiddenAbilities": [
+    "ice_body"
+  ],
+  "types": [
+    "water",
+    "ice"
+  ],
+  "heightDm": 17,
+  "weightHg": 1200,
+  "eggGroups": [
+    "water1",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 90,
+    "attack": 70,
+    "defense": 80,
+    "spAttack": 70,
+    "spDefense": 95,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 166,
+  "catchRate": 75,
+  "evYield": {
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "signal_beam"
+    },
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "icy_wind"
+    },
+    {
+      "level": 1,
+      "move": "aurora_beam"
+    },
+    {
+      "level": 9,
+      "move": "growl"
+    },
+    {
+      "level": 17,
+      "move": "icy_wind"
+    },
+    {
+      "level": 21,
+      "move": "aurora_beam"
+    },
+    {
+      "level": 34,
+      "move": "sheer_cold"
+    },
+    {
+      "level": 42,
+      "move": "take_down"
+    },
+    {
+      "level": 51,
+      "move": "ice_beam"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "toxic"
+  ]
+}

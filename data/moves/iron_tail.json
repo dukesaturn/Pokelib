@@ -1,0 +1,17 @@
+{
+  "id": "iron_tail",
+  "type": "steel",
+  "category": "physical",
+  "power": 100,
+  "accuracy": 75,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": -1,
+      "chance": 30
+    }
+  ]
+}

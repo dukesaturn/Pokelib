@@ -1,0 +1,11 @@
+{
+  "id": "awakening",
+  "category": "medicine",
+  "price": 100,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "sleep"
+    }
+  ]
+}

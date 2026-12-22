@@ -1,0 +1,11 @@
+{
+  "id": "flash",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "hm": true,
+  "effects": []
+}

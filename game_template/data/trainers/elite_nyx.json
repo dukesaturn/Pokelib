@@ -1,0 +1,58 @@
+{
+  "id": "elite_nyx",
+  "nameKey": "trainer.name.elite_nyx",
+  "class": "elite_four",
+  "gender": "female",
+  "ai": "smart",
+  "reward": 5200,
+  "party": [
+    {
+      "species": "haunter",
+      "level": 51,
+      "moves": [
+        "shadow_ball",
+        "sludge_bomb",
+        "hypnosis",
+        "toxic"
+      ]
+    },
+    {
+      "species": "arbok",
+      "level": 50,
+      "moves": [
+        "sludge_bomb",
+        "crunch",
+        "toxic",
+        "screech"
+      ]
+    },
+    {
+      "species": "golbat",
+      "level": 52,
+      "moves": [
+        "sludge_bomb",
+        "wing_attack",
+        "u_turn",
+        "toxic"
+      ]
+    },
+    {
+      "species": "gengar",
+      "level": 54,
+      "moves": [
+        "shadow_ball",
+        "sludge_bomb",
+        "hypnosis",
+        "will_o_wisp"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.elite_nyx.intro",
+    "defeat": "trainer.dialogue.elite_nyx.defeat",
+    "victory": "trainer.dialogue.elite_nyx.victory"
+  }
+}

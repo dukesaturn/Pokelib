@@ -1,0 +1,16 @@
+{
+  "id": "professor_lab",
+  "nameKey": "building.name.professor_lab",
+  "kind": "laboratory",
+  "width": 10,
+  "height": 8,
+  "door": {
+    "x": 5,
+    "y": 7
+  },
+  "interior": {
+    "map": "professor_lab_inside",
+    "x": 8,
+    "y": 10
+  }
+}

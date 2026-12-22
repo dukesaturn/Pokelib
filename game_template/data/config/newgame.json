@@ -1,0 +1,19 @@
+{
+  "party": [
+    { "species": "pikachu", "level": 16 },
+    { "species": "charmander", "level": 16 },
+    { "species": "bulbasaur", "level": 16 },
+    { "species": "squirtle", "level": 16, "moves": [ "surf", "water_gun", "bite", "tackle" ] },
+    { "species": "pidgeotto", "level": 18, "moves": [ "fly", "gust", "quick_attack", "sand_attack" ] }
+  ],
+  "bag": {
+    "potion": 5,
+    "poke_ball": 8
+  },
+  "money": 3000,
+  "flags": [ "has_starter" ],
+  "map": "dawnbrook",
+  "x": 16,
+  "y": 12,
+  "facing": "right"
+}

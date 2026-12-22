@@ -1,0 +1,104 @@
+{
+  "id": "staryu",
+  "dex": 120,
+  "genderless": true,
+  "abilities": [
+    "illuminate",
+    "natural_cure"
+  ],
+  "hiddenAbilities": [
+    "analytic"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 8,
+  "weightHg": 345,
+  "eggGroups": [
+    "water3"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 30,
+    "attack": 45,
+    "defense": 55,
+    "spAttack": 70,
+    "spDefense": 55,
+    "speed": 85
+  },
+  "growthRate": "slow",
+  "baseExperience": 68,
+  "catchRate": 225,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 6,
+      "move": "water_gun"
+    },
+    {
+      "level": 10,
+      "move": "rapid_spin"
+    },
+    {
+      "level": 15,
+      "move": "recover"
+    },
+    {
+      "level": 24,
+      "move": "swift"
+    },
+    {
+      "level": 28,
+      "move": "bubble_beam"
+    },
+    {
+      "level": 33,
+      "move": "minimize"
+    },
+    {
+      "level": 37,
+      "move": "light_screen"
+    },
+    {
+      "level": 42,
+      "move": "cosmic_power"
+    },
+    {
+      "level": 46,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "starmie",
+      "item": "water_stone"
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 7,
+      "maxLevel": 10,
+      "weight": 8
+    }
+  ]
+}

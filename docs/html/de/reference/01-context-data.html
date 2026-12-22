@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. Kontext, Daten, Texte und Spielstände · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../en/reference/01-context-data.html">🇬🇧 English</a></li><li><a href="../../it/reference/01-context-data.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/01-context-data.html">🇫🇷 Français</a></li><li><a href="../../es/reference/01-context-data.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/01-context-data.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../ja/reference/01-context-data.html">🇯🇵 日本語</a></li><li><a href="../../zh/reference/01-context-data.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Referenz</a></li>
+<li><a class="cur" href="../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../reference/04-world.html">4. Welt</a></li>
+<li><a href="../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="1-kontext-daten-texte-und-spielstände">1. Kontext, Daten, Texte und Spielstände</h1>
+<p><a href="00-index.html">← Referenz</a></p>
+<p><strong>Auf dieser Seite</strong></p>
+<table>
+<thead>
+<tr>
+<th>Eintrag</th>
+<th>Wofür</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#igamecontext">IGameContext</a></td>
+<td>Die Eingangstür zu allen Services</td>
+</tr>
+<tr>
+<td><a href="#idatarepository-data">IDataRepository: <code>data()</code></a></td>
+<td>Liest, was in den JSONs steht</td>
+</tr>
+<tr>
+<td><a href="#ilocalizationservice-localization">ILocalizationService: <code>localization()</code></a></td>
+<td>Übersetzte Texte und Sprachen</td>
+</tr>
+<tr>
+<td><a href="#irandom-random">IRandom: <code>random()</code></a></td>
+<td>Die Zufallszahlen des Spiels</td>
+</tr>
+<tr>
+<td><a href="#isaveservice-saveservice">ISaveService: <code>saveService()</code></a></td>
+<td>Speichert und lädt das Spiel</td>
+</tr>
+<tr>
+<td><a href="#isaveslotservice-saveslotsordner">ISaveSlotService: <code>saveSlots(Ordner)</code></a></td>
+<td>Mehrere Spielstände in einem Ordner</td>
+</tr>
+</tbody>
+</table>
+<h2 id="igamecontext">IGameContext</h2>
+<p>Er ist die Eingangstür. Du erzeugst ihn mit <code>createGameContext()</code> und fragst ihn nach den Services. Er muss länger leben als alles, was du von ihm bekommen hast.</p>
+<h3 id="methoden">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Gibt zurück</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>newGame(id, name)</code></td>
+<td>einen neuen <code>GameState</code>, nach dem Event <code>new_game</code></td>
+</tr>
+<tr>
+<td><code>saveSlots(ordner)</code></td>
+<td>einen neuen <code>ISaveSlotService</code>, deiner</td>
+</tr>
+<tr>
+<td>alle anderen</td>
+<td>eine Referenz auf den Service</td>
+</tr>
+</tbody>
+</table>
+<h3 id="deklaration">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">GameOptions</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&gt;</span><span class="w"> </span><span class="n">dataOverrideDirectory</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">language</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"en"</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">uint64_t</span><span class="o">&gt;</span><span class="w"> </span><span class="n">randomSeed</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IGameContext</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">IDataRepository</span><span class="o">&amp;</span><span class="w"> </span><span class="n">data</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ILocalizationService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">localization</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IRandom</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">random</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IPokemonFactory</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">pokemonFactory</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IItemService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">itemService</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ITrainerFactory</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">trainerFactory</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IBattleAIRegistry</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">battleAis</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IBattleEngine</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">battleEngine</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IBattleSessionService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">battleSessions</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ITimeOfDayService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">timeOfDay</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IClockService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">clock</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IDefeatService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">defeat</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IPokemonTradeService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">pokemonTrade</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IBreedingService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">breeding</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IEvolutionService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">evolutions</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IGiftService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">gifts</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IFriendshipService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">friendship</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IPokedexService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">pokedex</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IObedienceService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">obedience</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IStatusRegistry</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">statusEffects</span><span class="p">();</span>
+<span class="w">    </span><span class="n">GameState</span><span class="w"> </span><span class="nf">newGame</span><span class="p">(</span><span class="n">TrainerId</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="p">);</span>
+<span class="w">    </span><span class="n">IWorldService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">world</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IEncounterService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">encounters</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IStoryService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">story</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IEventService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">events</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IDescriptiveEventService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">descriptiveEvents</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IInteractionService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">interactions</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IExplorationService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">exploration</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IQuestService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">quests</span><span class="p">();</span>
+<span class="w">    </span><span class="n">IShopService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">shops</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ICenterService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">center</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ITrainerEncounterService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">trainerEncounters</span><span class="p">();</span>
+<span class="w">    </span><span class="n">ISaveService</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">saveService</span><span class="p">();</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">unique_ptr</span><span class="o">&lt;</span><span class="n">ISaveSlotService</span><span class="o">&gt;</span><span class="w"> </span><span class="n">saveSlots</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="w"> </span><span class="n">directory</span><span class="p">);</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="ersetzen">Ersetzen</h3>
+<p>Nein. Die Schnittstelle ist öffentlich, aber die Bibliothek benutzt immer ihren eigenen Kontext.</p>
+<h2 id="idatarepository-data">IDataRepository: <code>data()</code></h2>
+<p>Liest alles, was in den JSONs steht.</p>
+<h3 id="methoden_1">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Inhalt</th>
+<th>Liste</th>
+<th>Suchen (kann nichts finden)</th>
+<th>Holen (Fehler, wenn es fehlt)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wesen</td>
+<td><code>natures()</code></td>
+<td><code>findNature</code></td>
+<td><code>nature</code></td>
+</tr>
+<tr>
+<td>Wachstumskurven</td>
+<td><code>growthRates()</code></td>
+<td><code>findGrowthRate</code></td>
+<td><code>growthRate</code></td>
+</tr>
+<tr>
+<td>Attacken</td>
+<td><code>allMoves()</code></td>
+<td><code>findMove</code></td>
+<td><code>move</code></td>
+</tr>
+<tr>
+<td>Fähigkeiten</td>
+<td><code>allAbilities()</code></td>
+<td><code>findAbility</code></td>
+<td><code>ability</code></td>
+</tr>
+<tr>
+<td>Items</td>
+<td><code>allItems()</code></td>
+<td><code>findItem</code></td>
+<td><code>item</code></td>
+</tr>
+<tr>
+<td>Arten</td>
+<td><code>allSpecies()</code></td>
+<td><code>findSpecies</code>, <code>findSpeciesByDex</code></td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td>Trainer</td>
+<td><code>allTrainers()</code></td>
+<td><code>findTrainer</code></td>
+<td><code>trainer</code></td>
+</tr>
+<tr>
+<td>Gebäude</td>
+<td><code>allBuildings()</code></td>
+<td><code>findBuilding</code></td>
+<td><code>building</code></td>
+</tr>
+<tr>
+<td>Karten</td>
+<td><code>allMaps()</code></td>
+<td><code>findMap</code></td>
+<td><code>map</code></td>
+</tr>
+<tr>
+<td>Quests</td>
+<td><code>allQuests()</code></td>
+<td><code>findQuest</code></td>
+<td><code>quest</code></td>
+</tr>
+<tr>
+<td>Läden</td>
+<td><code>allShops()</code></td>
+<td><code>findShop</code></td>
+<td><code>shop</code></td>
+</tr>
+</tbody>
+</table>
+<p>Dazu kommen <code>types()</code>, <code>newGameConfig()</code>, <code>worldConfig()</code>, <code>gameConfig()</code>, <code>battleConfig()</code> und <code>isKnownFlag(flag)</code>.</p>
+<h3 id="deklaration_1">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">DataError</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">runtime_error</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">runtime_error</span><span class="o">::</span><span class="n">runtime_error</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IDataRepository</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">TypeChart</span><span class="o">&amp;</span><span class="w"> </span><span class="n">types</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Nature</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">natures</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">Nature</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findNature</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">Nature</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">nature</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">GrowthRate</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">growthRates</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">GrowthRate</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findGrowthRate</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">GrowthRate</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">growthRate</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">MoveData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allMoves</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">MoveData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findMove</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">MoveData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">move</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">AbilityData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allAbilities</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">AbilityData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findAbility</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">AbilityData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">ability</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">ItemData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allItems</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findItem</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">item</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">SpeciesData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allSpecies</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">SpeciesData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findSpecies</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">SpeciesData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findSpeciesByDex</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">dexNumber</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">SpeciesData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">species</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">TrainerData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allTrainers</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">TrainerData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findTrainer</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">TrainerData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">trainer</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">BuildingData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allBuildings</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">BuildingData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findBuilding</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">BuildingData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">building</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">MapData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allMaps</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">MapData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findMap</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">MapData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">map</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">QuestData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allQuests</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">QuestData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findQuest</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">QuestData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">quest</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">ShopData</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">allShops</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">OptionalRef</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">ShopData</span><span class="o">&gt;</span><span class="w"> </span><span class="n">findShop</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">ShopData</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">shop</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">NewGameConfig</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">newGameConfig</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">isKnownFlag</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">flag</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">WorldConfig</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">worldConfig</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">GameConfig</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">gameConfig</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">BattleConfig</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">battleConfig</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">IStatusRegistry</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">statusEffects</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="beispiel">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">SpeciesData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">species</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">data</span><span class="p">().</span><span class="n">allSpecies</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">species</span><span class="p">.</span><span class="n">dexNumber</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">species</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+
+<span class="k">const</span><span class="w"> </span><span class="n">TypeChart</span><span class="o">&amp;</span><span class="w"> </span><span class="n">chart</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">data</span><span class="p">().</span><span class="n">types</span><span class="p">();</span>
+<span class="kt">float</span><span class="w"> </span><span class="n">multiplier</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">chart</span><span class="p">.</span><span class="n">effectiveness</span><span class="p">(</span><span class="s">"water"</span><span class="p">,</span><span class="w"> </span><span class="s">"fire"</span><span class="p">);</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">move</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">data</span><span class="p">().</span><span class="n">findMove</span><span class="p">(</span><span class="s">"tackle"</span><span class="p">))</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">move</span><span class="o">-&gt;</span><span class="n">get</span><span class="p">().</span><span class="n">power</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst">Was du damit tun kannst</h3>
+<ul>
+<li>Ein vollständiger Pokédex mit Werten und Attacken.</li>
+<li>Ein Bildschirm, der ein Item oder eine Attacke erklärt.</li>
+<li>Wissen, auf welchen Karten eine Art lebt, aus <code>species.encounters</code>.</li>
+<li>Eine Typentabelle.</li>
+</ul>
+<h3 id="ersetzen_1">Ersetzen</h3>
+<p>Nein. Du änderst die Daten mit <code>GameOptions::dataOverrideDirectory</code>. Die Formate stehen im Kapitel <a href="../guide/09-your-content.html">Deine Inhalte</a>. Ein falsches JSON wirft beim Start <code>DataError</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in">Von der Bibliothek benutzt in</h3>
+<p>Fast allen Services.</p>
+<h2 id="ilocalizationservice-localization">ILocalizationService: <code>localization()</code></h2>
+<h3 id="methoden_2">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>text(schluessel, parameter)</code></td>
+<td>den übersetzten Text, mit ersetzten <code>{name}</code></td>
+</tr>
+<tr>
+<td><code>has(schluessel)</code></td>
+<td>sagt, ob der Schlüssel existiert</td>
+</tr>
+<tr>
+<td><code>language()</code>, <code>defaultLanguage()</code></td>
+<td>aktuelle Sprache und Ersatzsprache</td>
+</tr>
+<tr>
+<td><code>languages()</code>, <code>languageName(id)</code></td>
+<td>für das Sprachmenü</td>
+</tr>
+<tr>
+<td><code>setLanguage(id)</code></td>
+<td>wechselt die Sprache im laufenden Betrieb</td>
+</tr>
+</tbody>
+</table>
+<p>Fehlt ein Schlüssel in der aktuellen Sprache, wird Englisch benutzt. Fehlt er auch dort, gibt es den Schlüssel selbst zurück.</p>
+<h3 id="deklaration_2">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="n">TextParams</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">pair</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;&gt;</span><span class="p">;</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ILocalizationService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">language</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">defaultLanguage</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">languages</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="nf">languageName</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">language</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">setLanguage</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">language</span><span class="p">);</span>
+
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">has</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">key</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="nf">text</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">key</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">TextParams</span><span class="o">&amp;</span><span class="w"> </span><span class="n">params</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="beispiel_1">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">id</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">localization</span><span class="p">().</span><span class="n">languages</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">localization</span><span class="p">().</span><span class="n">languageName</span><span class="p">(</span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+
+<span class="n">game</span><span class="p">.</span><span class="n">localization</span><span class="p">().</span><span class="n">setLanguage</span><span class="p">(</span><span class="s">"de"</span><span class="p">);</span>
+<span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="s">"species.pikachu"</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst_1">Was du damit tun kannst</h3>
+<p>Sprachmenü, eigene Texte in derselben Datei wie die der Bibliothek, Namen von Arten und Attacken.</p>
+<h3 id="ersetzen_2">Ersetzen</h3>
+<p>Nicht innerhalb der Bibliothek. Du änderst die Texte in <code>locales/</code>, auch nur einige, oder fügst eine Sprache hinzu. <code>describeBattleEvent</code> akzeptiert aber jeden <code>ILocalizationService</code>: Dort kannst du deinen eigenen übergeben.</p>
+<h3 id="von-der-bibliothek-benutzt-in_1">Von der Bibliothek benutzt in</h3>
+<p><code>itemService()</code> (Meldungen), <code>battleSessions()</code> (Sätze und Menüs).</p>
+<h2 id="irandom-random">IRandom: <code>random()</code></h2>
+<h3 id="methoden_3">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nextInt(min, max)</code></td>
+<td>eine ganze Zahl, Grenzen eingeschlossen</td>
+</tr>
+<tr>
+<td><code>chance(prozent)</code></td>
+<td>wahr mit dieser Wahrscheinlichkeit</td>
+</tr>
+<tr>
+<td><code>nextDouble()</code></td>
+<td>zwischen 0 und 1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="deklaration_3">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IRandom</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">nextInt</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">minInclusive</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">maxInclusive</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">chance</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">percent</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="nf">nextDouble</span><span class="p">();</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="beispiel_2">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">random</span><span class="p">().</span><span class="n">chance</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"Seltenes Ereignis!</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst_2">Was du damit tun kannst</h3>
+<p>Eigene Zufallsereignisse, die den Seed des Spiels respektieren.</p>
+<h3 id="ersetzen_3">Ersetzen</h3>
+<p>Nein. Du kannst <code>GameOptions::randomSeed</code> festlegen, um wiederholbare Spiele zu haben, nützlich in Tests.</p>
+<h3 id="von-der-bibliothek-benutzt-in_2">Von der Bibliothek benutzt in</h3>
+<p>Pokémon-Factory, Kampf-Engine, KI, Begegnungen, Pension, Erkundung.</p>
+<h2 id="isaveservice-saveservice">ISaveService: <code>saveService()</code></h2>
+<h3 id="methoden_4">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+<th>Führt das Event aus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>save(state, file)</code></td>
+<td>schreibt das Spiel</td>
+<td>nein</td>
+</tr>
+<tr>
+<td><code>saveGame(state, file)</code></td>
+<td>wie oben</td>
+<td><code>game_saved</code></td>
+</tr>
+<tr>
+<td><code>loadState(file)</code></td>
+<td>liest das Spiel wieder ein</td>
+<td><code>game_loaded</code></td>
+</tr>
+<tr>
+<td><code>serialize</code>, <code>deserializeState</code></td>
+<td>dasselbe auf einem String</td>
+<td><code>game_loaded</code> beim Lesen</td>
+</tr>
+<tr>
+<td><code>describe(file)</code></td>
+<td>eine Zusammenfassung <code>SaveSummary</code>, ohne zu laden</td>
+<td>nein</td>
+</tr>
+<tr>
+<td><code>save(player, file)</code>, <code>load</code>, <code>serialize(player)</code>, <code>deserialize</code></td>
+<td>nur der Spieler, ohne Uhr und Einstellungen</td>
+<td>nein</td>
+</tr>
+</tbody>
+</table>
+<p>Die Fehler sind <code>SaveError</code>.</p>
+<h3 id="deklaration_4">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="kr">inline</span><span class="w"> </span><span class="k">constexpr</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">kSaveFormatVersion</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">SaveError</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">runtime_error</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">runtime_error</span><span class="o">::</span><span class="n">runtime_error</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="nc">SaveSummary</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">playerName</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">money</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">badges</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">partySize</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">pokedexCaught</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">playTimeSeconds</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">mapId</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ISaveService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">serialize</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Player</span><span class="w"> </span><span class="nf">deserialize</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">text</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">save</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Player</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="nf">serialize</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">GameState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">GameState</span><span class="w"> </span><span class="nf">deserializeState</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">text</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">save</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">GameState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">saveGame</span><span class="p">(</span><span class="n">GameState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">GameState</span><span class="w"> </span><span class="nf">loadState</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">SaveSummary</span><span class="w"> </span><span class="nf">describe</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">file</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="beispiel_3">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">saveService</span><span class="p">().</span><span class="n">saveGame</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="s">"save.json"</span><span class="p">);</span>
+<span class="n">GameState</span><span class="w"> </span><span class="n">loaded</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">saveService</span><span class="p">().</span><span class="n">loadState</span><span class="p">(</span><span class="s">"save.json"</span><span class="p">);</span>
+
+<span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">saveService</span><span class="p">().</span><span class="n">serialize</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+<span class="n">SaveSummary</span><span class="w"> </span><span class="n">summary</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">saveService</span><span class="p">().</span><span class="n">describe</span><span class="p">(</span><span class="s">"save.json"</span><span class="p">);</span>
+<span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">summary</span><span class="p">.</span><span class="n">playerName</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">summary</span><span class="p">.</span><span class="n">badges</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst_3">Was du damit tun kannst</h3>
+<p>Automatisches Speichern, Speichern in der Cloud (mit dem String), Vorschau im Hauptmenü.</p>
+<h3 id="ersetzen_4">Ersetzen</h3>
+<p>Das Format nicht. Um woanders zu schreiben (Cloud, Datenbank, Verschlüsselung), benutze <code>serialize</code> und <code>deserializeState</code> und kümmere dich selbst um den Transport. Für eigene Daten benutze <code>state.setSetting</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in_3">Von der Bibliothek benutzt in</h3>
+<p><code>saveSlots()</code>.</p>
+<h2 id="isaveslotservice-saveslotsordner">ISaveSlotService: <code>saveSlots(Ordner)</code></h2>
+<h3 id="methoden_5">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>list()</code></td>
+<td>die Slots, vom neuesten an, auch die beschädigten (<code>valid == false</code>)</td>
+</tr>
+<tr>
+<td><code>save(slot, state)</code>, <code>load(slot)</code></td>
+<td>schreibt und liest</td>
+</tr>
+<tr>
+<td><code>exists(slot)</code>, <code>remove(slot)</code>, <code>path(slot)</code>, <code>directory()</code></td>
+<td>Verwaltung</td>
+</tr>
+</tbody>
+</table>
+<p>Der Name eines Slots hat höchstens 32 Zeichen: Buchstaben, Ziffern, <code>_</code> und <code>-</code>. Das <code>save</code> der Slots führt <code>game_saved</code> <strong>nicht</strong> aus. <code>load</code> führt <code>game_loaded</code> aus.</p>
+<h3 id="deklaration_5">Deklaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">SaveSlotInfo</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">slot</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="w"> </span><span class="n">file</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">valid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">error</span><span class="p">;</span>
+<span class="w">    </span><span class="n">SaveSummary</span><span class="w"> </span><span class="n">summary</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">file_time_type</span><span class="w"> </span><span class="n">modified</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ISaveSlotService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">directory</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">noexcept</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="w"> </span><span class="nf">path</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">exists</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">SaveSlotInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">list</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">save</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">slot</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">GameState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">GameState</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">remove</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="beispiel_4">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="w"> </span><span class="n">slots</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">saveSlots</span><span class="p">(</span><span class="s">"saves"</span><span class="p">);</span>
+<span class="n">slots</span><span class="o">-&gt;</span><span class="n">save</span><span class="p">(</span><span class="s">"slot-1"</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">SaveSlotInfo</span><span class="o">&amp;</span><span class="w"> </span><span class="n">info</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">slots</span><span class="o">-&gt;</span><span class="n">list</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">info</span><span class="p">.</span><span class="n">slot</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">info</span><span class="p">.</span><span class="n">valid</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">""</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">" (beschädigt)"</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="ersetzen_5">Ersetzen</h3>
+<p>Ja, leicht: Es ist ein Objekt von dir, du kannst eine andere Implementierung von <code>ISaveSlotService</code> auf Basis von <code>serialize</code> schreiben.</p>
+<div class="pager"><a href="../reference/00-index.html">← 0. Referenz</a><a href="../reference/02-pokemon-trainers.html">2. Pokémon und Trainer →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

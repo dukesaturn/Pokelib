@@ -1,0 +1,88 @@
+{
+  "id": "muk",
+  "dex": 89,
+  "malePercent": 50.0,
+  "abilities": [
+    "stench",
+    "sticky_hold"
+  ],
+  "hiddenAbilities": [
+    "poison_touch"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 12,
+  "weightHg": 300,
+  "eggGroups": [
+    "indeterminate"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 105,
+    "attack": 105,
+    "defense": 75,
+    "spAttack": 65,
+    "spDefense": 100,
+    "speed": 50
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 175,
+  "catchRate": 75,
+  "evYield": {
+    "hp": 1,
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_gas"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 8,
+      "move": "disable"
+    },
+    {
+      "level": 13,
+      "move": "sludge"
+    },
+    {
+      "level": 19,
+      "move": "minimize"
+    },
+    {
+      "level": 26,
+      "move": "screech"
+    },
+    {
+      "level": 34,
+      "move": "acid_armor"
+    },
+    {
+      "level": 47,
+      "move": "sludge_bomb"
+    },
+    {
+      "level": 61,
+      "move": "memento"
+    }
+  ],
+  "machines": [
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ]
+}

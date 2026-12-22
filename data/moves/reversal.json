@@ -1,0 +1,10 @@
+{
+  "id": "reversal",
+  "type": "fighting",
+  "category": "physical",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": []
+}

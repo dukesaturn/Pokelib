@@ -1,0 +1,10 @@
+{
+  "id": "quick_attack",
+  "type": "normal",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 1,
+  "effects": []
+}

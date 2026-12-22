@@ -1,0 +1,64 @@
+{
+  "id": "beedrill",
+  "dex": 15,
+  "malePercent": 50,
+  "abilities": [
+    "swarm"
+  ],
+  "hiddenAbilities": [
+    "poison_point"
+  ],
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "heightDm": 10,
+  "weightHg": 295,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseStats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 40,
+    "spAttack": 45,
+    "spDefense": 80,
+    "speed": 75
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 178,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2,
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "twineedle"
+    },
+    {
+      "level": 1,
+      "move": "poison_sting"
+    },
+    {
+      "level": 15,
+      "move": "fury_attack"
+    },
+    {
+      "level": 25,
+      "move": "leech_life"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    }
+  ],
+  "machines": [
+    "cut",
+    "rock_smash",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": []
+}

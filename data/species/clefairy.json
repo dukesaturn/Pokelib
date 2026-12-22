@@ -1,0 +1,105 @@
+{
+  "id": "clefairy",
+  "dex": 35,
+  "malePercent": 25.0,
+  "abilities": [
+    "cute_charm",
+    "magic_guard"
+  ],
+  "hiddenAbilities": [
+    "friend_guard"
+  ],
+  "types": [
+    "fairy"
+  ],
+  "heightDm": 6,
+  "weightHg": 75,
+  "eggGroups": [
+    "fairy"
+  ],
+  "hatchSteps": 2550,
+  "baseStats": {
+    "hp": 70,
+    "attack": 45,
+    "defense": 48,
+    "spAttack": 60,
+    "spDefense": 65,
+    "speed": 35
+  },
+  "growthRate": "fast",
+  "baseExperience": 113,
+  "catchRate": 150,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "encore"
+    },
+    {
+      "level": 9,
+      "move": "sing"
+    },
+    {
+      "level": 13,
+      "move": "double_slap"
+    },
+    {
+      "level": 17,
+      "move": "follow_me"
+    },
+    {
+      "level": 21,
+      "move": "minimize"
+    },
+    {
+      "level": 25,
+      "move": "defense_curl"
+    },
+    {
+      "level": 29,
+      "move": "metronome"
+    },
+    {
+      "level": 33,
+      "move": "cosmic_power"
+    },
+    {
+      "level": 37,
+      "move": "moonlight"
+    },
+    {
+      "level": 41,
+      "move": "light_screen"
+    },
+    {
+      "level": 45,
+      "move": "meteor_mash"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "clefable",
+      "item": "moon_stone"
+    }
+  ]
+}

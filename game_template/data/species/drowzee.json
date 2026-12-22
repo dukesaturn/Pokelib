@@ -1,0 +1,94 @@
+{
+  "id": "drowzee",
+  "dex": 96,
+  "malePercent": 50.0,
+  "abilities": [
+    "insomnia",
+    "forewarn"
+  ],
+  "hiddenAbilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 10,
+  "weightHg": 324,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 60,
+    "attack": 48,
+    "defense": 45,
+    "spAttack": 43,
+    "spDefense": 90,
+    "speed": 42
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 66,
+  "catchRate": 190,
+  "evYield": {
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "headbutt"
+    },
+    {
+      "level": 21,
+      "move": "poison_gas"
+    },
+    {
+      "level": 27,
+      "move": "meditate"
+    },
+    {
+      "level": 31,
+      "move": "psychic"
+    },
+    {
+      "level": 41,
+      "move": "swagger"
+    },
+    {
+      "level": 47,
+      "move": "future_sight"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "hypno",
+      "level": 26
+    }
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    }
+  ]
+}

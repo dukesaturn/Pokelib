@@ -1,0 +1,10 @@
+{
+  "id": "spit_up",
+  "type": "normal",
+  "category": "special",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

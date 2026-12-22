@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2. ポケモンとトレーナー · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../../../en/porting/python/reference/02-pokemon-trainers.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/02-pokemon-trainers.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/reference/02-pokemon-trainers.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/reference/02-pokemon-trainers.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/reference/02-pokemon-trainers.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/reference/02-pokemon-trainers.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../../../zh/porting/python/reference/02-pokemon-trainers.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../../../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../../../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a class="cur" href="../../../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="2-ポケモンとトレーナー">2. ポケモンとトレーナー</h1>
+<p><a href="00-index.html">← リファレンス</a> · <a href="../../../../it/porting/python/reference/02-pokemon-trainers.html">Italiano</a> · <a href="../../../../en/porting/python/reference/02-pokemon-trainers.html">English</a> · <a href="../../../../fr/porting/python/reference/02-pokemon-trainers.html">Français</a> · <a href="../../../../es/porting/python/reference/02-pokemon-trainers.html">Español</a> · <a href="../../../../de/porting/python/reference/02-pokemon-trainers.html">Deutsch</a></p>
+<p>ガイドの章: <a href="../guide/03-pokemon.html">ポケモン</a>、<a href="../guide/04-trainers.html">トレーナー</a>、<a href="../guide/05-items.html">どうぐ</a>。</p>
+<p><strong>このページの内容</strong></p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#pokemonfactory-pokemon_factory">PokemonFactory: <code>pokemon_factory</code></a></td>
+<td>ポケモンを作り、復元する</td>
+</tr>
+<tr>
+<td><a href="#trainerfactory-trainer_factory">TrainerFactory: <code>trainer_factory</code></a></td>
+<td>プレイヤーとトレーナーを作る</td>
+</tr>
+<tr>
+<td><a href="#evolutionservice-evolutions">EvolutionService: <code>evolutions</code></a></td>
+<td>進化させる</td>
+</tr>
+<tr>
+<td><a href="#friendshipservice-friendship">FriendshipService: <code>friendship</code></a></td>
+<td>なつき度を変える</td>
+</tr>
+<tr>
+<td><a href="#giftservice-gifts">GiftService: <code>gifts</code></a></td>
+<td>プレイヤーにポケモンを渡す</td>
+</tr>
+<tr>
+<td><a href="#itemservice-item_service">ItemService: <code>item_service</code></a></td>
+<td>どうぐを使う</td>
+</tr>
+<tr>
+<td><a href="#pokedexservice-pokedex">PokedexService: <code>pokedex</code></a></td>
+<td>見た種族と捕まえた種族を記録する</td>
+</tr>
+<tr>
+<td><a href="#obedienceservice-obedience">ObedienceService: <code>obedience</code></a></td>
+<td>言うことを聞くレベル</td>
+</tr>
+<tr>
+<td><a href="#breedingservice-breeding">BreedingService: <code>breeding</code></a></td>
+<td>そだてやとタマゴ</td>
+</tr>
+<tr>
+<td><a href="#pokemontradeservice-pokemon_trade">PokemonTradeService: <code>pokemon_trade</code></a></td>
+<td>トレーナー間の交換</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemonfactory-pokemon_factory">PokemonFactory: <code>pokemon_factory</code></h2>
+<h3 id="メソッド">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create(種族, レベル)</code></td>
+<td>せいかく、個体値、性別、とくせいがランダムなポケモン</td>
+</tr>
+<tr>
+<td><code>create(PokemonSpec)</code></td>
+<td>あなたが決めた内容のポケモン</td>
+</tr>
+<tr>
+<td><code>restore(PokemonState)</code></td>
+<td><code>snapshot()</code> からポケモンを復元する</td>
+</tr>
+</tbody>
+</table>
+<p>わざを指定しなければ、そのレベルで最後に覚えたわざを持ちます。</p>
+<h3 id="例">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">spec</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">PokemonSpec</span><span class="p">()</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">species_id</span> <span class="o">=</span> <span class="s2">"pikachu"</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">level</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">shiny</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">moves</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"thunder_shock"</span><span class="p">,</span> <span class="s2">"quick_attack"</span><span class="p">]</span>
+<span class="n">special</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+<span class="n">copy</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">restore</span><span class="p">(</span><span class="n">special</span><span class="o">.</span><span class="n">snapshot</span><span class="p">())</span>
+</code></pre></div>
+
+<h3 id="できること">できること</h3>
+<p>最初のポケモン、個体値を固定した伝説のポケモン、イベントの色違い、プレゼントのタマゴ、ポケモンのコピー。</p>
+<h3 id="置き換え">置き換え</h3>
+<p>できません。個体値の最大値や色違いの確率のようなルールは、<code>config/game.json</code> にあります。何かを強制したいなら <code>PokemonSpec</code> を使います。</p>
+<h3 id="ライブラリ内での利用元">ライブラリ内での利用元</h3>
+<p>トレーナー、野生の遭遇、そだてや、セーブ。ラッパーは、そこで作られるポケモンを変えません。</p>
+<h2 id="trainerfactory-trainer_factory">TrainerFactory: <code>trainer_factory</code></h2>
+<h3 id="メソッド_1">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create_player(id, 名前)</code></td>
+<td><code>new_game</code> イベントなしの、空のプレイヤー</td>
+</tr>
+<tr>
+<td><code>create_npc(トレーナーid)</code></td>
+<td>JSON にあるトレーナー。手持ちとバッグつき</td>
+</tr>
+</tbody>
+</table>
+<h3 id="例_1">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">friend_player</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_player</span><span class="p">(</span><span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"Blue"</span><span class="p">)</span>
+<span class="n">leader</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_npc</span><span class="p">(</span><span class="s2">"leader_flint"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">pokemon</span> <span class="ow">in</span> <span class="n">leader</span><span class="o">.</span><span class="n">party</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">pokemon</span><span class="o">.</span><span class="n">species</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+</code></pre></div>
+
+<p>ゲームを始めるには <code>game.new_game</code> を使います。</p>
+<h3 id="できること_1">できること</h3>
+<p>交換やローカルバトルのための2人目のプレイヤー、ジムリーダーの手持ちのプレビュー。</p>
+<h3 id="置き換え_1">置き換え</h3>
+<p>できません。手持ちは <code>trainers/*.json</code> にあります。ゲームの始まりを変えるには、<code>config/newgame.json</code> を変えるか、<code>new_game</code> イベントを置き換えます。</p>
+<h3 id="ライブラリ内での利用元_1">ライブラリ内での利用元</h3>
+<p><code>new_game</code>、マップ上のトレーナー、バトルセッション、セーブ。</p>
+<h2 id="evolutionservice-evolutions">EvolutionService: <code>evolutions</code></h2>
+<h3 id="メソッド_2">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pending(player, インデックス)</code></td>
+<td>レベルで進化できる先の種族(あれば)</td>
+</tr>
+<tr>
+<td><code>evolve(player, インデックス)</code></td>
+<td>進化させる</td>
+</tr>
+<tr>
+<td><code>evolve_to(player, インデックス, 種族)</code></td>
+<td>あなたが決める進化</td>
+</tr>
+</tbody>
+</table>
+<p><code>evolution</code> イベントを実行します。</p>
+<h3 id="例_2">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">target</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">evolutions</span><span class="o">.</span><span class="n">pending</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">target</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">evolutions</span><span class="o">.</span><span class="n">evolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre></div>
+
+<p>注意: <code>victory</code>、<code>wild_victory</code>、<code>caught</code>、<code>fled</code> のイベントは、準備のできたポケモンを自動で進化させます。確認を取りたいなら、それらを置き換える必要があります。</p>
+<h3 id="できること_2">できること</h3>
+<p>進化の前に確認を取る、ある場所での特別な進化。</p>
+<h3 id="置き換え_2">置き換え</h3>
+<p>条件は、種族の JSON にあります。</p>
+<h3 id="ライブラリ内での利用元_2">ライブラリ内での利用元</h3>
+<p>バトル終了時のイベント。</p>
+<h2 id="friendshipservice-friendship">FriendshipService: <code>friendship</code></h2>
+<p><code>change(player, インデックス, delta)</code> は、なつき度を変えて、新しい値を返します。<code>friendship_changed</code>(空のイベント。埋めるか、観察するためのもの)を実行します。</p>
+<h3 id="例_3">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">friendship</span><span class="o">.</span><span class="n">change</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="できること_3">できること</h3>
+<p>マッサージ、きのみ、ペナルティ。</p>
+<h3 id="置き換え_3">置き換え</h3>
+<p>自動で上がるのは、<code>level_up</code> と <code>pokemon_fainted</code> のイベントの中です。それらを置き換えてください。</p>
+<h3 id="ライブラリ内での利用元_3">ライブラリ内での利用元</h3>
+<p><code>level_up</code>、<code>pokemon_fainted</code>。</p>
+<h2 id="giftservice-gifts">GiftService: <code>gifts</code></h2>
+<h3 id="メソッド_3">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+<th>イベント</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>give(player, pokemon)</code></td>
+<td>手持ちに。いっぱいならPCに</td>
+<td><code>pokemon_received</code></td>
+</tr>
+<tr>
+<td><code>choose_starter(player, pokemon)</code></td>
+<td>上と同じ</td>
+<td><code>starter_chosen</code> も</td>
+</tr>
+</tbody>
+</table>
+<p><code>Party</code>、<code>Pc</code>、<code>None</code>(空きなし)のどれかを返します。</p>
+<h3 id="例_4">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">where</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">gifts</span><span class="o">.</span><span class="n">choose_starter</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"squirtle"</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="k">if</span> <span class="n">where</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">ReceiveDestination</span><span class="o">.</span><span class="n">NONE</span><span class="p">:</span>
+    <span class="s2">"空きがありません</span><span class="se">\n</span><span class="s2">"</span>
+</code></pre></div>
+
+<h3 id="置き換え_4">置き換え</h3>
+<p>ポケモンの行き先は変えられません。そのあとに起こることは変えられます。<code>pokemon_received</code> はポケモン図鑑に記録し、<code>starter_chosen</code> はフラグ <code>has_starter</code> を立てます。</p>
+<h3 id="ライブラリ内での利用元_4">ライブラリ内での利用元</h3>
+<p>なし。ラッパーで十分です。</p>
+<h2 id="itemservice-item_service">ItemService: <code>item_service</code></h2>
+<h3 id="メソッド_4">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>can_use(item, pokemon)</code></td>
+<td>効果があるかを返す</td>
+</tr>
+<tr>
+<td><code>use(item, pokemon)</code></td>
+<td>バッグに触れずに適用する</td>
+</tr>
+<tr>
+<td><code>use_from_bag(bag, id, pokemon)</code></td>
+<td>適用して消費する</td>
+</tr>
+<tr>
+<td><code>use_on_party(player, id, インデックス)</code></td>
+<td>上と同じで、イベントも実行する</td>
+</tr>
+</tbody>
+</table>
+<p><code>ItemUseContext</code> は、<code>move_slot</code>(エーテル用)と <code>replace_move_slot</code>(わざが4つあるポケモンへのわざマシン用)を持ちます。<code>ItemUseResult</code> は、使われたかどうかを、翻訳済みのメッセージつきで返します。ひでんマシンは消費されません。</p>
+<h3 id="例_5">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">result</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">item_service</span><span class="o">.</span><span class="n">use_on_party</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"potion"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">message</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">messages</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
+</code></pre></div>
+
+<p>ゲームの中では <code>use_on_party</code> を使ってください。<code>item_used</code>、<code>level_up</code>、<code>evolution</code> を実行するのは、これだけです。</p>
+<h3 id="できること_4">できること</h3>
+<p>バッグのメニュー、意味のない項目を無効にする、わざマシン、進化の石。</p>
+<h3 id="置き換え_5">置き換え</h3>
+<p>サービスは置き換えられません。新しいどうぐは、既存の効果を組み合わせて JSON で作ります。本当に新しい効果には、ライブラリの C++ が必要です。</p>
+<h3 id="ライブラリ内での利用元_5">ライブラリ内での利用元</h3>
+<p>バトルエンジンとバトルのメニュー。</p>
+<h2 id="pokedexservice-pokedex">PokedexService: <code>pokedex</code></h2>
+<p>見た種族と捕まえた種族を記録します。<code>Pokedex</code> モデルは数えることしかできません。種族をどう記録するかは、このサービスが知っていて、その基本のフォルムといっしょに記録します。</p>
+<h3 id="メソッド_5">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>register_seen(player, 種族)</code></td>
+<td>種族を「見た」とする</td>
+</tr>
+<tr>
+<td><code>register_caught(player, 種族)</code></td>
+<td>種族を「捕まえた」(と「見た」)とする</td>
+</tr>
+<tr>
+<td><code>seen_count(player)</code>、<code>caught_count(player)</code></td>
+<td>基本種族の数</td>
+</tr>
+</tbody>
+</table>
+<h3 id="例_6">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">game</span><span class="o">.</span><span class="n">pokedex</span><span class="o">.</span><span class="n">caught_count</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="si">}</span><span class="s2"> 匹捕まえた</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="できること_5">できること</h3>
+<p>ポケモン図鑑の画面、目標の報酬(たとえば <code>caught</code> のオブザーバーの中で)。</p>
+<h3 id="置き換え_6">置き換え</h3>
+<p>それを呼ぶイベントを置き換えます。</p>
+<h3 id="ライブラリ内での利用元_6">ライブラリ内での利用元</h3>
+<p><code>evolution</code>、<code>pokemon_received</code>、<code>trade_completed</code>、<code>egg_hatched</code> のイベント(<code>register_caught</code>)。</p>
+<h2 id="obedienceservice-obedience">ObedienceService: <code>obedience</code></h2>
+<p><strong>ポケモンが言うことを聞くレベル</strong>を保持します。10(<code>baseObedienceLevel</code> in <code>game.json</code>)から始まり、バッジとともに上がります。</p>
+<h3 id="メソッド_6">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level(player)</code></td>
+<td>現在のレベル</td>
+</tr>
+<tr>
+<td><code>raise(player, レベル)</code></td>
+<td><code>maxLevel</code> まで上げる(下げることはない)</td>
+</tr>
+<tr>
+<td><code>obeys(player, pokemon)</code></td>
+<td>ポケモンが言うことを聞くなら <code>true</code>。あなたが育てた(元のトレーナーが自分)か、そのレベルが言うことを聞くレベル以下の場合</td>
+</tr>
+</tbody>
+</table>
+<p>レベルは <code>badge_earned</code> から来ます。バッジを渡す人は、JSON に <code>"obedienceLevel"</code>(1から <code>maxLevel</code> まで)を持ちます。<code>VictoryEvent</code> はそれを <code>amount</code> として渡し、ポケモンリーグは最大値を渡します。<strong>バトルエンジンは、まだ言うことを聞かない動作を適用しません</strong>。そのために、あなたの controller の中で <code>obeys</code> を使ってください。</p>
+<h3 id="例_7">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="ow">not</span> <span class="n">game</span><span class="o">.</span><span class="n">obedience</span><span class="o">.</span><span class="n">obeys</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokemon</span><span class="p">):</span>
+    <span class="n">fufukujuu_hyouji</span><span class="p">(</span><span class="n">pokemon</span><span class="p">)</span>
+</code></pre></div>
+
+<h2 id="breedingservice-breeding">BreedingService: <code>breeding</code></h2>
+<h3 id="メソッド_7">メソッド</h3>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>compatible(a, b)</code>、<code>egg_chance_percent(a, b)</code></td>
+<td>組み合わせが合うかをプレイヤーに知らせる</td>
+</tr>
+<tr>
+<td><code>deposit(player, インデックス)</code>、<code>withdraw(player, 位置)</code></td>
+<td>そだてや</td>
+</tr>
+<tr>
+<td><code>step(player, 歩数)</code></td>
+<td>そだてやを進める</td>
+</tr>
+<tr>
+<td><code>has_egg(player)</code>、<code>collect_egg(player)</code></td>
+<td>準備のできたタマゴ</td>
+</tr>
+<tr>
+<td><code>step_eggs(player, 歩数)</code></td>
+<td>手持ちのタマゴを進め、かえったものを返す</td>
+</tr>
+<tr>
+<td><code>make_egg(player, a, b)</code></td>
+<td>今すぐタマゴを作る</td>
+</tr>
+</tbody>
+</table>
+<p><code>egg_hatched</code> を実行し、これは種族をポケモン図鑑に記録して、なつき度を少なくとも120にします。歩数は、<code>exploration.step</code> ですでに自動で進みます。</p>
+<h3 id="例_8">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">breeding</span><span class="o">.</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">breeding</span><span class="o">.</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">breeding</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">breeding</span><span class="o">.</span><span class="n">has_egg</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">breeding</span><span class="o">.</span><span class="n">collect_egg</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="置き換え_7">置き換え</h3>
+<p>確率と歩数は <code>config/game.json</code> にあります。一歩ごとに起こることを変えるには、<code>step_taken</code> を置き換えます。</p>
+<h3 id="ライブラリ内での利用元_7">ライブラリ内での利用元</h3>
+<p><code>step_taken</code>。</p>
+<h2 id="pokemontradeservice-pokemon_trade">PokemonTradeService: <code>pokemon_trade</code></h2>
+<p><code>can_trade(a, i, b, j)</code> と <code>trade(a, i, b, j)</code>。通信交換で進化するポケモンを進化させます。両方に対して <code>trade_completed</code> を実行します。</p>
+<h3 id="例_9">例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">other</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_player</span><span class="p">(</span><span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"Blue"</span><span class="p">)</span>
+<span class="n">other</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"kadabra"</span><span class="p">,</span> <span class="mi">30</span><span class="p">))</span>
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_trade</span><span class="o">.</span><span class="n">can_trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">other</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">pokemon_trade</span><span class="o">.</span><span class="n">trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">other</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="できること_6">できること</h3>
+<p>NPC との交換、または2つのセーブの間の交換。</p>
+<h3 id="置き換え_8">置き換え</h3>
+<p>できません。</p>
+<h3 id="ライブラリ内での利用元_8">ライブラリ内での利用元</h3>
+<p>なし。ラッパーで十分です。</p>
+<div class="pager"><a href="../../../porting/python/reference/01-context-data.html">← 1. コンテキスト、データ、テキスト、セーブ</a><a href="../../../porting/python/reference/03-battle.html">3. バトル →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

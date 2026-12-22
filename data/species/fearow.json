@@ -1,0 +1,62 @@
+{
+  "id": "fearow",
+  "dex": 22,
+  "malePercent": 50,
+  "abilities": [
+    "keen_eye"
+  ],
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "heightDm": 12,
+  "weightHg": 380,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseStats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 65,
+    "spAttack": 61,
+    "spDefense": 61,
+    "speed": 100
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 155,
+  "catchRate": 90,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 15,
+      "move": "fury_attack"
+    },
+    {
+      "level": 25,
+      "move": "wing_attack"
+    },
+    {
+      "level": 40,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "fly",
+    "toxic"
+  ],
+  "evolutions": []
+}

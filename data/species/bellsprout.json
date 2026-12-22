@@ -1,0 +1,89 @@
+{
+  "id": "bellsprout",
+  "dex": 69,
+  "malePercent": 50.0,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hiddenAbilities": [
+    "gluttony"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 7,
+  "weightHg": 40,
+  "eggGroups": [
+    "plant"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 75,
+    "defense": 35,
+    "spAttack": 70,
+    "spDefense": 30,
+    "speed": 40
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 60,
+  "catchRate": 255,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "vine_whip"
+    },
+    {
+      "level": 6,
+      "move": "growth"
+    },
+    {
+      "level": 11,
+      "move": "wrap"
+    },
+    {
+      "level": 15,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 17,
+      "move": "poison_powder"
+    },
+    {
+      "level": 19,
+      "move": "stun_spore"
+    },
+    {
+      "level": 23,
+      "move": "acid"
+    },
+    {
+      "level": 30,
+      "move": "sweet_scent"
+    },
+    {
+      "level": 37,
+      "move": "razor_leaf"
+    },
+    {
+      "level": 45,
+      "move": "slam"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "weepinbell",
+      "level": 21
+    }
+  ]
+}

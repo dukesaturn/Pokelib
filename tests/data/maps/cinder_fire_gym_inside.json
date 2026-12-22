@@ -1,0 +1,33 @@
+{
+  "id": "cinder_fire_gym_inside",
+  "nameKey": "building.name.cinder_fire_gym",
+  "width": 16,
+  "height": 12,
+  "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "W______________W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWWWWWWWWWWW"
+  ],
+  "trainers": [
+    {
+      "trainer": "leader_ember",
+      "x": 8,
+      "y": 3,
+      "facing": "down",
+      "sight": 6,
+      "setsFlags": [
+        "beat_ember"
+      ],
+      "badge": "flame"
+    }
+  ]
+}

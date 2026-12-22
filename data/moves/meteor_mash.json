@@ -1,0 +1,18 @@
+{
+  "id": "meteor_mash",
+  "type": "steel",
+  "category": "physical",
+  "power": 90,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": 1,
+      "chance": 20,
+      "target": "self"
+    }
+  ]
+}

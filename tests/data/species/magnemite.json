@@ -1,0 +1,98 @@
+{
+  "id": "magnemite",
+  "dex": 81,
+  "genderless": true,
+  "abilities": [
+    "magnet_pull",
+    "sturdy"
+  ],
+  "hiddenAbilities": [
+    "analytic"
+  ],
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "heightDm": 3,
+  "weightHg": 60,
+  "eggGroups": [
+    "mineral"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 25,
+    "attack": 35,
+    "defense": 70,
+    "spAttack": 95,
+    "spDefense": 55,
+    "speed": 45
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 190,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "metal_sound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 11,
+      "move": "supersonic"
+    },
+    {
+      "level": 16,
+      "move": "sonic_boom"
+    },
+    {
+      "level": 21,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 26,
+      "move": "spark"
+    },
+    {
+      "level": 38,
+      "move": "swift"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 50,
+      "move": "zap_cannon"
+    }
+  ],
+  "machines": [
+    "flash",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "magneton",
+      "level": 30
+    }
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "rock_blast",
+  "type": "rock",
+  "category": "physical",
+  "power": 25,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

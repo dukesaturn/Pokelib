@@ -1,0 +1,46 @@
+{
+  "id": "hiker_dave",
+  "nameKey": "trainer.name.hiker_dave",
+  "class": "hiker",
+  "gender": "male",
+  "ai": "random",
+  "reward": 280,
+  "party": [
+    {
+      "species": "geodude",
+      "level": 10,
+      "moves": [
+        "tackle",
+        "rock_throw"
+      ]
+    },
+    {
+      "species": "geodude",
+      "level": 11,
+      "moves": [
+        "tackle",
+        "rock_throw",
+        "harden"
+      ],
+      "ability": "sturdy"
+    },
+    {
+      "species": "graveler",
+      "level": 13,
+      "moves": [
+        "rock_throw",
+        "tackle",
+        "rock_slide",
+        "earthquake"
+      ],
+      "gender": "male"
+    }
+  ],
+  "bag": {
+    "super_potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.hiker_dave.intro",
+    "defeat": "trainer.dialogue.hiker_dave.defeat"
+  }
+}

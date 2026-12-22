@@ -1,0 +1,62 @@
+{
+  "id": "blastoise",
+  "dex": 9,
+  "malePercent": 87.5,
+  "abilities": [
+    "torrent"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 16,
+  "weightHg": 855,
+  "eggGroups": [
+    "monster",
+    "water_1"
+  ],
+  "baseStats": {
+    "hp": 79,
+    "attack": 83,
+    "defense": 100,
+    "spAttack": 85,
+    "spDefense": 105,
+    "speed": 78
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 239,
+  "catchRate": 45,
+  "evYield": {
+    "spDefense": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 7,
+      "move": "water_gun"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "harden"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": []
+}

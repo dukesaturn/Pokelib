@@ -1,0 +1,16 @@
+{
+  "id": "dragon_breath",
+  "type": "dragon",
+  "category": "special",
+  "power": 60,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 30
+    }
+  ]
+}

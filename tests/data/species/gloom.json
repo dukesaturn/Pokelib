@@ -1,0 +1,69 @@
+{
+  "id": "gloom",
+  "dex": 44,
+  "malePercent": 50,
+  "abilities": [
+    "poison_point"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 8,
+  "weightHg": 86,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 65,
+    "defense": 70,
+    "spAttack": 85,
+    "spDefense": 75,
+    "speed": 40
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 138,
+  "catchRate": 120,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "poison_powder"
+    },
+    {
+      "level": 1,
+      "move": "stun_spore"
+    },
+    {
+      "level": 21,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 28,
+      "move": "acid"
+    },
+    {
+      "level": 38,
+      "move": "sludge_bomb"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "vileplume",
+      "item": "leaf_stone"
+    }
+  ]
+}

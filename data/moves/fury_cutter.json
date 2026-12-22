@@ -1,0 +1,10 @@
+{
+  "id": "fury_cutter",
+  "type": "bug",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 95,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

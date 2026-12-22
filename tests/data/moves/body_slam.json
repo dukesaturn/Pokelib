@@ -1,0 +1,16 @@
+{
+  "id": "body_slam",
+  "type": "normal",
+  "category": "physical",
+  "power": 85,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 30
+    }
+  ]
+}

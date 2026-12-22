@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. はじめの一歩 · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../../../en/porting/python/guide/01-first-steps.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/01-first-steps.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/01-first-steps.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/01-first-steps.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/01-first-steps.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/01-first-steps.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../../../zh/porting/python/guide/01-first-steps.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../../../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../../../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a class="cur" href="../../../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="1-はじめの一歩">1. はじめの一歩</h1>
+<p><a href="../../../../it/porting/python/guide/01-first-steps.html">Italiano</a> · <a href="../../../../en/porting/python/guide/01-first-steps.html">English</a> · <a href="../../../../fr/porting/python/guide/01-first-steps.html">Français</a> · <a href="../../../../es/porting/python/guide/01-first-steps.html">Español</a> · <a href="../../../../de/porting/python/guide/01-first-steps.html">Deutsch</a> · <a href="../00-index.html">目次</a></p>
+<h2 id="ライブラリがすることとあなたがすること">ライブラリがすることと、あなたがすること</h2>
+<table>
+<thead>
+<tr>
+<th>Pokélib が担当</th>
+<th>あなたが担当</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ステータス、経験値、進化</td>
+<td>グラフィック、アニメーション、サウンド</td>
+</tr>
+<tr>
+<td>ターンごとのバトルの全体</td>
+<td>プレイヤーが選ぶメニュー</td>
+</tr>
+<tr>
+<td>衝突判定、ドア、野生ポケモンとの遭遇</td>
+<td>カメラと操作</td>
+</tr>
+<tr>
+<td>ショップ、クエスト、セーブ</td>
+<td>それらをいつ、どう見せるか</td>
+</tr>
+</tbody>
+</table>
+<p>ルールもバトルのループも、あなたが書く必要はありません。あなたが用意するのは2つです。プレイヤーの<strong>決定</strong>と、起きたことの<strong>見せ方</strong>です。</p>
+<h2 id="1分でわかる考え方">1分でわかる考え方</h2>
+<p><strong>Pokélib が決め、あなたは尋ねて描く。</strong> あなたのコードは4か所に収まります。</p>
+<table>
+<thead>
+<tr>
+<th>あなたが書くもの</th>
+<th>用途</th>
+<th>必須か</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ゲームループ</td>
+<td>キー入力を読み、サービスを呼び、描画する</td>
+<td>はい(<a href="12-game-loop.html">12</a>)</td>
+</tr>
+<tr>
+<td><code>BattleController</code> と <code>BattleObserver</code>、またはセッション</td>
+<td>わざを選び、バトルを見せる</td>
+<td>はい(<a href="06-battles.html">6</a>)</td>
+</tr>
+<tr>
+<td>あなたの JSON データ</td>
+<td>マップ、街、ショップ、トレーナー、クエスト、最初のポケモン、テキスト</td>
+<td>ワールドには必須。<code>data/</code> には151種族、わざ、ルールがあるが、ゲームのコンテンツはない(<a href="09-your-content.html">9</a>)</td>
+</tr>
+<tr>
+<td>あなたのイベント</td>
+<td>ゲームのある場面で起こることを変える</td>
+<td>いいえ(<a href="02-events.html">2</a>)</td>
+</tr>
+</tbody>
+</table>
+<p>どのアクションも同じ道筋をたどります。</p>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">can_heal</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">heal</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<p>できるか<strong>尋ね</strong>、<strong>実行</strong>すると、ライブラリがそのルールを含む<a href="02-events.html">イベント</a>を実行します。</p>
+<h2 id="必要なもの">必要なもの</h2>
+<p>C++23 コンパイラ(GCC 15 で確認。現時点では Linux のみ)、CMake 3.25 以上、Conan 2、Ninja、そして開発用ヘッダーつきの Python 3.10 以降。C++ は一度コンパイルするだけで、そのあとは Python だけを書きます。</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>porting/Python
+uv<span class="w"> </span>venv<span class="w"> </span>-p<span class="w"> </span><span class="m">3</span>.13<span class="w"> </span>.venv
+conan<span class="w"> </span>install<span class="w"> </span>.<span class="w"> </span>-s<span class="w"> </span><span class="nv">build_type</span><span class="o">=</span>Release<span class="w"> </span>-s<span class="w"> </span>compiler.cppstd<span class="o">=</span><span class="m">23</span><span class="w"> </span>--build<span class="o">=</span>missing
+cmake<span class="w"> </span>--preset<span class="w"> </span>conan-release<span class="w"> </span>-DPython_EXECUTABLE<span class="o">=</span><span class="nv">$PWD</span>/.venv/bin/python
+cmake<span class="w"> </span>--build<span class="w"> </span>--preset<span class="w"> </span>conan-release
+</code></pre></div>
+
+<h2 id="ゲームの中で使う">ゲームの中で使う</h2>
+<p>パッケージは <code>porting/Python/build/Release/python/pokelib</code> に作られます。それを含むフォルダを検索パスに入れて、インポートします。</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PYTHONPATH</span><span class="o">=</span><span class="nv">$PWD</span>/build/Release/python
+python<span class="w"> </span>mai_geemu.py
+</code></pre></div>
+
+<p>パッケージには <code>_native.pyi</code> と <code>py.typed</code> も含まれます。エディタが名前を補完し、型を検査します。C++ の名前が Python の名前にどう変わるかは、<a href="../01-python.html">Python</a>を見てください。</p>
+<h2 id="ゲームコンテキスト">ゲームコンテキスト</h2>
+<p>すべては1つのオブジェクトから始まります。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">(</span><span class="n">language</span><span class="o">=</span><span class="s2">"it"</span><span class="p">,</span> <span class="n">random_seed</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>game</code> はすべてへの入口です。<strong>サービス</strong>を尋ねて、それを使います。起動時にデータを読み込んで検査し、ファイルに誤りがあれば <code>pokelib.DataError</code> を投げて、どのファイルのどのフィールドかを教えてくれます。</p>
+<blockquote>
+<p><strong>覚えておくルール:</strong> <code>game</code> から出てきたもの(ポケモン、プレイヤー、バトル)を使っている間は、<code>game</code> を生かしておくこと。</p>
+</blockquote>
+<h2 id="はじめてのプログラム">はじめてのプログラム</h2>
+<p>プレイヤー1人、最初のポケモン1匹、その名前を画面に出します。</p>
+<div class="codehilite"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pokelib</span>
+
+<span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"レッド"</span><span class="p">)</span>
+
+<span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+<span class="n">starter</span> <span class="o">=</span> <span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">party</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">name</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"species."</span> <span class="o">+</span> <span class="n">starter</span><span class="o">.</span><span class="n">species</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> Lv. </span><span class="si">{</span><span class="n">starter</span><span class="o">.</span><span class="n">level</span><span class="si">}</span><span class="s2">  HP </span><span class="si">{</span><span class="n">starter</span><span class="o">.</span><span class="n">hp</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">starter</span><span class="o">.</span><span class="n">max_hp</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+
+<p>ここには、これから何度も繰り返す3つの動作がもう揃っています。<strong>サービスを尋ねる</strong>、<strong>呼ぶ</strong>、表示する前に<strong>結果を翻訳する</strong>。</p>
+<p><code>state</code> はあなたのゲームです。中にはプレイヤー、プレイ時間、ワールドの時計、設定が入っています。セーブするのはこれです。</p>
+<h2 id="サービス">サービス</h2>
+<table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>用途</th>
+<th>章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pokemon_factory</code></td>
+<td>ポケモンを作る</td>
+<td><a href="03-pokemon.html">3</a></td>
+</tr>
+<tr>
+<td><code>trainer_factory</code></td>
+<td>プレイヤーとトレーナーを作る</td>
+<td><a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>breeding</code>、<code>pokemon_trade</code></td>
+<td>そだてや、タマゴ、交換</td>
+<td><a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>evolutions</code>、<code>friendship</code>、<code>gifts</code></td>
+<td>進化、なつき度、プレゼントされるポケモン</td>
+<td><a href="03-pokemon.html">3</a>、<a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><a href="02-events.html">ゲームのルールを変える</a></td>
+<td><a href="02-events.html">2</a></td>
+</tr>
+<tr>
+<td><code>item_service</code></td>
+<td>どうぐを使う</td>
+<td><a href="05-items.html">5</a></td>
+</tr>
+<tr>
+<td><code>battle_engine</code>、<code>battle_sessions</code>、<code>battle_ais</code></td>
+<td>バトルと AI</td>
+<td><a href="06-battles.html">6</a></td>
+</tr>
+<tr>
+<td><code>localization</code>、<code>random</code></td>
+<td>テキストと乱数</td>
+<td><a href="07-text-and-random.html">7</a></td>
+</tr>
+<tr>
+<td><code>save_service</code>、<code>save_slots(cartella)</code></td>
+<td>セーブ</td>
+<td><a href="08-saving.html">8</a></td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td>種族、わざ、どうぐなどを読む</td>
+<td><a href="09-your-content.html">9</a></td>
+</tr>
+<tr>
+<td><code>world</code>、<code>encounters</code></td>
+<td>マップと野生ポケモン</td>
+<td><a href="10-world.html">10</a></td>
+</tr>
+<tr>
+<td><code>time_of_day</code>、<code>clock</code>、<code>defeat</code></td>
+<td>時間帯、時計、敗北</td>
+<td><a href="10-world.html">10</a></td>
+</tr>
+<tr>
+<td><code>shops</code>、<code>center</code></td>
+<td>ショップ、回復、PC</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>trainer_encounters</code>、<code>interactions</code></td>
+<td>トレーナー、人、地面のどうぐ</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>story</code>、<code>quests</code>、<code>events</code>、<code>descriptive_events</code></td>
+<td>ストーリー</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>exploration</code></td>
+<td>「上を押した」: 全部やってくれる</td>
+<td><a href="12-game-loop.html">12</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="エラー">エラー</h2>
+<table>
+<thead>
+<tr>
+<th>例外</th>
+<th>いつ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DataError</code></td>
+<td>データが足りない、または間違っている、未知の id</td>
+</tr>
+<tr>
+<td><code>SaveError</code></td>
+<td>セーブデータが読めない、または書き込めない</td>
+</tr>
+<tr>
+<td><code>WorldError</code></td>
+<td>不可能なことを頼んだ(センターの外で回復するなど)</td>
+</tr>
+</tbody>
+</table>
+<p>失敗しうるアクションのほとんどには、事前に尋ねる問い(<code>can_enter</code>、<code>can_use</code>、<code>can_buy</code>...)があります。メニューの項目を有効にしたり無効にしたりするのに使いましょう。</p>
+<h2 id="迷ったら">迷ったら</h2>
+<p><code>examples/</code> には機能ごとに小さな実行可能プログラムがあり、<code>game_template/</code> にはコピーして使える完成したゲームがあります。</p>
+<p>次へ: <a href="02-events.html">2. イベント</a></p>
+<div class="pager"><a href="../../../porting/python/guide/00-concepts.html">← 0. ライブラリの考え方</a><a href="../../../porting/python/guide/02-events.html">2. イベント: ゲームのルール →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

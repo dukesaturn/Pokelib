@@ -1,0 +1,21 @@
+{
+  "id": "twineedle",
+  "type": "bug",
+  "category": "physical",
+  "power": 25,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 20
+    }
+  ]
+}

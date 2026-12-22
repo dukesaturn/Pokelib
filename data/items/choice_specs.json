@@ -1,0 +1,11 @@
+{
+  "id": "choice_specs",
+  "category": "battle",
+  "price": 4000,
+  "held": {
+    "categoryBoost": {
+      "category": "special",
+      "multiplier": 1.5
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[settings]
+os=Emscripten
+arch=wasm
+compiler=clang
+compiler.version=20
+compiler.libcxx=libc++
+compiler.cppstd=23
+build_type=Release

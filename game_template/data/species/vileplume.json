@@ -1,0 +1,60 @@
+{
+  "id": "vileplume",
+  "dex": 45,
+  "malePercent": 50,
+  "abilities": [
+    "poison_point"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 12,
+  "weightHg": 186,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseStats": {
+    "hp": 75,
+    "attack": 80,
+    "defense": 85,
+    "spAttack": 110,
+    "spDefense": 90,
+    "speed": 50
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 221,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 44,
+      "move": "giga_drain"
+    },
+    {
+      "level": 55,
+      "move": "solar_beam"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": []
+}

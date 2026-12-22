@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0. Referenz · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../../../en/porting/python/reference/00-index.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/00-index.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/reference/00-index.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/reference/00-index.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/reference/00-index.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../../../ja/porting/python/reference/00-index.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/reference/00-index.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../../../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../../../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a class="cur" href="../../../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../reference/04-world.html">4. Welt</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="0-referenz">0. Referenz</h1>
+<p><a href="../00-index.html">← Dokumentationsindex</a> · <a href="../../../../it/porting/python/reference/00-index.html">Italiano</a> · <a href="../../../../en/porting/python/reference/00-index.html">English</a> · <a href="../../../../fr/porting/python/reference/00-index.html">Français</a> · <a href="../../../../es/porting/python/reference/00-index.html">Español</a></p>
+<p>Der <a href="../00-index.html#der-leitfaden">Leitfaden</a> erklärt, wie man ein Spiel baut. Die Referenz sagt für jedes Teil: was es bereitstellt, was du damit tun kannst und ob du es ersetzen kannst.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Seite</th>
+<th>Enthält</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="01-context-data.html">Kontext, Daten, Texte und Spielstände</a></td>
+<td><code>GameContext</code>, <code>data</code>, <code>localization</code>, <code>random</code>, <code>save_service</code>, <code>save_slots()</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="02-pokemon-trainers.html">Pokémon und Trainer</a></td>
+<td>Factories, Entwicklungen, Freundschaft, Geschenke, Items, Pension, Tausch</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="03-battle.html">Kampf</a></td>
+<td>Engine, Controller, Observer, KI, Sitzungen</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="04-world.html">Welt</a></td>
+<td>Bewegung, Erkundung, Begegnungen, Interaktionen, Uhr</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="05-story-places.html">Geschichte und Orte</a></td>
+<td>Flags, Quests, Events, Szenen, Läden, Center, Niederlage, Trainer auf der Karte</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="06-models.html">Modelle</a></td>
+<td><code>Pokemon</code>, <code>Player</code>, <code>Bag</code>, <code>GameState</code>, Spieldaten, Kampf, Welt</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="07-events.html">Events</a></td>
+<td>Standard-Events, Kampf-Events, Szenen</td>
+</tr>
+</tbody>
+</table>
+<h2 id="nach-namen-suchen">Nach Namen suchen</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Seite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="03-battle.html#battleai"><code>BattleAI</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#battleairegistry-battle_ais"><code>BattleAIRegistry</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#battlecontroller"><code>BattleController</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#battleengine-battle_engine"><code>BattleEngine</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#battleobserver"><code>BattleObserver</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#battlesessionservice-battle_sessions"><code>BattleSessionService</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#breedingservice-breeding"><code>BreedingService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#centerservice-center"><code>CenterService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="04-world.html#clockservice-clock"><code>ClockService</code></a></td>
+<td>4. Welt</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#datarepository-data"><code>DataRepository</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#defeatservice-defeat"><code>DefeatService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#descriptiveeventservice-descriptive_events"><code>DescriptiveEventService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="04-world.html#encounterservice-encounters"><code>EncounterService</code></a></td>
+<td>4. Welt</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#eventservice-events"><code>EventService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#evolutionservice-evolutions"><code>EvolutionService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="04-world.html#explorationservice-exploration"><code>ExplorationService</code></a></td>
+<td>4. Welt</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#friendshipservice-friendship"><code>FriendshipService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#gamecontext"><code>GameContext</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="07-events.html#gameevent"><code>GameEvent</code></a></td>
+<td>7. Events</td>
+</tr>
+<tr>
+<td><a href="06-models.html#gamestate"><code>GameState</code></a></td>
+<td>6. Modelle</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#giftservice-gifts"><code>GiftService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#localizationservice-localization"><code>LocalizationService</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="04-world.html#interactionservice-interactions"><code>InteractionService</code></a></td>
+<td>4. Welt</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#obedienceservice-obedience"><code>ObedienceService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#pokedexservice-pokedex"><code>PokedexService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="06-models.html#pokemon"><code>Pokemon</code></a></td>
+<td>6. Modelle</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#pokemonfactory-pokemon_factory"><code>PokemonFactory</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#pokemontradeservice-pokemon_trade"><code>PokemonTradeService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#questservice-quests"><code>QuestService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#random-random"><code>Random</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#saveservice-save_service"><code>SaveService</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="01-context-data.html#saveslotservice-save_slotsordner"><code>SaveSlotService</code></a></td>
+<td>1. Kontext, Daten, Texte und Spielstände</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#shopservice-shops"><code>ShopService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#statuseffect"><code>StatusEffect</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="03-battle.html#statusregistry-status_effects"><code>StatusRegistry</code></a></td>
+<td>3. Kampf</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#storyservice-story"><code>StoryService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#itemservice-item_service"><code>ItemService</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="04-world.html#timeofdayservice-time_of_day"><code>TimeOfDayService</code></a></td>
+<td>4. Welt</td>
+</tr>
+<tr>
+<td><a href="05-story-places.html#trainerencounterservice-trainer_encounters"><code>TrainerEncounterService</code></a></td>
+<td>5. Geschichte und Orte</td>
+</tr>
+<tr>
+<td><a href="02-pokemon-trainers.html#trainerfactory-trainer_factory"><code>TrainerFactory</code></a></td>
+<td>2. Pokémon und Trainer</td>
+</tr>
+<tr>
+<td><a href="04-world.html#worldservice-world"><code>WorldService</code></a></td>
+<td>4. Welt</td>
+</tr>
+</tbody>
+</table>
+<h2 id="was-du-ersetzen-kannst">Was du ersetzen kannst</h2>
+<p>Pokélib <strong>hat keinen DI-Container</strong>. <code>create_game_context()</code> erzeugt die Services und verbindet sie miteinander, und von außen kannst du ihm keine eigenen übergeben. Du kannst das Verhalten aber auf diese Arten ändern:</p>
+<table>
+<thead>
+<tr>
+<th>Weg</th>
+<th>Was sich ändert</th>
+<th>Benutzt die Bibliothek deinen Code?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Injektion</strong>: du übergibst dein Objekt an eine Methode</td>
+<td><code>BattleController</code>, <code>BattleObserver</code>, <code>BattleFight</code></td>
+<td>ja</td>
+</tr>
+<tr>
+<td><strong>Register</strong>: du registrierst dein Objekt unter einem Namen</td>
+<td><code>BattleAI</code>, <code>GameEvent</code>, <code>DescriptiveEvent</code></td>
+<td>ja</td>
+</tr>
+<tr>
+<td><strong>Events</strong>: du ersetzt die Regel einer Aktion (kaufen, heilen, belohnen...)</td>
+<td><a href="07-events.html">fast jede Aktion</a></td>
+<td>ja</td>
+</tr>
+<tr>
+<td><strong>Daten</strong>: du änderst die JSON-Dateien</td>
+<td>Arten, Attacken, Karten, numerische Regeln, Texte</td>
+<td>ja</td>
+</tr>
+<tr>
+<td><strong>Hülle</strong>: du umhüllst einen Service mit einer eigenen Klasse</td>
+<td>jede Service-Schnittstelle</td>
+<td>nein, nur dein Spiel</td>
+</tr>
+</tbody>
+</table>
+<h3 id="entität-für-entität">Entität für Entität</h3>
+<table>
+<thead>
+<tr>
+<th>Entität</th>
+<th>Ersetzbar?</th>
+<th>Wie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BattleController</code></td>
+<td>ja</td>
+<td>du übergibst ihn an <code>battle_engine.run</code> oder <code>trainer_encounters.challenge</code></td>
+</tr>
+<tr>
+<td><code>BattleObserver</code></td>
+<td>ja</td>
+<td>wie oben</td>
+</tr>
+<tr>
+<td><code>BattleAI</code></td>
+<td>ja, auch die Standard-KIs</td>
+<td><code>battle_ais.add(id, factory)</code></td>
+</tr>
+<tr>
+<td><code>GameEvent</code></td>
+<td>ja, auch die Standard-Events</td>
+<td><code>events.add</code> oder <code>events.replace</code></td>
+</tr>
+<tr>
+<td><code>DescriptiveEvent</code></td>
+<td>nur hinzufügen</td>
+<td><code>descriptive_events.add</code></td>
+</tr>
+<tr>
+<td><code>DataRepository</code></td>
+<td>nein</td>
+<td>du änderst die JSONs</td>
+</tr>
+<tr>
+<td><code>LocalizationService</code></td>
+<td>nein</td>
+<td>du änderst die JSONs in <code>locales/</code></td>
+</tr>
+<tr>
+<td><code>Random</code></td>
+<td>nein</td>
+<td>du legst nur den Seed fest</td>
+</tr>
+<tr>
+<td>alle anderen Services</td>
+<td>nein</td>
+<td>Events, Daten oder Hülle</td>
+</tr>
+<tr>
+<td>Modelle (<code>Pokemon</code>, <code>Player</code>, ...)</td>
+<td>nein</td>
+<td>die Bibliothek erzeugt sie; deine eigenen Daten fügst du mit Flags und <code>settings</code> hinzu</td>
+</tr>
+</tbody>
+</table>
+<p>Viele Services prüfen nur, ob die Aktion zulässig ist, und überlassen die Regel dann einem Event. Dieses Event zu ersetzen ist der stärkste Weg, einen Service zu ändern. Jede Karte weist darauf hin.</p>
+<h2 id="die-startoptionen">Die Startoptionen</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">(</span>
+    <span class="n">data_override_directory</span><span class="o">=</span><span class="s2">"my_game/data"</span><span class="p">,</span>
+    <span class="n">language</span><span class="o">=</span><span class="s2">"de"</span><span class="p">,</span>
+    <span class="n">random_seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span>
+<span class="p">)</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Wenn es fehlt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_override_directory</code></td>
+<td>es werden nur die in der Bibliothek enthaltenen Daten benutzt</td>
+</tr>
+<tr>
+<td><code>language</code></td>
+<td><code>"en"</code></td>
+</tr>
+<tr>
+<td><code>random_seed</code></td>
+<td>jedes Spiel anders</td>
+</tr>
+</tbody>
+</table>
+<p>Deine Dateien überdecken die enthaltenen <strong>eine nach der anderen</strong>. Du kannst nur die behalten, die du änderst.</p>
+<h2 id="die-hülle">Die Hülle</h2>
+<p>Sie dient dazu, vor einen Service eine eigene Regel zu setzen. Du schreibst eine Klasse mit derselben Schnittstelle, die an das Original delegiert:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MasterBallBehalten</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">inner</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">inner</span> <span class="o">=</span> <span class="n">inner</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__getattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">inner</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">can_sell</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">player</span><span class="p">,</span> <span class="n">item_id</span><span class="p">,</span> <span class="n">quantity</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">item_id</span> <span class="o">==</span> <span class="s2">"master_ball"</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">TradeResult</span><span class="o">.</span><span class="n">NOT_SELLABLE</span>
+
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">inner</span><span class="o">.</span><span class="n">can_sell</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">item_id</span><span class="p">,</span> <span class="n">quantity</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">sell</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">player</span><span class="p">,</span> <span class="n">item_id</span><span class="p">,</span> <span class="n">quantity</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">item_id</span> <span class="o">==</span> <span class="s2">"master_ball"</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">TradeResult</span><span class="o">.</span><span class="n">NOT_SELLABLE</span>
+
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">inner</span><span class="o">.</span><span class="n">sell</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">item_id</span><span class="p">,</span> <span class="n">quantity</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Dein Spiel benutzt die Hülle anstelle des Services:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">shops</span> <span class="o">=</span> <span class="n">MasterBallBehalten</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">shops</span><span class="p">)</span>
+
+<span class="n">shops</span><span class="o">.</span><span class="n">sell</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"master_ball"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Drei Dinge, die du wissen solltest:</p>
+<ul>
+<li><code>game.shops</code> gibt weiterhin das Original zurück. Gib die Hülle an deine Klassen weiter, zum Beispiel im Konstruktor.</li>
+<li>Die Services der Bibliothek, die einander benutzen, ignorieren die Hülle. Jede Karte hat die Zeile <strong>Von der Bibliothek benutzt in</strong>: Wenn sie nicht leer ist, kommt dein Code dort nicht an.</li>
+<li>In einem Event ist <code>context.game</code> der ursprüngliche Kontext. Wenn du die Hülle brauchst, übergib sie dem Konstruktor des Events.</li>
+</ul>
+<p>Wenn die Bibliothek von innen einen eigenen Service von dir benutzen soll, musst du heute <code>src/impl/GameContext.cpp</code> ändern.</p>
+<div class="pager"><a href="../../../porting/python/guide/13-data-editor.html">← 13. Der Daten-Editor</a><a href="../../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

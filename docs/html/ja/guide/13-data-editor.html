@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13. データエディタ · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../en/guide/13-data-editor.html">🇬🇧 English</a></li><li><a href="../../it/guide/13-data-editor.html">🇮🇹 Italiano</a></li><li><a href="../../fr/guide/13-data-editor.html">🇫🇷 Français</a></li><li><a href="../../es/guide/13-data-editor.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/13-data-editor.html">🇵🇹 Português</a></li><li><a href="../../de/guide/13-data-editor.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../zh/guide/13-data-editor.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a class="cur" href="../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../reference/06-models.html">6. モデル</a></li>
+<li><a href="../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="13-データエディタ">13. データエディタ</h1>
+<p><a href="../../it/guide/13-data-editor.html">Italiano</a> · <a href="../../en/guide/13-data-editor.html">English</a> · <a href="../../fr/guide/13-data-editor.html">Français</a> · <a href="../../es/guide/13-data-editor.html">Español</a> · <a href="../../de/guide/13-data-editor.html">Deutsch</a> · <a href="../00-index.html">目次</a></p>
+<p><code>pokelib_editor</code> は、JSON に触れずにゲームのデータを編集するための、Qt 製のデスクトップツールです。<code>tools/editor/</code> にあり、ライブラリの一部ではありません。ゲームがこれをリンクすることは決してありません。</p>
+<h2 id="ビルドと起動">ビルドと起動</h2>
+<p>Qt 6(または Qt 5)の Widgets が必要です。たとえば Fedora なら <code>qt6-qtbase-devel</code> です。Qt がなければ、CMake はこれを飛ばし、残りはいつもどおりビルドされます。<code>-DPOKELIB_BUILD_TOOLS=OFF</code> を付けると、<code>tools</code> フォルダ全体が除外されます。</p>
+<div class="codehilite"><pre><span></span><code>build/Debug/tools/editor/pokelib_editor data/
+</code></pre></div>
+
+<p>どのデータフォルダでも渡せます。<code>data/</code>(土台。ゲームのコンテンツなし)、<code>tests/data/</code>(完全なテスト用ワールド。ゲームがどう作られているか見るのに便利)、またはあなたのゲームの上書き用フォルダ(<code>GameOptions::dataOverrideDirectory</code>)です。自分のゲームを作るには、<code>data/</code> から始め、エディタのページでマップ、建物、ショップ、トレーナー、クエストを追加します。引数なしで起動したときは、<strong>File &gt; Open data folder...</strong> を使います。</p>
+<h2 id="カテゴリごとに1ページ">カテゴリごとに1ページ</h2>
+<p>サイドバーは、ゲームについて考えるときの順にデータをまとめています。各カテゴリには、その中身に合わせて作られた専用のフォームがあります。</p>
+<table>
+<thead>
+<tr>
+<th>グループ</th>
+<th>カテゴリ</th>
+<th>ページでできること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ポケモン</td>
+<td><strong>Pokémon</strong></td>
+<td>タイプ、とくせい、隠れとくせいをプルダウンで。6つの種族値、成長曲線、与える努力値、覚えるわざの表(レベル + わざ)、進化(レベルまたはどうぐ)、生息地(マップ、地形、レベル、重み、時間帯)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Moves</strong></td>
+<td>タイプ、分類、威力、命中、PP、優先度、対象、そして効果のリスト。効果の種類ごとに、そのフィールドだけが表示される</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Abilities</strong></td>
+<td>効果(HPが少ないときのボーナス、接触で状態異常、あるタイプへの無効、ある状態異常への無効)とそのフィールド</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Items</strong></td>
+<td>分類、価格、スタック、使ったときの効果、持たせたときの働き</td>
+</tr>
+<tr>
+<td>人</td>
+<td><strong>Trainers</strong></td>
+<td>クラス、性別、AI、賞金、カードで並ぶ手持ち(種族、レベル、せいかく、とくせい、持ちもの、わざ、個体値)、バッグ、セリフ</td>
+</tr>
+<tr>
+<td>ワールド</td>
+<td><strong>Quests</strong></td>
+<td>条件、目標、報酬</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Shops</strong></td>
+<td>品ぞろえの表: どうぐと、任意の価格</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Buildings</strong></td>
+<td>種類、ショップ、サービス、内部。<strong>Footprint and door</strong> のグリッドと、内部マップをタイルのグリッドで見せる <strong>Interior</strong> タブ</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Maps</strong></td>
+<td>グリッドエディタ(下を参照)</td>
+</tr>
+<tr>
+<td>ルールと設定</td>
+<td><strong>World</strong></td>
+<td>開始位置、タイルの種類、時間帯、ストーリーフラグ、建物の種類、売値のパーセント</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Game limits</strong>、<strong>Battle rules</strong>、<strong>Natures</strong>、<strong>Growth rates</strong></td>
+<td>ゲームの数値。それぞれにラベルと有効な範囲つき</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Types</strong></td>
+<td>相性の表を色つきの行列で: セルをクリックして x1、x2、x1/2、0 を切り替える</td>
+</tr>
+<tr>
+<td>テキスト</td>
+<td><strong>Texts and languages</strong></td>
+<td>すべての言語のテキストを並べて表示。フィルターと「未訳のみ」スイッチつき</td>
+</tr>
+<tr>
+<td>上級</td>
+<td><strong>Raw JSON files</strong></td>
+<td>フォームが扱わないもののために、任意のファイルをツリーで編集する</td>
+</tr>
+</tbody>
+</table>
+<p>ほかのものを参照する項目は、すべてあなたのデータで埋まる<strong>プルダウン</strong>です。わざの一覧にはあなたのわざが、マップの一覧にはあなたのマップが出て、フラグはワールドの設定から来ます。新しいわざは、保存した瞬間に、どのプルダウンにも現れます。</p>
+<h2 id="新規複製削除">新規、複製、削除</h2>
+<p>各リストには、<strong>New Pokémon</strong>(または move、item、trainer...)、<strong>Duplicate</strong>、<strong>Delete</strong> があります。</p>
+<ul>
+<li><strong>New</strong> は id を尋ね、有効な初期値でファイルを作り、その id を仮の名前としてすべての言語に入れます。そのため、テキストはすぐに存在します。そのあと詳細を埋めて、<strong>Save</strong> を押します。</li>
+<li><strong>Duplicate</strong> は、エンティティとそのテキストを、新しい id でコピーします。</li>
+<li><strong>Delete</strong> は、ファイルとそのテキストを削除します。確認ダイアログには、その id を参照しているほかのファイルが並びます。それらには手を触れません。<strong>Tools &gt; Validate data</strong>(<code>F5</code>)がそれらを列挙します。</li>
+</ul>
+<p>既存のエンティティの id は固定です。名前を変えたければ、複製してから削除してください。</p>
+<h2 id="データの隣にある名前">データの隣にある名前</h2>
+<p>どのフォームも最後は <strong>Names and texts</strong> です。名前、とくせいの説明、トレーナーのセリフなどのために、言語ごとに1つのフィールドがあります。エンティティといっしょに <code>locales/*.json</code> に保存されるので、言語ファイルを手で編集することは決してありません。</p>
+<h2 id="マップと建物">マップと建物</h2>
+<p>マップエディタは、1タイルにつき1セルのグリッドです。</p>
+<ul>
+<li><strong>タイル</strong>: パレット(タイプごとに色分け)から1つ選び、クリックまたはドラッグで塗ります。</li>
+<li><strong>建物、トレーナー、出口</strong>: パレットから id をグリッドにドラッグします。建物は実際の大きさで描かれ、ドアが暗くなります。マップの外や、ほかの建物やマーカーと重なる位置は拒否されます。</li>
+<li>置いた要素は、ドラッグして<strong>動かせます</strong>。<strong>Edit selected...</strong> は、マップ、トレーナー、建物、フラグ用のメニューつきのフォームを開きます。<strong>Add event marker...</strong> はイベントの id を置きます。イベントはあなたのゲームの中で書きます。</li>
+<li><strong>Map size...</strong> はグリッドの大きさを変えます。<strong>New map</strong> は、歩けるグリッドのマップを作ります。</li>
+</ul>
+<p>建物は、ワールドの中に専用のマップを持ちません。<strong>Footprint and door</strong> タブで、タイル単位の大きさと、ドアの位置(セルをクリック)を決めます。<strong>Paint the facade</strong> ツールで、フットプリントの上にタイルをドラッグすると、外から見た建物の絵を描けます(その建物のファイルの <code>facade</code>)。<strong>Clear facade</strong> で消せます。外観はマップのグリッドにも描かれます。<strong>Interior</strong> タブは、内部のマップをグリッドで表したもので、ほかのマップとまったく同じようにタイルで塗ります。<strong>Create interior map</strong> は <code>maps/&lt;建物&gt;_inside.json</code> を作ってつなぎます。</p>
+<h2 id="保存と検証">保存と検証</h2>
+<p><strong>Edit &gt; Undo</strong>(<code>Ctrl+Z</code>)と <strong>Redo</strong>(<code>Ctrl+Shift+Z</code>)は、開いているエンティティの変更(フォームのフィールド、マップのグリッド、フットプリント、外観)を、別のエンティティを開くまで、最大200ステップたどれます。名前のフィールドに書いたテキストは、元に戻してもそのままです。テキストフィールドの中で入力しているときは、そのフィールド自身の元に戻す機能が働きます。</p>
+<p><strong>Save</strong> は、エンティティとそのテキストを書き込みます。サイドバーは、未保存の変更があるページに <code>*</code> を付け、エンティティを切り替えたり閉じたりするときは、先に破棄してよいか尋ねます。<strong>Tools &gt; Validate data</strong>(<code>F5</code>)は、保存してフォルダ全体をライブラリのローダーで読み込むので、同じエラーがファイルつきで報告されます。ファイルはキーの順序を保つので、変えていないものを保存しても、まったく同じ内容のままです。保存は <code>Ctrl+S</code> です(<code>Ctrl+Shift+S</code> ですべてのページを保存します)。</p>
+<div class="pager"><a href="../guide/12-game-loop.html">← 12. ゲームループ</a><a href="../porting/python/00-index.html">Python 向け Pokélib ドキュメント →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

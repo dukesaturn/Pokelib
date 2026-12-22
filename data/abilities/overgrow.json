@@ -1,0 +1,11 @@
+{
+  "id": "overgrow",
+  "effects": [
+    {
+      "type": "lowHpBoost",
+      "moveType": "grass",
+      "hpBelowPercent": 34,
+      "multiplier": 1.5
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "limber",
+  "effects": [
+    {
+      "type": "statusImmunity",
+      "statuses": [
+        "paralysis"
+      ]
+    }
+  ]
+}

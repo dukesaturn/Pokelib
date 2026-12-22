@@ -1,0 +1,69 @@
+{
+  "id": "charizard_mega",
+  "dex": 6,
+  "malePercent": 87.5,
+  "abilities": [
+    "blaze"
+  ],
+  "types": [
+    "fire",
+    "dragon"
+  ],
+  "heightDm": 17,
+  "weightHg": 905,
+  "eggGroups": [
+    "monster",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 78,
+    "attack": 130,
+    "defense": 111,
+    "spAttack": 130,
+    "spDefense": 85,
+    "speed": 100
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 240,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "swords_dance"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "solar_beam",
+    "thunderbolt",
+    "cut",
+    "surf",
+    "strength",
+    "flash"
+  ],
+  "formOf": "charizard"
+}

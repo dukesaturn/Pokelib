@@ -1,0 +1,76 @@
+{
+  "id": "bulbasaur",
+  "dex": 1,
+  "malePercent": 87.5,
+  "abilities": [
+    "overgrow"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 7,
+  "weightHg": 69,
+  "eggGroups": [
+    "monster",
+    "grass"
+  ],
+  "baseStats": {
+    "hp": 45,
+    "attack": 49,
+    "defense": 49,
+    "spAttack": 65,
+    "spDefense": 65,
+    "speed": 45
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 64,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "vine_whip"
+    },
+    {
+      "level": 9,
+      "move": "poison_powder"
+    },
+    {
+      "level": 13,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 20,
+      "move": "razor_leaf"
+    },
+    {
+      "level": 32,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "rock_smash",
+    "solar_beam",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "ivysaur",
+      "level": 16
+    }
+  ]
+}

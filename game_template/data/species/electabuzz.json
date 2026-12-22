@@ -1,0 +1,89 @@
+{
+  "id": "electabuzz",
+  "dex": 125,
+  "malePercent": 75.0,
+  "abilities": [
+    "static"
+  ],
+  "hiddenAbilities": [
+    "vital_spirit"
+  ],
+  "types": [
+    "electric"
+  ],
+  "heightDm": 11,
+  "weightHg": 300,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 65,
+    "attack": 83,
+    "defense": 57,
+    "spAttack": 95,
+    "spDefense": 85,
+    "speed": 105
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 172,
+  "catchRate": 45,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "thunder_punch"
+    },
+    {
+      "level": 9,
+      "move": "thunder_punch"
+    },
+    {
+      "level": 17,
+      "move": "light_screen"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 47,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 58,
+      "move": "thunder"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 13,
+      "maxLevel": 16,
+      "weight": 8
+    }
+  ]
+}

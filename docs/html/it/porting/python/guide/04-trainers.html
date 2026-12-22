@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4. Allenatori, PC, Pokédex, scambi e uova · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../../../en/porting/python/guide/04-trainers.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../../../fr/porting/python/guide/04-trainers.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/04-trainers.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/04-trainers.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/04-trainers.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/04-trainers.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/04-trainers.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../../../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a class="cur" href="../../../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Reference</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="4-allenatori-pc-pokédex-scambi-e-uova">4. Allenatori, PC, Pokédex, scambi e uova</h1>
+<p><a href="../../../../en/porting/python/guide/04-trainers.html">English version</a> · <a href="../00-index.html">Indice</a></p>
+<p>Ci sono due tipi di allenatore: il <code>Player</code> (chi gioca) e l'<code>Npc</code> (gli altri). Entrambi hanno <strong>squadra, zaino e soldi</strong>.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">io</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_player</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"Rosso"</span><span class="p">)</span>
+<span class="n">rivale</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_npc</span><span class="p">(</span><span class="s2">"rival_blue"</span><span class="p">)</span>  <span class="c1"># da data/trainers/</span>
+</code></pre></div>
+
+<p>Il giocatore ha due identificativi. <code>id</code> è la chiave testuale che scegli tu (qui <code>"player"</code>): serve per i Pokémon (<code>owner_id</code>) e per il salvataggio. <code>trainer_number</code> è l'<strong>ID allenatore</strong>: 16 cifre decimali casuali, generate quando il <code>Player</code> viene creato e scritte nel file di salvataggio (<code>trainer_number</code>), così non cambiano a ogni caricamento. Un salvataggio vecchio senza il campo ne riceve uno nuovo; un valore che non è di 16 cifre fa lanciare <code>SaveError</code>. Gli <code>Npc</code> non lo hanno; i Pokémon ricordano nome e numero del loro primo allenatore.</p>
+<p>Di solito il giocatore non lo crei così: usi <code>game.new_game(...)</code>, che gli dà anche la <a href="12-game-loop.html#la-nuova-partita">dotazione iniziale</a>.</p>
+<h2 id="in-breve">In breve</h2>
+<table>
+<thead>
+<tr>
+<th>Voglio...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dare un Pokémon</td>
+<td><code>gifts.give(player, pokemon)</code></td>
+</tr>
+<tr>
+<td>lo starter</td>
+<td><code>gifts.choose_starter(player, pokemon)</code></td>
+</tr>
+<tr>
+<td>un allenatore dei dati</td>
+<td><code>trainer_factory.create_npc("rival_blue")</code></td>
+</tr>
+<tr>
+<td>scambiare</td>
+<td><code>pokemon_trade.trade(a, 0, b, 0)</code></td>
+</tr>
+<tr>
+<td>usare la pensione</td>
+<td><code>breeding.deposit(player, 0)</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventi che partono:</strong> <code>pokemon_received</code>, <code>starter_chosen</code>, <code>trade_completed</code>, <code>egg_hatched</code></li>
+<li><strong>Puoi cambiare:</strong> cosa succede dopo, con gli <a href="02-events.html">eventi</a>; uova in <code>game.json</code></li>
+<li><strong>Tutti i dettagli:</strong> <a href="../reference/02-pokemon-trainers.html">servizi</a>, <a href="../reference/06-models.html">modelli</a></li>
+</ul>
+<h2 id="la-squadra">La squadra</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="o">.</span><span class="n">party</span>  <span class="c1"># fino a 6 Pokémon</span>
+<span class="n">player</span><span class="o">.</span><span class="n">swap_party</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># cambia l'ordine</span>
+<span class="n">player</span><span class="o">.</span><span class="n">party_member</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">heal</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>  <span class="c1"># modifica un Pokémon</span>
+<span class="n">player</span><span class="o">.</span><span class="n">able_count</span>  <span class="c1"># quanti possono combattere</span>
+<span class="n">player</span><span class="o">.</span><span class="n">heal_all</span><span class="p">()</span>  <span class="c1"># cura tutti</span>
+</code></pre></div>
+
+<h2 id="dare-un-pokémon-al-giocatore">Dare un Pokémon al giocatore</h2>
+<p>Starter, cattura, regalo: la chiamata è sempre una.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">dove</span> <span class="o">=</span> <span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"pidgey"</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="k">if</span> <span class="n">dove</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">ReceiveDestination</span><span class="o">.</span><span class="n">PC</span><span class="p">:</span>
+    <span class="o">...</span>  <span class="c1"># "è stato mandato al PC"</span>
+<span class="k">if</span> <span class="n">dove</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">ReceiveDestination</span><span class="o">.</span><span class="n">NONE</span><span class="p">:</span>
+    <span class="o">...</span>  <span class="c1"># non c'è posto</span>
+</code></pre></div>
+
+<p>Riempie la squadra, poi il PC, e segna la specie nel Pokédex.</p>
+<p>Se è un momento del gioco (un regalo, lo starter) passa da <code>gifts</code>: fa la stessa cosa ed esegue l'evento, così puoi reagire.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">gifts</span><span class="o">.</span><span class="n">give</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"eevee"</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="c1"># imposta has_starter</span>
+<span class="n">game</span><span class="o">.</span><span class="n">gifts</span><span class="o">.</span><span class="n">choose_starter</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"squirtle"</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+</code></pre></div>
+
+<h2 id="il-pc">Il PC</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="o">.</span><span class="n">deposit_to_pc</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># False se sarebbe l'ultimo in grado di lottare</span>
+<span class="n">player</span><span class="o">.</span><span class="n">withdraw_from_pc</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>  <span class="c1"># box 0, casella 0</span>
+<span class="n">p</span> <span class="o">=</span> <span class="n">player</span><span class="o">.</span><span class="n">pc</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">p</span><span class="p">:</span>
+    <span class="o">...</span>  <span class="c1"># p-&gt;get() è il Pokémon in quella casella</span>
+</code></pre></div>
+
+<p>Nel PC ci sono anche gli strumenti (<code>player.pc_items</code>). Numero e grandezza dei box sono nei dati. Se il PC deve funzionare solo nei Centri, usa il <a href="11-places-and-people.html#centro-pokémon-e-pc">servizio Centro</a>.</p>
+<h2 id="il-pokédex">Il Pokédex</h2>
+<p>Ogni specie è non vista, vista o catturata. Le lotte lo aggiornano da sole.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="o">.</span><span class="n">pokedex</span><span class="o">.</span><span class="n">mark_seen</span><span class="p">(</span><span class="s2">"mew"</span><span class="p">)</span>  <span class="c1"># per esempio dopo un filmato</span>
+<span class="n">player</span><span class="o">.</span><span class="n">pokedex</span><span class="o">.</span><span class="n">caught_count</span>
+<span class="k">for</span> <span class="n">voce</span> <span class="ow">in</span> <span class="n">player</span><span class="o">.</span><span class="n">pokedex</span><span class="o">.</span><span class="n">entries</span><span class="p">():</span>
+    <span class="o">...</span>  <span class="c1"># dexNumber, speciesId, status</span>
+</code></pre></div>
+
+<p>La scheda di una specie (altezza, peso, abilità, sesso, gruppi uova, cattura e descrizione) si legge dai dati, senza servizi in più:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">species</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">species</span><span class="p">(</span><span class="s2">"bulbasaur"</span><span class="p">)</span>
+
+<span class="n">species</span><span class="o">.</span><span class="n">height_dm</span>       <span class="c1"># decimetri: 7 = 0,7 m</span>
+<span class="n">species</span><span class="o">.</span><span class="n">weight_hg</span>       <span class="c1"># ettogrammi: 69 = 6,9 kg</span>
+<span class="n">species</span><span class="o">.</span><span class="n">abilities</span>       <span class="c1"># id; il nome è ability.&lt;id&gt;</span>
+<span class="n">species</span><span class="o">.</span><span class="n">male_percent</span>    <span class="c1"># vuoto = senza sesso</span>
+<span class="n">species</span><span class="o">.</span><span class="n">egg_groups</span>      <span class="c1"># id; il nome è egg_group.&lt;id&gt;</span>
+<span class="n">species</span><span class="o">.</span><span class="n">catch_rate</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"species_description."</span> <span class="o">+</span> <span class="n">species</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+</code></pre></div>
+
+<h2 id="soldi-medaglie-e-passi">Soldi, medaglie e passi</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="o">.</span><span class="n">add_money</span><span class="p">(</span><span class="mi">500</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">player</span><span class="o">.</span><span class="n">spend_money</span><span class="p">(</span><span class="mi">200</span><span class="p">):</span>
+    <span class="o">...</span>  <span class="c1"># pagato</span>
+<span class="n">player</span><span class="o">.</span><span class="n">add_badge</span><span class="p">(</span><span class="s2">"boulder"</span><span class="p">)</span>
+<span class="n">player</span><span class="o">.</span><span class="n">has_badge</span><span class="p">(</span><span class="s2">"boulder"</span><span class="p">)</span>
+</code></pre></div>
+
+<h2 id="gli-allenatori-npc">Gli allenatori NPC</h2>
+<p>Sono scritti nei dati. Un <code>Npc</code> ti dice anche come presentarlo:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">testo</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span>
+<span class="n">testo</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">rivale</span><span class="o">.</span><span class="n">name_key</span><span class="p">)</span>  <span class="c1"># il nome</span>
+<span class="n">rivale</span><span class="o">.</span><span class="n">trainer_class</span>  <span class="c1"># la classe, per scegliere lo sprite</span>
+<span class="n">riga</span> <span class="o">=</span> <span class="n">rivale</span><span class="o">.</span><span class="n">dialogue_key</span><span class="p">(</span><span class="s2">"intro"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">riga</span><span class="p">:</span>
+    <span class="n">testo</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">riga</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Per metterli sulla mappa e farti sfidare, vedi il <a href="11-places-and-people.html#allenatori-sulla-mappa">capitolo 11</a>.</p>
+<h2 id="scambi">Scambi</h2>
+<p>Lo scambio avviene tra due giocatori (due partite, o un PNG che hai costruito come <code>Player</code>).</p>
+<div class="codehilite"><pre><span></span><code><span class="n">amico</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_player</span><span class="p">(</span><span class="s2">"amico"</span><span class="p">,</span> <span class="s2">"Verde"</span><span class="p">)</span>
+<span class="n">amico</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"kadabra"</span><span class="p">,</span> <span class="mi">20</span><span class="p">))</span>
+
+<span class="n">scambi</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_trade</span>
+<span class="k">if</span> <span class="n">scambi</span><span class="o">.</span><span class="n">can_trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">amico</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span>
+    <span class="n">esito</span> <span class="o">=</span> <span class="n">scambi</span><span class="o">.</span><span class="n">trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">amico</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">esito</span><span class="o">.</span><span class="n">first_evolved_into</span><span class="p">:</span>
+        <span class="o">...</span>  <span class="c1"># il Pokémon ricevuto da player si è evoluto</span>
+</code></pre></div>
+
+<p>Il Pokémon ricorda il suo primo allenatore: <code>original_trainer_id</code> (la chiave testuale), <code>original_trainer_name</code> (il nome) e <code>original_trainer_number</code> (l'ID allenatore a 16 cifre, vuoto per gli <code>Npc</code>), e le evoluzioni per scambio scattano qui. Portare i dati da una macchina all'altra (rete, file) è compito tuo.</p>
+<h2 id="pensione-e-uova">Pensione e uova</h2>
+<p>Decidi tu dove sta la pensione; la libreria gestisce cosa succede dentro.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">pensione</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">breeding</span>
+<span class="n">pensione</span><span class="o">.</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>  <span class="c1"># lascia il primo Pokémon (massimo due)</span>
+<span class="n">pensione</span><span class="o">.</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="n">pensione</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># fa avanzare la pensione di un passo</span>
+<span class="k">if</span> <span class="n">pensione</span><span class="o">.</span><span class="n">has_egg</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">pensione</span><span class="o">.</span><span class="n">collect_egg</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">pensione</span><span class="o">.</span><span class="n">step_eggs</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="o">...</span>  <span class="c1"># l'uovo nel posto i si è schiuso</span>
+<span class="n">pensione</span><span class="o">.</span><span class="n">withdraw</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre></div>
+
+<ul>
+<li>Due Pokémon fanno uova se sono maschio e femmina e hanno un gruppo uova in comune (<code>compatible</code>).</li>
+<li>Il piccolo è la prima evoluzione della madre ed eredita alcuni IV.</li>
+<li>Un uovo (<code>is_egg</code>) non combatte e non si cura.</li>
+<li>Probabilità e passi necessari si regolano in <code>config/game.json</code>.</li>
+</ul>
+<p>Se muovi il giocatore con <a href="12-game-loop.html"><code>exploration.step</code></a>, pensione e uova avanzano già da sole (evento <code>step_taken</code>): <strong>non</strong> chiamare <code>step</code> e <code>step_eggs</code>, conteresti ogni passo due volte.</p>
+<p>Esempi: <code>trainer_factory_example</code>, <code>trade_example</code>, <code>breeding_example</code>.</p>
+<p>Avanti: <a href="05-items.html">5. Strumenti</a></p>
+<div class="pager"><a href="../../../porting/python/guide/03-pokemon.html">← 3. Pokémon</a><a href="../../../porting/python/guide/05-items.html">5. Strumenti e zaino →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

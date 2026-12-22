@@ -1,0 +1,16 @@
+{
+  "id": "thunder_shock",
+  "type": "electric",
+  "category": "special",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 10
+    }
+  ]
+}

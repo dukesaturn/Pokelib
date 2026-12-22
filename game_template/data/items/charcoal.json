@@ -1,0 +1,11 @@
+{
+  "id": "charcoal",
+  "category": "battle",
+  "price": 1000,
+  "held": {
+    "boost": {
+      "type": "fire",
+      "multiplier": 1.2
+    }
+  }
+}

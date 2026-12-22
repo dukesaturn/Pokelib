@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2. 宝可梦和训练家 · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../en/reference/02-pokemon-trainers.html">🇬🇧 English</a></li><li><a href="../../it/reference/02-pokemon-trainers.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/02-pokemon-trainers.html">🇫🇷 Français</a></li><li><a href="../../es/reference/02-pokemon-trainers.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/02-pokemon-trainers.html">🇵🇹 Português</a></li><li><a href="../../de/reference/02-pokemon-trainers.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/02-pokemon-trainers.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib 文档</a></li>
+<li><a href="../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">通用原语</a></li>
+<li><a href="../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../guide/10-world.html">10. 世界</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. 参考</a></li>
+<li><a href="../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a class="cur" href="../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../reference/04-world.html">4. 世界</a></li>
+<li><a href="../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../reference/06-models.html">6. 模型</a></li>
+<li><a href="../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="2-宝可梦和训练家">2. 宝可梦和训练家</h1>
+<p><a href="00-index.html">← 参考</a> · <a href="../../it/reference/02-pokemon-trainers.html">Italiano</a> · <a href="../../en/reference/02-pokemon-trainers.html">English</a> · <a href="../../fr/reference/02-pokemon-trainers.html">Français</a> · <a href="../../es/reference/02-pokemon-trainers.html">Español</a> · <a href="../../de/reference/02-pokemon-trainers.html">Deutsch</a> · <a href="../../ja/reference/02-pokemon-trainers.html">日本語</a></p>
+<p>指南章节：<a href="../guide/03-pokemon.html">宝可梦</a>、<a href="../guide/04-trainers.html">训练家</a>、<a href="../guide/05-items.html">道具</a>。</p>
+<p><strong>本页内容</strong></p>
+<table>
+<thead>
+<tr>
+<th>条目</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#ipokemonfactory-pokemonfactory">IPokemonFactory: <code>pokemonFactory()</code></a></td>
+<td>创建和重建宝可梦</td>
+</tr>
+<tr>
+<td><a href="#itrainerfactory-trainerfactory">ITrainerFactory: <code>trainerFactory()</code></a></td>
+<td>创建玩家和训练家</td>
+</tr>
+<tr>
+<td><a href="#ievolutionservice-evolutions">IEvolutionService: <code>evolutions()</code></a></td>
+<td>让宝可梦进化</td>
+</tr>
+<tr>
+<td><a href="#ifriendshipservice-friendship">IFriendshipService: <code>friendship()</code></a></td>
+<td>改变亲密度</td>
+</tr>
+<tr>
+<td><a href="#igiftservice-gifts">IGiftService: <code>gifts()</code></a></td>
+<td>给玩家一只宝可梦</td>
+</tr>
+<tr>
+<td><a href="#iitemservice-itemservice">IItemService: <code>itemService()</code></a></td>
+<td>使用道具</td>
+</tr>
+<tr>
+<td><a href="#ipokedexservice-pokedex">IPokedexService: <code>pokedex()</code></a></td>
+<td>记录见过和捕获过的种类</td>
+</tr>
+<tr>
+<td><a href="#iobedienceservice-obedience">IObedienceService: <code>obedience()</code></a></td>
+<td>宝可梦服从你的最高等级</td>
+</tr>
+<tr>
+<td><a href="#ibreedingservice-breeding">IBreedingService: <code>breeding()</code></a></td>
+<td>培育屋和蛋</td>
+</tr>
+<tr>
+<td><a href="#ipokemontradeservice-pokemontrade">IPokemonTradeService: <code>pokemonTrade()</code></a></td>
+<td>训练家之间的交换</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ipokemonfactory-pokemonfactory">IPokemonFactory: <code>pokemonFactory()</code></h2>
+<h3 id="方法">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create(zhonglei, dengji)</code></td>
+<td>一只性格、IV、性别和特性随机的宝可梦</td>
+</tr>
+<tr>
+<td><code>create(PokemonSpec)</code></td>
+<td>一只按你决定的内容创建的宝可梦</td>
+</tr>
+<tr>
+<td><code>restore(PokemonState)</code></td>
+<td>从 <code>snapshot()</code> 重建一只宝可梦</td>
+</tr>
+</tbody>
+</table>
+<p>如果你不指定招式，它会得到到当前等级为止最后学会的那些。</p>
+<h3 id="声明">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IPokemonFactory</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">create</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">PokemonSpec</span><span class="o">&amp;</span><span class="w"> </span><span class="n">spec</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">restore</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">PokemonState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">speciesId</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">PokemonSpec</span><span class="w"> </span><span class="n">spec</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">speciesId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"pikachu"</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">shiny</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">moves</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="p">{</span><span class="s">"thunder_shock"</span><span class="p">,</span><span class="w"> </span><span class="s">"quick_attack"</span><span class="p">};</span>
+<span class="n">Pokemon</span><span class="w"> </span><span class="n">special</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="n">spec</span><span class="p">);</span>
+<span class="n">Pokemon</span><span class="w"> </span><span class="n">copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">restore</span><span class="p">(</span><span class="n">special</span><span class="p">.</span><span class="n">snapshot</span><span class="p">());</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么">你能用它做什么</h3>
+<p>初始宝可梦、IV 固定的传说宝可梦、活动赠送的异色、作为礼物的蛋、一只宝可梦的复制品。</p>
+<h3 id="替换">替换</h3>
+<p>不行。最大 IV 和异色概率之类的规则在 <code>config/game.json</code> 里。要强制某些内容，请用 <code>PokemonSpec</code>。</p>
+<h3 id="库内部使用者">库内部使用者</h3>
+<p>训练家、野生遭遇、培育屋、存档。包装器不会改变在那些地方创建的宝可梦。</p>
+<h2 id="itrainerfactory-trainerfactory">ITrainerFactory: <code>trainerFactory()</code></h2>
+<h3 id="方法_1">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>createPlayer(id, mingzi)</code></td>
+<td>一个空的玩家，没有 <code>new_game</code> 事件</td>
+</tr>
+<tr>
+<td><code>createNpc(xunlianjiaId)</code></td>
+<td>JSON 里的训练家，带队伍和背包</td>
+</tr>
+</tbody>
+</table>
+<h3 id="声明_1">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ITrainerFactory</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">Player</span><span class="w"> </span><span class="n">createPlayer</span><span class="p">(</span><span class="n">TrainerId</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Npc</span><span class="w"> </span><span class="nf">createNpc</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">trainerId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_1">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">Player</span><span class="w"> </span><span class="n">friendPlayer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createPlayer</span><span class="p">(</span><span class="s">"friend"</span><span class="p">,</span><span class="w"> </span><span class="s">"Blue"</span><span class="p">);</span>
+<span class="n">Npc</span><span class="w"> </span><span class="n">leader</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createNpc</span><span class="p">(</span><span class="s">"leader_flint"</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">leader</span><span class="p">.</span><span class="n">party</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">pokemon</span><span class="p">.</span><span class="n">species</span><span class="p">().</span><span class="n">id</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p>要开始一局游戏，使用 <code>game.newGame</code>。</p>
+<h3 id="你能用它做什么_1">你能用它做什么</h3>
+<p>用于本地交换和对战的第二个玩家、道馆馆主队伍的预览。</p>
+<h3 id="替换_1">替换</h3>
+<p>不行。队伍在 <code>trainers/*.json</code> 里。要改变游戏的开局，修改 <code>config/newgame.json</code> 或者替换事件 <code>new_game</code>。</p>
+<h3 id="库内部使用者_1">库内部使用者</h3>
+<p><code>newGame</code>、地图上的训练家、战斗会话、存档。</p>
+<h2 id="ievolutionservice-evolutions">IEvolutionService: <code>evolutions()</code></h2>
+<h3 id="方法_2">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pending(player, suoyin)</code></td>
+<td>如果有的话，它因等级可以进化成的种类</td>
+</tr>
+<tr>
+<td><code>evolve(player, suoyin)</code></td>
+<td>让它进化</td>
+</tr>
+<tr>
+<td><code>evolveTo(player, suoyin, zhonglei)</code></td>
+<td>由你决定的进化</td>
+</tr>
+</tbody>
+</table>
+<p>执行事件 <code>evolution</code>。</p>
+<h3 id="声明_2">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IEvolutionService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">pending</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">evolve</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">evolveTo</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_2">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">evolutions</span><span class="p">().</span><span class="n">pending</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">evolutions</span><span class="p">().</span><span class="n">evolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<p>注意：事件 <code>victory</code>、<code>wild_victory</code>、<code>caught</code> 和 <code>fled</code> 会让准备好的宝可梦自己进化。要向玩家确认，你必须替换它们。</p>
+<h3 id="你能用它做什么_2">你能用它做什么</h3>
+<p>进化前请求确认，在某个地点的特殊进化。</p>
+<h3 id="替换_2">替换</h3>
+<p>条件在种类的 JSON 里。</p>
+<h3 id="库内部使用者_2">库内部使用者</h3>
+<p>战斗结束的事件。</p>
+<h2 id="ifriendshipservice-friendship">IFriendshipService: <code>friendship()</code></h2>
+<p><code>change(player, suoyin, delta)</code> 改变亲密度并返回新值。执行 <code>friendship_changed</code>（一个空事件：等你填充或观察）。</p>
+<h3 id="声明_3">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IFriendshipService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">change</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">delta</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_3">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">friendship</span><span class="p">().</span><span class="n">change</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_3">你能用它做什么</h3>
+<p>按摩、树果、惩罚。</p>
+<h3 id="替换_3">替换</h3>
+<p>自动增加发生在事件 <code>level_up</code> 和 <code>pokemon_fainted</code> 里：替换它们即可。</p>
+<h3 id="库内部使用者_3">库内部使用者</h3>
+<p><code>level_up</code>、<code>pokemon_fainted</code>。</p>
+<h2 id="igiftservice-gifts">IGiftService: <code>gifts()</code></h2>
+<h3 id="方法_3">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>give(player, pokemon)</code></td>
+<td>进队伍，队伍满了就进电脑</td>
+<td><code>pokemon_received</code></td>
+</tr>
+<tr>
+<td><code>chooseStarter(player, pokemon)</code></td>
+<td>同上</td>
+<td>另外还有 <code>starter_chosen</code></td>
+</tr>
+</tbody>
+</table>
+<p>返回 <code>Party</code>、<code>Pc</code> 或 <code>None</code>（没有空位）。</p>
+<h3 id="声明_4">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IGiftService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">ReceiveDestination</span><span class="w"> </span><span class="n">give</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ReceiveDestination</span><span class="w"> </span><span class="nf">chooseStarter</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_4">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="w"> </span><span class="n">where</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">gifts</span><span class="p">().</span><span class="n">chooseStarter</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"squirtle"</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">));</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">where</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">ReceiveDestination</span><span class="o">::</span><span class="n">None</span><span class="p">)</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"没有空位</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="替换_4">替换</h3>
+<p>宝可梦去哪里不能改。之后发生什么可以：<code>pokemon_received</code> 把它记入图鉴，<code>starter_chosen</code> 设置标记 <code>has_starter</code>。</p>
+<h3 id="库内部使用者_4">库内部使用者</h3>
+<p>无。一个包装器就够了。</p>
+<h2 id="iitemservice-itemservice">IItemService: <code>itemService()</code></h2>
+<h3 id="方法_4">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>canUse(item, pokemon)</code></td>
+<td>说明它是否会有效果</td>
+</tr>
+<tr>
+<td><code>use(item, pokemon)</code></td>
+<td>应用效果，不动背包</td>
+</tr>
+<tr>
+<td><code>useFromBag(bag, id, pokemon)</code></td>
+<td>应用并消耗</td>
+</tr>
+<tr>
+<td><code>useOnParty(player, id, suoyin)</code></td>
+<td>同上，并执行事件</td>
+</tr>
+</tbody>
+</table>
+<p><code>ItemUseContext</code> 带有 <code>moveSlot</code>（用于 PP 回复药）和 <code>replaceMoveSlot</code>（用于有四个招式时的 TM）。<code>ItemUseResult</code> 说明是否用掉了，并带有翻译好的消息。HM 不会消耗。</p>
+<h3 id="声明_5">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IItemService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">canUse</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">item</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">use</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">item</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                      </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">useFromBag</span><span class="p">(</span><span class="n">Bag</span><span class="o">&amp;</span><span class="w"> </span><span class="n">bag</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">itemId</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                             </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">useOnParty</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">itemId</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span>
+<span class="w">                             </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_5">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">ItemUseResult</span><span class="w"> </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">itemService</span><span class="p">().</span><span class="n">useOnParty</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">message</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">result</span><span class="p">.</span><span class="n">messages</span><span class="p">)</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">message</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p>在游戏里请使用 <code>useOnParty</code>：只有它会执行 <code>item_used</code>、<code>level_up</code> 和 <code>evolution</code>。</p>
+<h3 id="你能用它做什么_4">你能用它做什么</h3>
+<p>背包菜单、禁用无用的选项、TM、进化石。</p>
+<h3 id="替换_5">替换</h3>
+<p>服务本身不行。新道具通过在 JSON 里组合现有效果来制作。真正全新的效果需要在库里写 C++。</p>
+<h3 id="库内部使用者_5">库内部使用者</h3>
+<p>战斗引擎和战斗菜单。</p>
+<h2 id="ipokedexservice-pokedex">IPokedexService: <code>pokedex()</code></h2>
+<p>记录见过和捕获过的种类。<code>Pokedex</code> 模型只会计数；服务知道一个种类应该怎样登记：连同它的基础形态一起登记。</p>
+<h3 id="方法_5">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>registerSeen(player, zhonglei)</code></td>
+<td>把一个种类标记为见过</td>
+</tr>
+<tr>
+<td><code>registerCaught(player, zhonglei)</code></td>
+<td>把一个种类标记为捕获过（也见过）</td>
+</tr>
+<tr>
+<td><code>seenCount(player)</code>、<code>caughtCount(player)</code></td>
+<td>有多少个基础种类</td>
+</tr>
+</tbody>
+</table>
+<h3 id="声明_6">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IPokedexService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">registerSeen</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">registerCaught</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">seenCount</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">caughtCount</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_6">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">caughtCount</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" 只已捕获</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_5">你能用它做什么</h3>
+<p>图鉴界面、成就奖励（例如在 <code>caught</code> 的 observer 里）。</p>
+<h3 id="替换_6">替换</h3>
+<p>调用它的事件。</p>
+<h3 id="库内部使用者_6">库内部使用者</h3>
+<p>事件 <code>evolution</code>、<code>pokemon_received</code>、<code>trade_completed</code> 和 <code>egg_hatched</code>（<code>registerCaught</code>）。</p>
+<h2 id="iobedienceservice-obedience">IObedienceService: <code>obedience()</code></h2>
+<p>保存<strong>宝可梦服从你的最高等级</strong>。从 10（<code>kBaseObedienceLevel</code>）开始，随徽章提高。</p>
+<h3 id="方法_6">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level(player)</code></td>
+<td>当前等级</td>
+</tr>
+<tr>
+<td><code>raise(player, dengji)</code></td>
+<td>提高它（从不降低），最高到 <code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>obeys(player, pokemon)</code></td>
+<td>如果宝可梦服从则为 <code>true</code>：它是你训练的（你是它的原训练家），或者它的等级不超过服从等级</td>
+</tr>
+</tbody>
+</table>
+<p>这个等级来自 <code>badge_earned</code>：颁发徽章的人在他的 JSON 里有 <code>"obedienceLevel"</code>（从 1 到 <code>maxLevel</code>；<code>VictoryEvent</code> 把它作为 <code>amount</code> 传递，联盟传递最大值）。<strong>战斗引擎还没有应用不服从</strong>：<code>obeys</code> 是给你在自己的 controller 里实现它用的。</p>
+<h3 id="声明_7">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IObedienceService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">raise</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">obeys</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_7">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">game</span><span class="p">.</span><span class="n">obedience</span><span class="p">().</span><span class="n">obeys</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">pokemon</span><span class="p">))</span>
+<span class="w">    </span><span class="n">xianshiBuFucong</span><span class="p">(</span><span class="n">pokemon</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="ibreedingservice-breeding">IBreedingService: <code>breeding()</code></h2>
+<h3 id="方法_7">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>compatible(a, b)</code>、<code>eggChancePercent(a, b)</code></td>
+<td>用来告诉玩家这一对合不合适</td>
+</tr>
+<tr>
+<td><code>deposit(player, suoyin)</code>、<code>withdraw(player, weizhi)</code></td>
+<td>培育屋</td>
+</tr>
+<tr>
+<td><code>step(player, bushu)</code></td>
+<td>让培育屋推进</td>
+</tr>
+<tr>
+<td><code>hasEgg(player)</code>、<code>collectEgg(player)</code></td>
+<td>准备好的蛋</td>
+</tr>
+<tr>
+<td><code>stepEggs(player, bushu)</code></td>
+<td>让队伍里的蛋推进，返回孵化了的那些</td>
+</tr>
+<tr>
+<td><code>makeEgg(player, a, b)</code></td>
+<td>立刻得到一颗蛋</td>
+</tr>
+</tbody>
+</table>
+<p>执行 <code>egg_hatched</code>，它把种类记入图鉴，并把亲密度提高到至少 120。步数会随 <code>exploration().step</code> 自己推进。</p>
+<h3 id="声明_8">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IBreedingService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">compatible</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">eggChancePercent</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">makeEgg</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">deposit</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">withdraw</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">steps</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">hasEgg</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">collectEgg</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="w"> </span><span class="n">stepEggs</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">steps</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_8">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">step</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1000</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">hasEgg</span><span class="p">(</span><span class="n">player</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">collectEgg</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="替换_7">替换</h3>
+<p>概率和步数在 <code>config/game.json</code> 里。要改变每一步发生的事，替换 <code>step_taken</code>。</p>
+<h3 id="库内部使用者_7">库内部使用者</h3>
+<p><code>step_taken</code>。</p>
+<h2 id="ipokemontradeservice-pokemontrade">IPokemonTradeService: <code>pokemonTrade()</code></h2>
+<p><code>canTrade(a, i, b, j)</code> 和 <code>trade(a, i, b, j)</code>。让通过交换进化的宝可梦进化。为双方各执行一次 <code>trade_completed</code>。</p>
+<h3 id="声明_9">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">PokemonTradeResult</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">firstEvolvedInto</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">secondEvolvedInto</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IPokemonTradeService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">canTrade</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">firstIndex</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">,</span>
+<span class="w">                  </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">secondIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">PokemonTradeResult</span><span class="w"> </span><span class="nf">trade</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">firstIndex</span><span class="p">,</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">,</span>
+<span class="w">                             </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">secondIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例_9">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">Player</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createPlayer</span><span class="p">(</span><span class="s">"friend"</span><span class="p">,</span><span class="w"> </span><span class="s">"Blue"</span><span class="p">);</span>
+<span class="n">other</span><span class="p">.</span><span class="n">receivePokemon</span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"kadabra"</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">));</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">pokemonTrade</span><span class="p">().</span><span class="n">canTrade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonTrade</span><span class="p">().</span><span class="n">trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_6">你能用它做什么</h3>
+<p>和 NPC 交换，或者在两个存档之间交换。</p>
+<h3 id="替换_8">替换</h3>
+<p>不行。</p>
+<h3 id="库内部使用者_8">库内部使用者</h3>
+<p>无。一个包装器就够了。</p>
+<div class="pager"><a href="../reference/01-context-data.html">← 1. 上下文、数据、文本和存档</a><a href="../reference/03-battle.html">3. 战斗 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

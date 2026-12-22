@@ -1,0 +1,86 @@
+{
+  "id": "dodrio",
+  "dex": 85,
+  "malePercent": 50.0,
+  "abilities": [
+    "run_away",
+    "early_bird"
+  ],
+  "hiddenAbilities": [
+    "tangled_feet"
+  ],
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "heightDm": 18,
+  "weightHg": 852,
+  "eggGroups": [
+    "flying"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 60,
+    "attack": 110,
+    "defense": 70,
+    "spAttack": 60,
+    "spDefense": 60,
+    "speed": 110
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 165,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "fury_attack"
+    },
+    {
+      "level": 9,
+      "move": "pursuit"
+    },
+    {
+      "level": 13,
+      "move": "fury_attack"
+    },
+    {
+      "level": 21,
+      "move": "tri_attack"
+    },
+    {
+      "level": 25,
+      "move": "rage"
+    },
+    {
+      "level": 38,
+      "move": "uproar"
+    },
+    {
+      "level": 47,
+      "move": "drill_peck"
+    },
+    {
+      "level": 60,
+      "move": "agility"
+    }
+  ],
+  "machines": [
+    "fly",
+    "toxic"
+  ]
+}

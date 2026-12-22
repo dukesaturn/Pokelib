@@ -1,0 +1,10 @@
+{
+  "id": "tri_attack",
+  "type": "normal",
+  "category": "special",
+  "power": 80,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

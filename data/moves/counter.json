@@ -1,0 +1,10 @@
+{
+  "id": "counter",
+  "type": "fighting",
+  "category": "physical",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": -5,
+  "effects": []
+}

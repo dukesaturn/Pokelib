@@ -1,0 +1,76 @@
+{
+  "id": "zapdos",
+  "dex": 145,
+  "genderless": true,
+  "abilities": [
+    "pressure"
+  ],
+  "hiddenAbilities": [
+    "static"
+  ],
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "heightDm": 16,
+  "weightHg": 526,
+  "baseStats": {
+    "hp": 90,
+    "attack": 90,
+    "defense": 85,
+    "spAttack": 125,
+    "spDefense": 90,
+    "speed": 100
+  },
+  "growthRate": "slow",
+  "baseExperience": 261,
+  "catchRate": 3,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 13,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "detect"
+    },
+    {
+      "level": 49,
+      "move": "drill_peck"
+    },
+    {
+      "level": 61,
+      "move": "charge"
+    },
+    {
+      "level": 73,
+      "move": "light_screen"
+    },
+    {
+      "level": 85,
+      "move": "thunder"
+    }
+  ],
+  "machines": [
+    "flash",
+    "fly",
+    "rock_smash",
+    "thunderbolt",
+    "toxic"
+  ]
+}

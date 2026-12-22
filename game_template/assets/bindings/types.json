@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "normal": "#b8b49c",
+    "fire": "#f0682c",
+    "water": "#3f8ee0",
+    "electric": "#f8d030",
+    "grass": "#62b84c",
+    "ice": "#8cd8d8",
+    "fighting": "#c03028",
+    "poison": "#a040a0",
+    "ground": "#d8b060",
+    "flying": "#a890f0",
+    "psychic": "#f85888",
+    "bug": "#a8b820",
+    "rock": "#b8a038",
+    "ghost": "#705898",
+    "dragon": "#7038f8",
+    "dark": "#705848",
+    "steel": "#b8b8d0",
+    "fairy": "#ee99ac"
+  }
+}

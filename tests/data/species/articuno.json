@@ -1,0 +1,67 @@
+{
+  "id": "articuno",
+  "dex": 144,
+  "genderless": true,
+  "abilities": [
+    "pressure"
+  ],
+  "hiddenAbilities": [
+    "snow_cloak"
+  ],
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "heightDm": 17,
+  "weightHg": 554,
+  "baseStats": {
+    "hp": 90,
+    "attack": 85,
+    "defense": 100,
+    "spAttack": 95,
+    "spDefense": 125,
+    "speed": 85
+  },
+  "growthRate": "slow",
+  "baseExperience": 261,
+  "catchRate": 3,
+  "evYield": {
+    "spDefense": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "powder_snow"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 49,
+      "move": "ice_beam"
+    },
+    {
+      "level": 61,
+      "move": "reflect"
+    },
+    {
+      "level": 73,
+      "move": "blizzard"
+    },
+    {
+      "level": 85,
+      "move": "sheer_cold"
+    }
+  ],
+  "machines": [
+    "fly",
+    "ice_beam",
+    "rock_smash",
+    "toxic"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "surf",
+  "type": "water",
+  "category": "special",
+  "power": 90,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "target": "allOthers",
+  "effects": [],
+  "hm": true
+}

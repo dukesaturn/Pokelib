@@ -1,0 +1,14 @@
+{
+  "id": "bind",
+  "type": "normal",
+  "category": "physical",
+  "power": 15,
+  "accuracy": 85,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "trap"
+    }
+  ]
+}

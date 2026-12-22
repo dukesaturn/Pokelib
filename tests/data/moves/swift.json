@@ -1,0 +1,11 @@
+{
+  "id": "swift",
+  "type": "normal",
+  "category": "special",
+  "power": 60,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": []
+}

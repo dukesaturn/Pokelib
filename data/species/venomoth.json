@@ -1,0 +1,101 @@
+{
+  "id": "venomoth",
+  "dex": 49,
+  "malePercent": 50.0,
+  "abilities": [
+    "shield_dust",
+    "tinted_lens"
+  ],
+  "hiddenAbilities": [
+    "wonder_skin"
+  ],
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "heightDm": 15,
+  "weightHg": 125,
+  "eggGroups": [
+    "bug"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 70,
+    "attack": 65,
+    "defense": 60,
+    "spAttack": 90,
+    "spDefense": 75,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 158,
+  "catchRate": 75,
+  "evYield": {
+    "spAttack": 1,
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "silver_wind"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 9,
+      "move": "supersonic"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 20,
+      "move": "poison_powder"
+    },
+    {
+      "level": 25,
+      "move": "leech_life"
+    },
+    {
+      "level": 28,
+      "move": "stun_spore"
+    },
+    {
+      "level": 31,
+      "move": "gust"
+    },
+    {
+      "level": 36,
+      "move": "psybeam"
+    },
+    {
+      "level": 42,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 52,
+      "move": "psychic"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "solar_beam",
+    "toxic"
+  ]
+}

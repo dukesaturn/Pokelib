@@ -1,0 +1,8 @@
+{
+  "id": "synchronize",
+  "effects": [
+    {
+      "type": "reflectStatus"
+    }
+  ]
+}

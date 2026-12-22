@@ -1,0 +1,106 @@
+{
+  "startMap": "start",
+  "startX": 3,
+  "startY": 3,
+  "buildingKinds": [
+    "house",
+    "laboratory",
+    "museum",
+    "center",
+    "shop",
+    "gym",
+    "hall",
+    "league"
+  ],
+  "tiles": [
+    {
+      "id": "ground",
+      "symbol": ".",
+      "kind": "walkable"
+    },
+    {
+      "id": "grass",
+      "symbol": ",",
+      "kind": "walkable",
+      "encounter": "grass",
+      "encounterChance": 15
+    },
+    {
+      "id": "tree",
+      "symbol": "T",
+      "kind": "blocked"
+    },
+    {
+      "id": "water",
+      "symbol": "~",
+      "kind": "water",
+      "requiresMove": "surf",
+      "encounter": "water",
+      "encounterChance": 8
+    },
+    {
+      "id": "chasm",
+      "symbol": ":",
+      "kind": "air",
+      "requiresMove": "fly"
+    },
+    {
+      "id": "bush",
+      "symbol": "b",
+      "kind": "breakable",
+      "breakWith": "cut",
+      "becomes": "ground"
+    },
+    {
+      "id": "rock",
+      "symbol": "r",
+      "kind": "breakable",
+      "breakWith": "rock_smash",
+      "becomes": "ground"
+    },
+    {
+      "id": "floor",
+      "symbol": "_",
+      "kind": "walkable"
+    },
+    {
+      "id": "wall",
+      "symbol": "W",
+      "kind": "blocked"
+    }
+  ],
+  "timeOfDay": [
+    {
+      "id": "dawn",
+      "from": 5,
+      "to": 10
+    },
+    {
+      "id": "day",
+      "from": 10,
+      "to": 18
+    },
+    {
+      "id": "evening",
+      "from": 18,
+      "to": 21
+    },
+    {
+      "id": "night",
+      "from": 21,
+      "to": 5
+    }
+  ],
+  "sellPercent": 50,
+  "clock": {
+    "startHour": 8,
+    "gameSecondsPerSecond": 60
+  },
+  "flyPoints": [],
+  "flags": [],
+  "defeat": {
+    "moneyLossPercent": 50,
+    "moneyLossMax": 5000,
+    "returnTo": "lastCenter"
+  }
+}

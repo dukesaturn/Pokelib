@@ -1,0 +1,91 @@
+{
+  "id": "hitmonchan",
+  "dex": 107,
+  "malePercent": 100.0,
+  "abilities": [
+    "keen_eye",
+    "iron_fist"
+  ],
+  "hiddenAbilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "fighting"
+  ],
+  "heightDm": 14,
+  "weightHg": 502,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 50,
+    "attack": 105,
+    "defense": 79,
+    "spAttack": 35,
+    "spDefense": 110,
+    "speed": 76
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 45,
+  "evYield": {
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "comet_punch"
+    },
+    {
+      "level": 7,
+      "move": "agility"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 20,
+      "move": "mach_punch"
+    },
+    {
+      "level": 26,
+      "move": "thunder_punch"
+    },
+    {
+      "level": 26,
+      "move": "ice_punch"
+    },
+    {
+      "level": 26,
+      "move": "fire_punch"
+    },
+    {
+      "level": 32,
+      "move": "sky_uppercut"
+    },
+    {
+      "level": 38,
+      "move": "mega_punch"
+    },
+    {
+      "level": 44,
+      "move": "detect"
+    },
+    {
+      "level": 50,
+      "move": "counter"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ]
+}

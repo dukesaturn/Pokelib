@@ -1,0 +1,16 @@
+{
+  "id": "poison_fang",
+  "type": "poison",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 50
+    }
+  ]
+}

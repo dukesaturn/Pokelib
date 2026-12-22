@@ -1,0 +1,9 @@
+{
+  "id": "stench",
+  "effects": [
+    {
+      "type": "encounterRate",
+      "percent": 50
+    }
+  ]
+}

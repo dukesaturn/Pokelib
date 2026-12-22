@@ -1,0 +1,16 @@
+{
+  "id": "bounce",
+  "type": "flying",
+  "category": "physical",
+  "power": 85,
+  "accuracy": 85,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 30
+    }
+  ]
+}

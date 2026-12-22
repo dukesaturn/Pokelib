@@ -1,0 +1,228 @@
+{
+  "startMap": "dawnbrook",
+  "startX": 16,
+  "startY": 12,
+  "buildingKinds": [
+    "house",
+    "laboratory",
+    "museum",
+    "center",
+    "shop",
+    "gym",
+    "hall",
+    "league"
+  ],
+  "tiles": [
+    {
+      "id": "ground",
+      "symbol": ".",
+      "kind": "walkable"
+    },
+    {
+      "id": "grass",
+      "symbol": ",",
+      "kind": "walkable",
+      "encounter": "grass",
+      "encounterChance": 15
+    },
+    {
+      "id": "tree",
+      "symbol": "T",
+      "kind": "blocked"
+    },
+    {
+      "id": "water",
+      "symbol": "~",
+      "kind": "water",
+      "requiresMove": "surf",
+      "encounter": "water",
+      "encounterChance": 8
+    },
+    {
+      "id": "chasm",
+      "symbol": ":",
+      "kind": "air",
+      "requiresMove": "fly"
+    },
+    {
+      "id": "bush",
+      "symbol": "b",
+      "kind": "breakable",
+      "breakWith": "cut",
+      "becomes": "ground"
+    },
+    {
+      "id": "rock",
+      "symbol": "r",
+      "kind": "breakable",
+      "breakWith": "rock_smash",
+      "becomes": "ground"
+    },
+    {
+      "id": "floor",
+      "symbol": "_",
+      "kind": "walkable"
+    },
+    {
+      "id": "wall",
+      "symbol": "W",
+      "kind": "blocked"
+    },
+    {
+      "id": "sand",
+      "symbol": "s",
+      "kind": "walkable"
+    },
+    {
+      "id": "palm",
+      "symbol": "p",
+      "kind": "blocked"
+    },
+    {
+      "id": "pine",
+      "symbol": "P",
+      "kind": "blocked"
+    },
+    {
+      "id": "flowers",
+      "symbol": "f",
+      "kind": "walkable"
+    },
+    {
+      "id": "cliff",
+      "symbol": "c",
+      "kind": "blocked"
+    },
+    {
+      "id": "cave_floor",
+      "symbol": "g",
+      "kind": "walkable",
+      "encounter": "cave",
+      "encounterChance": 8
+    },
+    {
+      "id": "cave_mouth",
+      "symbol": "m",
+      "kind": "walkable"
+    },
+    {
+      "id": "crystal",
+      "symbol": "k",
+      "kind": "blocked"
+    },
+    {
+      "id": "ice",
+      "symbol": "i",
+      "kind": "walkable"
+    },
+    {
+      "id": "buoy",
+      "symbol": "o",
+      "kind": "blocked"
+    }
+  ],
+  "timeOfDay": [
+    {
+      "id": "dawn",
+      "from": 5,
+      "to": 10
+    },
+    {
+      "id": "day",
+      "from": 10,
+      "to": 18
+    },
+    {
+      "id": "evening",
+      "from": 18,
+      "to": 21
+    },
+    {
+      "id": "night",
+      "from": 21,
+      "to": 5
+    }
+  ],
+  "sellPercent": 50,
+  "encounterGroups": {
+    "grass": [
+      {
+        "size": 1,
+        "weight": 3
+      },
+      {
+        "size": 2,
+        "weight": 1
+      }
+    ]
+  },
+  "clock": {
+    "startHour": 8,
+    "gameSecondsPerSecond": 60
+  },
+  "flyPoints": [
+    {
+      "map": "dawnbrook",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "map": "marlow",
+      "x": 20,
+      "y": 12
+    },
+    {
+      "map": "harbor",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "map": "cinder",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "map": "verdant",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "map": "coral_isle",
+      "x": 35,
+      "y": 2
+    },
+    {
+      "map": "stone_village",
+      "x": 14,
+      "y": 14
+    },
+    {
+      "map": "snow_valley",
+      "x": 30,
+      "y": 15
+    }
+  ],
+  "flags": [
+    "has_starter",
+    "met_rival",
+    "beat_flint",
+    "beat_vera",
+    "beat_marina",
+    "beat_volt",
+    "beat_ember",
+    "beat_venom",
+    "beat_flora",
+    "beat_gale",
+    "beat_nyx",
+    "beat_brann",
+    "beat_selene",
+    "beat_ignis",
+    "league_champion",
+    "hall_of_fame"
+  ],
+  "defeat": {
+    "moneyLossPercent": 50,
+    "moneyLossMax": 5000,
+    "returnTo": "lastCenter"
+  }
+}

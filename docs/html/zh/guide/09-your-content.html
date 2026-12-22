@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9. 你自己的内容 · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../en/guide/09-your-content.html">🇬🇧 English</a></li><li><a href="../../it/guide/09-your-content.html">🇮🇹 Italiano</a></li><li><a href="../../fr/guide/09-your-content.html">🇫🇷 Français</a></li><li><a href="../../es/guide/09-your-content.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/09-your-content.html">🇵🇹 Português</a></li><li><a href="../../de/guide/09-your-content.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/09-your-content.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib 文档</a></li>
+<li><a href="../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">通用原语</a></li>
+<li><a href="../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a class="cur" href="../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../guide/10-world.html">10. 世界</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. 参考</a></li>
+<li><a href="../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../reference/04-world.html">4. 世界</a></li>
+<li><a href="../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../reference/06-models.html">6. 模型</a></li>
+<li><a href="../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="9-你自己的内容">9. 你自己的内容</h1>
+<p><a href="../../it/guide/09-your-content.html">Italiano</a> · <a href="../../en/guide/09-your-content.html">English</a> · <a href="../../fr/guide/09-your-content.html">Français</a> · <a href="../../es/guide/09-your-content.html">Español</a> · <a href="../../de/guide/09-your-content.html">Deutsch</a> · <a href="../../ja/guide/09-your-content.html">日本語</a> · <a href="../00-index.html">目录</a></p>
+<p>种类、招式、地图、任务：它们全都是 JSON 文件（只有<a href="11-places-and-people.html#事件">事件</a>是代码）。<strong>一个新游戏，很大程度上就是一个新的 <code>data/</code> 文件夹。</strong> 如果你更喜欢表单而不是文本，请使用<a href="13-data-editor.html">编辑器</a>。</p>
+<blockquote>
+<p><strong>自带数据里有什么。</strong> <code>data/</code> 文件夹是起步的基础：151 个种类、全部招式（293 个）、特性、道具、属性、性格、成长曲线和规则。<strong>里面没有任何游戏内容</strong>：没有任务、训练家、商店、建筑、遭遇，也没有初始宝可梦，只有一张空的地图 <code>start</code>（加载时需要一张起始地图）。地图、城镇、商店和初始宝可梦由你来创建，手写或者用编辑器都行。本指南里提到 <code>route_1</code>、弗林特、联盟或者 <code>marlow</code> 的例子，来自 <code>tests/data/</code> 里的试验世界（可运行的示例也用它）。</p>
+</blockquote>
+<h2 id="要点">要点</h2>
+<table>
+<thead>
+<tr>
+<th>我想要……</th>
+<th>使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>使用你自己的数据</td>
+<td><code>options.dataOverrideDirectory = "wode_youxi/data"</code></td>
+</tr>
+<tr>
+<td>读取一个种类</td>
+<td><code>data().species("pikachu")</code></td>
+</tr>
+<tr>
+<td>查找时不报错</td>
+<td><code>data().findMove("ember")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>会触发的事件：</strong> 无</li>
+<li><strong>你可以改变：</strong> <code>data/</code> 里的一切</li>
+<li><strong>全部细节：</strong> <a href="../reference/01-context-data.html"><code>data()</code></a>、<a href="../reference/06-models.html">游戏数据</a></li>
+</ul>
+<h2 id="怎么开始">怎么开始</h2>
+<ol>
+<li>把 <code>data/</code> 复制到 <code>wode_youxi/data/</code>。</li>
+<li>告诉库使用它：</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="n">pokelib</span><span class="o">::</span><span class="n">GameOptions</span><span class="w"> </span><span class="n">options</span><span class="p">;</span>
+<span class="n">options</span><span class="p">.</span><span class="n">dataOverrideDirectory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"wode_youxi/data"</span><span class="p">;</span>
+<span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">createGameContext</span><span class="p">(</span><span class="n">options</span><span class="p">);</span>
+</code></pre></div>
+
+<p>示例数据内嵌在库里；你的文件夹会<strong>逐个文件地覆盖</strong>它们。你只需要保留你修改或添加的东西。</p>
+<div class="codehilite"><pre><span></span><code>data/
+  config/     通用规则、属性、世界、新游戏
+  species/    abilities/   moves/   items/
+  trainers/   shops/       maps/    buildings/
+  quests/     locales/
+</code></pre></div>
+
+<p>id 是小写加下划线（<code>thunder_stone</code>）。能力值叫做 <code>hp</code>、<code>attack</code>、<code>defense</code>、<code>spAttack</code>、<code>spDefense</code>、<code>speed</code>。</p>
+<h2 id="从游戏中读取数据">从游戏中读取数据</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">shuju</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">();</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">zhonglei</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">shuju</span><span class="p">.</span><span class="n">allSpecies</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="cm">/* 你的图鉴界面 */</span>
+<span class="p">}</span>
+<span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">MoveData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">zhaoshi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">shuju</span><span class="p">.</span><span class="n">move</span><span class="p">(</span><span class="s">"ember"</span><span class="p">);</span><span class="w">   </span><span class="c1">// 如果不存在就是 DataError</span>
+<span class="c1">// 或者先问一下</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">shuju</span><span class="p">.</span><span class="n">findSpecies</span><span class="p">(</span><span class="s">"mew"</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">s</span><span class="o">-&gt;</span><span class="n">get</span><span class="p">();</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>对于道具、特性、训练家、地图、建筑、商店、任务、性格和属性，用法都一样。</p>
+<h2 id="种类">种类</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pikachu"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"dex"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"types"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"electric"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"malePercent"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"abilities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"static"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"baseStats"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"hp"</span><span class="p">:</span><span class="w"> </span><span class="mi">35</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"attack"</span><span class="p">:</span><span class="w"> </span><span class="mi">55</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"defense"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spAttack"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spDefense"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">90</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"growthRate"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medium_fast"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"baseExperience"</span><span class="p">:</span><span class="w"> </span><span class="mi">112</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"catchRate"</span><span class="p">:</span><span class="w"> </span><span class="mi">190</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"evYield"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"learnset"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_shock"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"machines"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"thunderbolt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"flash"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"evolutions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"raichu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_stone"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"encounters"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"minLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"maxLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"timeOfDay"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"dawn"</span><span class="p">,</span><span class="w"> </span><span class="s2">"day"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li>一到两个属性。没有性别的用 <code>"genderless": true</code> 代替 <code>malePercent</code>。</li>
+<li>可选的：<code>hiddenAbilities</code>、<code>heightDm</code>、<code>weightHg</code>、<code>eggGroups</code>（没有它就没有蛋）、<code>hatchSteps</code>。</li>
+<li><code>encounters</code> 说明<a href="10-world.html#野生宝可梦">在哪里能找到它</a>；没有 <code>timeOfDay</code> 就表示任何时候都行。</li>
+<li><code>learnset</code> 是<strong>升级时</strong>学会的招式。</li>
+<li><code>machines</code> 是用 <strong>TM 或 HM</strong> 学会的招式：招式 id 的清单。它是可选的：没有它，这个种类就不能通过机器学会任何招式。每个招式都必须存在，并且至少有一个 TM 或 HM 教它，不能重复。如果某只宝可梦的种类没有列出这个招式，TM 就不能用在它身上（<code>itemService().canUse</code> 会回答 <code>false</code>）。</li>
+<li>这两个清单是故意分开的：一个招式可以能通过 TM 学会而不出现在 <code>learnset</code> 里，反之亦然。要问一只宝可梦能不能通过机器学会某个招式，请用 <code>pokemon.canLearnByMachine("thunderbolt")</code>。</li>
+</ul>
+<p>一次进化只有一个触发条件：</p>
+<table>
+<thead>
+<tr>
+<th>触发条件</th>
+<th>JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>等级</td>
+<td><code>"level": 16</code></td>
+</tr>
+<tr>
+<td>道具</td>
+<td><code>"item": "fire_stone"</code></td>
+</tr>
+<tr>
+<td>亲密度</td>
+<td><code>"friendship": 220</code>，可以再加 <code>"period": "night"</code></td>
+</tr>
+<tr>
+<td>交换</td>
+<td><code>"trade": true</code>，可以再加 <code>"heldItem"</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="战斗中的形态">战斗中的形态</h3>
+<div class="codehilite"><pre><span></span><code><span class="nt">"battleForms"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"castform_sunny"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"trigger"</span><span class="p">:</span><span class="w"> </span><span class="s2">"weather"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"weather"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sun"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p><code>trigger</code> 可以是 <code>weather</code>、<code>heldItem</code>（带 <code>item</code>，像超级进化那样）或者 <code>hpBelow</code>（带 <code>percent</code>）。这个形态本身是一个独立的种类，带有 <code>"formOf": "castform"</code> 和同样的图鉴编号。战斗结束时它就消失。</p>
+<h2 id="招式">招式</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ember"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fire"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"special"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"power"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"accuracy"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"pp"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"inflictStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"burn"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code> 是 <code>physical</code>、<code>special</code> 或 <code>status</code>。<code>accuracy</code> 为 0 表示永远不会打不中。<code>target</code> 是 <code>selected</code>（普通）、<code>self</code>、<code>allOpponents</code> 或 <code>allOthers</code>。<code>"hm": true</code> 让它成为一个 HM 招式。<code>"typeless": true</code> 会忽略属性。</p>
+<p>一个新招式是通过<strong>组合效果</strong>来构建的：</p>
+<table>
+<thead>
+<tr>
+<th>效果</th>
+<th>字段</th>
+<th>做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>inflictStatus</code></td>
+<td><code>status</code>、<code>chance</code>、<code>target</code></td>
+<td>给予一种状态</td>
+</tr>
+<tr>
+<td><code>statStage</code></td>
+<td><code>stat</code>、<code>stages</code>、<code>chance</code>、<code>target</code></td>
+<td>提高或降低一项能力</td>
+</tr>
+<tr>
+<td><code>inflictConfusion</code></td>
+<td><code>chance</code>、<code>target</code></td>
+<td>使混乱</td>
+</tr>
+<tr>
+<td><code>infatuate</code></td>
+<td><code>chance</code></td>
+<td>使着迷</td>
+</tr>
+<tr>
+<td><code>flinch</code></td>
+<td><code>chance</code></td>
+<td>使畏缩</td>
+</tr>
+<tr>
+<td><code>multiHit</code></td>
+<td><code>min</code>、<code>max</code></td>
+<td>打多次</td>
+</tr>
+<tr>
+<td><code>criticalStage</code></td>
+<td><code>stage</code></td>
+<td>更容易会心一击</td>
+</tr>
+<tr>
+<td><code>fixedDamage</code></td>
+<td><code>amount</code> 或 <code>level: true</code></td>
+<td>固定伤害</td>
+</tr>
+<tr>
+<td><code>ohko</code></td>
+<td></td>
+<td>一击必杀</td>
+</tr>
+<tr>
+<td><code>drain</code></td>
+<td><code>percent</code></td>
+<td>回复一部分造成的伤害</td>
+</tr>
+<tr>
+<td><code>recoil</code></td>
+<td><code>percent</code></td>
+<td>按伤害的反作用力</td>
+</tr>
+<tr>
+<td><code>recoilMaxHp</code></td>
+<td><code>percent</code></td>
+<td>按最大 HP 的反作用力</td>
+</tr>
+<tr>
+<td><code>heal</code></td>
+<td><code>percent</code></td>
+<td>治疗自己</td>
+</tr>
+<tr>
+<td><code>protect</code></td>
+<td></td>
+<td>保护自己（<code>priority</code> 为 4，<code>target</code> 为 <code>self</code>）</td>
+</tr>
+<tr>
+<td><code>screen</code></td>
+<td><code>category</code>、<code>turns</code>、<code>multiplier</code></td>
+<td>反射壁、光墙</td>
+</tr>
+<tr>
+<td><code>charge</code></td>
+<td><code>skipWeather</code></td>
+<td>蓄力一个回合</td>
+</tr>
+<tr>
+<td><code>trap</code></td>
+<td><code>minTurns</code>、<code>maxTurns</code></td>
+<td>困住</td>
+</tr>
+<tr>
+<td><code>switchOut</code></td>
+<td></td>
+<td>打中之后更换宝可梦</td>
+</tr>
+<tr>
+<td><code>setWeather</code></td>
+<td><code>weather</code></td>
+<td>改变天气</td>
+</tr>
+<tr>
+<td><code>setTerrain</code></td>
+<td><code>terrain</code></td>
+<td>改变场地</td>
+</tr>
+<tr>
+<td><code>transform</code></td>
+<td></td>
+<td>变成目标的复制品</td>
+</tr>
+<tr>
+<td><code>copyMove</code></td>
+<td><code>pp</code></td>
+<td>当场学会目标的最后一个招式</td>
+</tr>
+<tr>
+<td><code>callMove</code></td>
+<td><code>source</code>：<code>target</code> 或 <code>anyone</code></td>
+<td>重复使用最后用过的招式</td>
+</tr>
+</tbody>
+</table>
+<p>效果内部的 <code>target</code> 是 <code>target</code> 或 <code>self</code>。省略 <code>chance</code> 就是 100。</p>
+<p>一个还不存在的行为，需要在 C++ 里新增一个处理器（<code>src/impl/battle/MoveEffects.cpp</code>）；之后任何招式都可以通过 JSON 使用它。</p>
+<h2 id="特性">特性</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"static"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"contactStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"paralysis"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th>效果</th>
+<th>字段</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>typeImmunity</code></td>
+<td><code>moveType</code></td>
+<td>飘浮</td>
+</tr>
+<tr>
+<td><code>lowHpBoost</code></td>
+<td><code>moveType</code>、<code>hpBelowPercent</code>、<code>multiplier</code></td>
+<td>猛火</td>
+</tr>
+<tr>
+<td><code>contactStatus</code></td>
+<td><code>status</code>、<code>chance</code></td>
+<td>静电</td>
+</tr>
+<tr>
+<td><code>statusImmunity</code></td>
+<td><code>statuses</code></td>
+<td>免疫</td>
+</tr>
+<tr>
+<td><code>entryStatStage</code></td>
+<td><code>stat</code>、<code>stages</code></td>
+<td>威吓</td>
+</tr>
+<tr>
+<td><code>reflectStatus</code></td>
+<td></td>
+<td>同步</td>
+</tr>
+<tr>
+<td><code>encounterRate</code></td>
+<td><code>percent</code></td>
+<td>恶臭（50）、发光（200）</td>
+</tr>
+</tbody>
+</table>
+<p><code>effects</code> 可以是空的。每种语言里都需要 <code>ability.&lt;id&gt;</code> 和 <code>ability_description.&lt;id&gt;</code>。</p>
+<h2 id="道具">道具</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medicine"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"price"</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"healHp"</span><span class="p">,</span><span class="w"> </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code>：<code>medicine</code>、<code>ball</code>、<code>machine</code>、<code>hiddenMachine</code>、<code>evolution</code>、<code>battle</code>、<code>berry</code>、<code>key</code>、<code>misc</code>。<code>price</code> 为 0 = 不出售。<code>maxStack</code> 是可选的。</p>
+<p>效果：<code>healHp</code>（<code>amount</code> 或 <code>full: true</code>）、<code>cureStatus</code>（<code>status</code>，什么都不写就是所有状态）、<code>revive</code>（<code>percent</code>）、<code>restorePp</code>（<code>amount</code>、<code>allMoves</code>）、<code>gainLevels</code>（<code>levels</code>）、<code>addEv</code>（<code>stat</code>、<code>amount</code>、<code>limit</code>）、<code>raisePp</code>（<code>percent</code>、<code>maxUps</code>）、<code>evolve</code>、<code>teachMove</code>（<code>move</code>）、<code>catch</code>（<code>multiplier</code> 或 <code>guaranteed</code>）。</p>
+<p>钓竿和驱虫喷雾是多了一个键的道具：</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"rod"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"encounter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fishing_old"</span><span class="p">,</span><span class="w"> </span><span class="nt">"biteChance"</span><span class="p">:</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">"repel"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"steps"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+
+<p>一个<strong>携带</strong>的道具有一个 <code>held</code> 对象：</p>
+<table>
+<thead>
+<tr>
+<th><code>held</code></th>
+<th>做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 50, "consume": true }</code></td>
+<td>HP 下降时使用它的 <code>effects</code></td>
+</tr>
+<tr>
+<td><code>{ "trigger": "status", "consume": true }</code></td>
+<td>陷入某种状态时使用它的 <code>effects</code></td>
+</tr>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 25, "consume": true, "stageBoost": { "stat": "attack", "stages": 1 } }</code></td>
+<td>提升一项能力</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "endOfTurn", "healPercent": 6 }</code></td>
+<td>回合结束时治疗</td>
+</tr>
+<tr>
+<td><code>{ "boost": { "type": "fire", "multiplier": 1.2 } }</code></td>
+<td>强化一种属性</td>
+</tr>
+<tr>
+<td><code>{ "categoryBoost": { "category": "physical", "multiplier": 1.5 } }</code></td>
+<td>强化物理或特殊招式</td>
+</tr>
+<tr>
+<td><code>{ "damageMultiplier": 1.3, "recoilPercent": 10 }</code></td>
+<td>伤害更高，但有反作用力</td>
+</tr>
+<tr>
+<td><code>{ "contactDamagePercent": 17 }</code></td>
+<td>伤害碰到它的人</td>
+</tr>
+<tr>
+<td><code>{ "surviveAtFull": true }</code></td>
+<td>HP 全满时能撑住一击</td>
+</tr>
+<tr>
+<td><code>{ "shareExperience": 50 }</code></td>
+<td>即使没有战斗也能获得经验值</td>
+</tr>
+</tbody>
+</table>
+<h2 id="训练家">训练家</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.name.rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"class"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"gender"</span><span class="p">:</span><span class="w"> </span><span class="s2">"male"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"ai"</span><span class="p">:</span><span class="w"> </span><span class="s2">"smart"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"reward"</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"party"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pidgeotto"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nature"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jolly"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nickname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"羽翼"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"bag"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"potion"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"dialogue"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"intro"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.dialogue.rival_blue.intro"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>队伍的每个成员都接受 <code>species</code>、<code>level</code>、<code>nature</code>、<code>ivs</code>、<code>nickname</code>、<code>moves</code>、<code>ability</code>、<code>gender</code>、<code>heldItem</code>。<code>activePerSide: 2</code> 让他的战斗成为双打。道馆馆主或冠军还有 <code>"obedienceLevel": 20</code>：当玩家获得他的徽章时，宝可梦服从到这个等级为止（从 1 到 <code>maxLevel</code>）。</p>
+<h2 id="地图建筑商店任务">地图、建筑、商店、任务</h2>
+<p>它们在使用的地方讲解：<a href="10-world.html">地图和建筑</a>、<a href="11-places-and-people.html#商店">商店</a>、<a href="11-places-and-people.html#任务">任务</a>、<a href="12-game-loop.html#新游戏">新游戏</a>。</p>
+<h2 id="config-文件夹">config 文件夹</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>包含</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>types.json</code></td>
+<td>属性和相克关系：<code>"fire": { "grass": 2, "water": 0.5 }</code>；缺少的就是 1，0 表示免疫</td>
+</tr>
+<tr>
+<td><code>natures.json</code></td>
+<td><code>{ "id": "adamant", "increase": "attack", "decrease": "spAttack" }</code></td>
+</tr>
+<tr>
+<td><code>growth_rates.json</code></td>
+<td>每个等级所需的总经验值</td>
+</tr>
+<tr>
+<td><code>game.json</code></td>
+<td>队伍、招式、盒子、叠数、IV、EV、初始亲密度、<code>maxLevel</code>、<code>shinyOdds</code>、蛋</td>
+</tr>
+<tr>
+<td><code>battle.json</code></td>
+<td>伤害、会心一击、状态、捕获、AI、双打战斗、天气、场地、状态免疫</td>
+</tr>
+<tr>
+<td><code>world.json</code></td>
+<td>tile、一天中的时间、标记、飞行点、战败、时钟、出售价格</td>
+</tr>
+<tr>
+<td><code>newgame.json</code></td>
+<td>玩家以什么开始</td>
+</tr>
+</tbody>
+</table>
+<p><code>shinyOdds</code> 默认是 0（没有异色）：把它设成 4096 就有了。</p>
+<h3 id="gamejson">game.json</h3>
+<p>它们全都是可选的。</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>默认</th>
+<th>调节什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxPartySize</code>、<code>maxMoves</code></td>
+<td>6、4</td>
+<td>队伍，以及每只宝可梦的招式</td>
+</tr>
+<tr>
+<td><code>maxItemStack</code></td>
+<td>99</td>
+<td>背包里相同的道具最多有多少个</td>
+</tr>
+<tr>
+<td><code>pcBoxCount</code>、<code>pcBoxSize</code></td>
+<td>8、30</td>
+<td>电脑的盒子</td>
+</tr>
+<tr>
+<td><code>maxLevel</code></td>
+<td>100</td>
+<td>最高等级</td>
+</tr>
+<tr>
+<td><code>maxIv</code>、<code>maxEvPerStat</code>、<code>maxEvTotal</code></td>
+<td>31、252、510</td>
+<td>IV 和 EV</td>
+</tr>
+<tr>
+<td><code>natureIncreasePercent</code>、<code>natureDecreasePercent</code></td>
+<td>110、90</td>
+<td>性格的影响程度</td>
+</tr>
+<tr>
+<td><code>baseFriendship</code></td>
+<td>70</td>
+<td>初始亲密度</td>
+</tr>
+<tr>
+<td><code>shinyOdds</code></td>
+<td>0</td>
+<td>每 N 只出一只异色</td>
+</tr>
+<tr>
+<td><code>defaultHatchSteps</code></td>
+<td>1280</td>
+<td>一颗蛋需要的步数，如果种类没有指定</td>
+</tr>
+<tr>
+<td><code>eggCheckSteps</code></td>
+<td>256</td>
+<td>培育屋每隔多少步尝试产一次蛋</td>
+</tr>
+<tr>
+<td><code>eggSameSpeciesPercent</code>、<code>eggDifferentSpeciesPercent</code></td>
+<td>70、50</td>
+<td>产蛋的概率</td>
+</tr>
+<tr>
+<td><code>eggInheritedIvs</code></td>
+<td>3</td>
+<td>从父母继承的 IV</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUp</code></td>
+<td><code>[{below:100,gain:5},{below:200,gain:4}]</code></td>
+<td>升级时获得的亲密度：采用第一个 <code>below</code> 高于当前亲密度的档位</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUpOtherwise</code></td>
+<td>3</td>
+<td>没有任何档位适用时获得的亲密度</td>
+</tr>
+<tr>
+<td><code>friendshipOnFaint</code>、<code>friendshipOnHatch</code></td>
+<td>-1、120</td>
+<td>宝可梦倒下时的亲密度；刚孵化的宝可梦的最低亲密度</td>
+</tr>
+<tr>
+<td><code>hallOfFameMoney</code>、<code>hallOfFameBadge</code></td>
+<td>20000、<code>champion</code></td>
+<td>名人堂的奖金和徽章</td>
+</tr>
+<tr>
+<td><code>dayCareCapacity</code></td>
+<td>2</td>
+<td>培育屋能容纳多少只宝可梦</td>
+</tr>
+<tr>
+<td><code>baseObedienceLevel</code></td>
+<td>10</td>
+<td>游戏开始时的服从等级</td>
+</tr>
+<tr>
+<td><code>statBaseMultiplier</code>、<code>statEvDivisor</code>、<code>statLevelDivisor</code></td>
+<td>2、4、100</td>
+<td>能力值公式：<code>(倍数·base + IV + EV/EV 除数)·等级/等级除数</code></td>
+</tr>
+<tr>
+<td><code>hpLevelBonus</code>、<code>statFlatBonus</code></td>
+<td>10、5</td>
+<td>HP 的加成（再加上等级）和其他能力值的加成</td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlejson">battle.json</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>调节什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stabMultiplier</code>、<code>criticalMultiplier</code>、<code>criticalStageDenominators</code></td>
+<td>属性一致加成和会心一击</td>
+</tr>
+<tr>
+<td><code>randomDamageMinPercent</code>、<code>randomDamageMaxPercent</code></td>
+<td>伤害的随机波动</td>
+</tr>
+<tr>
+<td><code>statStageLimit</code>、<code>burnAttackMultiplier</code></td>
+<td>能力提升的上限、灼伤的惩罚</td>
+</tr>
+<tr>
+<td><code>paralysisFullParalysisPercent</code>、<code>thawPercent</code>、<code>sleepMinTurns</code>、<code>sleepMaxTurns</code></td>
+<td>麻痹、冰冻、睡眠</td>
+</tr>
+<tr>
+<td><code>burnDamageDenominator</code>、<code>poisonDamageDenominator</code>、<code>badPoisonDamageDenominator</code>、<code>trapDamageDenominator</code></td>
+<td>回合结束的伤害：最大 HP 除以这个数</td>
+</tr>
+<tr>
+<td><code>confusionMinTurns</code>、<code>confusionMaxTurns</code>、<code>confusionSelfHitPercent</code>、<code>confusionSelfHitPower</code></td>
+<td>混乱</td>
+</tr>
+<tr>
+<td><code>infatuationImmobilizePercent</code></td>
+<td>着迷</td>
+</tr>
+<tr>
+<td><code>catchSleepFreezeBonus</code>、<code>catchOtherStatusBonus</code></td>
+<td>捕获：状态的加成</td>
+</tr>
+<tr>
+<td><code>catchShakes</code>、<code>catchGuaranteedAbove</code>、<code>catchShakeNumerator</code>、<code>catchShakeDenominator</code>、<code>catchRollRange</code></td>
+<td>捕获公式：需要的摇晃次数、超过它就必定成功的值，以及每次摇晃概率的常数</td>
+</tr>
+<tr>
+<td><code>escapeSpeedFactor</code>、<code>escapeAttemptBonus</code>、<code>escapeRollRange</code></td>
+<td>逃跑公式</td>
+</tr>
+<tr>
+<td><code>experienceDivisor</code>、<code>trainerExperiencePercent</code></td>
+<td>经验值：<code>baseExp·等级/除数</code>，以及对战训练家时的百分比（150 = ×1.5）</td>
+</tr>
+<tr>
+<td><code>customStatuses</code></td>
+<td>新状态的 id，它们的行为由你用代码编写（<a href="06-battles.html#异常状态">说明</a>）</td>
+</tr>
+<tr>
+<td><code>aiSwitchThreatMultiplier</code>、<code>aiSwitchChancePercent</code>、<code>aiHealBelowPercent</code></td>
+<td><code>smart</code> 的行为</td>
+</tr>
+<tr>
+<td><code>activePerSide</code>、<code>spreadDamageMultiplier</code></td>
+<td>双打战斗</td>
+</tr>
+<tr>
+<td><code>struggleMove</code></td>
+<td>PP 用完时使用的招式</td>
+</tr>
+<tr>
+<td><code>weathers</code></td>
+<td>按 id：<code>turns</code>、<code>damageMultipliers</code>、<code>residualDenominator</code>、<code>immuneTypes</code></td>
+</tr>
+<tr>
+<td><code>terrains</code></td>
+<td>按 id：<code>turns</code>、<code>damageMultipliers</code>、<code>healDenominator</code>、<code>blockedStatuses</code></td>
+</tr>
+<tr>
+<td><code>groundedExceptType</code></td>
+<td>不接触地面、忽略场地的那个属性</td>
+</tr>
+<tr>
+<td><code>statusImmunities</code></td>
+<td>哪些属性不会陷入每种状态</td>
+</tr>
+</tbody>
+</table>
+<h2 id="语言">语言</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"简体中文"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"texts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"ember"</span><span class="p">:</span><span class="w"> </span><span class="s2">"火花"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>嵌套结构会变成键 <code>move.ember</code>；占位符写成 <code>{name}</code>。要添加新语言，就添加 <code>locales/&lt;代码&gt;.json</code>。英语是后备语言。</p>
+<h2 id="检查清单">检查清单</h2>
+<table>
+<thead>
+<tr>
+<th>如果你添加……</th>
+<th>记得……</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一个种类</td>
+<td><code>species.&lt;id&gt;</code>、<code>species_description.&lt;id&gt;</code>，以及每个新蛋组的 <code>egg_group.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>一个招式</td>
+<td><code>move.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>一个特性</td>
+<td>名字、描述，并把它分配给一个种类</td>
+</tr>
+<tr>
+<td>一个道具</td>
+<td><code>item.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>一个训练家</td>
+<td>名字、职业、台词，并把他放到一张地图上</td>
+</tr>
+<tr>
+<td>一张地图或一栋建筑</td>
+<td>名字，并用一个出口把它连起来</td>
+</tr>
+</tbody>
+</table>
+<p>如果有什么不一致（一个不存在的招式、一扇在建筑之外的门），启动就会失败，并指出文件和问题。</p>
+<p>示例：<code>data_repository_example</code>。</p>
+<p>继续：<a href="10-world.html">10. 世界</a></p>
+<div class="pager"><a href="../guide/08-saving.html">← 8. 保存和读取</a><a href="../guide/10-world.html">10. 世界 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

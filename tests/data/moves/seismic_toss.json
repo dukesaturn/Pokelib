@@ -1,0 +1,15 @@
+{
+  "id": "seismic_toss",
+  "type": "fighting",
+  "category": "physical",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "fixedDamage",
+      "level": true
+    }
+  ]
+}

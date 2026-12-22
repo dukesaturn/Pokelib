@@ -1,0 +1,18 @@
+{
+  "language": "it",
+  "messageSeconds": 1.1,
+  "stepSeconds": 0.16,
+  "worldCamera": {
+    "height": 8.8,
+    "distance": 10.6,
+    "fov": 32.0
+  },
+  "arenaCamera": {
+    "x": 4.4,
+    "y": 3.6,
+    "z": 8.8,
+    "fov": 45.0,
+    "sway": 0.8
+  },
+  "playerName": "Ryo"
+}

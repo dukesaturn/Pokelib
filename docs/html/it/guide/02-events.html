@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2. Eventi: le regole del gioco · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../en/guide/02-events.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../fr/guide/02-events.html">🇫🇷 Français</a></li><li><a href="../../es/guide/02-events.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/02-events.html">🇵🇹 Português</a></li><li><a href="../../de/guide/02-events.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/02-events.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/02-events.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a class="cur" href="../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Reference</a></li>
+<li><a href="../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="2-eventi-le-regole-del-gioco">2. Eventi: le regole del gioco</h1>
+<p><a href="../00-index.html">Indice</a> · <a href="../reference/07-events.html">Reference degli eventi</a></p>
+<p>Un evento è una piccola classe che dice <strong>cosa succede in un certo momento</strong>: quando vinci, quando compri, quando entri in una mappa. La libreria ne registra 46 già pronti. Li puoi sostituire, estendere o affiancare con i tuoi.</p>
+<p>È il modo principale per rendere il gioco tuo senza toccare la libreria.</p>
+<h2 id="come-funziona">Come funziona</h2>
+<pre class="mermaid">flowchart LR
+    tu[&quot;Il tuo gioco: shops().buy&quot;] --&gt; servizio[&quot;Il servizio controlla che si possa&quot;]
+    servizio --&gt; evento[&quot;Evento shop_bought&quot;]
+    evento --&gt; effetto[&quot;Soldi e strumenti si muovono&quot;]
+</pre>
+<p>Il servizio controlla. L'evento agisce. Se cambi l'evento, cambi la regola.</p>
+<h2 id="il-tuo-primo-evento">Il tuo primo evento</h2>
+<p>Tre passi: scrivi la classe, registrala all'avvio, lascia che parta.</p>
+<div class="codehilite"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">"pokelib/events/StandardEvents.hpp"</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">SconfittaGentile</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">DefeatEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">::</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">c</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">healAll</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">-&gt;</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">SconfittaGentile</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>Da ora perdere non costa soldi e non ti sposta.</p>
+<table>
+<thead>
+<tr>
+<th>Metodo</th>
+<th>Quando usarlo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>replace</code></td>
+<td>per un id che esiste già (tutti quelli standard)</td>
+</tr>
+<tr>
+<td><code>add</code></td>
+<td>per un id nuovo, tuo. Errore se c'è già</td>
+</tr>
+<tr>
+<td><code>run(player, id, soggetto)</code></td>
+<td>per farlo partire a mano. Errore se l'id non esiste</td>
+</tr>
+</tbody>
+</table>
+<p>Registra i tuoi eventi <strong>subito dopo <code>createGameContext</code></strong>, prima di <code>newGame</code> e di caricare una partita.</p>
+<h2 id="cosa-ti-arriva-in-run">Cosa ti arriva in <code>run</code></h2>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Cos'è</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>c.game</code></td>
+<td>tutti i servizi</td>
+</tr>
+<tr>
+<td><code>c.player</code></td>
+<td>il giocatore</td>
+</tr>
+<tr>
+<td><code>c.subject</code></td>
+<td>di cosa si parla: specie, strumento, mappa, allenatore</td>
+</tr>
+<tr>
+<td><code>c.index</code></td>
+<td>il posto in squadra, quando serve</td>
+</tr>
+<tr>
+<td><code>c.amount</code></td>
+<td>una quantità, per esempio quanti ne hai comprati</td>
+</tr>
+</tbody>
+</table>
+<h2 id="aggiungere-senza-perdere-la-regola-di-base">Aggiungere senza perdere la regola di base</h2>
+<p><code>replace</code> butta via la regola di serie. Per tenerla, chiamala dal tuo evento:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MusicaDiMappa</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">MapEnterEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">::</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">base_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">c</span><span class="p">);</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"musica di "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">subject</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">pokelib</span><span class="o">::</span><span class="n">MapEnterEvent</span><span class="w"> </span><span class="n">base_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">-&gt;</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">MusicaDiMappa</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>Ogni id ha <strong>un solo evento</strong>. Se vuoi due reazioni, mettile nella stessa classe.</p>
+<h2 id="dare-al-tuo-evento-ciò-che-gli-serve">Dare al tuo evento ciò che gli serve</h2>
+<p>Il tuo evento è un oggetto tuo: passagli nel costruttore il tuo sistema audio, i menu, quello che vuoi.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">Suoni</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">suona</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">nome</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"suono "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">nome</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FanfaraMedaglia</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">explicit</span><span class="w"> </span><span class="n">FanfaraMedaglia</span><span class="p">(</span><span class="n">Suoni</span><span class="o">&amp;</span><span class="w"> </span><span class="n">suoni</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">suoni_</span><span class="p">(</span><span class="n">suoni</span><span class="p">)</span><span class="w"> </span><span class="p">{}</span>
+
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">BadgeEarnedEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">::</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">base_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">c</span><span class="p">);</span>
+<span class="w">        </span><span class="n">suoni_</span><span class="p">.</span><span class="n">suona</span><span class="p">(</span><span class="s">"medaglia_"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">subject</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">Suoni</span><span class="o">&amp;</span><span class="w"> </span><span class="n">suoni_</span><span class="p">;</span>
+<span class="w">    </span><span class="n">pokelib</span><span class="o">::</span><span class="n">BadgeEarnedEvent</span><span class="w"> </span><span class="n">base_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">Suoni</span><span class="w"> </span><span class="n">suoni</span><span class="p">;</span>
+<span class="n">game</span><span class="o">-&gt;</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">FanfaraMedaglia</span><span class="o">&gt;</span><span class="p">(</span><span class="n">suoni</span><span class="p">));</span>
+</code></pre></div>
+
+<p><code>suoni</code> deve vivere quanto <code>game</code>.</p>
+<h2 id="quali-momenti-esistono">Quali momenti esistono</h2>
+<p>L'id <code>shop_bought</code> corrisponde alla classe <code>pokelib::ShopBoughtEvent</code>, con la costante <code>kId</code>. Vale per tutti.</p>
+<h3 id="quelli-che-contengono-una-regola">Quelli che contengono una regola</h3>
+<p>Se li sostituisci, <strong>quella cosa la devi fare tu</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Parte quando</th>
+<th>Regola di serie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new_game</code></td>
+<td><code>newGame</code></td>
+<td>dotazione di <code>newgame.json</code></td>
+</tr>
+<tr>
+<td><code>defeat</code></td>
+<td><code>defeat().resolve</code></td>
+<td>toglie soldi, cura, ti riporta indietro</td>
+</tr>
+<tr>
+<td><code>victory</code></td>
+<td>batti un allenatore</td>
+<td>evoluzioni, flag, medaglia</td>
+</tr>
+<tr>
+<td><code>wild_victory</code>, <code>caught</code>, <code>fled</code></td>
+<td>finisce una lotta selvatica</td>
+<td>evoluzioni</td>
+</tr>
+<tr>
+<td><code>level_up</code></td>
+<td>sale un livello</td>
+<td>amicizia in più</td>
+</tr>
+<tr>
+<td><code>pokemon_fainted</code></td>
+<td>uno dei tuoi va KO</td>
+<td>amicizia -1</td>
+</tr>
+<tr>
+<td><code>evolution</code></td>
+<td>un'evoluzione</td>
+<td>Pokédex</td>
+</tr>
+<tr>
+<td><code>step_taken</code></td>
+<td>un passo</td>
+<td>pensione e uova</td>
+</tr>
+<tr>
+<td><code>egg_hatched</code></td>
+<td>un uovo si schiude</td>
+<td>Pokédex, amicizia 120</td>
+</tr>
+<tr>
+<td><code>shop_bought</code>, <code>shop_sold</code></td>
+<td><code>shops().buy</code>, <code>sell</code></td>
+<td>soldi e strumenti si muovono</td>
+</tr>
+<tr>
+<td><code>center_healed</code></td>
+<td><code>center().heal</code></td>
+<td>cura e ricorda il Centro</td>
+</tr>
+<tr>
+<td><code>pc_deposit</code>, <code>pc_withdraw</code></td>
+<td><code>center().deposit</code>, <code>withdraw</code></td>
+<td>sposta il Pokémon</td>
+</tr>
+<tr>
+<td><code>quest_started</code>, <code>quest_completed</code></td>
+<td><code>quests()</code></td>
+<td>avvia, premia e chiude</td>
+</tr>
+<tr>
+<td><code>pokemon_received</code>, <code>trade_completed</code></td>
+<td>regali e scambi</td>
+<td>Pokédex</td>
+</tr>
+<tr>
+<td><code>starter_chosen</code></td>
+<td><code>gifts().chooseStarter</code></td>
+<td>flag <code>has_starter</code></td>
+</tr>
+<tr>
+<td><code>map_enter</code></td>
+<td>arrivi su una mappa</td>
+<td>mappa visitata, utile al Volo</td>
+</tr>
+<tr>
+<td><code>building_enter</code>, <code>building_exit</code>, <code>fly_to</code></td>
+<td>edifici e Volo</td>
+<td>gira il giocatore; <code>fly_to</code> lo sposta anche a destinazione</td>
+</tr>
+<tr>
+<td><code>game_loaded</code></td>
+<td>carichi una partita</td>
+<td>se la mappa non esiste più, torni all'inizio</td>
+</tr>
+<tr>
+<td><code>item_found</code></td>
+<td>raccogli uno strumento da terra</td>
+<td>lo mette nello zaino o, se è pieno, nel PC</td>
+</tr>
+<tr>
+<td><code>badge_earned</code></td>
+<td>medaglia nuova</td>
+<td>alza l'obbedienza (il livello viene dal capopalestra)</td>
+</tr>
+<tr>
+<td><code>pc_opened</code></td>
+<td><code>center().openPc</code></td>
+<td>apre il PC sul box che ha posto</td>
+</tr>
+<tr>
+<td><code>heal_party</code>, <code>hall_of_fame</code></td>
+<td>li metti su una mappa</td>
+<td>cura; premi della Lega</td>
+</tr>
+</tbody>
+</table>
+<h3 id="quelli-pronti-da-riempire">Quelli pronti da riempire</h3>
+<p>Di serie non fanno niente. Sono i posti per testi, suoni, scene e obiettivi, e si possono <a href="#osservare-gli-eventi-dal-gioco">osservare</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Parte quando</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>map_exit</code></td>
+<td>lasci una mappa</td>
+</tr>
+<tr>
+<td><code>talk</code></td>
+<td>parli con qualcuno</td>
+</tr>
+<tr>
+<td><code>status_applied</code>, <code>status_cured</code></td>
+<td>un tuo Pokémon prende o perde uno stato in lotta (<code>subject</code> è l'id dello stato)</td>
+</tr>
+<tr>
+<td><code>shiny_found</code></td>
+<td>compare un cromatico</td>
+</tr>
+<tr>
+<td><code>trainer_challenged</code></td>
+<td>inizia una sfida</td>
+</tr>
+<tr>
+<td><code>game_won</code></td>
+<td>Lega vinta</td>
+</tr>
+<tr>
+<td><code>level_cap_reached</code>, <code>move_learn_requested</code></td>
+<td>livello massimo, mossa in attesa</td>
+</tr>
+<tr>
+<td><code>friendship_changed</code>, <code>item_used</code></td>
+<td>amicizia, strumento usato</td>
+</tr>
+<tr>
+<td><code>field_move_used</code></td>
+<td>Surf e simili</td>
+</tr>
+<tr>
+<td><code>time_of_day_changed</code></td>
+<td>cambia la fascia oraria</td>
+</tr>
+<tr>
+<td><code>story_flag_set</code>, <code>game_saved</code></td>
+<td>flag nuovo, salvataggio</td>
+</tr>
+</tbody>
+</table>
+<h2 id="osservare-gli-eventi-dal-gioco">Osservare gli eventi dal gioco</h2>
+<p>Anche gli eventi vuoti si possono osservare: il gioco si iscrive e riceve una notifica <strong>dopo</strong> ogni evento, qualunque sia, con id, <code>subject</code>, <code>index</code> e <code>amount</code>.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">handle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">events</span><span class="p">().</span><span class="n">addObserver</span><span class="p">(</span>
+<span class="w">    </span><span class="p">[](</span><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">EventNotice</span><span class="o">&amp;</span><span class="w"> </span><span class="n">notice</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">notice</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"badge_earned"</span><span class="p">)</span>
+<span class="w">            </span><span class="n">mostraMedaglia</span><span class="p">(</span><span class="n">notice</span><span class="p">.</span><span class="n">subject</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">notice</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"map_enter"</span><span class="p">)</span>
+<span class="w">            </span><span class="n">cambiaMusica</span><span class="p">(</span><span class="n">notice</span><span class="p">.</span><span class="n">subject</span><span class="p">);</span>
+<span class="w">    </span><span class="p">});</span>
+</code></pre></div>
+
+<p><code>removeObserver(handle)</code> la toglie. La funzione gira sul thread che ha lanciato l'evento: con <code>battleSessions()</code> quelli della lotta partono dal thread della lotta, quindi accoda i messaggi invece di disegnare lì.</p>
+<h2 id="perché-il-mio-evento-non-parte">Perché il mio evento non parte?</h2>
+<p>Gli eventi partono dai <strong>servizi</strong>. Chiamando i modelli o i livelli bassi li salti.</p>
+<table>
+<thead>
+<tr>
+<th>Se chiami</th>
+<th>Non parte</th>
+<th>Chiama invece</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pokemon.evolveTo</code></td>
+<td><code>evolution</code></td>
+<td><code>evolutions().evolve</code></td>
+</tr>
+<tr>
+<td><code>pokemon.changeFriendship</code></td>
+<td><code>friendship_changed</code></td>
+<td><code>friendship().change</code></td>
+</tr>
+<tr>
+<td><code>player.receivePokemon</code></td>
+<td><code>pokemon_received</code></td>
+<td><code>gifts().give</code></td>
+</tr>
+<tr>
+<td><code>player.depositToPc</code></td>
+<td><code>pc_deposit</code></td>
+<td><code>center().deposit</code></td>
+</tr>
+<tr>
+<td><code>player.setFlag</code></td>
+<td><code>story_flag_set</code></td>
+<td><code>story().set</code></td>
+</tr>
+<tr>
+<td><code>world().move</code></td>
+<td><code>step_taken</code>, <code>map_enter</code></td>
+<td><code>exploration().step</code></td>
+</tr>
+<tr>
+<td><code>itemService().useFromBag</code></td>
+<td><code>item_used</code></td>
+<td><code>itemService().useOnParty</code></td>
+</tr>
+<tr>
+<td><code>battleEngine().run</code> contro selvatici</td>
+<td><code>wild_victory</code>, <code>caught</code>, <code>fled</code></td>
+<td>aggiungi <code>exploration().finishWild</code></td>
+</tr>
+<tr>
+<td><code>saveService().save</code></td>
+<td><code>game_saved</code></td>
+<td><code>saveService().saveGame</code></td>
+</tr>
+</tbody>
+</table>
+<p>Con <code>battleSessions()</code> la lotta gira su un altro thread, e così gli eventi che partono durante la lotta.</p>
+<h2 id="eventi-sulla-mappa">Eventi sulla mappa</h2>
+<p>Sono eventi con un id tuo, scritto nel file della mappa: un cartello, un incontro di storia, lo starter. Vedi <a href="11-places-and-people.html#eventi">Persone, posti e storia</a>.</p>
+<h2 id="gli-altri-due-eventi">Gli altri due «eventi»</h2>
+<table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Cos'è</th>
+<th>Dove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BattleEvent</code></td>
+<td>un messaggio della lotta («ha usato Braciere») da mostrare</td>
+<td><a href="06-battles.html#mostrare-gli-eventi">Lotte</a></td>
+</tr>
+<tr>
+<td><code>IDescriptiveEvent</code></td>
+<td>una scena a mondo fermo (introduzione, cerimonia)</td>
+<td><a href="11-places-and-people.html#scene-che-fermano-il-mondo">Scene</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="cambiare-il-resto">Cambiare il resto</h2>
+<p>Gli eventi coprono le regole. Per tutto il resto:</p>
+<table>
+<thead>
+<tr>
+<th>Voglio cambiare</th>
+<th>Come</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>numeri, specie, mappe, testi</td>
+<td>i <a href="09-your-content.html">dati JSON</a></td>
+</tr>
+<tr>
+<td>le scelte in lotta</td>
+<td>il tuo <code>IBattleController</code></td>
+</tr>
+<tr>
+<td>l'IA avversaria</td>
+<td><code>battleAis().add</code>, <a href="06-battles.html#lavversario-lia">qui</a></td>
+</tr>
+<tr>
+<td>quando un'azione è permessa</td>
+<td>una tua classe <a href="../reference/00-index.html#linvolucro">che avvolge il servizio</a></td>
+</tr>
+</tbody>
+</table>
+<p>I servizi non si possono sostituire dentro la libreria: <code>createGameContext</code> li crea da sé.</p>
+<p>Avanti: <a href="03-pokemon.html">3. Pokémon</a></p>
+<div class="pager"><a href="../guide/01-first-steps.html">← 1. Primi passi</a><a href="../guide/03-pokemon.html">3. Pokémon →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

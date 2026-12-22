@@ -1,0 +1,11 @@
+{
+  "id": "sleep_talk",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 10,
+  "priority": 0,
+  "target": "self",
+  "effects": []
+}

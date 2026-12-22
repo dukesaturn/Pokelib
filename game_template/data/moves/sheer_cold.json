@@ -1,0 +1,14 @@
+{
+  "id": "sheer_cold",
+  "type": "ice",
+  "category": "special",
+  "power": 0,
+  "accuracy": 30,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "ohko"
+    }
+  ]
+}

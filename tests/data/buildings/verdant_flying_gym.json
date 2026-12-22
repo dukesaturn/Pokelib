@@ -1,0 +1,16 @@
+{
+  "id": "verdant_flying_gym",
+  "nameKey": "building.name.verdant_flying_gym",
+  "kind": "gym",
+  "width": 10,
+  "height": 7,
+  "door": {
+    "x": 5,
+    "y": 6
+  },
+  "interior": {
+    "map": "verdant_flying_gym_inside",
+    "x": 8,
+    "y": 10
+  }
+}

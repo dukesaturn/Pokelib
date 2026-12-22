@@ -1,0 +1,17 @@
+{
+  "id": "constrict",
+  "type": "normal",
+  "category": "physical",
+  "power": 10,
+  "accuracy": 100,
+  "pp": 35,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": -1,
+      "chance": 10
+    }
+  ]
+}

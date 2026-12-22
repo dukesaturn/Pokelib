@@ -1,0 +1,12 @@
+{
+  "id": "master_ball",
+  "category": "ball",
+  "price": 0,
+  "effects": [
+    {
+      "type": "catch",
+      "multiplier": 255.0,
+      "guaranteed": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "vulpix",
+  "dex": 37,
+  "malePercent": 25,
+  "abilities": [
+    "flame_body"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 6,
+  "weightHg": 99,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 38,
+    "attack": 41,
+    "defense": 40,
+    "spAttack": 50,
+    "spDefense": 65,
+    "speed": 65
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 60,
+  "catchRate": 190,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 8,
+      "move": "quick_attack"
+    },
+    {
+      "level": 16,
+      "move": "will_o_wisp"
+    },
+    {
+      "level": 24,
+      "move": "fire_fang"
+    }
+  ],
+  "machines": [
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "ninetales",
+      "item": "fire_stone"
+    }
+  ]
+}

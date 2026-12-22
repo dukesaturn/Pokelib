@@ -1,0 +1,36 @@
+{
+  "id": "marlow_mart_inside",
+  "nameKey": "building.name.marlow_mart",
+  "width": 14,
+  "height": 10,
+  "rows": [
+    "WWWWWWWWWWWWWW",
+    "W_______WWWWWW",
+    "WWWW_________W",
+    "W_____WW__WW_W",
+    "WWWW__WW__WW_W",
+    "W_____WW__WW_W",
+    "W_____WW__WW_W",
+    "WW___________W",
+    "WWW__________W",
+    "WWWWWWWWWWWWWW"
+  ],
+  "talkers": [
+    {
+      "id": "clerk",
+      "text": "talk.mart.clerk",
+      "x": 3,
+      "y": 3,
+      "facing": "right"
+    }
+  ],
+  "pickups": [
+    {
+      "id": "sample",
+      "item": "potion",
+      "quantity": 1,
+      "x": 11,
+      "y": 8
+    }
+  ]
+}

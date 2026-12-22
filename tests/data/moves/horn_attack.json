@@ -1,0 +1,10 @@
+{
+  "id": "horn_attack",
+  "type": "normal",
+  "category": "physical",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "effects": []
+}

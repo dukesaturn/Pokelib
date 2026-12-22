@@ -1,0 +1,18 @@
+{
+  "id": "barrier",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "target": "self",
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": 2,
+      "target": "self"
+    }
+  ]
+}

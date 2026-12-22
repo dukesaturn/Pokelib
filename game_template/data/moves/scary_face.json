@@ -1,0 +1,16 @@
+{
+  "id": "scary_face",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": -2
+    }
+  ]
+}

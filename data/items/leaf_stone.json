@@ -1,0 +1,10 @@
+{
+  "id": "leaf_stone",
+  "category": "evolution",
+  "price": 2100,
+  "effects": [
+    {
+      "type": "evolve"
+    }
+  ]
+}

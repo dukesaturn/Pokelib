@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6. 模型 · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../en/reference/06-models.html">🇬🇧 English</a></li><li><a href="../../it/reference/06-models.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/06-models.html">🇫🇷 Français</a></li><li><a href="../../es/reference/06-models.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/06-models.html">🇵🇹 Português</a></li><li><a href="../../de/reference/06-models.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/06-models.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib 文档</a></li>
+<li><a href="../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">通用原语</a></li>
+<li><a href="../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../guide/10-world.html">10. 世界</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. 参考</a></li>
+<li><a href="../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../reference/04-world.html">4. 世界</a></li>
+<li><a href="../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a class="cur" href="../reference/06-models.html">6. 模型</a></li>
+<li><a href="../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="6-模型">6. 模型</h1>
+<p><a href="00-index.html">← 参考</a> · <a href="../../it/reference/06-models.html">Italiano</a> · <a href="../../en/reference/06-models.html">English</a> · <a href="../../fr/reference/06-models.html">Français</a> · <a href="../../es/reference/06-models.html">Español</a> · <a href="../../de/reference/06-models.html">Deutsch</a> · <a href="../../ja/reference/06-models.html">日本語</a></p>
+<p>模型是服务交给你的对象。它们不能被替换：由库创建。要添加你自己的信息，可以用标记、<code>GameState::setSetting</code>，或者另外维护一张你自己的 map。</p>
+<p><strong>本页内容</strong></p>
+<table>
+<thead>
+<tr>
+<th>条目</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#pokemon">Pokemon</a></td>
+<td>一只活着的宝可梦</td>
+</tr>
+<tr>
+<td><a href="#trainer-player-npc">Trainer, Player, Npc</a></td>
+<td>训练家和玩家</td>
+</tr>
+<tr>
+<td><a href="#bag-pcstorage-daycare-pokedex">Bag, PcStorage, DayCare, Pokedex</a></td>
+<td>背包、电脑、培育屋和图鉴</td>
+</tr>
+<tr>
+<td><a href="#gamestate">GameState</a></td>
+<td>会被保存的游戏进程</td>
+</tr>
+<tr>
+<td><a href="#游戏数据">游戏数据</a></td>
+<td>只读，来自 <code>data()</code></td>
+</tr>
+<tr>
+<td><a href="#世界">世界</a></td>
+<td>位置、方向和地图视图</td>
+</tr>
+<tr>
+<td><a href="#战斗">战斗</a></td>
+<td>0 号一方是你，1 号一方是对手</td>
+</tr>
+<tr>
+<td><a href="#错误">错误</a></td>
+<td>越界的索引和负的数量会抛出标准异常</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemon">Pokemon</h2>
+<p>一只活着的宝可梦。用 <code>pokemonFactory()</code> 创建。</p>
+<table>
+<thead>
+<tr>
+<th>分组</th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>身份</td>
+<td><code>species</code>、<code>baseSpecies</code>、<code>nature</code>、<code>nickname</code>、<code>setNickname</code>、<code>gender</code>、<code>abilityId</code>、<code>shiny</code>、<code>ownerId</code>、<code>originalTrainerId</code>、<code>originalTrainerName</code>、<code>originalTrainerNumber</code></td>
+</tr>
+<tr>
+<td>成长</td>
+<td><code>level</code>、<code>maxLevel</code>、<code>experience</code>、<code>experienceForNextLevel</code>、<code>gainExperience</code></td>
+</tr>
+<tr>
+<td>能力值</td>
+<td><code>stats</code>、<code>stat</code>、<code>ivs</code>、<code>evs</code>、<code>ev</code>、<code>totalEvs</code>、<code>addEv</code></td>
+</tr>
+<tr>
+<td>健康</td>
+<td><code>hp</code>、<code>maxHp</code>、<code>isFainted</code>、<code>takeDamage</code>、<code>heal</code>、<code>revive</code>、<code>restoreFully</code></td>
+</tr>
+<tr>
+<td>状态</td>
+<td><code>status</code>、<code>canHaveStatus</code>、<code>setStatus</code>、<code>clearStatus</code></td>
+</tr>
+<tr>
+<td>招式</td>
+<td><code>moves</code>、<code>knowsMove</code>、<code>canLearnByMachine</code>、<code>hasFreeMoveSlot</code>、<code>learnMove</code>、<code>replaceMove</code>、<code>canForgetMove</code>、<code>usePp</code>、<code>restorePp</code>、<code>raiseMaxPp</code>、<code>relearnableMoves</code></td>
+</tr>
+<tr>
+<td>等待中的招式</td>
+<td><code>pendingMoves</code>、<code>learnPendingMove</code>、<code>discardPendingMove</code></td>
+</tr>
+<tr>
+<td>道具和亲密度</td>
+<td><code>heldItemId</code>、<code>setHeldItem</code>、<code>friendship</code>、<code>changeFriendship</code></td>
+</tr>
+<tr>
+<td>蛋</td>
+<td><code>isEgg</code>、<code>eggSteps</code>、<code>stepEgg</code></td>
+</tr>
+<tr>
+<td>进化</td>
+<td><code>levelEvolution</code>、<code>itemEvolution</code>、<code>friendshipEvolution</code>、<code>tradeEvolution</code>、<code>evolveTo</code></td>
+</tr>
+<tr>
+<td>战斗</td>
+<td><code>transformInto</code>、<code>overrideMove</code>、<code>assumeForm</code>、<code>revertTransform</code>、<code>isTransformed</code>、<code>isBattleForm</code></td>
+</tr>
+<tr>
+<td>复制</td>
+<td><code>snapshot</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>你能用它做什么：</strong> 概要界面、经验条、「想要学一个招式」、招式回想。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">partyMember</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">pokemon</span><span class="p">.</span><span class="n">setNickname</span><span class="p">(</span><span class="s">"火焰"</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">pokemon</span><span class="p">.</span><span class="n">pendingMoves</span><span class="p">().</span><span class="n">empty</span><span class="p">())</span>
+<span class="w">    </span><span class="n">pokemon</span><span class="p">.</span><span class="n">learnPendingMove</span><span class="p">(</span><span class="n">pokemon</span><span class="p">.</span><span class="n">pendingMoves</span><span class="p">().</span><span class="n">front</span><span class="p">(),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<p>模型的方法不执行事件。要进化或改变亲密度，请用服务。</p>
+<h2 id="trainer-player-npc">Trainer, Player, Npc</h2>
+<p><code>Trainer</code> 是基类。</p>
+<table>
+<thead>
+<tr>
+<th>通用</th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>身份</td>
+<td><code>id</code>、<code>gender</code>、<code>setGender</code></td>
+</tr>
+<tr>
+<td>金钱和背包</td>
+<td><code>money</code>、<code>addMoney</code>、<code>spendMoney</code>、<code>bag</code></td>
+</tr>
+<tr>
+<td>队伍</td>
+<td><code>party</code>、<code>partyMember</code>、<code>partyFull</code>、<code>addToParty</code>、<code>removeFromParty</code>、<code>swapParty</code>、<code>firstAbleIndex</code>、<code>ableCount</code>、<code>hasAblePokemon</code>、<code>healAll</code></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>仅 <code>Player</code></th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>名字、训练家 ID 和收藏</td>
+<td><code>name</code>、<code>trainerNumber</code>、<code>setTrainerNumber</code>、<code>pokedex</code>、<code>pc</code>、<code>dayCare</code></td>
+</tr>
+<tr>
+<td>接收</td>
+<td><code>receivePokemon</code>、<code>depositToPc</code>、<code>withdrawFromPc</code></td>
+</tr>
+<tr>
+<td>徽章和标记</td>
+<td><code>addBadge</code>、<code>hasBadge</code>、<code>badges</code>、<code>flags</code>、<code>hasFlag</code>、<code>setFlag</code>、<code>clearFlag</code></td>
+</tr>
+<tr>
+<td>位置</td>
+<td><code>location</code>、<code>setLocation</code>、<code>facing</code>、<code>setFacing</code>、<code>front</code>、<code>lastCenter</code>、<code>setLastCenter</code></td>
+</tr>
+<tr>
+<td>服从和电脑</td>
+<td><code>obedienceLevel</code>、<code>setObedienceLevel</code>、<code>pcItems</code>（放进电脑的道具）</td>
+</tr>
+<tr>
+<td>世界</td>
+<td><code>visitedMaps</code>、<code>hasVisited</code>、<code>markVisited</code>、<code>repelSteps</code>、<code>setRepelSteps</code>、<code>tileChanges</code>、<code>changeTile</code></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>仅 <code>Npc</code></th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td><code>nameKey</code>、<code>trainerClass</code>、<code>reward</code>、<code>aiId</code>、<code>activePerSide</code>、<code>dialogueKey</code></td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="p">.</span><span class="n">swapParty</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">badge</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">badges</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">badge</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p>模型的 <code>setFlag</code> 不检查名字。<code>story().set</code> 会检查。</p>
+<h2 id="bag-pcstorage-daycare-pokedex">Bag, PcStorage, DayCare, Pokedex</h2>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Bag</code></td>
+<td><code>add</code>、<code>canAdd</code>、<code>remove</code>、<code>count</code>、<code>has</code>、<code>empty</code>、<code>pocket(fenlei)</code>、<code>entries</code></td>
+</tr>
+<tr>
+<td><code>PcStorage</code></td>
+<td><code>boxCount</code>、<code>boxSize</code>、<code>count</code>、<code>countInBox</code>、<code>isFull</code>、<code>at</code>、<code>deposit</code>、<code>depositAt</code>、<code>withdraw</code></td>
+</tr>
+<tr>
+<td><code>DayCare</code></td>
+<td><code>pokemon</code>、<code>full</code>、<code>empty</code>、<code>hasEgg</code>、<code>egg</code>、<code>steps</code></td>
+</tr>
+<tr>
+<td><code>Pokedex</code></td>
+<td><code>status</code>、<code>markSeen</code>、<code>markCaught</code>、<code>seenCount</code>、<code>caughtCount</code>、<code>totalSpecies</code>、<code>entries</code></td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">BagEntry</span><span class="o">&amp;</span><span class="w"> </span><span class="n">entry</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">pocket</span><span class="p">(</span><span class="n">ItemCategory</span><span class="o">::</span><span class="n">Ball</span><span class="p">))</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">entry</span><span class="p">.</span><span class="n">itemId</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" x"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">entry</span><span class="p">.</span><span class="n">quantity</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+<span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">caughtCount</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"/"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">totalSpecies</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="gamestate">GameState</h2>
+<p>整个游戏进程：它就是被保存的东西。它是一个容器，把玩家、游戏时间、世界时间和你的设置放在一起，所以保存只要一行。用 <code>newGame</code> 创建。完整的说明见<a href="../guide/00-concepts.html#gamestate整个游戏进程">库是怎么思考的</a>。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player</code></td>
+<td>玩家</td>
+</tr>
+<tr>
+<td><code>playTimeSeconds</code>、<code>addPlayTime</code></td>
+<td>游戏时间</td>
+</tr>
+<tr>
+<td><code>gameSeconds</code>、<code>setGameSeconds</code></td>
+<td>游戏时钟</td>
+</tr>
+<tr>
+<td><code>setting</code>、<code>setSetting</code>、<code>clearSetting</code>、<code>settings</code></td>
+<td>你自己的数据，文本对文本</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span><span class="p">.</span><span class="n">setSetting</span><span class="p">(</span><span class="s">"difficulty"</span><span class="p">,</span><span class="w"> </span><span class="s">"hard"</span><span class="p">);</span>
+<span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">difficulty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="n">setting</span><span class="p">(</span><span class="s">"difficulty"</span><span class="p">,</span><span class="w"> </span><span class="s">"normal"</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="游戏数据">游戏数据</h2>
+<p>只读，来自 <code>data()</code>。</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>包含</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SpeciesData</code></td>
+<td>属性、基础能力值、特性、升级招式（<code>learnset</code>）、TM/HM 招式（<code>machineMoves</code>）、进化、形态、遭遇、蛋</td>
+</tr>
+<tr>
+<td><code>MoveData</code></td>
+<td>属性、类别、威力、命中、PP、优先度、目标、效果</td>
+</tr>
+<tr>
+<td><code>AbilityData</code></td>
+<td>效果</td>
+</tr>
+<tr>
+<td><code>ItemData</code></td>
+<td>分类、价格、效果、携带道具、钓竿、驱虫喷雾</td>
+</tr>
+<tr>
+<td><code>Nature</code></td>
+<td>上升和下降的能力值</td>
+</tr>
+<tr>
+<td><code>GrowthRate</code></td>
+<td>每级的经验值</td>
+</tr>
+<tr>
+<td><code>TypeChart</code></td>
+<td>属性和相克</td>
+</tr>
+<tr>
+<td><code>TrainerData</code></td>
+<td>队伍、背包、奖金、AI、对话、<code>obedienceLevel</code>（用于颁发徽章的人）</td>
+</tr>
+<tr>
+<td><code>ShopData</code>、<code>QuestData</code></td>
+<td>商品；条件、目标和奖励</td>
+</tr>
+<tr>
+<td><code>GameConfig</code>、<code>BattleConfig</code>、<code>WorldConfig</code>、<code>NewGameConfig</code></td>
+<td>数值规则</td>
+</tr>
+</tbody>
+</table>
+<p>效果是 <code>std::variant</code>。用 <code>std::get_if</code> 可以知道一个招式做什么：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">MoveEffect</span><span class="o">&amp;</span><span class="w"> </span><span class="n">effect</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">data</span><span class="p">().</span><span class="n">move</span><span class="p">(</span><span class="s">"ember"</span><span class="p">).</span><span class="n">effects</span><span class="p">)</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">*</span><span class="w"> </span><span class="n">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">get_if</span><span class="o">&lt;</span><span class="n">InflictStatusEffect</span><span class="o">&gt;</span><span class="p">(</span><span class="o">&amp;</span><span class="n">effect</span><span class="p">))</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">statusId</span><span class="p">(</span><span class="n">status</span><span class="o">-&gt;</span><span class="n">status</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">status</span><span class="o">-&gt;</span><span class="n">chancePercent</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"%</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="世界">世界</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>包含</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MapData</code></td>
+<td>格子、建筑、出口、训练家、事件、人物、物品</td>
+</tr>
+<tr>
+<td><code>TileData</code></td>
+<td>种类（<code>Walkable</code>、<code>Blocked</code>、<code>Water</code>、<code>Air</code>、<code>Breakable</code>）、所需招式、遭遇</td>
+</tr>
+<tr>
+<td><code>BuildingData</code></td>
+<td>门、室内、商店、服务、外观</td>
+</tr>
+<tr>
+<td><code>Location</code></td>
+<td>地图、位置、建筑、返回点</td>
+</tr>
+<tr>
+<td><code>WorldView</code></td>
+<td>绘制场景所需的一切</td>
+</tr>
+<tr>
+<td><code>TileChange</code></td>
+<td>被居合斩或碎岩改变的一个格子</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">WorldView</span><span class="w"> </span><span class="n">view</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">exploration</span><span class="p">().</span><span class="n">view</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">height</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">y</span><span class="p">)</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">width</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">x</span><span class="p">)</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">tiles</span><span class="p">[</span><span class="k">static_cast</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="p">(</span><span class="n">y</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">width</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">)]</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="战斗">战斗</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>包含</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Battle</code></td>
+<td>只读的状态：<code>turn</code>、<code>trainer(fang)</code>、<code>active(fang, weizhi)</code>、<code>stage</code>、<code>weather</code>、<code>terrain</code>、<code>isTrapped</code>、<code>log</code>、<code>history</code></td>
+</tr>
+<tr>
+<td><code>BattleAction</code></td>
+<td><code>fight</code>、<code>switchTo</code>、<code>useItem</code>、<code>throwBall</code>、<code>run</code>，带 <code>.from(weizhi)</code> 和 <code>.at(fang, weizhi)</code></td>
+</tr>
+<tr>
+<td><code>BattleSetup</code></td>
+<td>对手是谁、条件如何</td>
+</tr>
+<tr>
+<td><code>BattleEvent</code></td>
+<td>键和参数：<code>key</code>、<code>has</code>、<code>number</code>、<code>text</code></td>
+</tr>
+<tr>
+<td><code>BattleHistory</code></td>
+<td>使用过的招式、登场、倒下</td>
+</tr>
+<tr>
+<td><code>BattleMenu</code>、<code>BattlePrompt</code>、<code>BattleStep</code></td>
+<td>会话给出的东西</td>
+</tr>
+</tbody>
+</table>
+<p>0 号一方是你，1 号一方是对手。</p>
+<h2 id="错误">错误</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>什么时候</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DataError</code></td>
+<td>JSON 有错、未知的 id</td>
+</tr>
+<tr>
+<td><code>SaveError</code></td>
+<td>存档无法读取或无法写入</td>
+</tr>
+<tr>
+<td><code>WorldError</code></td>
+<td>世界里无法执行的动作</td>
+</tr>
+</tbody>
+</table>
+<p>越界的索引和负的数量会抛出标准异常。</p>
+<div class="pager"><a href="../reference/05-story-places.html">← 5. 故事和地点</a><a href="../reference/07-events.html">7. 事件 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

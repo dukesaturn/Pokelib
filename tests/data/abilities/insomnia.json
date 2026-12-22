@@ -1,0 +1,11 @@
+{
+  "id": "insomnia",
+  "effects": [
+    {
+      "type": "statusImmunity",
+      "statuses": [
+        "sleep"
+      ]
+    }
+  ]
+}

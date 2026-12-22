@@ -1,0 +1,128 @@
+{
+  "stabMultiplier": 1.5,
+  "criticalMultiplier": 1.5,
+  "criticalStageDenominators": [
+    24,
+    8,
+    2,
+    1
+  ],
+  "randomDamageMinPercent": 85,
+  "randomDamageMaxPercent": 100,
+  "burnAttackMultiplier": 0.5,
+  "statStageLimit": 6,
+  "paralysisFullParalysisPercent": 25,
+  "thawPercent": 20,
+  "sleepMinTurns": 1,
+  "sleepMaxTurns": 3,
+  "burnDamageDenominator": 16,
+  "poisonDamageDenominator": 8,
+  "badPoisonDamageDenominator": 16,
+  "catchSleepFreezeBonus": 2.0,
+  "catchOtherStatusBonus": 1.5,
+  "struggleMove": "struggle",
+  "aiSwitchThreatMultiplier": 2.0,
+  "aiSwitchChancePercent": 50,
+  "aiHealBelowPercent": 33,
+  "activePerSide": 1,
+  "spreadDamageMultiplier": 0.75,
+  "confusionMinTurns": 2,
+  "confusionMaxTurns": 5,
+  "confusionSelfHitPercent": 33,
+  "confusionSelfHitPower": 40,
+  "trapDamageDenominator": 8,
+  "infatuationImmobilizePercent": 50,
+  "weathers": {
+    "rain": {
+      "turns": 5,
+      "damageMultipliers": {
+        "water": 1.5,
+        "fire": 0.5
+      }
+    },
+    "sun": {
+      "turns": 5,
+      "damageMultipliers": {
+        "fire": 1.5,
+        "water": 0.5
+      }
+    },
+    "sandstorm": {
+      "turns": 5,
+      "residualDenominator": 16,
+      "immuneTypes": [
+        "rock",
+        "ground",
+        "steel"
+      ]
+    },
+    "hail": {
+      "turns": 5,
+      "residualDenominator": 16,
+      "immuneTypes": [
+        "ice"
+      ]
+    }
+  },
+  "terrains": {
+    "grassy": {
+      "turns": 5,
+      "damageMultipliers": {
+        "grass": 1.3
+      },
+      "healDenominator": 16
+    },
+    "electric": {
+      "turns": 5,
+      "damageMultipliers": {
+        "electric": 1.3
+      },
+      "blockedStatuses": [
+        "sleep"
+      ]
+    },
+    "misty": {
+      "turns": 5,
+      "damageMultipliers": {
+        "dragon": 0.5
+      },
+      "blockedStatuses": [
+        "burn",
+        "freeze",
+        "paralysis",
+        "poison",
+        "badPoison",
+        "sleep"
+      ]
+    }
+  },
+  "statusImmunities": {
+    "burn": [
+      "fire"
+    ],
+    "freeze": [
+      "ice"
+    ],
+    "paralysis": [
+      "electric"
+    ],
+    "poison": [
+      "poison",
+      "steel"
+    ],
+    "badPoison": [
+      "poison",
+      "steel"
+    ]
+  },
+  "experienceDivisor": 7,
+  "trainerExperiencePercent": 150,
+  "catchShakes": 4,
+  "catchGuaranteedAbove": 255,
+  "catchShakeNumerator": 1048560,
+  "catchShakeDenominator": 16711680,
+  "catchRollRange": 65535,
+  "escapeSpeedFactor": 128,
+  "escapeAttemptBonus": 30,
+  "escapeRollRange": 255
+}

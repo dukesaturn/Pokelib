@@ -1,0 +1,72 @@
+{
+  "id": "mewtwo",
+  "dex": 150,
+  "genderless": true,
+  "abilities": [
+    "pressure"
+  ],
+  "hiddenAbilities": [
+    "unnerve"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 20,
+  "weightHg": 1220,
+  "baseStats": {
+    "hp": 106,
+    "attack": 110,
+    "defense": 90,
+    "spAttack": 154,
+    "spDefense": 90,
+    "speed": 130
+  },
+  "growthRate": "slow",
+  "baseExperience": 306,
+  "catchRate": 3,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "barrier"
+    },
+    {
+      "level": 33,
+      "move": "swift"
+    },
+    {
+      "level": 44,
+      "move": "recover"
+    },
+    {
+      "level": 66,
+      "move": "psychic"
+    },
+    {
+      "level": 88,
+      "move": "future_sight"
+    },
+    {
+      "level": 99,
+      "move": "amnesia"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "flash",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ]
+}

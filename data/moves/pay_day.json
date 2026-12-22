@@ -1,0 +1,10 @@
+{
+  "id": "pay_day",
+  "type": "normal",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

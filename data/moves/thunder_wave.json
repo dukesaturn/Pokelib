@@ -1,0 +1,16 @@
+{
+  "id": "thunder_wave",
+  "type": "electric",
+  "category": "status",
+  "power": 0,
+  "accuracy": 90,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 100
+    }
+  ]
+}

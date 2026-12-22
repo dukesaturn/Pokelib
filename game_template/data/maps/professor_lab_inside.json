@@ -1,0 +1,37 @@
+{
+  "id": "professor_lab_inside",
+  "nameKey": "building.name.professor_lab",
+  "width": 16,
+  "height": 12,
+  "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "W______________W",
+    "W_WWWWW__WWWWW_W",
+    "W_WWWWW__WWWWW_W",
+    "W______________W",
+    "W______________W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWWWWWWWWWWW"
+  ],
+  "talkers": [
+    {
+      "id": "professor",
+      "text": "talk.lab.professor",
+      "x": 8,
+      "y": 4
+    }
+  ],
+  "pickups": [
+    {
+      "id": "balls",
+      "item": "poke_ball",
+      "quantity": 3,
+      "x": 14,
+      "y": 9
+    }
+  ]
+}

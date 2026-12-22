@@ -1,0 +1,70 @@
+{
+  "id": "nidoking",
+  "dex": 34,
+  "malePercent": 100.0,
+  "abilities": [
+    "poison_point",
+    "rivalry"
+  ],
+  "hiddenAbilities": [
+    "sheer_force"
+  ],
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "heightDm": 14,
+  "weightHg": 620,
+  "eggGroups": [
+    "monster",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 81,
+    "attack": 102,
+    "defense": 77,
+    "spAttack": 85,
+    "spDefense": 75,
+    "speed": 85
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 227,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "double_kick"
+    },
+    {
+      "level": 1,
+      "move": "poison_sting"
+    },
+    {
+      "level": 22,
+      "move": "thrash"
+    },
+    {
+      "level": 43,
+      "move": "megahorn"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "shadow_ball",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

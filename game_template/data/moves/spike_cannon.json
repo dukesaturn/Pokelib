@@ -1,0 +1,16 @@
+{
+  "id": "spike_cannon",
+  "type": "normal",
+  "category": "physical",
+  "power": 20,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "primeape",
+  "dex": 57,
+  "malePercent": 50.0,
+  "abilities": [
+    "vital_spirit",
+    "anger_point"
+  ],
+  "hiddenAbilities": [
+    "defiant"
+  ],
+  "types": [
+    "fighting"
+  ],
+  "heightDm": 10,
+  "weightHg": 320,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 65,
+    "attack": 105,
+    "defense": 60,
+    "spAttack": 60,
+    "spDefense": 70,
+    "speed": 95
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 75,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 11,
+      "move": "karate_chop"
+    },
+    {
+      "level": 16,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 26,
+      "move": "seismic_toss"
+    },
+    {
+      "level": 28,
+      "move": "rage"
+    },
+    {
+      "level": 35,
+      "move": "cross_chop"
+    },
+    {
+      "level": 44,
+      "move": "swagger"
+    },
+    {
+      "level": 53,
+      "move": "screech"
+    },
+    {
+      "level": 62,
+      "move": "thrash"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "leader_vera",
+  "nameKey": "trainer.name.leader_vera",
+  "class": "gym_leader",
+  "gender": "female",
+  "ai": "greedy",
+  "reward": 3000,
+  "obedienceLevel": 25,
+  "party": [
+    {
+      "species": "kadabra",
+      "level": 40,
+      "nature": "timid",
+      "moves": [
+        "psychic",
+        "confusion",
+        "recover",
+        "swift"
+      ],
+      "gender": "male"
+    },
+    {
+      "species": "haunter",
+      "level": 41,
+      "nature": "modest",
+      "moves": [
+        "shadow_ball",
+        "lick",
+        "hypnosis",
+        "toxic"
+      ],
+      "ability": "levitate"
+    },
+    {
+      "species": "alakazam",
+      "level": 46,
+      "nature": "timid",
+      "heldItem": "lum_berry",
+      "moves": [
+        "psychic",
+        "shadow_ball",
+        "recover",
+        "calm_mind"
+      ],
+      "gender": "female"
+    }
+  ],
+  "bag": {
+    "full_restore": 2,
+    "revive": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_vera.intro",
+    "defeat": "trainer.dialogue.leader_vera.defeat",
+    "victory": "trainer.dialogue.leader_vera.victory"
+  }
+}

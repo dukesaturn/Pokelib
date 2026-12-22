@@ -1,0 +1,80 @@
+{
+  "id": "champion_aurelio",
+  "nameKey": "trainer.name.champion_aurelio",
+  "class": "champion",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 10000,
+  "obedienceLevel": 70,
+  "party": [
+    {
+      "species": "pidgeot",
+      "level": 58,
+      "moves": [
+        "fly",
+        "wing_attack",
+        "swift",
+        "quick_attack"
+      ]
+    },
+    {
+      "species": "alakazam",
+      "level": 59,
+      "moves": [
+        "psychic",
+        "shadow_ball",
+        "recover",
+        "calm_mind"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "level": 59,
+      "moves": [
+        "surf",
+        "crunch",
+        "dragon_rage",
+        "hydro_pump"
+      ]
+    },
+    {
+      "species": "blastoise",
+      "level": 60,
+      "moves": [
+        "hydro_pump",
+        "ice_beam",
+        "earthquake",
+        "protect"
+      ]
+    },
+    {
+      "species": "venusaur",
+      "level": 60,
+      "moves": [
+        "solar_beam",
+        "razor_leaf",
+        "sleep_powder",
+        "sludge_bomb"
+      ]
+    },
+    {
+      "species": "charizard",
+      "level": 62,
+      "moves": [
+        "flamethrower",
+        "fly",
+        "dragon_breath",
+        "earthquake"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 3,
+    "revive": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.champion_aurelio.intro",
+    "defeat": "trainer.dialogue.champion_aurelio.defeat",
+    "victory": "trainer.dialogue.champion_aurelio.victory"
+  }
+}

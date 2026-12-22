@@ -1,0 +1,16 @@
+{
+  "id": "sleep_powder",
+  "type": "grass",
+  "category": "status",
+  "power": 0,
+  "accuracy": 75,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "sleep",
+      "chance": 100
+    }
+  ]
+}

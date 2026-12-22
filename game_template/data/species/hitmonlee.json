@@ -1,0 +1,84 @@
+{
+  "id": "hitmonlee",
+  "dex": 106,
+  "malePercent": 100.0,
+  "abilities": [
+    "limber",
+    "reckless"
+  ],
+  "hiddenAbilities": [
+    "unburden"
+  ],
+  "types": [
+    "fighting"
+  ],
+  "heightDm": 15,
+  "weightHg": 498,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 50,
+    "attack": 120,
+    "defense": 53,
+    "spAttack": 35,
+    "spDefense": 110,
+    "speed": 87
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "double_kick"
+    },
+    {
+      "level": 6,
+      "move": "meditate"
+    },
+    {
+      "level": 11,
+      "move": "rolling_kick"
+    },
+    {
+      "level": 16,
+      "move": "jump_kick"
+    },
+    {
+      "level": 20,
+      "move": "brick_break"
+    },
+    {
+      "level": 26,
+      "move": "high_jump_kick"
+    },
+    {
+      "level": 46,
+      "move": "mega_kick"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 12,
+      "maxLevel": 15,
+      "weight": 8
+    }
+  ]
+}

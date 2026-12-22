@@ -1,0 +1,17 @@
+{
+  "id": "poison_gas",
+  "type": "poison",
+  "category": "status",
+  "power": 0,
+  "accuracy": 90,
+  "pp": 40,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 100
+    }
+  ]
+}

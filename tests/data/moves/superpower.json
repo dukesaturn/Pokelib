@@ -1,0 +1,23 @@
+{
+  "id": "superpower",
+  "type": "fighting",
+  "category": "physical",
+  "power": 120,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": -1,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": -1,
+      "target": "self"
+    }
+  ]
+}

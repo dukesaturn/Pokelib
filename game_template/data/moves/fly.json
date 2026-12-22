@@ -1,0 +1,11 @@
+{
+  "id": "fly",
+  "type": "flying",
+  "category": "physical",
+  "power": 90,
+  "accuracy": 95,
+  "pp": 15,
+  "priority": 0,
+  "hm": true,
+  "effects": []
+}

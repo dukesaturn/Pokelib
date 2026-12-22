@@ -1,0 +1,42 @@
+{
+  "id": "bug_catcher_rick",
+  "nameKey": "trainer.name.bug_catcher_rick",
+  "class": "bug_catcher",
+  "gender": "male",
+  "ai": "random",
+  "reward": 150,
+  "party": [
+    {
+      "species": "caterpie",
+      "level": 6,
+      "moves": [
+        "tackle",
+        "string_shot"
+      ]
+    },
+    {
+      "species": "weedle",
+      "level": 6,
+      "moves": [
+        "poison_sting",
+        "string_shot"
+      ],
+      "ability": "swarm"
+    },
+    {
+      "species": "metapod",
+      "level": 7,
+      "moves": [
+        "harden",
+        "tackle"
+      ]
+    }
+  ],
+  "bag": {
+    "potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.bug_catcher_rick.intro",
+    "defeat": "trainer.dialogue.bug_catcher_rick.defeat"
+  }
+}

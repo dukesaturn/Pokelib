@@ -1,0 +1,11 @@
+{
+  "id": "swarm",
+  "effects": [
+    {
+      "type": "lowHpBoost",
+      "moveType": "bug",
+      "hpBelowPercent": 34,
+      "multiplier": 1.5
+    }
+  ]
+}

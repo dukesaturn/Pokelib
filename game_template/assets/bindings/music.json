@@ -1,0 +1,13 @@
+{
+  "volume": 0.3,
+  "tracks": {
+    "title": "music/title.ogg",
+    "town": "music/town.ogg",
+    "indoor": "music/indoor.ogg",
+    "battle": "music/battle.ogg",
+    "encounter": "music/encounter.ogg"
+  },
+  "once": [
+    "encounter"
+  ]
+}

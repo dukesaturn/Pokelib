@@ -1,0 +1,11 @@
+{
+  "id": "ice_heal",
+  "category": "medicine",
+  "price": 250,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "freeze"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "blizzard",
+  "type": "ice",
+  "category": "special",
+  "power": 110,
+  "accuracy": 70,
+  "pp": 5,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "freeze",
+      "chance": 10
+    }
+  ]
+}

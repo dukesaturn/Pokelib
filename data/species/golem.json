@@ -1,0 +1,60 @@
+{
+  "id": "golem",
+  "dex": 76,
+  "malePercent": 50,
+  "abilities": [
+    "sturdy"
+  ],
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "heightDm": 14,
+  "weightHg": 3000,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseStats": {
+    "hp": 80,
+    "attack": 120,
+    "defense": 130,
+    "spAttack": 55,
+    "spDefense": 65,
+    "speed": 45
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 223,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "rock_slide"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    },
+    {
+      "level": 50,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": []
+}

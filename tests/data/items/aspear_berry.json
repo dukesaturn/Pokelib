@@ -1,0 +1,15 @@
+{
+  "id": "aspear_berry",
+  "category": "berry",
+  "price": 100,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "freeze"
+    }
+  ],
+  "held": {
+    "trigger": "status",
+    "consume": true
+  }
+}

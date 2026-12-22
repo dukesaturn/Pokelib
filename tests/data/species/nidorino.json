@@ -1,0 +1,84 @@
+{
+  "id": "nidorino",
+  "dex": 33,
+  "malePercent": 100.0,
+  "abilities": [
+    "poison_point",
+    "rivalry"
+  ],
+  "hiddenAbilities": [
+    "hustle"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 9,
+  "weightHg": 195,
+  "eggGroups": [
+    "monster",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 61,
+    "attack": 72,
+    "defense": 57,
+    "spAttack": 55,
+    "spDefense": 55,
+    "speed": 65
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 128,
+  "catchRate": 120,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 12,
+      "move": "double_kick"
+    },
+    {
+      "level": 18,
+      "move": "poison_sting"
+    },
+    {
+      "level": 22,
+      "move": "horn_attack"
+    },
+    {
+      "level": 34,
+      "move": "fury_attack"
+    },
+    {
+      "level": 43,
+      "move": "flatter"
+    },
+    {
+      "level": 53,
+      "move": "horn_drill"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "nidoking",
+      "item": "moon_stone"
+    }
+  ]
+}

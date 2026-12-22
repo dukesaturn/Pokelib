@@ -1,0 +1,11 @@
+{
+  "id": "poke_ball",
+  "category": "ball",
+  "price": 200,
+  "effects": [
+    {
+      "type": "catch",
+      "multiplier": 1.0
+    }
+  ]
+}

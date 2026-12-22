@@ -1,0 +1,96 @@
+{
+  "id": "krabby",
+  "dex": 98,
+  "malePercent": 50.0,
+  "abilities": [
+    "hyper_cutter",
+    "shell_armor"
+  ],
+  "hiddenAbilities": [
+    "sheer_force"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 4,
+  "weightHg": 65,
+  "eggGroups": [
+    "water3"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 30,
+    "attack": 105,
+    "defense": 90,
+    "spAttack": 25,
+    "spDefense": 25,
+    "speed": 50
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 225,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 12,
+      "move": "vice_grip"
+    },
+    {
+      "level": 16,
+      "move": "harden"
+    },
+    {
+      "level": 23,
+      "move": "mud_shot"
+    },
+    {
+      "level": 27,
+      "move": "stomp"
+    },
+    {
+      "level": 34,
+      "move": "guillotine"
+    },
+    {
+      "level": 38,
+      "move": "protect"
+    },
+    {
+      "level": 45,
+      "move": "crabhammer"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "kingler",
+      "level": 28
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    }
+  ]
+}

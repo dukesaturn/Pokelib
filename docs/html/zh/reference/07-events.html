@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7. 事件 · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../en/reference/07-events.html">🇬🇧 English</a></li><li><a href="../../it/reference/07-events.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/07-events.html">🇫🇷 Français</a></li><li><a href="../../es/reference/07-events.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/07-events.html">🇵🇹 Português</a></li><li><a href="../../de/reference/07-events.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/07-events.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib 文档</a></li>
+<li><a href="../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">通用原语</a></li>
+<li><a href="../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../guide/10-world.html">10. 世界</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. 参考</a></li>
+<li><a href="../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../reference/04-world.html">4. 世界</a></li>
+<li><a href="../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../reference/06-models.html">6. 模型</a></li>
+<li><a class="cur" href="../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="7-事件">7. 事件</h1>
+<p><a href="00-index.html">← 参考</a> · <a href="../../it/reference/07-events.html">Italiano</a> · <a href="../../en/reference/07-events.html">English</a> · <a href="../../fr/reference/07-events.html">Français</a> · <a href="../../es/reference/07-events.html">Español</a> · <a href="../../de/reference/07-events.html">Deutsch</a> · <a href="../../ja/reference/07-events.html">日本語</a></p>
+<p>有三类事件，彼此不同。</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>是什么</th>
+<th>你编写它是为了</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>IGameEvent</code></td>
+<td>在某个时刻触发的规则</td>
+<td>改变会发生的事</td>
+</tr>
+<tr>
+<td><code>BattleEvent</code></td>
+<td>来自战斗的一条消息</td>
+<td>展示战斗</td>
+</tr>
+<tr>
+<td><code>IDescriptiveEvent</code></td>
+<td>世界静止时的场景</td>
+<td>讲述故事</td>
+</tr>
+</tbody>
+</table>
+<p><strong>本页内容</strong></p>
+<table>
+<thead>
+<tr>
+<th>条目</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#igameevent">IGameEvent</a></td>
+<td>一个动作的规则（你可以替换它）</td>
+</tr>
+<tr>
+<td><a href="#战斗事件">战斗事件</a></td>
+<td>由 <code>IBattleObserver</code> 接收</td>
+</tr>
+<tr>
+<td><a href="#场景">场景</a></td>
+<td>见 <a href="05-story-places.html#idescriptiveeventservice-descriptiveevents">IDescriptiveEventService</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="igameevent">IGameEvent</h2>
+<p>它有两个方法：<code>id()</code> 和 <code>run(context)</code>。<code>EventContext</code> 带有 <code>game</code>、<code>player</code>、<code>subject</code>、<code>index</code>（队伍中的位置，或 <code>kNoPartyIndex</code>）和 <code>amount</code>（一个数量）。</p>
+<p>每次执行之后，玩家会得到标记 <code>event:&lt;id&gt;</code>。</p>
+<h3 id="标准事件">标准事件</h3>
+<p>当你创建上下文时，它们<strong>已经全部注册好了</strong>。用 <code>replace</code> 修改；<code>add</code> 只用于你自己的 id。</p>
+<p>替换一个事件意味着替换它的规则。如果你重写了 <code>shop_bought</code> 而不扣钱，那么购买就不花钱，也什么都不会交付。</p>
+<p>每个事件的类以它的 id 命名（<code>shop_bought</code> 是 <code>ShopBoughtEvent</code>），并带有常量 <code>kId</code>。用 <code>pokelib/events/StandardEvents.hpp</code> 全部包含进来。</p>
+<h4 id="游戏进程和战斗">游戏进程和战斗</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>什么时候</th>
+<th><code>subject</code></th>
+<th>默认做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new_game</code></td>
+<td><code>newGame</code></td>
+<td></td>
+<td><code>newgame.json</code> 里的队伍、背包、金钱、标记和位置</td>
+</tr>
+<tr>
+<td><code>defeat</code></td>
+<td><code>defeat().resolve</code></td>
+<td></td>
+<td>扣钱、治疗、移动</td>
+</tr>
+<tr>
+<td><code>victory</code></td>
+<td>打败了训练家</td>
+<td>训练家 id</td>
+<td>进化、标记、徽章</td>
+</tr>
+<tr>
+<td><code>wild_victory</code>、<code>caught</code>、<code>fled</code></td>
+<td>野生战斗结束</td>
+<td>种类</td>
+<td>进化</td>
+</tr>
+<tr>
+<td><code>trainer_challenged</code></td>
+<td>挑战开始</td>
+<td>训练家 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>level_up</code></td>
+<td>升级（<code>index</code>）</td>
+<td>种类</td>
+<td>亲密度</td>
+</tr>
+<tr>
+<td><code>level_cap_reached</code></td>
+<td>达到最高等级（<code>index</code>）</td>
+<td>种类</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>move_learn_requested</code></td>
+<td>战斗中有招式在等待</td>
+<td>种类</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>pokemon_fainted</code></td>
+<td>你的一只宝可梦倒下（<code>index</code>）</td>
+<td>种类</td>
+<td>亲密度 -1</td>
+</tr>
+<tr>
+<td><code>evolution</code></td>
+<td>进化之后</td>
+<td>新种类</td>
+<td>记入图鉴</td>
+</tr>
+<tr>
+<td><code>status_applied</code></td>
+<td>你的一只宝可梦在战斗中陷入状态（<code>index</code>）</td>
+<td>状态 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>status_cured</code></td>
+<td>你的一只宝可梦在战斗中从状态中恢复（<code>index</code>）</td>
+<td>状态 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>badge_earned</code></td>
+<td>新徽章（<code>amount</code> = 等级）</td>
+<td>徽章 id</td>
+<td><strong>提高服从等级</strong></td>
+</tr>
+</tbody>
+</table>
+<p><code>wild_victory</code>、<code>caught</code> 和 <code>fled</code> 在使用 <code>battleSessions().wild</code> 或 <code>exploration().finishWild</code> 时触发。</p>
+<h4 id="世界">世界</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>什么时候</th>
+<th><code>subject</code></th>
+<th>默认做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>step_taken</code></td>
+<td>每一步</td>
+<td>地图 id</td>
+<td>培育屋和蛋</td>
+</tr>
+<tr>
+<td><code>map_enter</code></td>
+<td>换地图</td>
+<td>地图 id</td>
+<td>把地图记为已访问</td>
+</tr>
+<tr>
+<td><code>map_exit</code></td>
+<td>换地图</td>
+<td>地图 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>building_enter</code>、<code>building_exit</code></td>
+<td>建筑</td>
+<td>建筑 id</td>
+<td>让玩家朝上或朝下</td>
+</tr>
+<tr>
+<td><code>talk</code></td>
+<td>对话</td>
+<td>文本的键</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>item_found</code></td>
+<td>捡到物品（<code>amount</code>）</td>
+<td>道具 id</td>
+<td><strong>背包</strong>，满了就进电脑</td>
+</tr>
+<tr>
+<td><code>shiny_found</code></td>
+<td>野生异色</td>
+<td>种类</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>field_move_used</code></td>
+<td>用于移动的招式</td>
+<td>招式 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>fly_to</code></td>
+<td>飞行</td>
+<td>地图 id</td>
+<td>把玩家移到目的地并让他朝下</td>
+</tr>
+<tr>
+<td><code>time_of_day_changed</code></td>
+<td>时间段改变</td>
+<td>时间段 id</td>
+<td>无</td>
+</tr>
+</tbody>
+</table>
+<h4 id="地点收集和故事">地点、收集和故事</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>什么时候</th>
+<th><code>subject</code></th>
+<th>默认做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shop_bought</code></td>
+<td><code>shops().buy</code>（<code>amount</code>）</td>
+<td>道具 id</td>
+<td><strong>付款并交付</strong></td>
+</tr>
+<tr>
+<td><code>shop_sold</code></td>
+<td><code>shops().sell</code>（<code>amount</code>）</td>
+<td>道具 id</td>
+<td><strong>拿走道具并收款</strong></td>
+</tr>
+<tr>
+<td><code>center_healed</code></td>
+<td><code>center().heal</code></td>
+<td>地图 id</td>
+<td><strong>治疗</strong>并记住中心</td>
+</tr>
+<tr>
+<td><code>pc_opened</code></td>
+<td><code>center().openPc</code></td>
+<td>地图 id</td>
+<td><strong>打开有空位的盒子</strong></td>
+</tr>
+<tr>
+<td><code>pc_deposit</code></td>
+<td><code>center().deposit</code>（<code>index</code>）</td>
+<td>种类</td>
+<td><strong>寄存</strong></td>
+</tr>
+<tr>
+<td><code>pc_withdraw</code></td>
+<td><code>center().withdraw</code>（<code>index</code> 盒子、<code>amount</code> 格子）</td>
+<td>种类</td>
+<td><strong>取出</strong></td>
+</tr>
+<tr>
+<td><code>quest_started</code></td>
+<td><code>quests().start</code></td>
+<td>任务 id</td>
+<td><strong>开始</strong>任务</td>
+</tr>
+<tr>
+<td><code>quest_completed</code></td>
+<td><code>quests().complete</code></td>
+<td>任务 id</td>
+<td><strong>奖励</strong>并结束</td>
+</tr>
+<tr>
+<td><code>pokemon_received</code></td>
+<td><code>gifts().give</code></td>
+<td>种类</td>
+<td>图鉴</td>
+</tr>
+<tr>
+<td><code>starter_chosen</code></td>
+<td><code>gifts().chooseStarter</code></td>
+<td>种类</td>
+<td>标记 <code>has_starter</code></td>
+</tr>
+<tr>
+<td><code>trade_completed</code></td>
+<td>交换，每位玩家一次</td>
+<td>收到的种类</td>
+<td>图鉴</td>
+</tr>
+<tr>
+<td><code>egg_hatched</code></td>
+<td>蛋孵化（<code>index</code>）</td>
+<td>种类</td>
+<td>图鉴、亲密度 120</td>
+</tr>
+<tr>
+<td><code>item_used</code></td>
+<td><code>useOnParty</code></td>
+<td>道具 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>friendship_changed</code></td>
+<td>亲密度（<code>index</code>）</td>
+<td>种类</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>story_flag_set</code></td>
+<td>新标记</td>
+<td>标记</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>game_won</code></td>
+<td>联盟获胜</td>
+<td><code>champion</code></td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>game_saved</code></td>
+<td><code>saveGame</code></td>
+<td>地图 id</td>
+<td>无</td>
+</tr>
+<tr>
+<td><code>game_loaded</code></td>
+<td>读取</td>
+<td></td>
+<td>如果地图不存在，把你带回起点</td>
+</tr>
+<tr>
+<td><code>heal_party</code></td>
+<td>来自地图</td>
+<td></td>
+<td>治疗队伍</td>
+</tr>
+<tr>
+<td><code>hall_of_fame</code></td>
+<td>来自地图</td>
+<td></td>
+<td><code>champion</code> 徽章、20000、<code>game_won</code></td>
+</tr>
+</tbody>
+</table>
+<p>「无」的事件是为了让你来填充（文本、声音、场景），也可以在不替换它们的情况下<a href="../guide/02-events.html#从游戏中观察事件">观察</a>它们。</p>
+<h3 id="声明">声明</h3>
+<div class="codehilite"><pre><span></span><code><span class="kr">inline</span><span class="w"> </span><span class="k">constexpr</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">static_cast</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="p">(</span><span class="mi">-1</span><span class="p">);</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="nc">EventPayload</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">subject</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="nc">EventContext</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">IGameContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">game</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">subject</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">);</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="示例">示例</h3>
+<p>从零替换：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">SoftDefeat</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">DefeatEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">context</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">healAll</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">SoftDefeat</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>保留基本规则并添加一条：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">VictoryWithPrize</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">VictoryEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">standard_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
+<span class="w">        </span><span class="n">context</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">add</span><span class="p">(</span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">VictoryEvent</span><span class="w"> </span><span class="n">standard_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">VictoryWithPrize</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>给一个什么都不做的事件添加内容，只要替换它即可：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MapMusic</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MapEnterEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">standard_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"音乐："</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">context</span><span class="p">.</span><span class="n">subject</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">MapEnterEvent</span><span class="w"> </span><span class="n">standard_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">MapMusic</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>每个 id <strong>只有一个事件</strong>。如果你需要两种反应，就把它们放在同一个类里。</p>
+<h3 id="地图事件">地图事件</h3>
+<p>它们是带有你自己 id 的事件，写在地图里：踩上去或按行动键时触发。文本是键 <code>event.&lt;id&gt;</code>。<code>events().missing()</code> 列出被你忘掉的那些。见<a href="../guide/11-places-and-people.html#编写一个事件">指南</a>。</p>
+<h3 id="你能用它做什么">你能用它做什么</h3>
+<p>成就、按地图播放音乐、统计、自动存档、你自己的经济规则。</p>
+<h2 id="战斗事件">战斗事件</h2>
+<p>由 <code>IBattleObserver</code> 接收。<code>describeBattleEvent(shijian, localization)</code> 把它们变成句子。</p>
+<table>
+<thead>
+<tr>
+<th>时刻</th>
+<th>键</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开始和结束</td>
+<td><code>start_wild</code>、<code>start_trainer</code>、<code>battle_won</code>、<code>battle_lost</code>、<code>ran_away</code>、<code>cannot_escape</code>、<code>money_gained</code></td>
+</tr>
+<tr>
+<td>场上</td>
+<td><code>send_out</code>、<code>switch_out</code>、<code>fainted</code>、<code>form_changed</code>、<code>transformed</code>、<code>move_copied</code></td>
+</tr>
+<tr>
+<td>招式</td>
+<td><code>move_used</code>、<code>missed</code>、<code>no_effect</code>、<code>no_moves_left</code>、<code>charging</code>、<code>hit_count</code>、<code>one_hit_ko</code></td>
+</tr>
+<tr>
+<td>伤害</td>
+<td><code>damage</code>、<code>critical</code>、<code>super_effective</code>、<code>not_very_effective</code>、<code>drained</code>、<code>recoil</code>、<code>hurt_itself</code>、<code>residual_damage</code></td>
+</tr>
+<tr>
+<td>状态</td>
+<td><code>status_inflicted</code>、<code>status_failed</code>、<code>status_cured</code>、<code>asleep</code>、<code>woke_up</code>、<code>frozen_solid</code>、<code>thawed</code>、<code>full_paralysis</code>、<code>flinched</code></td>
+</tr>
+<tr>
+<td>临时状态</td>
+<td><code>confusion_inflicted</code>、<code>confused</code>、<code>confusion_ended</code>、<code>infatuated</code>、<code>in_love</code>、<code>immobilized_by_love</code>、<code>trapped</code>、<code>trap_damage</code>、<code>trap_ended</code></td>
+</tr>
+<tr>
+<td>能力值</td>
+<td><code>stat_rose</code>、<code>stat_rose_sharply</code>、<code>stat_fell</code>、<code>stat_fell_sharply</code>、<code>stat_cant_go_higher</code>、<code>stat_cant_go_lower</code></td>
+</tr>
+<tr>
+<td>防护</td>
+<td><code>protect_up</code>、<code>protected</code>、<code>protect_failed</code>、<code>screen_up</code>、<code>screen_ended</code></td>
+</tr>
+<tr>
+<td>天气和场地</td>
+<td><code>weather_started</code>、<code>weather_ended</code>、<code>weather_damage</code>、<code>terrain_started</code>、<code>terrain_ended</code>、<code>terrain_heal</code>、<code>terrain_blocked</code></td>
+</tr>
+<tr>
+<td>特性和道具</td>
+<td><code>ability_activated</code>、<code>ability_immune</code>、<code>ability_blocked</code>、<code>held_item_used</code>、<code>held_item_heal</code>、<code>held_item_survived</code>、<code>held_item_recoil</code>、<code>held_item_contact</code></td>
+</tr>
+<tr>
+<td>背包和捕获</td>
+<td><code>item_used</code>、<code>foe_item_used</code>、<code>hp_restored</code>、<code>revived</code>、<code>ball_thrown</code>、<code>ball_shakes</code>、<code>broke_free</code>、<code>caught</code>、<code>sent_to_pc</code></td>
+</tr>
+<tr>
+<td>成长</td>
+<td><code>exp_gained</code>、<code>level_up</code>、<code>move_learned</code>、<code>wants_to_learn</code></td>
+</tr>
+</tbody>
+</table>
+<p>最常见的参数是 <code>side</code>、<code>slot</code>、<code>index</code>、<code>species</code>、<code>nickname</code>、<code>hp</code>、<code>maxHp</code>、<code>move</code> 和 <code>amount</code>。读取之前先用 <code>has</code> 检查。</p>
+<p><strong>替换：</strong> 句子在 <code>locales/</code> 的 <code>battle.&lt;键&gt;</code> 条目里修改。键是固定的。</p>
+<h2 id="场景">场景</h2>
+<p>见 <a href="05-story-places.html#idescriptiveeventservice-descriptiveevents">IDescriptiveEventService</a>。可以添加但不能替换。没有现成的场景。</p>
+<div class="pager"><a href="../reference/06-models.html">← 6. 模型</a><span></span></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

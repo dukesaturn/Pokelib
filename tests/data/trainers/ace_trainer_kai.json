@@ -1,0 +1,54 @@
+{
+  "id": "ace_trainer_kai",
+  "nameKey": "trainer.name.ace_trainer_kai",
+  "class": "ace_trainer",
+  "gender": "male",
+  "ai": "greedy",
+  "reward": 900,
+  "party": [
+    {
+      "species": "fearow",
+      "level": 24,
+      "moves": [
+        "wing_attack",
+        "slash",
+        "swift",
+        "quick_attack"
+      ],
+      "ability": "keen_eye"
+    },
+    {
+      "species": "arbok",
+      "level": 24,
+      "nature": "adamant",
+      "moves": [
+        "poison_sting",
+        "bite",
+        "acid",
+        "crunch"
+      ],
+      "ability": "poison_point"
+    },
+    {
+      "species": "jolteon",
+      "level": 25,
+      "nature": "hasty",
+      "moves": [
+        "thunderbolt",
+        "quick_attack",
+        "thunder_wave",
+        "swift"
+      ],
+      "ability": "static",
+      "gender": "male"
+    }
+  ],
+  "bag": {
+    "super_potion": 2,
+    "full_heal": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.ace_trainer_kai.intro",
+    "defeat": "trainer.dialogue.ace_trainer_kai.defeat"
+  }
+}

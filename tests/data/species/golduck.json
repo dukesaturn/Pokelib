@@ -1,0 +1,74 @@
+{
+  "id": "golduck",
+  "dex": 55,
+  "malePercent": 50.0,
+  "abilities": [
+    "damp",
+    "cloud_nine"
+  ],
+  "hiddenAbilities": [
+    "swift_swim"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 17,
+  "weightHg": 766,
+  "eggGroups": [
+    "water1",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 80,
+    "attack": 82,
+    "defense": 78,
+    "spAttack": 95,
+    "spDefense": 80,
+    "speed": 85
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 175,
+  "catchRate": 75,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 5,
+      "move": "tail_whip"
+    },
+    {
+      "level": 16,
+      "move": "confusion"
+    },
+    {
+      "level": 23,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 58,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ]
+}

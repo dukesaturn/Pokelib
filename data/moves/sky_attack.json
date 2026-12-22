@@ -1,0 +1,14 @@
+{
+  "id": "sky_attack",
+  "type": "flying",
+  "category": "physical",
+  "power": 140,
+  "accuracy": 90,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "charge"
+    }
+  ]
+}

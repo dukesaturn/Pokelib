@@ -1,0 +1,16 @@
+{
+  "id": "fake_tears",
+  "type": "dark",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": -2
+    }
+  ]
+}

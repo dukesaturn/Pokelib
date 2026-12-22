@@ -1,0 +1,97 @@
+{
+  "id": "horsea",
+  "dex": 116,
+  "malePercent": 50.0,
+  "abilities": [
+    "swift_swim",
+    "sniper"
+  ],
+  "hiddenAbilities": [
+    "damp"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 4,
+  "weightHg": 80,
+  "eggGroups": [
+    "water1",
+    "dragon"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 30,
+    "attack": 40,
+    "defense": 70,
+    "spAttack": 70,
+    "spDefense": 25,
+    "speed": 60
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 59,
+  "catchRate": 225,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 22,
+      "move": "water_gun"
+    },
+    {
+      "level": 29,
+      "move": "twister"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 43,
+      "move": "hydro_pump"
+    },
+    {
+      "level": 50,
+      "move": "dragon_dance"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "seadra",
+      "level": 32
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 8
+    },
+    {
+      "map": "coral_isle",
+      "kind": "water",
+      "minLevel": 8,
+      "maxLevel": 11,
+      "weight": 20
+    }
+  ]
+}

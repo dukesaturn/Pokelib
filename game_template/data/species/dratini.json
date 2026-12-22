@@ -1,0 +1,94 @@
+{
+  "id": "dratini",
+  "dex": 147,
+  "malePercent": 50.0,
+  "abilities": [
+    "shed_skin"
+  ],
+  "hiddenAbilities": [
+    "marvel_scale"
+  ],
+  "types": [
+    "dragon"
+  ],
+  "heightDm": 18,
+  "weightHg": 33,
+  "eggGroups": [
+    "water1",
+    "dragon"
+  ],
+  "hatchSteps": 10200,
+  "baseStats": {
+    "hp": 41,
+    "attack": 64,
+    "defense": 45,
+    "spAttack": 50,
+    "spDefense": 50,
+    "speed": 50
+  },
+  "growthRate": "slow",
+  "baseExperience": 60,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 15,
+      "move": "twister"
+    },
+    {
+      "level": 22,
+      "move": "dragon_rage"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 50,
+      "move": "outrage"
+    },
+    {
+      "level": 57,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "dragonair",
+      "level": 30
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 8
+    }
+  ]
+}

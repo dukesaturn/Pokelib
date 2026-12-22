@@ -1,0 +1,90 @@
+{
+  "id": "electrode",
+  "dex": 101,
+  "genderless": true,
+  "abilities": [
+    "soundproof",
+    "static"
+  ],
+  "hiddenAbilities": [
+    "aftermath"
+  ],
+  "types": [
+    "electric"
+  ],
+  "heightDm": 12,
+  "weightHg": 666,
+  "eggGroups": [
+    "mineral"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 60,
+    "attack": 50,
+    "defense": 70,
+    "spAttack": 80,
+    "spDefense": 80,
+    "speed": 150
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 172,
+  "catchRate": 60,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "charge"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "sonic_boom"
+    },
+    {
+      "level": 8,
+      "move": "screech"
+    },
+    {
+      "level": 15,
+      "move": "sonic_boom"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 27,
+      "move": "self_destruct"
+    },
+    {
+      "level": 34,
+      "move": "rollout"
+    },
+    {
+      "level": 41,
+      "move": "light_screen"
+    },
+    {
+      "level": 48,
+      "move": "swift"
+    },
+    {
+      "level": 54,
+      "move": "explosion"
+    }
+  ],
+  "machines": [
+    "flash",
+    "thunderbolt",
+    "toxic"
+  ]
+}

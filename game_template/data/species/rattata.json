@@ -1,0 +1,93 @@
+{
+  "id": "rattata",
+  "dex": 19,
+  "malePercent": 50,
+  "abilities": [
+    "run_away",
+    "limber"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 3,
+  "weightHg": 35,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 30,
+    "attack": 56,
+    "defense": 35,
+    "spAttack": 25,
+    "spDefense": 35,
+    "speed": 72
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 51,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 4,
+      "move": "quick_attack"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "hyper_fang"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "raticate",
+      "level": 20
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "grass",
+      "minLevel": 2,
+      "maxLevel": 4,
+      "weight": 40,
+      "timeOfDay": null
+    },
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 2,
+      "maxLevel": 4,
+      "weight": 50,
+      "timeOfDay": null
+    },
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 5,
+      "weight": 40,
+      "timeOfDay": null
+    }
+  ]
+}

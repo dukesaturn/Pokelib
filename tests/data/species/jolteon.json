@@ -1,0 +1,63 @@
+{
+  "id": "jolteon",
+  "dex": 135,
+  "malePercent": 87.5,
+  "abilities": [
+    "static"
+  ],
+  "types": [
+    "electric"
+  ],
+  "heightDm": 8,
+  "weightHg": 245,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 65,
+    "attack": 65,
+    "defense": 60,
+    "spAttack": 110,
+    "spDefense": 95,
+    "speed": 130
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 184,
+  "catchRate": 45,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 1,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 27,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 36,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 45,
+      "move": "swift"
+    }
+  ],
+  "machines": [
+    "flash",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": []
+}

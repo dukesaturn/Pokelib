@@ -1,0 +1,97 @@
+{
+  "id": "nidoran_f",
+  "dex": 29,
+  "malePercent": 0.0,
+  "abilities": [
+    "poison_point",
+    "rivalry"
+  ],
+  "hiddenAbilities": [
+    "hustle"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 4,
+  "weightHg": 70,
+  "eggGroups": [
+    "monster",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 55,
+    "attack": 47,
+    "defense": 52,
+    "spAttack": 40,
+    "spDefense": 40,
+    "speed": 41
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 55,
+  "catchRate": 235,
+  "evYield": {
+    "hp": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 8,
+      "move": "tail_whip"
+    },
+    {
+      "level": 12,
+      "move": "double_kick"
+    },
+    {
+      "level": 17,
+      "move": "poison_sting"
+    },
+    {
+      "level": 20,
+      "move": "bite"
+    },
+    {
+      "level": 30,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 38,
+      "move": "flatter"
+    },
+    {
+      "level": 47,
+      "move": "crunch"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "nidorina",
+      "level": 16
+    }
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 4,
+      "maxLevel": 7,
+      "weight": 8
+    }
+  ]
+}

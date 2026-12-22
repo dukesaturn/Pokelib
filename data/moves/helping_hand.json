@@ -1,0 +1,10 @@
+{
+  "id": "helping_hand",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 5,
+  "effects": []
+}

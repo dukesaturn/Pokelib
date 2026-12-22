@@ -1,0 +1,69 @@
+{
+  "id": "charmander",
+  "dex": 4,
+  "malePercent": 87.5,
+  "abilities": [
+    "blaze"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 6,
+  "weightHg": 85,
+  "eggGroups": [
+    "monster",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 39,
+    "attack": 52,
+    "defense": 43,
+    "spAttack": 60,
+    "spDefense": 50,
+    "speed": 65
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 62,
+  "catchRate": 45,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "swords_dance"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    }
+  ],
+  "machines": [
+    "cut",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "charmeleon",
+      "level": 16
+    }
+  ]
+}

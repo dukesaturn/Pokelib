@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13. L&#x27;éditeur de données · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../en/guide/13-data-editor.html">🇬🇧 English</a></li><li><a href="../../it/guide/13-data-editor.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../es/guide/13-data-editor.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/13-data-editor.html">🇵🇹 Português</a></li><li><a href="../../de/guide/13-data-editor.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/13-data-editor.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/13-data-editor.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../guide/06-battles.html">6. Combats</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a class="cur" href="../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Référence</a></li>
+<li><a href="../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../reference/04-world.html">4. Monde</a></li>
+<li><a href="../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="13-léditeur-de-données">13. L'éditeur de données</h1>
+<p><a href="../../it/guide/13-data-editor.html">Italiano</a> · <a href="../../en/guide/13-data-editor.html">English</a> · <a href="../00-index.html">Index</a></p>
+<p><code>pokelib_editor</code> est un outil de bureau en Qt pour modifier les données du jeu sans toucher au JSON. Il se trouve dans <code>tools/editor/</code> et ne fait pas partie de la bibliothèque : un jeu ne le lie jamais.</p>
+<h2 id="compiler-et-lancer">Compiler et lancer</h2>
+<p>Il demande Qt 6 (ou Qt 5) Widgets, par exemple <code>qt6-qtbase-devel</code> sur Fedora. Sans Qt, CMake le saute et tout le reste se compile comme d'habitude. <code>-DPOKELIB_BUILD_TOOLS=OFF</code> exclut tout le dossier <code>tools</code>.</p>
+<div class="codehilite"><pre><span></span><code>build/Debug/tools/editor/pokelib_editor data/
+</code></pre></div>
+
+<p>Passe un dossier de données quelconque : <code>data/</code> (la base, sans contenus de jeu), <code>tests/data/</code> (le monde d'essai complet, utile pour voir comment est fait un jeu) ou le dossier d'override de ton jeu (<code>GameOptions::dataOverrideDirectory</code>). Pour créer ton jeu, pars de <code>data/</code> et ajoute cartes, bâtiments, boutiques, dresseurs et quêtes avec les pages de l'éditeur. Sans argument, utilise <strong>File &gt; Open data folder...</strong>.</p>
+<h2 id="une-page-par-catégorie">Une page par catégorie</h2>
+<p>La barre latérale regroupe les données comme tu raisonnes sur un jeu. Chaque catégorie a son formulaire, construit pour ce qu'elle contient.</p>
+<table>
+<thead>
+<tr>
+<th>Groupe</th>
+<th>Catégorie</th>
+<th>Ce qu'offre la page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pokémon</td>
+<td><strong>Pokémon</strong></td>
+<td>Types, talents et talents cachés en menus déroulants, six statistiques de base, courbe de croissance, EV cédés, tableau des capacités apprises (niveau + capacité), évolutions (niveau ou objet) et où il vit (carte, terrain, niveaux, poids, moment de la journée)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Moves</strong></td>
+<td>Type, catégorie, puissance, précision, PP, priorité, cible et une liste d'effets où chaque type ne montre que ses propres champs</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Abilities</strong></td>
+<td>Les effets (bonus à peu de PV, statut au contact, immunité à un type, immunité à un statut) avec leurs champs</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Items</strong></td>
+<td>Catégorie, prix, pile, effets à l'utilisation et ce qu'il fait quand il est tenu</td>
+</tr>
+<tr>
+<td>Personnages</td>
+<td><strong>Trainers</strong></td>
+<td>Classe, sexe, IA, récompense, une équipe de fiches (espèce, niveau, nature, talent, objet tenu, capacités, IV), le sac et les répliques</td>
+</tr>
+<tr>
+<td>Monde</td>
+<td><strong>Quests</strong></td>
+<td>Conditions, objectifs et récompenses</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Shops</strong></td>
+<td>Un tableau de marchandises : objet et prix facultatif</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Buildings</strong></td>
+<td>Type, boutique, services, intérieur ; une grille <strong>Footprint and door</strong> et une fiche <strong>Interior</strong> avec la carte intérieure en grille de tuiles</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Maps</strong></td>
+<td>L'éditeur à grille (voir plus bas)</td>
+</tr>
+<tr>
+<td>Règles et réglages</td>
+<td><strong>World</strong></td>
+<td>Position initiale, types de tuile, moments de la journée, drapeaux d'histoire, types de bâtiment, pourcentage de vente</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Game limits</strong>, <strong>Battle rules</strong>, <strong>Natures</strong>, <strong>Growth rates</strong></td>
+<td>Les chiffres du jeu, chacun avec étiquette et intervalle valide</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Types</strong></td>
+<td>Le tableau des efficacités en matrice colorée : clique une cellule pour faire tourner x1, x2, x1/2, 0</td>
+</tr>
+<tr>
+<td>Textes</td>
+<td><strong>Texts and languages</strong></td>
+<td>Chaque texte côte à côte dans toutes les langues, avec filtre et interrupteur « seulement manquants »</td>
+</tr>
+<tr>
+<td>Avancé</td>
+<td><strong>Raw JSON files</strong></td>
+<td>Un éditeur en arbre pour n'importe quel fichier, pour ce que les formulaires ne couvrent pas</td>
+</tr>
+</tbody>
+</table>
+<p>Tout ce qui renvoie à autre chose est un <strong>menu déroulant</strong> rempli à partir de tes données : la liste des capacités montre tes capacités, celle des cartes tes cartes, les drapeaux viennent des réglages du monde. Une nouvelle capacité apparaît dans chaque menu dès que tu la sauvegardes.</p>
+<h2 id="nouveau-dupliquer-supprimer">Nouveau, dupliquer, supprimer</h2>
+<p>Chaque liste a <strong>New Pokémon</strong> (ou move, item, trainer...), <strong>Duplicate</strong> et <strong>Delete</strong>.</p>
+<ul>
+<li><strong>New</strong> demande un id, crée le fichier avec des valeurs initiales valides et met l'id comme nom provisoire dans chaque langue, si bien que les textes existent tout de suite. Ensuite tu remplis les détails et tu appuies sur <strong>Save</strong>.</li>
+<li><strong>Duplicate</strong> copie l'entité et ses textes avec un nouvel id.</li>
+<li><strong>Delete</strong> supprime le fichier et ses textes. La confirmation liste les autres fichiers qui en citent l'id. Ils ne sont pas touchés ; <strong>Tools &gt; Validate data</strong> (<code>F5</code>) les liste.</li>
+</ul>
+<p>L'id d'une entité existante est fixe : pour la renommer, duplique et supprime.</p>
+<h2 id="les-noms-à-côté-des-données">Les noms à côté des données</h2>
+<p>Chaque formulaire se termine par <strong>Names and texts</strong> : un champ par langue pour le nom, la description du talent, les répliques du dresseur et ainsi de suite. Ils se sauvegardent dans <code>locales/*.json</code> avec l'entité, donc tu ne modifies jamais à la main un fichier de langue.</p>
+<h2 id="cartes-et-bâtiments">Cartes et bâtiments</h2>
+<p>L'éditeur de cartes est une grille avec une cellule par tuile.</p>
+<ul>
+<li><strong>Tuile</strong> : choisis-en une dans la palette (colorée par type) et clique ou fais glisser pour peindre.</li>
+<li><strong>Bâtiments, dresseurs, sorties</strong> : fais glisser un id de la palette sur la grille. Le bâtiment est dessiné à sa taille réelle avec la porte assombrie. Les positions hors carte ou superposées à un autre bâtiment ou repère sont refusées.</li>
+<li><strong>Déplace</strong> un élément posé en le faisant glisser. <strong>Edit selected...</strong> ouvre un formulaire avec menus pour carte, dresseur, bâtiment et drapeaux. <strong>Add event marker...</strong> pose un id d'événement ; les événements s'écrivent dans ton jeu.</li>
+<li><strong>Map size...</strong> redimensionne la grille. <strong>New map</strong> crée une carte avec une grille praticable.</li>
+</ul>
+<p>Un bâtiment n'a pas de carte propre dans le monde ; la fiche <strong>Footprint and door</strong> règle sa taille en tuiles et où se trouve la porte (clique une cellule). Avec l'outil <strong>Paint the facade</strong>, tu fais glisser les tuiles sur l'emprise pour dessiner comment est le bâtiment vu de l'extérieur (<code>facade</code> dans son fichier) ; <strong>Clear facade</strong> l'enlève. La façade est aussi dessinée sur la grille de la carte. La fiche <strong>Interior</strong> est la carte intérieure en grille que tu peins avec les tuiles, exactement comme n'importe quelle autre carte. <strong>Create interior map</strong> crée <code>maps/&lt;bâtiment&gt;_inside.json</code> et le relie.</p>
+<h2 id="sauvegarder-et-valider">Sauvegarder et valider</h2>
+<p><strong>Edit &gt; Undo</strong> (<code>Ctrl+Z</code>) et <strong>Redo</strong> (<code>Ctrl+Shift+Z</code>) parcourent les modifications de l'entité ouverte (champs du formulaire, grille de la carte, emprise et façade), jusqu'à 200 pas, tant que tu n'ouvres pas une autre entité. Les textes écrits dans les champs des noms restent tels quels quand tu annules. Dans un champ de texte, pendant que tu écris, c'est son propre annuler qui reste actif.</p>
+<p><strong>Save</strong> écrit l'entité et ses textes. La barre latérale marque d'un <code>*</code> les pages avec des modifications non sauvegardées, et changer d'entité ou fermer demande d'abord de les écarter. <strong>Tools &gt; Validate data</strong> (<code>F5</code>) sauvegarde et charge tout le dossier avec le chargeur de la bibliothèque, donc signale les mêmes erreurs, en indiquant le fichier. Les fichiers gardent l'ordre des clés, donc sauvegarder ce que tu n'as pas changé le laisse identique. On enregistre avec <code>Ctrl+S</code> (<code>Ctrl+Shift+S</code> enregistre toutes les pages).</p>
+<div class="pager"><a href="../guide/12-game-loop.html">← 12. La boucle de jeu</a><a href="../porting/python/00-index.html">Documentation de Pokélib pour Python →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

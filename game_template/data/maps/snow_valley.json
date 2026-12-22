@@ -1,0 +1,84 @@
+{
+  "id": "snow_valley",
+  "nameKey": "map.name.snow_valley",
+  "width": 40,
+  "height": 30,
+  "rows": [
+    "cccccccccccccccccccccccccccccccccccccccc",
+    "cccccccccccccccccccccccccccccccccccccccc",
+    "ccccccccccccT....cccccccccc~~~~ccccccccc",
+    "ccccccccccccc.T...ccccccccc~~~~.cccccccc",
+    "cccccccccccc..T....cccccccT~~~~.cccccccc",
+    "cccccccccccc.T.T.T....T....~~~~..c,ccccc",
+    "cccccccccciiiiiii.T.T.TT...~~~~.,,,,,.TT",
+    "cc...c..iiiiiiiiiii....T...~~~~.,,,,,.TT",
+    "ccT....iiiiiiiiiiiii.......~~~~.,,,,,TTT",
+    "cc...Tiiiiiiiiiiiiiii......~~~~.,,,,,.TT",
+    "cc....iiiiiiiiiiiiiii....T.~~~~.,,,,,.TT",
+    "ccT...iiiiiiiiiiiiiii.T..T.~~~~...,T.TTT",
+    "cc.....iiiiiiiiiiiii..r....~~~~.......TT",
+    "cc......iiiiiiiiiii........~~~~.......TT",
+    "cc........iiiiiii........_______......TT",
+    "cc......sssssssssssssssss______sssssssss",
+    "cc...............ss......_______......TT",
+    "cc....r..........ss........~~~~.......TT",
+    "cc...............ss.......T~~~~.......TT",
+    "cc..T..,,,,,.....ss........~~~~....T..TT",
+    "cc...,,,,,,,,,...ss......~~~~..T.T....TT",
+    "cc..,,,,,,,,,,,..ss......~~~~.........TT",
+    "cc.T,,,,,,,,,,,..ss......~~~~......rT.TT",
+    "ccc.,,,,,,,,,,,..ss......~~~~.........TT",
+    "ccccc,,,,,,,,,...ss......~~~~...T.....TT",
+    "ccccccc,,,,,.............~~~~T..T.....TT",
+    "ccccccc...T....T.....T...~~~~.........TT",
+    "cccccccc.......T..T.T....~~~~...T.....TT",
+    "cccccccTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "cccccccTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "buildings": [
+    {
+      "building": "snow_cabin",
+      "x": 15,
+      "y": 17
+    }
+  ],
+  "exits": [
+    {
+      "x": 39,
+      "y": 15,
+      "toMap": "dawnbrook",
+      "toX": 1,
+      "toY": 12
+    }
+  ],
+  "talkers": [
+    {
+      "id": "skier",
+      "text": "talk.snow_valley.skier",
+      "x": 33,
+      "y": 14
+    },
+    {
+      "id": "climber",
+      "text": "talk.snow_valley.climber",
+      "x": 10,
+      "y": 16
+    }
+  ],
+  "pickups": [
+    {
+      "id": "lake_balls",
+      "item": "poke_ball",
+      "quantity": 4,
+      "x": 13,
+      "y": 10
+    },
+    {
+      "id": "drift_potion",
+      "item": "potion",
+      "quantity": 3,
+      "x": 4,
+      "y": 21
+    }
+  ]
+}

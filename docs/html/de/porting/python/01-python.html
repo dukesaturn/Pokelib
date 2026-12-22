@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../../en/porting/python/01-python.html">🇬🇧 English</a></li><li><a href="../../../it/porting/python/01-python.html">🇮🇹 Italiano</a></li><li><a href="../../../fr/porting/python/01-python.html">🇫🇷 Français</a></li><li><a href="../../../es/porting/python/01-python.html">🇪🇸 Español</a></li><li><a href="../../../pt/porting/python/01-python.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../../ja/porting/python/01-python.html">🇯🇵 日本語</a></li><li><a href="../../../zh/porting/python/01-python.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a class="cur" href="../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a href="../../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../reference/04-world.html">4. Welt</a></li>
+<li><a href="../../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="python">Python</h1>
+<p><a href="../../../it/porting/python/01-python.html">Italiano</a> · <a href="../../../en/porting/python/01-python.html">English</a> · <a href="../../../fr/porting/python/01-python.html">Français</a> · <a href="../../../es/porting/python/01-python.html">Español</a> · <a href="../../00-index.html">Index</a></p>
+<p><code>porting/Python/</code> kapselt <strong>die gesamte öffentliche API</strong> von Pokélib (<code>include/pokelib/</code>) mit pybind11, sodass ein Spiel in Python auf denselben Regeln, denselben Daten und denselben Spielstanddateien wie in C++ geschrieben werden kann. Alles, was der Leitfaden über die Bibliothek sagt, gilt auch in Python: Dieses Kapitel erklärt nur, wie sich die Namen ändern und was anders ist.</p>
+<table>
+<thead>
+<tr>
+<th>Seite</th>
+<th>Was sie enthält</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Python</strong> (diese Seite)</td>
+<td>Build, erstes Programm, Namensregeln, Eigentum an Objekten, Threads, Fehler, Typen</td>
+</tr>
+<tr>
+<td><a href="00-index.html">Python-Leitfaden und -Referenz</a></td>
+<td>der ganze Leitfaden und die Referenz von C++, für Python neu geschrieben: dieselben Kapitel, dieselben Erklärungen, Python-Code</td>
+</tr>
+<tr>
+<td><a href="03-python-api-services.html">API: Services</a></td>
+<td>jeder Service und jedes Mitglied, aus dem Paket erzeugt</td>
+</tr>
+<tr>
+<td><a href="04-python-api-model.html">API: Modelle</a></td>
+<td><code>Pokemon</code>, <code>Player</code>, <code>Bag</code>, <code>GameState</code>, die Kampfansicht und die Werttypen</td>
+</tr>
+<tr>
+<td><a href="05-python-api-data.html">API: Daten, Werte und Enums</a></td>
+<td>Arten, Attacken, Items, Karten, Konfiguration, Ergebnisse, Enums, Funktionen</td>
+</tr>
+<tr>
+<td><a href="06-python-examples.html">Beispiele und Tests</a></td>
+<td>die Skripte in <code>porting/Python/examples/</code> und wie das Paket getestet wird</td>
+</tr>
+</tbody>
+</table>
+<h2 id="build">Build</h2>
+<p>Du brauchst, was die Bibliothek braucht (GCC, CMake, Conan 2, Ninja), plus ein Python mit den Entwicklungs-Headern: ein Python von <code>uv</code> oder das des Systems mit seinem <code>-devel</code>-Paket. Getestet mit Python 3.13 unter Linux.</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>porting/Python
+uv<span class="w"> </span>venv<span class="w"> </span>-p<span class="w"> </span><span class="m">3</span>.13<span class="w"> </span>.venv
+conan<span class="w"> </span>install<span class="w"> </span>.<span class="w"> </span>-s<span class="w"> </span><span class="nv">build_type</span><span class="o">=</span>Release<span class="w"> </span>-s<span class="w"> </span>compiler.cppstd<span class="o">=</span><span class="m">23</span><span class="w"> </span>--build<span class="o">=</span>missing
+cmake<span class="w"> </span>--preset<span class="w"> </span>conan-release<span class="w"> </span>-DPython_EXECUTABLE<span class="o">=</span><span class="nv">$PWD</span>/.venv/bin/python
+cmake<span class="w"> </span>--build<span class="w"> </span>--preset<span class="w"> </span>conan-release
+ctest<span class="w"> </span>--test-dir<span class="w"> </span>build/Release<span class="w"> </span>--output-on-failure
+</code></pre></div>
+
+<p>Das Paket wird in <code>build/Release/python/pokelib</code> erzeugt. Füge seinen übergeordneten Ordner zu <code>PYTHONPATH</code> hinzu:</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PYTHONPATH</span><span class="o">=</span><span class="nv">$PWD</span>/build/Release/python
+.venv/bin/python<span class="w"> </span>examples/battle_engine_example.py
+</code></pre></div>
+
+<p>Der Ordner des Pakets enthält <code>_native.*.so</code> (die Bindings), <code>__init__.py</code> (die Klassen zum Erweitern), <code>_native.pyi</code> und <code>py.typed</code> (die Typen, siehe <a href="#typen-und-autovervollständigung">Typen</a>).</p>
+<h2 id="ein-kleines-programm">Ein kleines Programm</h2>
+<div class="codehilite"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pokelib</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ErsteAttacke</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleController</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_action</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAction</span><span class="o">.</span><span class="n">fight</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">battle</span><span class="o">.</span><span class="n">first_able_index</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Ausgabe</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleObserver</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">text</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">text</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">on_event</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">describe_battle_event</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+
+
+<span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"Rot"</span><span class="p">)</span>
+<span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
+
+<span class="n">wild</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"pidgey"</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="p">,</span> <span class="n">wild</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">ErsteAttacke</span><span class="p">(),</span> <span class="n">Ausgabe</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="p">))</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"save.json"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>create_game_context()</code> akzeptiert nur benannte Argumente: <code>data_override_directory</code> (deine Inhalte, siehe <a href="../../guide/09-your-content.html">Kapitel 9</a>), <code>language</code> und <code>random_seed</code>.</p>
+<h2 id="namensregeln">Namensregeln</h2>
+<p>Die Zuordnung ist mechanisch, du kannst also ein C++-Kapitel lesen und die Python-Zeile schreiben, ohne eine Tabelle zu konsultieren.</p>
+<table>
+<thead>
+<tr>
+<th>C++</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>createGameContext(options)</code></td>
+<td><code>create_game_context(data_override_directory=..., language=..., random_seed=...)</code></td>
+</tr>
+<tr>
+<td><code>game-&gt;pokemonFactory()</code></td>
+<td><code>game.pokemon_factory</code>: Jeder Service ist eine schreibgeschützte Property</td>
+</tr>
+<tr>
+<td><code>takeDamage</code>, <code>maxHp()</code>, <code>isFainted()</code></td>
+<td><code>take_damage</code>, <code>max_hp</code>, <code>is_fainted</code>: Die Methoden sind in <code>snake_case</code>, die Getter ohne Argumente sind <strong>Properties</strong></td>
+</tr>
+<tr>
+<td><code>setNickname(name)</code></td>
+<td><code>set_nickname(name)</code>; bei manchen Objekten auch eine beschreibbare Property (<code>player.location = location</code>)</td>
+</tr>
+<tr>
+<td><code>Status::BadPoison</code>, <code>Direction::Up</code></td>
+<td><code>Status.BAD_POISON</code>, <code>Direction.UP</code>: Die Mitglieder der Enums sind in <code>GROSSBUCHSTABEN_MIT_UNTERSTRICHEN</code></td>
+</tr>
+<tr>
+<td><code>OptionalRef&lt;const T&gt;</code>, <code>std::optional&lt;T&gt;</code></td>
+<td>der Wert oder <code>None</code></td>
+</tr>
+<tr>
+<td><code>std::vector&lt;T&gt;</code>, <code>std::map&lt;K, V&gt;</code></td>
+<td><code>list</code>, <code>dict</code> (Kopien)</td>
+</tr>
+<tr>
+<td><code>std::filesystem::path</code></td>
+<td><code>str</code> oder <code>pathlib.Path</code></td>
+</tr>
+<tr>
+<td><code>raise(player, level)</code> (<code>raise</code> ist ein reserviertes Wort in Python)</td>
+<td><code>raise_level(player, level)</code></td>
+</tr>
+<tr>
+<td><code>TimePeriod::from</code>, <code>to</code> (<code>from</code> ist ein reserviertes Wort)</td>
+<td><code>start_hour</code>, <code>end_hour</code></td>
+</tr>
+<tr>
+<td><code>IBattleController</code>, <code>IBattleObserver</code>, <code>IBattleAI</code></td>
+<td>erweitere <code>BattleController</code>, <code>BattleObserver</code>, <code>BattleAI</code></td>
+</tr>
+<tr>
+<td><code>IGameEvent</code>, <code>IDescriptiveEvent</code>, <code>IStatusEffect</code></td>
+<td>erweitere <code>GameEvent</code>, <code>DescriptiveEvent</code>, <code>StatusEffect</code></td>
+</tr>
+<tr>
+<td><code>createAiController(game-&gt;battleAis().create(id))</code></td>
+<td><code>game.battle_ais.create_controller(id)</code></td>
+</tr>
+<tr>
+<td><code>BattleSetup::againstWild(p, w).withWeather(id)</code></td>
+<td><code>BattleSetup.against_wild(p, w, weather=id)</code></td>
+</tr>
+<tr>
+<td><code>EventPayload{subject, index, amount}</code></td>
+<td>Argumente <code>subject=</code>, <code>index=</code>, <code>amount=</code> von <code>events.run</code>; <code>index</code> ist <code>None</code>, wenn es fehlt</td>
+</tr>
+<tr>
+<td><code>DataError</code>, <code>SaveError</code>, <code>WorldError</code></td>
+<td>Exceptions mit denselben Namen, alle von <code>RuntimeError</code> abgeleitet</td>
+</tr>
+<tr>
+<td><code>std::out_of_range</code>, <code>std::invalid_argument</code></td>
+<td><code>IndexError</code>, <code>ValueError</code></td>
+</tr>
+</tbody>
+</table>
+<p>Jeder Service hat in den API-Kapiteln seinen eigenen Abschnitt, mit seinen Mitgliedern und dem Namen der C++-Methode, die jedes kapselt, sodass man in der <a href="../../reference/00-index.html">Referenz</a> nachschlagen kann.</p>
+<h2 id="was-bereitgestellt-wird">Was bereitgestellt wird</h2>
+<p>Alle Services von <code>IGameContext</code>: <code>data</code>, <code>localization</code>, <code>random</code>, <code>pokemon_factory</code>, <code>item_service</code>, <code>trainer_factory</code>, <code>battle_ais</code>, <code>battle_engine</code>, <code>battle_sessions</code>, <code>time_of_day</code>, <code>clock</code>, <code>defeat</code>, <code>pokemon_trade</code>, <code>breeding</code>, <code>evolutions</code>, <code>gifts</code>, <code>friendship</code>, <code>pokedex</code>, <code>obedience</code>, <code>status_effects</code>, <code>world</code>, <code>encounters</code>, <code>story</code>, <code>events</code>, <code>descriptive_events</code>, <code>interactions</code>, <code>exploration</code>, <code>quests</code>, <code>shops</code>, <code>center</code>, <code>trainer_encounters</code>, <code>save_service</code>, dazu <code>new_game</code> und <code>save_slots</code>.</p>
+<p>Du kannst Verhalten aus Python <strong>ersetzen oder hinzufügen</strong>, überall dort, wo C++ es erlaubt: Spiel-Events (<code>events.add</code>, <code>events.replace</code>), beschreibende Events, Kampf-Controller und -Observer, gegnerische KIs (<code>battle_ais.add</code>) und das Verhalten der Status (<code>status_effects.add</code>, <code>status_effects.replace</code>). Auch die Event-Observer funktionieren (<code>events.add_observer</code>). Siehe das <a href="guide/06-battles.html">Kapitel Kämpfe in Python</a>.</p>
+<p>Nicht bereitgestellt: <code>core/</code>, die private Basis der Bibliothek, und die C++-Implementierungsklassen (<code>src/</code>). Die Services lassen sich nicht ganz durch ein Python-Objekt ersetzen; ersetze die Events und Status, die sie benutzen.</p>
+<h2 id="was-sich-gegenüber-c-ändert">Was sich gegenüber C++ ändert</h2>
+<ul>
+<li><strong>Kopien.</strong> Ein Pokémon an ein Team, den PC oder die Pension zu geben, bewahrt eine <em>Kopie</em> davon auf. Wenn du danach deine Variable änderst, ändert sich die aufbewahrte nicht.</li>
+<li><strong>Die Team-Plätze sind lebendige Ansichten.</strong> <code>player.party[i]</code> ist eine Ansicht des <strong>Platzes</strong> <code>i</code>: Sie ändert das Team und zeigt nach einem Tausch oder einer Entfernung, was in diesem Platz ist (<code>IndexError</code>, wenn er leer ist). Benutze <code>.copy()</code>, um ein Pokémon zu behalten.</li>
+<li><strong>Pokémon, die aus einem Service kommen, sind Kopien</strong>: die aus Kampf, PC, Pension, <code>encounters.roll</code>, <code>exploration.step</code>. Lies sie; erwarte nicht, dass Änderungen bleiben. Um eines zu behalten, gib es dem Spieler.</li>
+<li><strong>Die Ansicht <code>battle</code> verfällt.</strong> Das <code>battle</code>, das an einen Controller oder eine KI übergeben wird, ist nur während dieses Aufrufs gültig. Es danach zu benutzen löst <code>RuntimeError</code> aus.</li>
+<li><strong>Listen und Strukturen sind Kopien.</strong> Was eine Property zurückgibt (<code>player.badges</code>, <code>map.trainers</code>, <code>player.location</code>), ist eine Kopie: Ändere den Spieler mit seinen Methoden oder weise die Property zu (<code>player.location = location</code>).</li>
+<li><strong>Die Lebensdauern werden für dich verwaltet.</strong> Jedes Objekt hält den Kontext am Leben, aus dem es stammt, daher ist <code>species = create_game_context().data.species("pikachu")</code> sicher.</li>
+<li><strong>Overloads.</strong> Wo C++ einen kürzeren Overload hat, hat Python ein optionales Argument: <code>onInteract(player)</code> und <code>onInteract(player, direction)</code> werden zu <code>on_interact(player, direction=None)</code>. Wo die beiden Overloads verschiedene Dinge nehmen, bleiben beide: <code>encounters.on_step(player, hour)</code> und <code>encounters.on_step(state)</code>.</li>
+</ul>
+<h2 id="fehler">Fehler</h2>
+<p>Die C++-Exceptions werden zu Python-Exceptions mit demselben Namen: <code>pokelib.DataError</code>, <code>pokelib.SaveError</code>, <code>pokelib.WorldError</code>, alle von <code>RuntimeError</code> abgeleitet. <code>std::out_of_range</code> ist <code>IndexError</code>, <code>std::invalid_argument</code> ist <code>ValueError</code>.</p>
+<p>Eine Exception, die <strong>innerhalb eines eigenen Callbacks</strong> (ein Controller, eine KI, ein Event, ein Observer, ein Status) ausgelöst wird, durchquert den C++-Code und kommt bei der Zeile an, die die Arbeit gestartet hat: <code>game.battle_engine.run(...)</code> löst dein <code>KeyError</code> aus. Eine Kampfsitzung dagegen meldet sie in <code>BattleFinished.error</code>, weil sie auf einem eigenen Thread läuft.</p>
+<h2 id="threads">Threads</h2>
+<p><code>game.battle_sessions</code> lässt jeden Kampf auf einem <strong>Hintergrund-Thread</strong> laufen (wie in C++). Das Python-Paket gibt die GIL frei, solange die Engine arbeitet, und nimmt sie jedes Mal wieder, wenn sie deinen Code aufruft, daher gilt:</p>
+<ul>
+<li>deine Callbacks (Events, KIs, Observer) können auf diesem Thread laufen: Fasse von dort aus nicht ohne Vorsicht anderen Python-Zustand an;</li>
+<li>lies oder ändere nicht den <code>Player</code>, der in einer Sitzung steckt, bevor sie beendet ist: Der Kampf besitzt ihn;</li>
+<li>das Sitzungsobjekt fallen zu lassen, stoppt den Kampf, ohne auf eine Entscheidung zu warten.</li>
+</ul>
+<p><code>battle_engine.run</code> und <code>trainer_encounters.challenge</code> laufen synchron auf deinem Thread. Der ganze Rest der Bibliothek ist single-threaded: Rufe ihn immer nur von einem Thread gleichzeitig auf.</p>
+<h2 id="typen-und-autovervollständigung">Typen und Autovervollständigung</h2>
+<p>Das Paket enthält <code>_native.pyi</code> und eine Markierung <code>py.typed</code>, sodass Editoren und <code>mypy</code> jede Klasse, Property und Signatur kennen. Der Stub wird aus dem kompilierten Modul erzeugt:</p>
+<div class="codehilite"><pre><span></span><code>python3<span class="w"> </span>scripts/build_python_stubs.py
+</code></pre></div>
+
+<p>Derselbe Stub speist die API-Seiten dieser Dokumentation (<code>python3 scripts/build_python_api.py</code>). Führe beide aus, nachdem du die Bindings geändert hast, und baue dann das HTML mit <code>python3 scripts/build_docs.py</code> neu.</p>
+<p>Der Stub wird mit <code>pybind11-stubgen</code> erzeugt, das einmal in der Umgebung des Pakets installiert wird:</p>
+<div class="codehilite"><pre><span></span><code>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--python<span class="w"> </span>porting/Python/.venv/bin/python<span class="w"> </span>pybind11-stubgen
+</code></pre></div>
+
+<p>Unter Windows ist der Interpreter <code>porting\Python\.venv\Scripts\python.exe</code>: Übergib ihn an <code>uv pip install --python</code> und an die Variable <code>PYTHON</code>, und verwende <code>py</code> statt <code>python3</code>.</p>
+<h2 id="grenzen">Grenzen</h2>
+<ul>
+<li>Das Python-Paket braucht geladene Daten: Ohne <code>data_override_directory</code> hast du die Basisdaten der Bibliothek (Regeln, Pokémon, Attacken) und keine Karte und keinen Trainer. Die Beispiele benutzen <code>tests/data</code>, die reichhaltigste Testwelt.</li>
+<li>Die Services sind nicht ganz ersetzbar, nur die oben aufgeführten Events, Status, KIs und Controller.</li>
+<li>Das Objekt <code>Battle</code> ist ein schreibgeschützter Schnappschuss; nur die Engine ändert einen Kampf.</li>
+</ul>
+<div class="pager"><a href="../../porting/python/00-index.html">← Pokélib-Dokumentation für Python</a><a href="../../porting/python/03-python-api-services.html">Python-API: Services →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

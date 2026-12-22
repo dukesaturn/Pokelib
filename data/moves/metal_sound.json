@@ -1,0 +1,16 @@
+{
+  "id": "metal_sound",
+  "type": "steel",
+  "category": "status",
+  "power": 0,
+  "accuracy": 85,
+  "pp": 40,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": -2
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "kabuto",
+  "dex": 140,
+  "malePercent": 87.5,
+  "abilities": [
+    "swift_swim",
+    "battle_armor"
+  ],
+  "hiddenAbilities": [
+    "weak_armor"
+  ],
+  "types": [
+    "rock",
+    "water"
+  ],
+  "heightDm": 5,
+  "weightHg": 115,
+  "eggGroups": [
+    "water1",
+    "water3"
+  ],
+  "hatchSteps": 7650,
+  "baseStats": {
+    "hp": 30,
+    "attack": 80,
+    "defense": 90,
+    "spAttack": 55,
+    "spDefense": 45,
+    "speed": 55
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 71,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 13,
+      "move": "absorb"
+    },
+    {
+      "level": 19,
+      "move": "leer"
+    },
+    {
+      "level": 25,
+      "move": "mud_shot"
+    },
+    {
+      "level": 31,
+      "move": "sand_attack"
+    },
+    {
+      "level": 43,
+      "move": "metal_sound"
+    },
+    {
+      "level": 49,
+      "move": "mega_drain"
+    },
+    {
+      "level": 55,
+      "move": "ancient_power"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "rock_smash",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "kabutops",
+      "level": 40
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 7,
+      "maxLevel": 10,
+      "weight": 8
+    }
+  ]
+}

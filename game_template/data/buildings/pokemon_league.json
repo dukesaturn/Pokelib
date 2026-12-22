@@ -1,0 +1,16 @@
+{
+  "id": "pokemon_league",
+  "nameKey": "building.name.pokemon_league",
+  "kind": "league",
+  "width": 12,
+  "height": 8,
+  "door": {
+    "x": 6,
+    "y": 7
+  },
+  "interior": {
+    "map": "league_inside",
+    "x": 8,
+    "y": 23
+  }
+}

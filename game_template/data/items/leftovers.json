@@ -1,0 +1,9 @@
+{
+  "id": "leftovers",
+  "category": "battle",
+  "price": 2000,
+  "held": {
+    "trigger": "endOfTurn",
+    "healPercent": 6
+  }
+}

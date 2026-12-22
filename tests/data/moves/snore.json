@@ -1,0 +1,15 @@
+{
+  "id": "snore",
+  "type": "normal",
+  "category": "special",
+  "power": 50,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 30
+    }
+  ]
+}

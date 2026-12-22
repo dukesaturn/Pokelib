@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architettura · Pokélib</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../en/01-architecture.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../fr/01-architecture.html">🇫🇷 Français</a></li><li><a href="../es/01-architecture.html">🇪🇸 Español</a></li><li><a href="../pt/01-architecture.html">🇵🇹 Português</a></li><li><a href="../de/01-architecture.html">🇩🇪 Deutsch</a></li><li><a href="../ja/01-architecture.html">🇯🇵 日本語</a></li><li><a href="../zh/01-architecture.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="00-index.html">Documentazione di Pokélib</a></li>
+<li><a class="cur" href="01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="core/00-index.html">core</a></li>
+<li><a href="core/01-json.html">JSON</a></li>
+<li><a href="core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="guide/06-battles.html">6. Lotte</a></li>
+<li><a href="guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="guide/10-world.html">10. Il mondo</a></li>
+<li><a href="guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="porting/python/01-python.html">Python</a></li>
+<li><a href="porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="reference/00-index.html">0. Reference</a></li>
+<li><a href="reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="reference/03-battle.html">3. Lotta</a></li>
+<li><a href="reference/04-world.html">4. Mondo</a></li>
+<li><a href="reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="reference/06-models.html">6. Modelli</a></li>
+<li><a href="reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="architettura">Architettura</h1>
+<p><a href="../en/01-architecture.html">English version</a></p>
+<p>Se stai scrivendo un gioco non ti serve questa pagina: parti dalla <a href="guide/01-first-steps.html">guida</a>. Questa pagina spiega come è costruita la libreria.</p>
+<h2 id="obiettivi">Obiettivi</h2>
+<ul>
+<li><strong>Guidata dai dati:</strong> i contenuti di gioco sono JSON, non codice. Aggiungere una specie, una mossa o una traduzione non richiede di ricompilare se si usa la cartella di override.</li>
+<li><strong>Parti sostituibili:</strong> ogni servizio è un'interfaccia astratta. L'implementazione predefinita si può cambiare (per esempio un altro generatore casuale o, più avanti, un'altra AI di battaglia).</li>
+<li><strong>Infrastruttura nascosta:</strong> la libreria JSON (<code>nlohmann_json</code>), i provider di file e i dati incorporati sono interni. Un gioco scritto sopra Pokélib non li tocca mai.</li>
+</ul>
+<h2 id="due-livelli-core-e-pokelib">Due livelli: <code>core</code> e <code>pokelib</code></h2>
+<p>Il codice è diviso in due livelli, ciascuno con il proprio target CMake.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>core</code> (<code>pokelib_core</code>)</th>
+<th><code>pokelib</code> (applicativo)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scopo</td>
+<td>infrastruttura tecnica</td>
+<td>il gioco vero e proprio: Pokémon, strumenti, zaino, allenatori e battaglie</td>
+</tr>
+<tr>
+<td>Chi lo usa</td>
+<td>Pokélib internamente, più i propri test ed example</td>
+<td><strong>tu</strong>, per scrivere il gioco</td>
+</tr>
+<tr>
+<td>Namespace</td>
+<td><code>pokelib::core</code></td>
+<td><code>pokelib</code></td>
+</tr>
+<tr>
+<td>Header</td>
+<td><code>core/include/pokelib/core/</code></td>
+<td><code>include/pokelib/</code></td>
+</tr>
+<tr>
+<td>Contiene</td>
+<td><code>IJsonService</code> (read and write), <code>IResourceProvider</code> (embedded, directory, a strati), i dati JSON incorporati, primitive generiche (<code>Registry</code>, <code>TurnOrder</code>, <code>applyBounded</code>)</td>
+<td><code>IGameContext</code>, <code>IDataRepository</code>, <code>ILocalizationService</code>, <code>IRandom</code>, <code>IPokemonFactory</code>, <code>IItemService</code>, <code>ITrainerFactory</code>, <code>IBattleEngine</code>, <code>IBattleAIRegistry</code>, <code>IWorldService</code>, <code>ITimeOfDayService</code>, <code>IClockService</code>, <code>IDefeatService</code>, <code>IEncounterService</code>, <code>IStoryService</code>, <code>IEventService</code>, <code>IDescriptiveEventService</code>, <code>IInteractionService</code>, <code>IQuestService</code>, <code>IShopService</code>, <code>ICenterService</code>, <code>ITrainerEncounterService</code>, <code>ISaveService</code>, <code>Pokemon</code>, <code>Bag</code>, <code>Trainer</code>, <code>Player</code>, <code>GameState</code>, <code>Npc</code>, <code>PcStorage</code>, <code>Pokedex</code> e il modello dei dati</td>
+</tr>
+</tbody>
+</table>
+<p>Regole:</p>
+<ul>
+<li>Un gioco collega solo <code>pokelib::pokelib</code> e include solo <code>pokelib/Services.hpp</code> (più gli header di interfacce e modello che restituisce). Gli header di <code>core</code> <strong>non</strong> sono nel suo include path e nessun header pubblico di Pokélib li nomina.</li>
+<li><code>core</code> non dipende mai da <code>pokelib</code>. La dipendenza va in una sola direzione: <code>pokelib</code> → <code>core</code>.</li>
+<li>Se nel codice di gioco ti serve qualcosa di <code>core</code>, vuol dire che a Pokélib manca una funzione applicativa: aggiungila a Pokélib.</li>
+</ul>
+<pre class="mermaid">flowchart TD
+    app[&quot;Il tuo gioco / UI&quot;]
+
+    subgraph pokelib[&quot;Pokélib (livello applicativo: ciò che usi)&quot;]
+        ctx[&quot;IGameContext&lt;br/&gt;createGameContext()&quot;]
+        data[&quot;IDataRepository&quot;]
+        loc[&quot;ILocalizationService&quot;]
+        rnd[&quot;IRandom&quot;]
+        fac[&quot;IPokemonFactory&quot;]
+        item[&quot;IItemService&quot;]
+        trn[&quot;ITrainerFactory&quot;]
+        btl[&quot;IBattleEngine&lt;br/&gt;IBattleAIRegistry&quot;]
+        tod[&quot;ITimeOfDayService&quot;]
+        clk[&quot;IClockService&quot;]
+        dft[&quot;IDefeatService&quot;]
+        trd[&quot;IPokemonTradeService&quot;]
+        brd[&quot;IBreedingService&quot;]
+        slt[&quot;ISaveSlotService&quot;]
+        enc[&quot;IEncounterService&quot;]
+        sto[&quot;IStoryService&quot;]
+        evt[&quot;IEventService&quot;]
+        dev[&quot;IDescriptiveEventService&quot;]
+        itr[&quot;IInteractionService&quot;]
+        qst[&quot;IQuestService&quot;]
+        shp[&quot;IShopService&quot;]
+        ctr[&quot;ICenterService&quot;]
+        tre[&quot;ITrainerEncounterService&quot;]
+        wld[&quot;IWorldService&quot;]
+        sav[&quot;ISaveService&quot;]
+        model[&quot;Pokemon, Bag, GameState, tipi di dato&quot;]
+    end
+
+    subgraph core[&quot;core (infrastruttura interna: non usare né modificare)&quot;]
+        json[&quot;IJsonService&quot;]
+        res[&quot;IResourceProvider&lt;br/&gt;embedded, directory, a strati&quot;]
+        emb[&quot;Dati JSON incorporati&quot;]
+    end
+
+    app --&gt; ctx
+    ctx --&gt; data
+    ctx --&gt; loc
+    ctx --&gt; rnd
+    ctx --&gt; fac
+    ctx --&gt; item
+    ctx --&gt; trn
+    ctx --&gt; btl
+    ctx --&gt; tod
+    tod --&gt; data
+    ctx --&gt; clk
+    clk --&gt; tod
+    ctx --&gt; dft
+    ctx --&gt; trd
+    ctx --&gt; brd
+    ctx --&gt; slt
+    dft --&gt; data
+    trd --&gt; data
+    brd --&gt; data
+    ctx --&gt; enc
+    ctx --&gt; sto
+    ctx --&gt; evt
+    evt --&gt; sto
+    ctx --&gt; dev
+    ctx --&gt; itr
+    ctx --&gt; qst
+    qst --&gt; sto
+    itr --&gt; evt
+    wld -.-&gt;|frozen| dev
+    evt --&gt; wld
+    ctx --&gt; shp
+    ctx --&gt; ctr
+    ctx --&gt; tre
+    wld --&gt; sto
+    shp --&gt; wld
+    ctr --&gt; wld
+    tre --&gt; wld
+    tre --&gt; sto
+    tre --&gt; btl
+    enc --&gt; tod
+    enc --&gt; wld
+    enc --&gt; fac
+    ctx --&gt; wld
+    wld --&gt; data
+    ctx --&gt; sav
+    sav --&gt; fac
+    sav --&gt; trn
+    sav --&gt; json
+    btl --&gt; item
+    btl --&gt; rnd
+    btl --&gt; data
+    trn --&gt; fac
+    trn --&gt; data
+    fac --&gt; data
+    fac --&gt; rnd
+    item --&gt; data
+    item --&gt; loc
+    data --&gt; json
+    data --&gt; res
+    loc --&gt; json
+    loc --&gt; res
+    res --&gt; emb
+</pre>
+<h2 id="interfacce-e-implementazioni">Interfacce e implementazioni</h2>
+<p>Dentro ogni livello vale lo stesso schema:</p>
+<ul>
+<li><strong><code>interfaces/</code></strong> (applicativo) e gli header <code>I*.hpp</code> di <code>core</code> contengono solo classi astratte e le piccole struct che si scambiano.</li>
+<li><strong><code>src/impl/</code></strong> (applicativo) e <code>core/src/</code> contengono le classi concrete, nascoste a chi usa la libreria.</li>
+<li><strong><code>model/</code></strong> contiene i tipi di dato (<code>SpeciesData</code>, <code>MoveData</code>, <code>ItemData</code>, <code>Nature</code>, <code>TypeChart</code>...) e le classi di dominio con comportamento vero: <code>Pokemon</code>, <code>Bag</code>, <code>Trainer</code> (con <code>Player</code> e <code>Npc</code>), <code>PcStorage</code> e <code>Pokedex</code>.</li>
+</ul>
+<p>Le funzioni di assemblaggio interne all'applicazione (<code>createDataRepository</code>, <code>createPokemonFactory</code>...) stanno nell'header privato <code>src/impl/Components.hpp</code>. Pubblica è solo <code>createGameContext()</code>.</p>
+<h2 id="il-contesto-di-gioco">Il contesto di gioco</h2>
+<p><code>createGameContext()</code> è l'unico punto d'ingresso. Crea, in ordine:</p>
+<ol>
+<li>il servizio JSON (core),</li>
+<li>il provider di risorse (core): prima l'eventuale cartella di override, poi i dati embedded,</li>
+<li>il repository dei dati, che carica e valida <strong>tutto</strong> il JSON all'avvio,</li>
+<li>il servizio di localizzazione,</li>
+<li>il generatore casuale,</li>
+<li>la factory dei Pokémon,</li>
+<li>il servizio degli strumenti,</li>
+<li>la factory degli allenatori,</li>
+<li>il registro delle IA di battaglia,</li>
+<li>il motore di battaglia,</li>
+<li>il servizio di salvataggio.</li>
+</ol>
+<p>Se un file di dati manca o è incoerente, la creazione fallisce subito con un <code>DataError</code> che indica il file e il problema. Un gioco in esecuzione non incontra mai dati validi a metà. Il contesto espone solo servizi applicativi (<code>data()</code>, <code>localization()</code>, <code>random()</code>, <code>pokemonFactory()</code>, <code>itemService()</code>, <code>trainerFactory()</code>, <code>battleAis()</code>, <code>battleEngine()</code>, <code>saveService()</code>).</p>
+<h2 id="come-entrano-i-dati-nel-programma">Come entrano i dati nel programma</h2>
+<pre class="mermaid">flowchart LR
+    files[&quot;data/**/*.json&quot;]
+    embed[&quot;cmake/embed_data.cmake&lt;br/&gt;(in fase di build)&quot;]
+    bin[&quot;Byte incorporati in pokelib_core&quot;]
+    over[&quot;Cartella di override (facoltativa)&quot;]
+    layered[&quot;Layered IResourceProvider&quot;]
+    repo[&quot;IDataRepository&lt;br/&gt;parsing + validazione&quot;]
+    err[&quot;DataError&quot;]
+    ok[&quot;Oggetti tipizzati: specie, mosse, strumenti...&quot;]
+
+    files --&gt; embed --&gt; bin --&gt; layered
+    over --&gt;|consultata per prima| layered
+    layered --&gt; repo
+    repo --&gt;|valido| ok
+    repo --&gt;|non valido| err
+</pre>
+<ol>
+<li>In fase di build <code>cmake/embed_data.cmake</code> converte ogni <code>data/**/*.json</code> in un array di byte compilato in <code>pokelib_core</code>. Un nuovo file JSON viene rilevato al successivo configure di CMake.</li>
+<li>A runtime un <code>IResourceProvider</code> di core serve i file per percorso relativo (<code>config/types.json</code>). Esistono tre implementazioni: embedded, directory e a strati (vince il primo livello che ha il file).</li>
+<li><code>IDataRepository</code> legge quei file tramite <code>IJsonService</code>, li valida ed espone oggetti tipizzati.</li>
+</ol>
+<p>Poiché il provider a strati consulta prima la cartella di override, una mod può sostituire un solo file ed ereditare tutti gli altri.</p>
+<h2 id="regole-di-design">Regole di design</h2>
+<ul>
+<li><strong>Localizzazione:</strong> l'applicazione non scrive mai testo visibile all'utente nel codice. Restituisce id (che la UI traduce) oppure, per l'uso degli strumenti, messaggi localizzati costruiti con <code>ILocalizationService</code>.</li>
+<li><strong>Determinismo:</strong> tutta la casualità passa da <code>IRandom</code>. Con un seed fisso (<code>GameOptions::randomSeed</code>) l'intero core di gioco è riproducibile, ed è ciò su cui si basano i test.</li>
+<li><strong>Errori:</strong> dati non validi sollevano <code>DataError</code>; accessi JSON non validi sollevano <code>core::JsonError</code>; argomenti non validi nel modello sollevano <code>std::invalid_argument</code> o <code>std::out_of_range</code>.</li>
+<li><strong>Niente puntatori raw:</strong> i riferimenti non proprietari sono <code>T&amp;</code> o <code>std::reference_wrapper</code>, quelli facoltativi <code>OptionalRef&lt;T&gt;</code>, il possesso è <code>std::unique_ptr</code> (vedi <code>prompts/09-no-raw-pointers.md</code>). L'unico <code>char**</code> rimasto è l'<code>argv</code> del <code>main</code> degli example.</li>
+<li><strong>Durata degli oggetti:</strong> <code>Pokemon</code>, <code>Bag</code>, <code>Trainer</code>, <code>PcStorage</code> e <code>Pokedex</code> conservano un riferimento al repository dei dati, quindi l'<code>IGameContext</code> (o almeno il suo repository) deve vivere più a lungo di ogni <code>Pokemon</code>, <code>Bag</code>, <code>Trainer</code>, <code>PcStorage</code> e <code>Pokedex</code>.</li>
+</ul>
+<div class="pager"><a href="00-index.html">← Documentazione di Pokélib</a><a href="core/00-index.html">core →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

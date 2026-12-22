@@ -1,0 +1,54 @@
+{
+  "id": "pidgeot",
+  "dex": 18,
+  "malePercent": 50,
+  "abilities": [
+    "keen_eye"
+  ],
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "heightDm": 15,
+  "weightHg": 395,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseStats": {
+    "hp": 83,
+    "attack": 80,
+    "defense": 75,
+    "spAttack": 70,
+    "spDefense": 70,
+    "speed": 101
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 216,
+  "catchRate": 45,
+  "evYield": {
+    "speed": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 5,
+      "move": "gust"
+    },
+    {
+      "level": 9,
+      "move": "quick_attack"
+    },
+    {
+      "level": 20,
+      "move": "wing_attack"
+    }
+  ],
+  "machines": [
+    "fly",
+    "toxic"
+  ],
+  "evolutions": []
+}

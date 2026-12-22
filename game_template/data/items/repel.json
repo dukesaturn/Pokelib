@@ -1,0 +1,9 @@
+{
+  "id": "repel",
+  "category": "misc",
+  "price": 350,
+  "effects": [],
+  "repel": {
+    "steps": 100
+  }
+}

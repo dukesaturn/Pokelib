@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9. あなたのコンテンツ · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../en/guide/09-your-content.html">🇬🇧 English</a></li><li><a href="../../it/guide/09-your-content.html">🇮🇹 Italiano</a></li><li><a href="../../fr/guide/09-your-content.html">🇫🇷 Français</a></li><li><a href="../../es/guide/09-your-content.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/09-your-content.html">🇵🇹 Português</a></li><li><a href="../../de/guide/09-your-content.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../zh/guide/09-your-content.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a class="cur" href="../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../reference/06-models.html">6. モデル</a></li>
+<li><a href="../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="9-あなたのコンテンツ">9. あなたのコンテンツ</h1>
+<p><a href="../../it/guide/09-your-content.html">Italiano</a> · <a href="../../en/guide/09-your-content.html">English</a> · <a href="../../fr/guide/09-your-content.html">Français</a> · <a href="../../es/guide/09-your-content.html">Español</a> · <a href="../../de/guide/09-your-content.html">Deutsch</a> · <a href="../00-index.html">目次</a></p>
+<p>種族、わざ、マップ、クエスト。これらはすべて JSON ファイルです(コードなのは<a href="11-places-and-people.html#イベント">イベント</a>だけです)。<strong>新しいゲームの大部分は、新しい <code>data/</code> フォルダです。</strong> テキストよりフォームがよければ、<a href="13-data-editor.html">エディタ</a>を使ってください。</p>
+<blockquote>
+<p><strong>標準データに入っているもの。</strong> <code>data/</code> フォルダは出発点となる土台です。151種族、すべてのわざ(293個)、とくせい、どうぐ、タイプ、せいかく、成長曲線、ルールがあります。<strong>ゲームのコンテンツは一切ありません</strong>。クエスト、トレーナー、ショップ、建物、遭遇、最初のポケモンはなく、空のマップ <code>start</code> が1つだけあります(読み込みには開始マップが必要だからです)。マップ、街、ショップ、最初のポケモンは、手作業またはエディタで自分で作ります。このガイドの例のうち <code>route_1</code>、フリント、ポケモンリーグ、<code>marlow</code> に言及するものは、<code>tests/data/</code> にあるテスト用のワールドから来ています(実行可能なサンプルでも使われています)。</p>
+</blockquote>
+<h2 id="要点">要点</h2>
+<table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>使うもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自分のデータを使う</td>
+<td><code>options.dataOverrideDirectory = "mai_geemu/data"</code></td>
+</tr>
+<tr>
+<td>種族を読む</td>
+<td><code>data().species("pikachu")</code></td>
+</tr>
+<tr>
+<td>エラーなしで探す</td>
+<td><code>data().findMove("ember")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>発動するイベント:</strong> なし</li>
+<li><strong>変えられるもの:</strong> <code>data/</code> の中にあるものすべて</li>
+<li><strong>詳細:</strong> <a href="../reference/01-context-data.html"><code>data()</code></a>、<a href="../reference/06-models.html">ゲームデータ</a></li>
+</ul>
+<h2 id="はじめ方">はじめ方</h2>
+<ol>
+<li><code>data/</code> を <code>mai_geemu/data/</code> にコピーします。</li>
+<li>ライブラリにそれを使うよう伝えます。</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="n">pokelib</span><span class="o">::</span><span class="n">GameOptions</span><span class="w"> </span><span class="n">options</span><span class="p">;</span>
+<span class="n">options</span><span class="p">.</span><span class="n">dataOverrideDirectory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"mai_geemu/data"</span><span class="p">;</span>
+<span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">createGameContext</span><span class="p">(</span><span class="n">options</span><span class="p">);</span>
+</code></pre></div>
+
+<p>サンプルデータはライブラリに埋め込まれていて、あなたのフォルダが<strong>ファイル単位で上書き</strong>します。変えたもの、追加したものだけを残せば十分です。</p>
+<div class="codehilite"><pre><span></span><code>data/
+  config/     全般のルール、タイプ、ワールド、新しいゲーム
+  species/    abilities/   moves/   items/
+  trainers/   shops/       maps/    buildings/
+  quests/     locales/
+</code></pre></div>
+
+<p>id は小文字とアンダースコアです(<code>thunder_stone</code>)。ステータスの名前は <code>hp</code>、<code>attack</code>、<code>defense</code>、<code>spAttack</code>、<code>spDefense</code>、<code>speed</code> です。</p>
+<h2 id="ゲームからデータを読む">ゲームからデータを読む</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">deeta</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">();</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">shuzoku</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">deeta</span><span class="p">.</span><span class="n">allSpecies</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="cm">/* あなたのポケモン図鑑の画面 */</span>
+<span class="p">}</span>
+<span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">MoveData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">waza</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">deeta</span><span class="p">.</span><span class="n">move</span><span class="p">(</span><span class="s">"ember"</span><span class="p">);</span><span class="w">   </span><span class="c1">// 存在しなければ DataError</span>
+<span class="c1">// または先に尋ねる</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">deeta</span><span class="p">.</span><span class="n">findSpecies</span><span class="p">(</span><span class="s">"mew"</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">s</span><span class="o">-&gt;</span><span class="n">get</span><span class="p">();</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>どうぐ、とくせい、トレーナー、マップ、建物、ショップ、クエスト、せいかく、タイプでも同じように動きます。</p>
+<h2 id="種族">種族</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pikachu"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"dex"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"types"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"electric"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"malePercent"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"abilities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"static"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"baseStats"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"hp"</span><span class="p">:</span><span class="w"> </span><span class="mi">35</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"attack"</span><span class="p">:</span><span class="w"> </span><span class="mi">55</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"defense"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spAttack"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spDefense"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">90</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"growthRate"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medium_fast"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"baseExperience"</span><span class="p">:</span><span class="w"> </span><span class="mi">112</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"catchRate"</span><span class="p">:</span><span class="w"> </span><span class="mi">190</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"evYield"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"learnset"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_shock"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"machines"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"thunderbolt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"flash"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"evolutions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"raichu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_stone"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"encounters"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"minLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"maxLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"timeOfDay"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"dawn"</span><span class="p">,</span><span class="w"> </span><span class="s2">"day"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li>タイプは1つか2つです。性別のない種族には、<code>malePercent</code> の代わりに <code>"genderless": true</code> を書きます。</li>
+<li>任意項目: <code>hiddenAbilities</code>、<code>heightDm</code>、<code>weightHg</code>、<code>eggGroups</code>(なければタマゴは生まれません)、<code>hatchSteps</code>。</li>
+<li><code>encounters</code> は<a href="10-world.html#野生ポケモン">どこにいるか</a>を表します。<code>timeOfDay</code> がなければ、いつでも有効です。</li>
+<li><code>learnset</code> は、<strong>レベルアップで</strong>覚えるわざです。</li>
+<li><code>machines</code> は、<strong>わざマシンまたはひでんマシン</strong>で覚えるわざです。わざの id の一覧です。任意で、なければその種族は、マシンでわざを覚えられません。どのわざも存在し、それを教えるわざマシンかひでんマシンが少なくとも1つ必要で、重複は許されません。種族が挙げていないわざの、わざマシンをポケモンに使うことはできません(<code>itemService().canUse</code> は <code>false</code> を返します)。</li>
+<li>この2つのリストは、わざと分けてあります。わざは、<code>learnset</code> になくてもわざマシンで覚えられるし、その逆もありえます。ポケモンにマシンでわざを覚えられるか尋ねるには、<code>pokemon.canLearnByMachine("thunderbolt")</code> を使います。</li>
+</ul>
+<p>進化のきっかけは1つだけです。</p>
+<table>
+<thead>
+<tr>
+<th>きっかけ</th>
+<th>JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>レベル</td>
+<td><code>"level": 16</code></td>
+</tr>
+<tr>
+<td>どうぐ</td>
+<td><code>"item": "fire_stone"</code></td>
+</tr>
+<tr>
+<td>なつき度</td>
+<td><code>"friendship": 220</code>。任意で <code>"period": "night"</code></td>
+</tr>
+<tr>
+<td>交換</td>
+<td><code>"trade": true</code>。任意で <code>"heldItem"</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="バトル中のフォルム">バトル中のフォルム</h3>
+<div class="codehilite"><pre><span></span><code><span class="nt">"battleForms"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"castform_sunny"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"trigger"</span><span class="p">:</span><span class="w"> </span><span class="s2">"weather"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"weather"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sun"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p><code>trigger</code> は <code>weather</code>、<code>heldItem</code>(<code>item</code> つき。メガシンカのように)、<code>hpBelow</code>(<code>percent</code> つき)のどれかです。フォルムは <code>"formOf": "castform"</code> を持つ独立した種族で、ポケモン図鑑の番号は同じです。バトルが終わると元に戻ります。</p>
+<h2 id="わざ">わざ</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ember"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fire"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"special"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"power"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"accuracy"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"pp"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"inflictStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"burn"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code> は <code>physical</code>、<code>special</code>、<code>status</code> のどれかです。<code>accuracy</code> が 0 なら、外れません。<code>target</code> は <code>selected</code>(通常)、<code>self</code>、<code>allOpponents</code>、<code>allOthers</code> のどれかです。<code>"hm": true</code> にすると、ひでんマシンのわざになります。<code>"typeless": true</code> はタイプを無視します。</p>
+<p>新しいわざは、<strong>効果を組み合わせて</strong>作ります。</p>
+<table>
+<thead>
+<tr>
+<th>効果</th>
+<th>フィールド</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>inflictStatus</code></td>
+<td><code>status</code>、<code>chance</code>、<code>target</code></td>
+<td>状態異常にする</td>
+</tr>
+<tr>
+<td><code>statStage</code></td>
+<td><code>stat</code>、<code>stages</code>、<code>chance</code>、<code>target</code></td>
+<td>能力を上げる、または下げる</td>
+</tr>
+<tr>
+<td><code>inflictConfusion</code></td>
+<td><code>chance</code>、<code>target</code></td>
+<td>こんらんさせる</td>
+</tr>
+<tr>
+<td><code>infatuate</code></td>
+<td><code>chance</code></td>
+<td>メロメロにする</td>
+</tr>
+<tr>
+<td><code>flinch</code></td>
+<td><code>chance</code></td>
+<td>ひるませる</td>
+</tr>
+<tr>
+<td><code>multiHit</code></td>
+<td><code>min</code>、<code>max</code></td>
+<td>複数回当たる</td>
+</tr>
+<tr>
+<td><code>criticalStage</code></td>
+<td><code>stage</code></td>
+<td>急所に当たりやすくする</td>
+</tr>
+<tr>
+<td><code>fixedDamage</code></td>
+<td><code>amount</code> または <code>level: true</code></td>
+<td>固定ダメージ</td>
+</tr>
+<tr>
+<td><code>ohko</code></td>
+<td></td>
+<td>一撃必殺</td>
+</tr>
+<tr>
+<td><code>drain</code></td>
+<td><code>percent</code></td>
+<td>ダメージの一部を回復する</td>
+</tr>
+<tr>
+<td><code>recoil</code></td>
+<td><code>percent</code></td>
+<td>ダメージに応じた反動</td>
+</tr>
+<tr>
+<td><code>recoilMaxHp</code></td>
+<td><code>percent</code></td>
+<td>最大HPに応じた反動</td>
+</tr>
+<tr>
+<td><code>heal</code></td>
+<td><code>percent</code></td>
+<td>自分を回復する</td>
+</tr>
+<tr>
+<td><code>protect</code></td>
+<td></td>
+<td>身を守る(<code>priority</code> 4、<code>target</code> は <code>self</code>)</td>
+</tr>
+<tr>
+<td><code>screen</code></td>
+<td><code>category</code>、<code>turns</code>、<code>multiplier</code></td>
+<td>リフレクター、ひかりのかべ</td>
+</tr>
+<tr>
+<td><code>charge</code></td>
+<td><code>skipWeather</code></td>
+<td>1ターンのため</td>
+</tr>
+<tr>
+<td><code>trap</code></td>
+<td><code>minTurns</code>、<code>maxTurns</code></td>
+<td>逃げられなくする</td>
+</tr>
+<tr>
+<td><code>switchOut</code></td>
+<td></td>
+<td>攻撃のあと、ポケモンを交代する</td>
+</tr>
+<tr>
+<td><code>setWeather</code></td>
+<td><code>weather</code></td>
+<td>天気を変える</td>
+</tr>
+<tr>
+<td><code>setTerrain</code></td>
+<td><code>terrain</code></td>
+<td>フィールドを変える</td>
+</tr>
+<tr>
+<td><code>transform</code></td>
+<td></td>
+<td>相手のコピーになる</td>
+</tr>
+<tr>
+<td><code>copyMove</code></td>
+<td><code>pp</code></td>
+<td>相手が最後に使ったわざを、その場で覚える</td>
+</tr>
+<tr>
+<td><code>callMove</code></td>
+<td><code>source</code>: <code>target</code> または <code>anyone</code></td>
+<td>最後に使われたわざを繰り返す</td>
+</tr>
+</tbody>
+</table>
+<p>効果の中の <code>target</code> は、<code>target</code> か <code>self</code> です。<code>chance</code> を省略すると 100 になります。</p>
+<p>まだ存在しない振る舞いには、C++ の新しいハンドラ(<code>src/impl/battle/MoveEffects.cpp</code>)が必要です。そのあとは、どのわざも JSON からそれを使えます。</p>
+<h2 id="とくせい">とくせい</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"static"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"contactStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"paralysis"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th>効果</th>
+<th>フィールド</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>typeImmunity</code></td>
+<td><code>moveType</code></td>
+<td>ふゆう</td>
+</tr>
+<tr>
+<td><code>lowHpBoost</code></td>
+<td><code>moveType</code>、<code>hpBelowPercent</code>、<code>multiplier</code></td>
+<td>もうか</td>
+</tr>
+<tr>
+<td><code>contactStatus</code></td>
+<td><code>status</code>、<code>chance</code></td>
+<td>せいでんき</td>
+</tr>
+<tr>
+<td><code>statusImmunity</code></td>
+<td><code>statuses</code></td>
+<td>めんえき</td>
+</tr>
+<tr>
+<td><code>entryStatStage</code></td>
+<td><code>stat</code>、<code>stages</code></td>
+<td>いかく</td>
+</tr>
+<tr>
+<td><code>reflectStatus</code></td>
+<td></td>
+<td>シンクロ</td>
+</tr>
+<tr>
+<td><code>encounterRate</code></td>
+<td><code>percent</code></td>
+<td>あくしゅう(50)、はっこう(200)</td>
+</tr>
+</tbody>
+</table>
+<p><code>effects</code> は空でもかまいません。すべての言語に <code>ability.&lt;id&gt;</code> と <code>ability_description.&lt;id&gt;</code> が必要です。</p>
+<h2 id="どうぐ">どうぐ</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medicine"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"price"</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"healHp"</span><span class="p">,</span><span class="w"> </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code>: <code>medicine</code>、<code>ball</code>、<code>machine</code>、<code>hiddenMachine</code>、<code>evolution</code>、<code>battle</code>、<code>berry</code>、<code>key</code>、<code>misc</code>。<code>price</code> が 0 なら、売れません。<code>maxStack</code> は任意です。</p>
+<p>効果: <code>healHp</code>(<code>amount</code> または <code>full: true</code>)、<code>cureStatus</code>(<code>status</code>。なければすべて)、<code>revive</code>(<code>percent</code>)、<code>restorePp</code>(<code>amount</code>、<code>allMoves</code>)、<code>gainLevels</code>(<code>levels</code>)、<code>addEv</code>(<code>stat</code>、<code>amount</code>、<code>limit</code>)、<code>raisePp</code>(<code>percent</code>、<code>maxUps</code>)、<code>evolve</code>、<code>teachMove</code>(<code>move</code>)、<code>catch</code>(<code>multiplier</code> または <code>guaranteed</code>)。</p>
+<p>つりざおとむしよけは、キーがもう1つ付いたどうぐです。</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"rod"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"encounter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fishing_old"</span><span class="p">,</span><span class="w"> </span><span class="nt">"biteChance"</span><span class="p">:</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">"repel"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"steps"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+
+<p><strong>持たせる</strong>どうぐには、<code>held</code> オブジェクトがあります。</p>
+<table>
+<thead>
+<tr>
+<th><code>held</code></th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 50, "consume": true }</code></td>
+<td>HPが減ったとき、自分の <code>effects</code> を使う</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "status", "consume": true }</code></td>
+<td>状態異常になったとき、自分の <code>effects</code> を使う</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 25, "consume": true, "stageBoost": { "stat": "attack", "stages": 1 } }</code></td>
+<td>能力を高める</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "endOfTurn", "healPercent": 6 }</code></td>
+<td>ターン終了時に回復する</td>
+</tr>
+<tr>
+<td><code>{ "boost": { "type": "fire", "multiplier": 1.2 } }</code></td>
+<td>あるタイプを強化する</td>
+</tr>
+<tr>
+<td><code>{ "categoryBoost": { "category": "physical", "multiplier": 1.5 } }</code></td>
+<td>物理わざまたは特殊わざを強化する</td>
+</tr>
+<tr>
+<td><code>{ "damageMultiplier": 1.3, "recoilPercent": 10 }</code></td>
+<td>ダメージが増えるが、反動がある</td>
+</tr>
+<tr>
+<td><code>{ "contactDamagePercent": 17 }</code></td>
+<td>触れた相手にダメージを与える</td>
+</tr>
+<tr>
+<td><code>{ "surviveAtFull": true }</code></td>
+<td>HPが満タンなら、1回の攻撃に耐える</td>
+</tr>
+<tr>
+<td><code>{ "shareExperience": 50 }</code></td>
+<td>戦わなくても経験値が入る</td>
+</tr>
+</tbody>
+</table>
+<h2 id="トレーナー">トレーナー</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.name.rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"class"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"gender"</span><span class="p">:</span><span class="w"> </span><span class="s2">"male"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"ai"</span><span class="p">:</span><span class="w"> </span><span class="s2">"smart"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"reward"</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"party"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pidgeotto"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nature"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jolly"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nickname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ツバサ"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"bag"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"potion"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"dialogue"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"intro"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.dialogue.rival_blue.intro"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>手持ちの各メンバーは、<code>species</code>、<code>level</code>、<code>nature</code>、<code>ivs</code>、<code>nickname</code>、<code>moves</code>、<code>ability</code>、<code>gender</code>、<code>heldItem</code> を受け付けます。<code>activePerSide: 2</code> にすると、そのトレーナーとのバトルはダブルバトルになります。ジムリーダーやチャンピオンには、<code>"obedienceLevel": 20</code> もあります。プレイヤーがそのバッジを手に入れたとき、ポケモンが言うことを聞くレベルです(1から <code>maxLevel</code> まで)。</p>
+<h2 id="マップ建物ショップクエスト">マップ、建物、ショップ、クエスト</h2>
+<p>使う場所で説明します。<a href="10-world.html">マップと建物</a>、<a href="11-places-and-people.html#ショップ">ショップ</a>、<a href="11-places-and-people.html#クエスト">クエスト</a>、<a href="12-game-loop.html#新しいゲーム">新しいゲーム</a>。</p>
+<h2 id="config-フォルダ">config フォルダ</h2>
+<table>
+<thead>
+<tr>
+<th>ファイル</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>types.json</code></td>
+<td>タイプと相性: <code>"fire": { "grass": 2, "water": 0.5 }</code>。ないものは 1、0 は無効</td>
+</tr>
+<tr>
+<td><code>natures.json</code></td>
+<td><code>{ "id": "adamant", "increase": "attack", "decrease": "spAttack" }</code></td>
+</tr>
+<tr>
+<td><code>growth_rates.json</code></td>
+<td>各レベルに必要な合計経験値</td>
+</tr>
+<tr>
+<td><code>game.json</code></td>
+<td>手持ち、わざ、ボックス、スタック、個体値、努力値、初期のなつき度、<code>maxLevel</code>、<code>shinyOdds</code>、タマゴ</td>
+</tr>
+<tr>
+<td><code>battle.json</code></td>
+<td>ダメージ、急所、状態、捕獲、AI、ダブルバトル、天気、フィールド、状態異常への耐性</td>
+</tr>
+<tr>
+<td><code>world.json</code></td>
+<td>タイル、時間帯、フラグ、そらをとぶ地点、敗北、時計、売値</td>
+</tr>
+<tr>
+<td><code>newgame.json</code></td>
+<td>プレイヤーが何を持って始めるか</td>
+</tr>
+</tbody>
+</table>
+<p><code>shinyOdds</code> の初期値は 0 です(色違いなし)。色違いを出したければ 4096 にします。</p>
+<h3 id="gamejson">game.json</h3>
+<p>すべて任意です。</p>
+<table>
+<thead>
+<tr>
+<th>フィールド</th>
+<th>デフォルト</th>
+<th>決めるもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxPartySize</code>、<code>maxMoves</code></td>
+<td>6、4</td>
+<td>手持ちの数と、ポケモン1匹あたりのわざの数</td>
+</tr>
+<tr>
+<td><code>maxItemStack</code></td>
+<td>99</td>
+<td>バッグに入る同じどうぐの数</td>
+</tr>
+<tr>
+<td><code>pcBoxCount</code>、<code>pcBoxSize</code></td>
+<td>8、30</td>
+<td>PCのボックス</td>
+</tr>
+<tr>
+<td><code>maxLevel</code></td>
+<td>100</td>
+<td>最大レベル</td>
+</tr>
+<tr>
+<td><code>maxIv</code>、<code>maxEvPerStat</code>、<code>maxEvTotal</code></td>
+<td>31、252、510</td>
+<td>個体値と努力値</td>
+</tr>
+<tr>
+<td><code>natureIncreasePercent</code>、<code>natureDecreasePercent</code></td>
+<td>110、90</td>
+<td>せいかくの効き方</td>
+</tr>
+<tr>
+<td><code>baseFriendship</code></td>
+<td>70</td>
+<td>初期のなつき度</td>
+</tr>
+<tr>
+<td><code>shinyOdds</code></td>
+<td>0</td>
+<td>N匹に1匹が色違い</td>
+</tr>
+<tr>
+<td><code>defaultHatchSteps</code></td>
+<td>1280</td>
+<td>タマゴがかえる歩数(種族が指定していない場合)</td>
+</tr>
+<tr>
+<td><code>eggCheckSteps</code></td>
+<td>256</td>
+<td>そだてやが何歩ごとにタマゴを作ろうとするか</td>
+</tr>
+<tr>
+<td><code>eggSameSpeciesPercent</code>、<code>eggDifferentSpeciesPercent</code></td>
+<td>70、50</td>
+<td>タマゴができる確率</td>
+</tr>
+<tr>
+<td><code>eggInheritedIvs</code></td>
+<td>3</td>
+<td>親から受け継ぐ個体値</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUp</code></td>
+<td><code>[{below:100,gain:5},{below:200,gain:4}]</code></td>
+<td>レベルアップで得られるなつき度: 現在のなつき度より <code>below</code> が大きい最初の区間が有効</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUpOtherwise</code></td>
+<td>3</td>
+<td>どの区間にも当てはまらないときに得られるなつき度</td>
+</tr>
+<tr>
+<td><code>friendshipOnFaint</code>、<code>friendshipOnHatch</code></td>
+<td>-1、120</td>
+<td>ひんしになったときのなつき度。かえったばかりのポケモンの最低なつき度</td>
+</tr>
+<tr>
+<td><code>hallOfFameMoney</code>、<code>hallOfFameBadge</code></td>
+<td>20000、<code>champion</code></td>
+<td>殿堂入りの賞金とバッジ</td>
+</tr>
+<tr>
+<td><code>dayCareCapacity</code></td>
+<td>2</td>
+<td>そだてやが預かるポケモンの数</td>
+</tr>
+<tr>
+<td><code>baseObedienceLevel</code></td>
+<td>10</td>
+<td>ゲーム開始時の、言うことを聞くレベル</td>
+</tr>
+<tr>
+<td><code>statBaseMultiplier</code>、<code>statEvDivisor</code>、<code>statLevelDivisor</code></td>
+<td>2、4、100</td>
+<td>ステータスの計算式: <code>(係数·種族値 + 個体値 + 努力値/除数)·レベル/レベルの除数</code></td>
+</tr>
+<tr>
+<td><code>hpLevelBonus</code>、<code>statFlatBonus</code></td>
+<td>10、5</td>
+<td>HP(にレベルを足したもの)とそのほかのステータスのボーナス</td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlejson">battle.json</h3>
+<table>
+<thead>
+<tr>
+<th>フィールド</th>
+<th>決めるもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stabMultiplier</code>、<code>criticalMultiplier</code>、<code>criticalStageDenominators</code></td>
+<td>タイプ一致ボーナスと急所</td>
+</tr>
+<tr>
+<td><code>randomDamageMinPercent</code>、<code>randomDamageMaxPercent</code></td>
+<td>ダメージの乱数幅</td>
+</tr>
+<tr>
+<td><code>statStageLimit</code>、<code>burnAttackMultiplier</code></td>
+<td>能力ランクの上限、やけどのペナルティ</td>
+</tr>
+<tr>
+<td><code>paralysisFullParalysisPercent</code>、<code>thawPercent</code>、<code>sleepMinTurns</code>、<code>sleepMaxTurns</code></td>
+<td>まひ、こおり、ねむり</td>
+</tr>
+<tr>
+<td><code>burnDamageDenominator</code>、<code>poisonDamageDenominator</code>、<code>badPoisonDamageDenominator</code>、<code>trapDamageDenominator</code></td>
+<td>ターン終了時のダメージ: 最大HPをこの数で割る</td>
+</tr>
+<tr>
+<td><code>confusionMinTurns</code>、<code>confusionMaxTurns</code>、<code>confusionSelfHitPercent</code>、<code>confusionSelfHitPower</code></td>
+<td>こんらん</td>
+</tr>
+<tr>
+<td><code>infatuationImmobilizePercent</code></td>
+<td>メロメロ</td>
+</tr>
+<tr>
+<td><code>catchSleepFreezeBonus</code>、<code>catchOtherStatusBonus</code></td>
+<td>捕獲: 状態異常によるボーナス</td>
+</tr>
+<tr>
+<td><code>catchShakes</code>、<code>catchGuaranteedAbove</code>、<code>catchShakeNumerator</code>、<code>catchShakeDenominator</code>、<code>catchRollRange</code></td>
+<td>捕獲の計算式: 必要な揺れの回数、確実に捕まる値、各揺れの確率の定数</td>
+</tr>
+<tr>
+<td><code>escapeSpeedFactor</code>、<code>escapeAttemptBonus</code>、<code>escapeRollRange</code></td>
+<td>逃走の計算式</td>
+</tr>
+<tr>
+<td><code>experienceDivisor</code>、<code>trainerExperiencePercent</code></td>
+<td>経験値: <code>基礎経験値·レベル/除数</code>、トレーナー戦でのパーセント(150 = ×1.5)</td>
+</tr>
+<tr>
+<td><code>customStatuses</code></td>
+<td>新しい状態の id。振る舞いはコードで書く(<a href="06-battles.html#状態異常">説明</a>)</td>
+</tr>
+<tr>
+<td><code>aiSwitchThreatMultiplier</code>、<code>aiSwitchChancePercent</code>、<code>aiHealBelowPercent</code></td>
+<td><code>smart</code> の振る舞い</td>
+</tr>
+<tr>
+<td><code>activePerSide</code>、<code>spreadDamageMultiplier</code></td>
+<td>ダブルバトル</td>
+</tr>
+<tr>
+<td><code>struggleMove</code></td>
+<td>PPが尽きたときに使うわざ</td>
+</tr>
+<tr>
+<td><code>weathers</code></td>
+<td>id ごとに: <code>turns</code>、<code>damageMultipliers</code>、<code>residualDenominator</code>、<code>immuneTypes</code></td>
+</tr>
+<tr>
+<td><code>terrains</code></td>
+<td>id ごとに: <code>turns</code>、<code>damageMultipliers</code>、<code>healDenominator</code>、<code>blockedStatuses</code></td>
+</tr>
+<tr>
+<td><code>groundedExceptType</code></td>
+<td>地面に触れず、フィールドを無視するタイプ</td>
+</tr>
+<tr>
+<td><code>statusImmunities</code></td>
+<td>各状態異常にならないタイプ</td>
+</tr>
+</tbody>
+</table>
+<h2 id="言語">言語</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"日本語"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"texts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"ember"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ひのこ"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>入れ子はキー <code>move.ember</code> になります。プレースホルダーは <code>{名前}</code> と書きます。新しい言語には、<code>locales/&lt;コード&gt;.json</code> を追加します。英語は予備の言語です。</p>
+<h2 id="チェックリスト">チェックリスト</h2>
+<table>
+<thead>
+<tr>
+<th>追加するもの</th>
+<th>忘れずに</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>種族</td>
+<td><code>species.&lt;id&gt;</code>、<code>species_description.&lt;id&gt;</code>、新しいタマゴグループごとに <code>egg_group.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>わざ</td>
+<td><code>move.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>とくせい</td>
+<td>名前、説明、そしてどれかの種族に割り当てること</td>
+</tr>
+<tr>
+<td>どうぐ</td>
+<td><code>item.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>トレーナー</td>
+<td>名前、クラス、セリフ、そしてマップに置くこと</td>
+</tr>
+<tr>
+<td>マップまたは建物</td>
+<td>名前、そして出口でつなぐこと</td>
+</tr>
+</tbody>
+</table>
+<p>何か矛盾があると(存在しないわざ、建物の外にあるドアなど)、起動がファイルと問題を示して失敗します。</p>
+<p>例: <code>data_repository_example</code>。</p>
+<p>次へ: <a href="10-world.html">10. ワールド</a></p>
+<div class="pager"><a href="../guide/08-saving.html">← 8. セーブとロード</a><a href="../guide/10-world.html">10. ワールド →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

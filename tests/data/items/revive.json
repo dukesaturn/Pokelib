@@ -1,0 +1,11 @@
+{
+  "id": "revive",
+  "category": "medicine",
+  "price": 1500,
+  "effects": [
+    {
+      "type": "revive",
+      "percent": 50
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "oran_berry",
+  "category": "berry",
+  "price": 50,
+  "effects": [
+    {
+      "type": "healHp",
+      "amount": 10
+    }
+  ],
+  "held": {
+    "trigger": "hpBelow",
+    "percent": 50,
+    "consume": true
+  }
+}

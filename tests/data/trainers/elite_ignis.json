@@ -1,0 +1,58 @@
+{
+  "id": "elite_ignis",
+  "nameKey": "trainer.name.elite_ignis",
+  "class": "elite_four",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 5800,
+  "party": [
+    {
+      "species": "ninetales",
+      "level": 53,
+      "moves": [
+        "flamethrower",
+        "will_o_wisp",
+        "confuse_ray",
+        "sunny_day"
+      ]
+    },
+    {
+      "species": "flareon",
+      "level": 52,
+      "moves": [
+        "flamethrower",
+        "bite",
+        "quick_attack",
+        "sunny_day"
+      ]
+    },
+    {
+      "species": "charizard",
+      "level": 56,
+      "moves": [
+        "flamethrower",
+        "fire_blast",
+        "wing_attack",
+        "slash"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "level": 54,
+      "moves": [
+        "surf",
+        "crunch",
+        "dragon_rage",
+        "hydro_pump"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.elite_ignis.intro",
+    "defeat": "trainer.dialogue.elite_ignis.defeat",
+    "victory": "trainer.dialogue.elite_ignis.victory"
+  }
+}

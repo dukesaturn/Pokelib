@@ -1,0 +1,46 @@
+{
+  "id": "silver_wind",
+  "type": "bug",
+  "category": "special",
+  "power": 60,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": 1,
+      "chance": 10,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": 1,
+      "chance": 10,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "spAttack",
+      "stages": 1,
+      "chance": 10,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": 1,
+      "chance": 10,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": 1,
+      "chance": 10,
+      "target": "self"
+    }
+  ]
+}

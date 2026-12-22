@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5. Objets et sac · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../en/guide/05-items.html">🇬🇧 English</a></li><li><a href="../../it/guide/05-items.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../es/guide/05-items.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/05-items.html">🇵🇹 Português</a></li><li><a href="../../de/guide/05-items.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/05-items.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/05-items.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a class="cur" href="../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../guide/06-battles.html">6. Combats</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Référence</a></li>
+<li><a href="../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../reference/04-world.html">4. Monde</a></li>
+<li><a href="../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="5-objets-et-sac">5. Objets et sac</h1>
+<p><a href="../../it/guide/05-items.html">Italiano</a> · <a href="../../en/guide/05-items.html">English</a> · <a href="../00-index.html">Index</a></p>
+<h2 id="en-bref">En bref</h2>
+<table>
+<thead>
+<tr>
+<th>Je veux...</th>
+<th>J'utilise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ajouter au sac</td>
+<td><code>player.bag().add("potion", 3)</code></td>
+</tr>
+<tr>
+<td>savoir si ça sert à quelque chose</td>
+<td><code>itemService().canUse(item, pokemon)</code></td>
+</tr>
+<tr>
+<td>l'utiliser sur un membre</td>
+<td><code>itemService().useOnParty(player, "potion", 0)</code></td>
+</tr>
+<tr>
+<td>le faire tenir</td>
+<td><code>pokemon.setHeldItem("leftovers")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Événements qui partent :</strong> <code>item_used</code>, et si besoin <code>level_up</code> et <code>evolution</code></li>
+<li><strong>Tu peux changer :</strong> de nouveaux objets dans <code>items/*.json</code></li>
+<li><strong>Tous les détails :</strong> <a href="../reference/02-pokemon-trainers.html"><code>itemService()</code></a></li>
+</ul>
+<h2 id="le-sac">Le sac</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">add</span><span class="p">(</span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span><span class="w">   </span><span class="c1">// dit combien sont vraiment entrées</span>
+<span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">remove</span><span class="p">(</span><span class="s">"potion"</span><span class="p">);</span><span class="w">   </span><span class="c1">// false si tu n'en as pas assez</span>
+<span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">count</span><span class="p">(</span><span class="s">"potion"</span><span class="p">);</span>
+<span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">has</span><span class="p">(</span><span class="s">"town_map"</span><span class="p">);</span><span class="w">   </span><span class="c1">// pratique pour les objets clés</span>
+</code></pre></div>
+
+<p>Pour le menu du sac, demande une <strong>poche</strong> à la fois :</p>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">entree</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">pocket</span><span class="p">(</span><span class="n">pokelib</span><span class="o">::</span><span class="n">ItemCategory</span><span class="o">::</span><span class="n">Medicine</span><span class="p">))</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="s">"item."</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">entree</span><span class="p">.</span><span class="n">itemId</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" x"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">entree</span><span class="p">.</span><span class="n">quantity</span>
+<span class="w">              </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+</code></pre></div>
+
+<p>Les poches sont : <code>Medicine</code>, <code>Ball</code>, <code>Machine</code> (CT), <code>HiddenMachine</code> (CS), <code>Evolution</code>, <code>Battle</code>, <code>Berry</code>, <code>Key</code>, <code>Misc</code>.</p>
+<h2 id="utiliser-un-objet">Utiliser un objet</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">items</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">itemService</span><span class="p">();</span>
+<span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">potion</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">().</span><span class="n">item</span><span class="p">(</span><span class="s">"potion"</span><span class="p">);</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">items</span><span class="p">.</span><span class="n">canUse</span><span class="p">(</span><span class="n">potion</span><span class="p">,</span><span class="w"> </span><span class="n">pokemon</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="w"> </span><span class="n">resultat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">items</span><span class="p">.</span><span class="n">useFromBag</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">(),</span><span class="w"> </span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="n">pokemon</span><span class="p">);</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">phrase</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">resultat</span><span class="p">.</span><span class="n">messages</span><span class="p">)</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">phrase</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li><code>canUse</code> ne change rien : utilise-le pour griser les entrées inutiles.</li>
+<li><code>useFromBag</code> consomme l'objet <strong>seulement s'il a fait quelque chose</strong>.</li>
+<li>Les messages sont déjà traduits.</li>
+<li><code>resultat.levelUp</code> et <code>resultat.evolvedInto</code> te disent si tu dois montrer une animation.</li>
+</ul>
+<p>Pour un Pokémon de l'équipe, pendant le jeu, préfère <code>useOnParty</code> : il fait les mêmes choses et exécute aussi les événements (<code>item_used</code>, <code>level_up</code>, <code>evolution</code>).</p>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="w"> </span><span class="n">resultat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">itemService</span><span class="p">().</span><span class="n">useOnParty</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"rare_candy"</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<p><strong>CT et CS seulement pour qui peut :</strong> une CT ou une CS ne peut être utilisée sur un Pokémon que si son espèce liste la capacité dans <code>machines</code> (voir <a href="09-your-content.html#espèces">Tes contenus</a>). Vérifie d'abord avec <code>pokemon.canLearnByMachine("thunderbolt")</code> ou avec <code>itemService().canUse</code> : il te dit <code>false</code> si l'espèce ne peut pas l'apprendre, si elle la connaît déjà ou si elle n'a pas de place et que tu n'as pas choisi de capacité à oublier.</p>
+<p>Certains objets demandent de choisir une capacité (Éther, PP Plus, une CT sur un Pokémon à quatre capacités) :</p>
+<div class="codehilite"><pre><span></span><code><span class="n">pokelib</span><span class="o">::</span><span class="n">ItemUseContext</span><span class="w"> </span><span class="n">choix</span><span class="p">;</span>
+<span class="n">choix</span><span class="p">.</span><span class="n">moveSlot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">          </span><span class="c1">// quelle capacité recharger</span>
+<span class="n">choix</span><span class="p">.</span><span class="n">replaceMoveSlot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w">   </span><span class="c1">// quelle capacité oublier</span>
+<span class="n">game</span><span class="o">-&gt;</span><span class="n">itemService</span><span class="p">().</span><span class="n">useFromBag</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">(),</span><span class="w"> </span><span class="s">"ether"</span><span class="p">,</span><span class="w"> </span><span class="n">pokemon</span><span class="p">,</span><span class="w"> </span><span class="n">choix</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="ce-que-peut-faire-un-objet">Ce que peut faire un objet</h2>
+<p>Tu le décides dans son fichier JSON, sans code :</p>
+<table>
+<thead>
+<tr>
+<th>Effet</th>
+<th>Exemple</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rendre des PV</td>
+<td>Potion</td>
+</tr>
+<tr>
+<td>soigner un statut</td>
+<td>Antidote, Total Soin</td>
+</tr>
+<tr>
+<td>ranimer</td>
+<td>Rappel</td>
+</tr>
+<tr>
+<td>rendre des PP</td>
+<td>Éther, Élixir</td>
+</tr>
+<tr>
+<td>faire monter de niveau</td>
+<td>Super Bonbon</td>
+</tr>
+<tr>
+<td>donner des points de base</td>
+<td>Protéine</td>
+</tr>
+<tr>
+<td>augmenter les PP maximum</td>
+<td>PP Plus</td>
+</tr>
+<tr>
+<td>faire évoluer</td>
+<td>pierres</td>
+</tr>
+<tr>
+<td>enseigner une capacité</td>
+<td>CT (se consomme), CS (reste)</td>
+</tr>
+<tr>
+<td>capturer</td>
+<td>les Balls (seulement en combat)</td>
+</tr>
+</tbody>
+</table>
+<p>D'autres objets servent à autre chose : les <a href="10-world.html#pêche-et-repousses">cannes à pêche et les repousses</a>, et ceux qui sont <strong>tenus</strong>.</p>
+<h2 id="objets-tenus">Objets tenus</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">pokemon</span><span class="p">.</span><span class="n">setHeldItem</span><span class="p">(</span><span class="s">"leftovers"</span><span class="p">);</span><span class="w">   </span><span class="c1">// Restes</span>
+<span class="n">pokemon</span><span class="p">.</span><span class="n">setHeldItem</span><span class="p">(</span><span class="s">""</span><span class="p">);</span><span class="w">            </span><span class="c1">// retire</span>
+</code></pre></div>
+
+<p>Ils agissent tout seuls en combat : baies qu'on mange au bon moment, Restes, Charbon, Bandeau Choix, Orbe Vie, Ceinture Force, Multi Exp et ainsi de suite. Déplacer un objet entre le sac et le Pokémon est l'affaire de ton menu (<code>remove</code> puis <code>setHeldItem</code>).</p>
+<p>Acheter et vendre : <a href="11-places-and-people.html#boutiques">boutiques</a>.</p>
+<p>Exemple : <code>item_service_example</code>.</p>
+<p>Suite : <a href="06-battles.html">6. Combats</a></p>
+<div class="pager"><a href="../guide/04-trainers.html">← 4. Dresseurs, PC, Pokédex, échanges et œufs</a><a href="../guide/06-battles.html">6. Combats →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

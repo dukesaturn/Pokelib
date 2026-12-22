@@ -1,0 +1,66 @@
+{
+  "id": "alakazam",
+  "dex": 65,
+  "malePercent": 75,
+  "abilities": [
+    "inner_focus"
+  ],
+  "hiddenAbilities": [
+    "synchronize"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 15,
+  "weightHg": 480,
+  "eggGroups": [
+    "human_like"
+  ],
+  "baseStats": {
+    "hp": 55,
+    "attack": 50,
+    "defense": 45,
+    "spAttack": 135,
+    "spDefense": 95,
+    "speed": 120
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 225,
+  "catchRate": 50,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "calm_mind"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 45,
+      "move": "shadow_ball"
+    },
+    {
+      "level": 55,
+      "move": "recover"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": []
+}

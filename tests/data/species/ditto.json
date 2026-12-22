@@ -1,0 +1,33 @@
+{
+  "id": "ditto",
+  "dex": 132,
+  "genderless": true,
+  "abilities": [
+    "limber"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 3,
+  "weightHg": 40,
+  "baseStats": {
+    "hp": 48,
+    "attack": 48,
+    "defense": 48,
+    "spAttack": 48,
+    "spDefense": 48,
+    "speed": 48
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 101,
+  "catchRate": 35,
+  "evYield": {
+    "hp": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "transform"
+    }
+  ]
+}

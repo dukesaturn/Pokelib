@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2. Pokémon e treinadores · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇵🇹 Português</summary><ul><li><a href="../../en/reference/02-pokemon-trainers.html">🇬🇧 English</a></li><li><a href="../../it/reference/02-pokemon-trainers.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/02-pokemon-trainers.html">🇫🇷 Français</a></li><li><a href="../../es/reference/02-pokemon-trainers.html">🇪🇸 Español</a></li><li><strong>🇵🇹 Português</strong></li><li><a href="../../de/reference/02-pokemon-trainers.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/02-pokemon-trainers.html">🇯🇵 日本語</a></li><li><a href="../../zh/reference/02-pokemon-trainers.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentação do Pokélib</a></li>
+<li><a href="../01-architecture.html">Arquitetura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../guide/10-world.html">10. O mundo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentação do Pokélib para Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: serviços</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelos</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dados, valores e enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: exemplos e testes</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. O mundo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Referência</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Referência</a></li>
+<li><a href="../reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a class="cur" href="../reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="2-pokémon-e-treinadores">2. Pokémon e treinadores</h1>
+<p><a href="00-index.html">← Referência</a></p>
+<p>Capítulos do guia: <a href="../guide/03-pokemon.html">Pokémon</a>, <a href="../guide/04-trainers.html">Treinadores</a>, <a href="../guide/05-items.html">Itens</a>.</p>
+<p><strong>Nesta página</strong></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Para que serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#ipokemonfactory-pokemonfactory">IPokemonFactory: <code>pokemonFactory()</code></a></td>
+<td>Cria e reconstrói Pokémon</td>
+</tr>
+<tr>
+<td><a href="#itrainerfactory-trainerfactory">ITrainerFactory: <code>trainerFactory()</code></a></td>
+<td>Cria jogadores e treinadores</td>
+</tr>
+<tr>
+<td><a href="#ievolutionservice-evolutions">IEvolutionService: <code>evolutions()</code></a></td>
+<td>Faz evoluir</td>
+</tr>
+<tr>
+<td><a href="#ifriendshipservice-friendship">IFriendshipService: <code>friendship()</code></a></td>
+<td>Muda a amizade</td>
+</tr>
+<tr>
+<td><a href="#igiftservice-gifts">IGiftService: <code>gifts()</code></a></td>
+<td>Dá um Pokémon ao jogador</td>
+</tr>
+<tr>
+<td><a href="#iitemservice-itemservice">IItemService: <code>itemService()</code></a></td>
+<td>Usa os itens</td>
+</tr>
+<tr>
+<td><a href="#ipokedexservice-pokedex">IPokedexService: <code>pokedex()</code></a></td>
+<td>Registra espécies vistas e capturadas</td>
+</tr>
+<tr>
+<td><a href="#iobedienceservice-obedience">IObedienceService: <code>obedience()</code></a></td>
+<td>O nível até o qual obedecem a você</td>
+</tr>
+<tr>
+<td><a href="#ibreedingservice-breeding">IBreedingService: <code>breeding()</code></a></td>
+<td>Creche e ovos</td>
+</tr>
+<tr>
+<td><a href="#ipokemontradeservice-pokemontrade">IPokemonTradeService: <code>pokemonTrade()</code></a></td>
+<td>Trocas entre treinadores</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ipokemonfactory-pokemonfactory">IPokemonFactory: <code>pokemonFactory()</code></h2>
+<h3 id="métodos">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create(especie, nivel)</code></td>
+<td>um Pokémon com natureza, IVs, sexo e habilidade aleatórios</td>
+</tr>
+<tr>
+<td><code>create(PokemonSpec)</code></td>
+<td>um Pokémon com o que você decidir</td>
+</tr>
+<tr>
+<td><code>restore(PokemonState)</code></td>
+<td>reconstrói um Pokémon a partir de <code>snapshot()</code></td>
+</tr>
+</tbody>
+</table>
+<p>Se você não indicar os golpes, ele recebe os últimos aprendidos no nível dele.</p>
+<h3 id="declaração">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IPokemonFactory</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">create</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">PokemonSpec</span><span class="o">&amp;</span><span class="w"> </span><span class="n">spec</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">restore</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">PokemonState</span><span class="o">&amp;</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">speciesId</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">PokemonSpec</span><span class="w"> </span><span class="n">spec</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">speciesId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"pikachu"</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">shiny</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span>
+<span class="n">spec</span><span class="p">.</span><span class="n">moves</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="p">{</span><span class="s">"thunder_shock"</span><span class="p">,</span><span class="w"> </span><span class="s">"quick_attack"</span><span class="p">};</span>
+<span class="n">Pokemon</span><span class="w"> </span><span class="n">special</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="n">spec</span><span class="p">);</span>
+<span class="n">Pokemon</span><span class="w"> </span><span class="n">copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">restore</span><span class="p">(</span><span class="n">special</span><span class="p">.</span><span class="n">snapshot</span><span class="p">());</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele">O que você pode fazer com ele</h3>
+<p>Iniciais, lendários com IVs fixos, shiny de um evento, ovos de presente, cópias de um Pokémon.</p>
+<h3 id="substituir">Substituir</h3>
+<p>Não. Regras como IVs máximos e probabilidade de shiny ficam em <code>config/game.json</code>. Para forçar algo, use <code>PokemonSpec</code>.</p>
+<h3 id="usado-pela-biblioteca-por">Usado pela biblioteca por</h3>
+<p>Treinadores, encontros selvagens, creche, salvamentos. Um envoltório não muda os Pokémon criados ali.</p>
+<h2 id="itrainerfactory-trainerfactory">ITrainerFactory: <code>trainerFactory()</code></h2>
+<h3 id="métodos_1">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>createPlayer(id, nome)</code></td>
+<td>um jogador vazio, sem o evento <code>new_game</code></td>
+</tr>
+<tr>
+<td><code>createNpc(idTreinador)</code></td>
+<td>o treinador dos JSONs, com equipe e mochila</td>
+</tr>
+</tbody>
+</table>
+<h3 id="declaração_1">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ITrainerFactory</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">Player</span><span class="w"> </span><span class="n">createPlayer</span><span class="p">(</span><span class="n">TrainerId</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Npc</span><span class="w"> </span><span class="nf">createNpc</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">trainerId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_1">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">Player</span><span class="w"> </span><span class="n">friendPlayer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createPlayer</span><span class="p">(</span><span class="s">"friend"</span><span class="p">,</span><span class="w"> </span><span class="s">"Blue"</span><span class="p">);</span>
+<span class="n">Npc</span><span class="w"> </span><span class="n">leader</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createNpc</span><span class="p">(</span><span class="s">"leader_flint"</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">leader</span><span class="p">.</span><span class="n">party</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">pokemon</span><span class="p">.</span><span class="n">species</span><span class="p">().</span><span class="n">id</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p>Para começar uma partida, use <code>game.newGame</code>.</p>
+<h3 id="o-que-você-pode-fazer-com-ele_1">O que você pode fazer com ele</h3>
+<p>Um segundo jogador para trocas e batalhas locais, a prévia da equipe de um líder de ginásio.</p>
+<h3 id="substituir_1">Substituir</h3>
+<p>Não. As equipes ficam em <code>trainers/*.json</code>. Para mudar o início da partida, altere <code>config/newgame.json</code> ou substitua o evento <code>new_game</code>.</p>
+<h3 id="usado-pela-biblioteca-por_1">Usado pela biblioteca por</h3>
+<p><code>newGame</code>, treinadores no mapa, sessões de batalha, salvamentos.</p>
+<h2 id="ievolutionservice-evolutions">IEvolutionService: <code>evolutions()</code></h2>
+<h3 id="métodos_2">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pending(player, indice)</code></td>
+<td>a espécie em que pode evoluir por nível, se houver</td>
+</tr>
+<tr>
+<td><code>evolve(player, indice)</code></td>
+<td>faz evoluir</td>
+</tr>
+<tr>
+<td><code>evolveTo(player, indice, especie)</code></td>
+<td>evolução que você decide</td>
+</tr>
+</tbody>
+</table>
+<p>Executa o evento <code>evolution</code>.</p>
+<h3 id="declaração_2">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IEvolutionService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">pending</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">evolve</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">evolveTo</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_2">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">evolutions</span><span class="p">().</span><span class="n">pending</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">evolutions</span><span class="p">().</span><span class="n">evolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<p>Atenção: os eventos <code>victory</code>, <code>wild_victory</code>, <code>caught</code> e <code>fled</code> fazem evoluir sozinhos os que estiverem prontos. Para pedir confirmação, é preciso substituí-los.</p>
+<h3 id="o-que-você-pode-fazer-com-ele_2">O que você pode fazer com ele</h3>
+<p>Pedir confirmação antes de evoluir, evoluções especiais em um lugar.</p>
+<h3 id="substituir_2">Substituir</h3>
+<p>As condições ficam nos JSONs das espécies.</p>
+<h3 id="usado-pela-biblioteca-por_2">Usado pela biblioteca por</h3>
+<p>Os eventos de fim de batalha.</p>
+<h2 id="ifriendshipservice-friendship">IFriendshipService: <code>friendship()</code></h2>
+<p><code>change(player, indice, delta)</code> muda a amizade e retorna o novo valor. Executa <code>friendship_changed</code> (um evento vazio: para preencher ou observar).</p>
+<h3 id="declaração_3">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IFriendshipService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">change</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">delta</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_3">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">friendship</span><span class="p">().</span><span class="n">change</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_3">O que você pode fazer com ele</h3>
+<p>Massagens, berries, penalidades.</p>
+<h3 id="substituir_3">Substituir</h3>
+<p>Os aumentos automáticos estão nos eventos <code>level_up</code> e <code>pokemon_fainted</code>: substitua esses.</p>
+<h3 id="usado-pela-biblioteca-por_3">Usado pela biblioteca por</h3>
+<p><code>level_up</code>, <code>pokemon_fainted</code>.</p>
+<h2 id="igiftservice-gifts">IGiftService: <code>gifts()</code></h2>
+<h3 id="métodos_3">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+<th>Eventos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>give(player, pokemon)</code></td>
+<td>na equipe, ou no PC se estiver cheia</td>
+<td><code>pokemon_received</code></td>
+</tr>
+<tr>
+<td><code>chooseStarter(player, pokemon)</code></td>
+<td>como acima</td>
+<td>também <code>starter_chosen</code></td>
+</tr>
+</tbody>
+</table>
+<p>Retorna <code>Party</code>, <code>Pc</code> ou <code>None</code> (sem lugar).</p>
+<h3 id="declaração_4">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IGiftService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">ReceiveDestination</span><span class="w"> </span><span class="n">give</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ReceiveDestination</span><span class="w"> </span><span class="nf">chooseStarter</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_4">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="w"> </span><span class="n">where</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">gifts</span><span class="p">().</span><span class="n">chooseStarter</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"squirtle"</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">));</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">where</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">ReceiveDestination</span><span class="o">::</span><span class="n">None</span><span class="p">)</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"Não há lugar</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="substituir_4">Substituir</h3>
+<p>Onde o Pokémon vai parar, não. O que acontece depois, sim: <code>pokemon_received</code> o registra na Pokédex, <code>starter_chosen</code> define a flag <code>has_starter</code>.</p>
+<h3 id="usado-pela-biblioteca-por_4">Usado pela biblioteca por</h3>
+<p>Ninguém. Um envoltório basta.</p>
+<h2 id="iitemservice-itemservice">IItemService: <code>itemService()</code></h2>
+<h3 id="métodos_4">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>canUse(item, pokemon)</code></td>
+<td>diz se teria efeito</td>
+</tr>
+<tr>
+<td><code>use(item, pokemon)</code></td>
+<td>aplica, sem mexer na mochila</td>
+</tr>
+<tr>
+<td><code>useFromBag(bag, id, pokemon)</code></td>
+<td>aplica e consome</td>
+</tr>
+<tr>
+<td><code>useOnParty(player, id, indice)</code></td>
+<td>como acima, e executa os eventos</td>
+</tr>
+</tbody>
+</table>
+<p><code>ItemUseContext</code> leva <code>moveSlot</code> (para os éteres) e <code>replaceMoveSlot</code> (para as TMs com quatro golpes). <code>ItemUseResult</code> diz se foi usado, com as mensagens já traduzidas. As HMs não são consumidas.</p>
+<h3 id="declaração_5">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IItemService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">canUse</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">item</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">use</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">ItemData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">item</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                      </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">useFromBag</span><span class="p">(</span><span class="n">Bag</span><span class="o">&amp;</span><span class="w"> </span><span class="n">bag</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">itemId</span><span class="p">,</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">target</span><span class="p">,</span>
+<span class="w">                             </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ItemUseResult</span><span class="w"> </span><span class="nf">useOnParty</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">itemId</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">,</span>
+<span class="w">                             </span><span class="k">const</span><span class="w"> </span><span class="n">ItemUseContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{})</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_5">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">ItemUseResult</span><span class="w"> </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">itemService</span><span class="p">().</span><span class="n">useOnParty</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">message</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">result</span><span class="p">.</span><span class="n">messages</span><span class="p">)</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">message</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p>No jogo, use <code>useOnParty</code>: é o único que executa <code>item_used</code>, <code>level_up</code> e <code>evolution</code>.</p>
+<h3 id="o-que-você-pode-fazer-com-ele_4">O que você pode fazer com ele</h3>
+<p>Menu da mochila, desligar as opções inúteis, TMs, pedras evolutivas.</p>
+<h3 id="substituir_5">Substituir</h3>
+<p>O serviço, não. Um item novo se faz em JSON combinando os efeitos existentes. Um efeito realmente novo exige C++ na biblioteca.</p>
+<h3 id="usado-pela-biblioteca-por_5">Usado pela biblioteca por</h3>
+<p>Motor de batalha e menus de batalha.</p>
+<h2 id="ipokedexservice-pokedex">IPokedexService: <code>pokedex()</code></h2>
+<p>Registra as espécies vistas e capturadas. O modelo <code>Pokedex</code> só sabe contar; o serviço sabe como se registra uma espécie: registra junto com a forma base.</p>
+<h3 id="métodos_5">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>registerSeen(player, especie)</code></td>
+<td>marca uma espécie como vista</td>
+</tr>
+<tr>
+<td><code>registerCaught(player, especie)</code></td>
+<td>marca uma espécie como capturada (e vista)</td>
+</tr>
+<tr>
+<td><code>seenCount(player)</code>, <code>caughtCount(player)</code></td>
+<td>quantas espécies base</td>
+</tr>
+</tbody>
+</table>
+<h3 id="declaração_6">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IPokedexService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">registerSeen</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">registerCaught</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">speciesId</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">seenCount</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">caughtCount</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_6">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">caughtCount</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" capturados</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_5">O que você pode fazer com ele</h3>
+<p>Tela da Pokédex, prêmios por metas (por exemplo em um observador de <code>caught</code>).</p>
+<h3 id="substituir_6">Substituir</h3>
+<p>Os eventos que o chamam.</p>
+<h3 id="usado-pela-biblioteca-por_6">Usado pela biblioteca por</h3>
+<p>Os eventos <code>evolution</code>, <code>pokemon_received</code>, <code>trade_completed</code> e <code>egg_hatched</code> (<code>registerCaught</code>).</p>
+<h2 id="iobedienceservice-obedience">IObedienceService: <code>obedience()</code></h2>
+<p>Guarda o <strong>nível até o qual os Pokémon obedecem a você</strong>. Começa em 10 (<code>kBaseObedienceLevel</code>) e sobe com as insígnias.</p>
+<h3 id="métodos_6">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level(player)</code></td>
+<td>o nível atual</td>
+</tr>
+<tr>
+<td><code>raise(player, nivel)</code></td>
+<td>aumenta (nunca diminui) até <code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>obeys(player, pokemon)</code></td>
+<td><code>true</code> se o Pokémon obedece: foi você quem o treinou (é o seu treinador original) ou o nível dele não passa do de obediência</td>
+</tr>
+</tbody>
+</table>
+<p>O nível vem de <code>badge_earned</code>: quem dá a insígnia tem <code>"obedienceLevel"</code> no JSON (de 1 a <code>maxLevel</code>; <code>VictoryEvent</code> o passa como <code>amount</code>, a Liga passa o máximo). <strong>O motor de batalha ainda não aplica a desobediência</strong>: <code>obeys</code> serve para você fazer isso no seu controller.</p>
+<h3 id="declaração_7">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IObedienceService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">raise</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">obeys</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_7">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">game</span><span class="p">.</span><span class="n">obedience</span><span class="p">().</span><span class="n">obeys</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">pokemon</span><span class="p">))</span>
+<span class="w">    </span><span class="n">mostrarDesobediencia</span><span class="p">(</span><span class="n">pokemon</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="ibreedingservice-breeding">IBreedingService: <code>breeding()</code></h2>
+<h3 id="métodos_7">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>compatible(a, b)</code>, <code>eggChancePercent(a, b)</code></td>
+<td>para dizer ao jogador se o casal serve</td>
+</tr>
+<tr>
+<td><code>deposit(player, indice)</code>, <code>withdraw(player, posicao)</code></td>
+<td>a creche</td>
+</tr>
+<tr>
+<td><code>step(player, passos)</code></td>
+<td>avança a creche</td>
+</tr>
+<tr>
+<td><code>hasEgg(player)</code>, <code>collectEgg(player)</code></td>
+<td>o ovo pronto</td>
+</tr>
+<tr>
+<td><code>stepEggs(player, passos)</code></td>
+<td>avança os ovos da equipe, retorna quem chocou</td>
+</tr>
+<tr>
+<td><code>makeEgg(player, a, b)</code></td>
+<td>um ovo na hora</td>
+</tr>
+</tbody>
+</table>
+<p>Executa <code>egg_hatched</code>, que registra a espécie na Pokédex e leva a amizade a pelo menos 120. Os passos já avançam sozinhos com <code>exploration().step</code>.</p>
+<h3 id="declaração_8">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">IBreedingService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">compatible</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">eggChancePercent</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Pokemon</span><span class="w"> </span><span class="nf">makeEgg</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">deposit</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">partyIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">withdraw</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">slot</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">steps</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">hasEgg</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="nf">collectEgg</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="w"> </span><span class="n">stepEggs</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">steps</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_8">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">step</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">1000</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">hasEgg</span><span class="p">(</span><span class="n">player</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">breeding</span><span class="p">().</span><span class="n">collectEgg</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="substituir_7">Substituir</h3>
+<p>Probabilidade e passos ficam em <code>config/game.json</code>. Para mudar o que acontece a cada passo, substitua <code>step_taken</code>.</p>
+<h3 id="usado-pela-biblioteca-por_7">Usado pela biblioteca por</h3>
+<p><code>step_taken</code>.</p>
+<h2 id="ipokemontradeservice-pokemontrade">IPokemonTradeService: <code>pokemonTrade()</code></h2>
+<p><code>canTrade(a, i, b, j)</code> e <code>trade(a, i, b, j)</code>. Faz evoluir quem evolui por troca. Executa <code>trade_completed</code> para ambos.</p>
+<h3 id="declaração_9">Declaração</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">PokemonTradeResult</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">firstEvolvedInto</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">secondEvolvedInto</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IPokemonTradeService</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">canTrade</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">firstIndex</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">,</span>
+<span class="w">                  </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">secondIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="n">PokemonTradeResult</span><span class="w"> </span><span class="nf">trade</span><span class="p">(</span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">firstIndex</span><span class="p">,</span><span class="w"> </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">second</span><span class="p">,</span>
+<span class="w">                             </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">secondIndex</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="exemplo_9">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">Player</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">trainerFactory</span><span class="p">().</span><span class="n">createPlayer</span><span class="p">(</span><span class="s">"friend"</span><span class="p">,</span><span class="w"> </span><span class="s">"Blue"</span><span class="p">);</span>
+<span class="n">other</span><span class="p">.</span><span class="n">receivePokemon</span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"kadabra"</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">));</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="p">.</span><span class="n">pokemonTrade</span><span class="p">().</span><span class="n">canTrade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="p">.</span><span class="n">pokemonTrade</span><span class="p">().</span><span class="n">trade</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_6">O que você pode fazer com ele</h3>
+<p>Trocas com um NPC ou entre dois salvamentos.</p>
+<h3 id="substituir_8">Substituir</h3>
+<p>Não.</p>
+<h3 id="usado-pela-biblioteca-por_8">Usado pela biblioteca por</h3>
+<p>Ninguém. Um envoltório basta.</p>
+<div class="pager"><a href="../reference/01-context-data.html">← 1. Contexto, dados, textos e salvamentos</a><a href="../reference/03-battle.html">3. Batalha →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "id": "covet",
+  "type": "normal",
+  "category": "physical",
+  "power": 60,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "effects": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "castform",
+  "dex": 351,
+  "malePercent": 87.5,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 3,
+  "weightHg": 65,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "spAttack": 70,
+    "spDefense": 70,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 45,
+  "evYield": {
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 8,
+      "move": "quick_attack"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 36,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "cut"
+  ],
+  "battleForms": [
+    {
+      "species": "castform_sunny",
+      "trigger": "weather",
+      "weather": "sun"
+    },
+    {
+      "species": "castform_rainy",
+      "trigger": "weather",
+      "weather": "rain"
+    }
+  ]
+}

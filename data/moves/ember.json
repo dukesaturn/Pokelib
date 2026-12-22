@@ -1,0 +1,16 @@
+{
+  "id": "ember",
+  "type": "fire",
+  "category": "special",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "burn",
+      "chance": 10
+    }
+  ]
+}

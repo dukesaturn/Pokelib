@@ -1,0 +1,73 @@
+{
+  "id": "venusaur",
+  "dex": 3,
+  "malePercent": 87.5,
+  "abilities": [
+    "overgrow"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 20,
+  "weightHg": 1000,
+  "eggGroups": [
+    "monster",
+    "grass"
+  ],
+  "baseStats": {
+    "hp": 80,
+    "attack": 82,
+    "defense": 83,
+    "spAttack": 100,
+    "spDefense": 100,
+    "speed": 80
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 236,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 2,
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "vine_whip"
+    },
+    {
+      "level": 9,
+      "move": "poison_powder"
+    },
+    {
+      "level": 13,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 20,
+      "move": "razor_leaf"
+    },
+    {
+      "level": 32,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "flash",
+    "rock_smash",
+    "solar_beam",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": []
+}

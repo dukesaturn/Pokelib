@@ -1,0 +1,36 @@
+{
+  "maxPartySize": 6,
+  "maxMoves": 4,
+  "maxItemStack": 99,
+  "pcBoxCount": 8,
+  "pcBoxSize": 30,
+  "maxIv": 31,
+  "maxEvPerStat": 252,
+  "maxEvTotal": 510,
+  "natureIncreasePercent": 110,
+  "natureDecreasePercent": 90,
+  "baseFriendship": 70,
+  "maxLevel": 100,
+  "friendshipOnLevelUp": [
+    {
+      "below": 100,
+      "gain": 5
+    },
+    {
+      "below": 200,
+      "gain": 4
+    }
+  ],
+  "friendshipOnLevelUpOtherwise": 3,
+  "friendshipOnFaint": -1,
+  "friendshipOnHatch": 120,
+  "hallOfFameMoney": 20000,
+  "hallOfFameBadge": "champion",
+  "dayCareCapacity": 2,
+  "baseObedienceLevel": 10,
+  "statBaseMultiplier": 2,
+  "statEvDivisor": 4,
+  "statLevelDivisor": 100,
+  "hpLevelBonus": 10,
+  "statFlatBonus": 5
+}

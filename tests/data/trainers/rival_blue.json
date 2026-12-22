@@ -1,0 +1,53 @@
+{
+  "id": "rival_blue",
+  "nameKey": "trainer.name.rival_blue",
+  "class": "rival",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 800,
+  "party": [
+    {
+      "species": "pidgeotto",
+      "level": 17,
+      "nature": "jolly",
+      "nickname": "Wing",
+      "moves": [
+        "gust",
+        "wing_attack",
+        "quick_attack"
+      ],
+      "ability": "keen_eye",
+      "gender": "male"
+    },
+    {
+      "species": "squirtle",
+      "level": 18,
+      "nature": "modest",
+      "ivs": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 15,
+        "spAttack": 15,
+        "spDefense": 15,
+        "speed": 15
+      },
+      "heldItem": "potion",
+      "moves": [
+        "water_gun",
+        "bubble_beam",
+        "tackle",
+        "withdraw"
+      ],
+      "gender": "male"
+    }
+  ],
+  "bag": {
+    "potion": 2,
+    "super_potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.rival_blue.intro",
+    "defeat": "trainer.dialogue.rival_blue.defeat",
+    "victory": "trainer.dialogue.rival_blue.victory"
+  }
+}

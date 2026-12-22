@@ -1,0 +1,16 @@
+{
+  "id": "pin_missile",
+  "type": "bug",
+  "category": "physical",
+  "power": 25,
+  "accuracy": 95,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "hm_surf",
+  "category": "hiddenMachine",
+  "price": 0,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "surf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "marlow_psychic_gym_inside",
+  "nameKey": "building.name.marlow_psychic_gym",
+  "width": 16,
+  "height": 12,
+  "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "W______________W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "W_WW________WW_W",
+    "W_WW________WW_W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWWWWWWWWWWW"
+  ],
+  "trainers": [
+    {
+      "trainer": "leader_vera",
+      "x": 8,
+      "y": 3,
+      "facing": "down",
+      "sight": 6,
+      "setsFlags": [
+        "beat_vera"
+      ],
+      "badge": "mind"
+    }
+  ]
+}

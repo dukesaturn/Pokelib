@@ -1,0 +1,16 @@
+{
+  "id": "struggle",
+  "type": "normal",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 0,
+  "pp": 1,
+  "priority": 0,
+  "typeless": true,
+  "effects": [
+    {
+      "type": "recoilMaxHp",
+      "percent": 25
+    }
+  ]
+}

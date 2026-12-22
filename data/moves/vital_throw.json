@@ -1,0 +1,10 @@
+{
+  "id": "vital_throw",
+  "type": "fighting",
+  "category": "physical",
+  "power": 70,
+  "accuracy": 0,
+  "pp": 10,
+  "priority": -1,
+  "effects": []
+}

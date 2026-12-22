@@ -1,0 +1,70 @@
+{
+  "id": "pikachu",
+  "dex": 25,
+  "malePercent": 50,
+  "abilities": [
+    "static"
+  ],
+  "types": [
+    "electric"
+  ],
+  "heightDm": 4,
+  "weightHg": 60,
+  "eggGroups": [
+    "field",
+    "fairy"
+  ],
+  "baseStats": {
+    "hp": 35,
+    "attack": 55,
+    "defense": 40,
+    "spAttack": 50,
+    "spDefense": 50,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 112,
+  "catchRate": 190,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "quick_attack"
+    },
+    {
+      "level": 9,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 26,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 30,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "flash",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "raichu",
+      "item": "thunder_stone"
+    }
+  ]
+}

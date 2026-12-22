@@ -1,0 +1,10 @@
+{
+  "id": "mud_sport",
+  "type": "ground",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 15,
+  "priority": 0,
+  "effects": []
+}

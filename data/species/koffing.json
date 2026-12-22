@@ -1,0 +1,89 @@
+{
+  "id": "koffing",
+  "dex": 109,
+  "malePercent": 50.0,
+  "abilities": [
+    "levitate",
+    "neutralizing_gas"
+  ],
+  "hiddenAbilities": [
+    "stench"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 6,
+  "weightHg": 10,
+  "eggGroups": [
+    "indeterminate"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 40,
+    "attack": 65,
+    "defense": 95,
+    "spAttack": 60,
+    "spDefense": 45,
+    "speed": 35
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 68,
+  "catchRate": 190,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_gas"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 9,
+      "move": "smog"
+    },
+    {
+      "level": 17,
+      "move": "self_destruct"
+    },
+    {
+      "level": 21,
+      "move": "sludge"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 33,
+      "move": "haze"
+    },
+    {
+      "level": 41,
+      "move": "explosion"
+    },
+    {
+      "level": 45,
+      "move": "destiny_bond"
+    },
+    {
+      "level": 49,
+      "move": "memento"
+    }
+  ],
+  "machines": [
+    "flash",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "weezing",
+      "level": 35
+    }
+  ]
+}

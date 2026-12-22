@@ -1,0 +1,49 @@
+{
+  "id": "leader_ember",
+  "nameKey": "trainer.name.leader_ember",
+  "class": "gym_leader",
+  "gender": "female",
+  "ai": "greedy",
+  "reward": 2400,
+  "obedienceLevel": 40,
+  "party": [
+    {
+      "species": "ninetales",
+      "level": 34,
+      "moves": [
+        "flamethrower",
+        "will_o_wisp",
+        "quick_attack",
+        "confuse_ray"
+      ]
+    },
+    {
+      "species": "flareon",
+      "level": 35,
+      "moves": [
+        "flamethrower",
+        "bite",
+        "quick_attack",
+        "sunny_day"
+      ]
+    },
+    {
+      "species": "charizard",
+      "level": 38,
+      "moves": [
+        "flamethrower",
+        "wing_attack",
+        "slash",
+        "dragon_breath"
+      ]
+    }
+  ],
+  "bag": {
+    "hyper_potion": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_ember.intro",
+    "defeat": "trainer.dialogue.leader_ember.defeat",
+    "victory": "trainer.dialogue.leader_ember.victory"
+  }
+}

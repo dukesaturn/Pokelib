@@ -1,0 +1,66 @@
+{
+  "id": "squirtle",
+  "dex": 7,
+  "malePercent": 87.5,
+  "abilities": [
+    "torrent"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 5,
+  "weightHg": 90,
+  "eggGroups": [
+    "monster",
+    "water_1"
+  ],
+  "baseStats": {
+    "hp": 44,
+    "attack": 48,
+    "defense": 65,
+    "spAttack": 50,
+    "spDefense": 64,
+    "speed": 43
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 63,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 7,
+      "move": "water_gun"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "harden"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "wartortle",
+      "level": 16
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "kangaskhan",
+  "dex": 115,
+  "malePercent": 0.0,
+  "abilities": [
+    "early_bird",
+    "scrappy"
+  ],
+  "hiddenAbilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 22,
+  "weightHg": 800,
+  "eggGroups": [
+    "monster"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 105,
+    "attack": 95,
+    "defense": 80,
+    "spAttack": 40,
+    "spDefense": 80,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 172,
+  "catchRate": 45,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "comet_punch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "tail_whip"
+    },
+    {
+      "level": 19,
+      "move": "fake_out"
+    },
+    {
+      "level": 25,
+      "move": "mega_punch"
+    },
+    {
+      "level": 31,
+      "move": "rage"
+    },
+    {
+      "level": 37,
+      "move": "endure"
+    },
+    {
+      "level": 43,
+      "move": "dizzy_punch"
+    },
+    {
+      "level": 49,
+      "move": "reversal"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

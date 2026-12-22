@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python: esempi e test · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../../en/porting/python/06-python-examples.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../../fr/porting/python/06-python-examples.html">🇫🇷 Français</a></li><li><a href="../../../es/porting/python/06-python-examples.html">🇪🇸 Español</a></li><li><a href="../../../pt/porting/python/06-python-examples.html">🇵🇹 Português</a></li><li><a href="../../../de/porting/python/06-python-examples.html">🇩🇪 Deutsch</a></li><li><a href="../../../ja/porting/python/06-python-examples.html">🇯🇵 日本語</a></li><li><a href="../../../zh/porting/python/06-python-examples.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a class="cur" href="../../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. Reference</a></li>
+<li><a href="../../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="python-esempi-e-test">Python: esempi e test</h1>
+<p><a href="../../../en/porting/python/06-python-examples.html">English</a> · <a href="01-python.html">Python</a> · <a href="../../00-index.html">Indice</a></p>
+<h2 id="esempi">Esempi</h2>
+<p><code>porting/Python/examples/</code> ha <strong>uno script per ogni servizio</strong>, in parallelo con <code>examples/</code> della libreria C++. Ognuno gira da solo e stampa ciò che fa:</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PYTHONPATH</span><span class="o">=</span><span class="nv">$PWD</span>/porting/Python/build/Release/python
+porting/Python/.venv/bin/python<span class="w"> </span>porting/Python/examples/exploration_example.py
+</code></pre></div>
+
+<p>Caricano tutti il mondo di esempio (<code>tests/data</code>: mappe, allenatori, un negozio, una lega) con <code>example_world.create_game()</code>, quindi l'output è lo stesso a ogni esecuzione: i semi sono fissi.</p>
+<table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Servizio</th>
+<th>Cosa mostra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_repository_example.py</code></td>
+<td><code>data</code></td>
+<td>tipi, nature, curve di crescita, specie e mosse; dati non validi (passa una cartella come argomento)</td>
+</tr>
+<tr>
+<td><code>random_example.py</code></td>
+<td><code>random</code></td>
+<td>generatori con seme e sequenze ripetibili</td>
+</tr>
+<tr>
+<td><code>localization_example.py</code></td>
+<td><code>localization</code></td>
+<td>lingue, testi con segnaposto</td>
+</tr>
+<tr>
+<td><code>pokemon_factory_example.py</code></td>
+<td><code>pokemon_factory</code></td>
+<td>specie e livello, <code>PokemonSpec</code>, ripristino di uno stato salvato</td>
+</tr>
+<tr>
+<td><code>item_service_example.py</code></td>
+<td><code>item_service</code>, <code>Bag</code></td>
+<td>pozione, antidoto, una pietra evolutiva e una caramella rara usati dallo zaino</td>
+</tr>
+<tr>
+<td><code>trainer_factory_example.py</code></td>
+<td><code>trainer_factory</code></td>
+<td>il giocatore e un NPC dai dati</td>
+</tr>
+<tr>
+<td><code>battle_engine_example.py</code></td>
+<td><code>battle_engine</code></td>
+<td>una lotta intera con un controller e un osservatore</td>
+</tr>
+<tr>
+<td><code>battle_mechanics_example.py</code></td>
+<td><code>battle_engine</code></td>
+<td>Trasformazione e cronologia della lotta letta dal controller</td>
+</tr>
+<tr>
+<td><code>battle_session_example.py</code></td>
+<td><code>battle_sessions</code></td>
+<td>interrogare una lotta fotogramma per fotogramma</td>
+</tr>
+<tr>
+<td><code>status_effects_example.py</code></td>
+<td><code>status_effects</code>, <code>events</code></td>
+<td>sostituire il comportamento della scottatura; un osservatore di eventi</td>
+</tr>
+<tr>
+<td><code>save_service_example.py</code></td>
+<td><code>save_service</code></td>
+<td>salvare e caricare un giocatore, il riepilogo di un salvataggio, un file corrotto</td>
+</tr>
+<tr>
+<td><code>save_slots_example.py</code></td>
+<td><code>save_slots</code></td>
+<td>slot con nome, elenco, eliminazione</td>
+</tr>
+<tr>
+<td><code>world_service_example.py</code></td>
+<td><code>world</code></td>
+<td>camminare, edifici, mosse da campo, volo</td>
+</tr>
+<tr>
+<td><code>time_of_day_example.py</code></td>
+<td><code>time_of_day</code></td>
+<td>le fasce del giorno</td>
+</tr>
+<tr>
+<td><code>clock_example.py</code></td>
+<td><code>clock</code></td>
+<td>far avanzare l'orologio di gioco</td>
+</tr>
+<tr>
+<td><code>encounter_service_example.py</code></td>
+<td><code>encounters</code></td>
+<td>tabelle degli incontri e tiri</td>
+</tr>
+<tr>
+<td><code>encounter_modifiers_example.py</code></td>
+<td><code>encounters</code></td>
+<td>incontri per passo, con e senza repellente; pesca</td>
+</tr>
+<tr>
+<td><code>shop_service_example.py</code></td>
+<td><code>shops</code></td>
+<td>comprare, vendere e i risultati di errore</td>
+</tr>
+<tr>
+<td><code>center_service_example.py</code></td>
+<td><code>center</code></td>
+<td>cura e PC</td>
+</tr>
+<tr>
+<td><code>story_service_example.py</code></td>
+<td><code>story</code></td>
+<td>flag e condizioni</td>
+</tr>
+<tr>
+<td><code>quest_example.py</code></td>
+<td><code>quests</code></td>
+<td>avviare, far avanzare e completare le missioni</td>
+</tr>
+<tr>
+<td><code>interaction_example.py</code></td>
+<td><code>interactions</code></td>
+<td>parlare e raccogliere oggetti</td>
+</tr>
+<tr>
+<td><code>trainer_encounter_example.py</code></td>
+<td><code>trainer_encounters</code></td>
+<td>essere notati e sfidare un allenatore</td>
+</tr>
+<tr>
+<td><code>event_service_example.py</code></td>
+<td><code>events</code></td>
+<td>aggiungere e sostituire eventi, lanciarli</td>
+</tr>
+<tr>
+<td><code>descriptive_event_example.py</code></td>
+<td><code>descriptive_events</code></td>
+<td>una scena che ne concatena un'altra</td>
+</tr>
+<tr>
+<td><code>defeat_example.py</code></td>
+<td><code>defeat</code></td>
+<td>cosa succede quando il giocatore perde</td>
+</tr>
+<tr>
+<td><code>game_state_example.py</code></td>
+<td><code>GameState</code></td>
+<td>tempo di gioco, impostazioni, orologio di gioco e uno stato salvato</td>
+</tr>
+<tr>
+<td><code>trade_example.py</code></td>
+<td><code>pokemon_trade</code></td>
+<td>uno scambio con evoluzione, ed evoluzioni per amicizia</td>
+</tr>
+<tr>
+<td><code>breeding_example.py</code></td>
+<td><code>breeding</code></td>
+<td>la pensione, le uova, la schiusa</td>
+</tr>
+<tr>
+<td><code>collection_example.py</code></td>
+<td><code>Bag</code>, <code>item_service</code></td>
+<td>oggetti per statistiche e PP, mosse ripetibili, un Pokémon cromatico</td>
+</tr>
+<tr>
+<td><code>exploration_example.py</code></td>
+<td><code>exploration</code></td>
+<td>le chiamate del ciclo di gioco: step, view, confirm</td>
+</tr>
+<tr>
+<td><code>standard_rules_example.py</code></td>
+<td><code>events</code>, <code>evolutions</code>, <code>obedience</code>, <code>center</code>, <code>pokedex</code></td>
+<td>sostituire gli eventi standard e osservarli</td>
+</tr>
+</tbody>
+</table>
+<p><code>console.py</code> contiene i controller e l'osservatore che gli esempi di lotta condividono; <code>example_world.py</code> è l'aiuto che punta il contesto a <code>tests/data</code>.</p>
+<h2 id="test">Test</h2>
+<div class="codehilite"><pre><span></span><code>ctest<span class="w"> </span>--test-dir<span class="w"> </span>porting/Python/build/Release<span class="w"> </span>--output-on-failure
+</code></pre></div>
+
+<p>lancia <code>python -m unittest discover</code> su <code>porting/Python/tests/</code>:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Cosa verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>test_bindings.py</code></td>
+<td>ogni esempio gira, durata degli oggetti, viste della squadra, viste di lotta scadute, callback che sollevano eccezioni, un'IA Python, forme di lotta, stato di trasformazione</td>
+</tr>
+<tr>
+<td><code>test_flow.py</code></td>
+<td><code>Status</code> come valore, uno <code>StatusEffect</code> personalizzato, contenuto degli eventi e osservatori, esplorazione, sessioni di lotta (con le lotte integrate, con una lotta Python, una lotta che fallisce, una sessione abbandonata), regali, evoluzioni, amicizia, Pokédex, obbedienza, PC, missioni, negozi, salvataggi, configurazione</td>
+</tr>
+<tr>
+<td><code>test_docs.py</code></td>
+<td>ogni blocco di codice della <a href="00-index.html">guida e reference Python</a> è Python valido, in inglese e in italiano</td>
+</tr>
+</tbody>
+</table>
+<p>Quando aggiungi un binding, aggiungi l'esempio (un servizio nuovo ne ha sempre uno), un test e la riga nelle pagine API (lancia <code>python3 scripts/build_python_stubs.py</code>, poi <code>python3 scripts/build_python_api.py</code>).</p>
+<div class="pager"><a href="../../porting/python/05-python-api-data.html">← API Python: dati, valori ed enum</a><a href="../../porting/python/guide/00-concepts.html">0. Come ragiona la libreria →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

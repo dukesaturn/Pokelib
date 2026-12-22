@@ -1,0 +1,64 @@
+{
+  "id": "wigglytuff",
+  "dex": 40,
+  "malePercent": 25.0,
+  "abilities": [
+    "cute_charm",
+    "competitive"
+  ],
+  "hiddenAbilities": [
+    "frisk"
+  ],
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "heightDm": 10,
+  "weightHg": 120,
+  "eggGroups": [
+    "fairy"
+  ],
+  "hatchSteps": 2550,
+  "baseStats": {
+    "hp": 140,
+    "attack": 70,
+    "defense": 45,
+    "spAttack": 85,
+    "spDefense": 50,
+    "speed": 45
+  },
+  "growthRate": "fast",
+  "baseExperience": 196,
+  "catchRate": 50,
+  "evYield": {
+    "hp": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "defense_curl"
+    },
+    {
+      "level": 1,
+      "move": "double_slap"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ]
+}

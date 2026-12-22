@@ -1,0 +1,59 @@
+{
+  "id": "clefable",
+  "dex": 36,
+  "malePercent": 25.0,
+  "abilities": [
+    "cute_charm",
+    "magic_guard"
+  ],
+  "hiddenAbilities": [
+    "unaware"
+  ],
+  "types": [
+    "fairy"
+  ],
+  "heightDm": 13,
+  "weightHg": 400,
+  "eggGroups": [
+    "fairy"
+  ],
+  "hatchSteps": 2550,
+  "baseStats": {
+    "hp": 95,
+    "attack": 70,
+    "defense": 73,
+    "spAttack": 95,
+    "spDefense": 90,
+    "speed": 60
+  },
+  "growthRate": "fast",
+  "baseExperience": 217,
+  "catchRate": 25,
+  "evYield": {
+    "hp": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "double_slap"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ]
+}

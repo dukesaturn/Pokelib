@@ -1,0 +1,15 @@
+{
+  "id": "leech_life",
+  "type": "bug",
+  "category": "physical",
+  "power": 20,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "drain",
+      "percent": 50
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "swagger",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 85,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 100
+    },
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": 2
+    }
+  ]
+}

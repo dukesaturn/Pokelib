@@ -1,0 +1,10 @@
+{
+  "id": "megahorn",
+  "type": "bug",
+  "category": "physical",
+  "power": 120,
+  "accuracy": 85,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

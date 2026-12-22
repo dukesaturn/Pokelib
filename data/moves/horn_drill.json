@@ -1,0 +1,14 @@
+{
+  "id": "horn_drill",
+  "type": "normal",
+  "category": "physical",
+  "power": 0,
+  "accuracy": 30,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "ohko"
+    }
+  ]
+}

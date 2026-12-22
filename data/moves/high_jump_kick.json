@@ -1,0 +1,10 @@
+{
+  "id": "high_jump_kick",
+  "type": "fighting",
+  "category": "physical",
+  "power": 130,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "submission",
+  "type": "fighting",
+  "category": "physical",
+  "power": 80,
+  "accuracy": 80,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "recoil",
+      "percent": 25
+    }
+  ]
+}

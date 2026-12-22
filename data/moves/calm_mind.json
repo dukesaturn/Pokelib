@@ -1,0 +1,23 @@
+{
+  "id": "calm_mind",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spAttack",
+      "stages": 1,
+      "target": "self"
+    },
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": 1,
+      "target": "self"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mach_punch",
+  "type": "fighting",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 1,
+  "effects": []
+}

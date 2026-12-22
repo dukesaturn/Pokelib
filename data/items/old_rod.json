@@ -1,0 +1,11 @@
+{
+  "id": "old_rod",
+  "category": "key",
+  "price": 0,
+  "maxStack": 1,
+  "effects": [],
+  "rod": {
+    "encounter": "fishing_old",
+    "biteChance": 60
+  }
+}

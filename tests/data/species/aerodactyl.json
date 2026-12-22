@@ -1,0 +1,86 @@
+{
+  "id": "aerodactyl",
+  "dex": 142,
+  "malePercent": 87.5,
+  "abilities": [
+    "rock_head",
+    "pressure"
+  ],
+  "hiddenAbilities": [
+    "unnerve"
+  ],
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "heightDm": 18,
+  "weightHg": 590,
+  "eggGroups": [
+    "flying"
+  ],
+  "hatchSteps": 8925,
+  "baseStats": {
+    "hp": 80,
+    "attack": 105,
+    "defense": 65,
+    "spAttack": 60,
+    "spDefense": 75,
+    "speed": 130
+  },
+  "growthRate": "slow",
+  "baseExperience": 180,
+  "catchRate": 45,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wing_attack"
+    },
+    {
+      "level": 8,
+      "move": "agility"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 22,
+      "move": "supersonic"
+    },
+    {
+      "level": 29,
+      "move": "ancient_power"
+    },
+    {
+      "level": 36,
+      "move": "scary_face"
+    },
+    {
+      "level": 43,
+      "move": "take_down"
+    },
+    {
+      "level": 50,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "fly",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 15,
+      "maxLevel": 18,
+      "weight": 8
+    }
+  ]
+}

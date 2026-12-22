@@ -1,0 +1,97 @@
+{
+  "id": "machop",
+  "dex": 66,
+  "malePercent": 75.0,
+  "abilities": [
+    "guts",
+    "no_guard"
+  ],
+  "hiddenAbilities": [
+    "steadfast"
+  ],
+  "types": [
+    "fighting"
+  ],
+  "heightDm": 8,
+  "weightHg": 195,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 70,
+    "attack": 80,
+    "defense": 50,
+    "spAttack": 35,
+    "spDefense": 35,
+    "speed": 35
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 61,
+  "catchRate": 180,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "low_kick"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "focus_energy"
+    },
+    {
+      "level": 13,
+      "move": "karate_chop"
+    },
+    {
+      "level": 19,
+      "move": "seismic_toss"
+    },
+    {
+      "level": 22,
+      "move": "foresight"
+    },
+    {
+      "level": 25,
+      "move": "revenge"
+    },
+    {
+      "level": 31,
+      "move": "vital_throw"
+    },
+    {
+      "level": 37,
+      "move": "submission"
+    },
+    {
+      "level": 40,
+      "move": "cross_chop"
+    },
+    {
+      "level": 43,
+      "move": "scary_face"
+    },
+    {
+      "level": 49,
+      "move": "dynamic_punch"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "machoke",
+      "level": 28
+    }
+  ]
+}

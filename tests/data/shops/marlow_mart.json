@@ -1,0 +1,31 @@
+{
+  "id": "marlow_mart",
+  "nameKey": "shop.name.marlow_mart",
+  "stock": [
+    {
+      "item": "potion"
+    },
+    {
+      "item": "super_potion"
+    },
+    {
+      "item": "antidote"
+    },
+    {
+      "item": "paralyze_heal"
+    },
+    {
+      "item": "poke_ball"
+    },
+    {
+      "item": "great_ball"
+    },
+    {
+      "item": "revive"
+    },
+    {
+      "item": "ether",
+      "price": 1500
+    }
+  ]
+}

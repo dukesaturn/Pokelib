@@ -1,0 +1,16 @@
+{
+  "id": "marlow_museum",
+  "nameKey": "building.name.marlow_museum",
+  "kind": "museum",
+  "width": 14,
+  "height": 9,
+  "door": {
+    "x": 7,
+    "y": 8
+  },
+  "interior": {
+    "map": "marlow_museum_inside",
+    "x": 12,
+    "y": 14
+  }
+}

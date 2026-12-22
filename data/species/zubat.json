@@ -1,0 +1,63 @@
+{
+  "id": "zubat",
+  "dex": 41,
+  "malePercent": 50,
+  "abilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "heightDm": 8,
+  "weightHg": 75,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 35,
+    "spAttack": 30,
+    "spDefense": 40,
+    "speed": 55
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 49,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leech_life"
+    },
+    {
+      "level": 6,
+      "move": "gust"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 21,
+      "move": "wing_attack"
+    },
+    {
+      "level": 28,
+      "move": "screech"
+    }
+  ],
+  "machines": [
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "golbat",
+      "level": 22
+    }
+  ]
+}

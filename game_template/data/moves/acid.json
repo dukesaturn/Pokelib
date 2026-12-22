@@ -1,0 +1,17 @@
+{
+  "id": "acid",
+  "type": "poison",
+  "category": "special",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": -1,
+      "chance": 10
+    }
+  ]
+}

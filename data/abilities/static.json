@@ -1,0 +1,10 @@
+{
+  "id": "static",
+  "effects": [
+    {
+      "type": "contactStatus",
+      "status": "paralysis",
+      "chance": 30
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "full_restore",
+  "category": "medicine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "healHp",
+      "full": true
+    },
+    {
+      "type": "cureStatus"
+    }
+  ]
+}

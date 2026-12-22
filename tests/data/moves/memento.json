@@ -1,0 +1,21 @@
+{
+  "id": "memento",
+  "type": "dark",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": -2
+    },
+    {
+      "type": "statStage",
+      "stat": "spAttack",
+      "stages": -2
+    }
+  ]
+}

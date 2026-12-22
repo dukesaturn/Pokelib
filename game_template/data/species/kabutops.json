@@ -1,0 +1,98 @@
+{
+  "id": "kabutops",
+  "dex": 141,
+  "malePercent": 87.5,
+  "abilities": [
+    "swift_swim",
+    "battle_armor"
+  ],
+  "hiddenAbilities": [
+    "weak_armor"
+  ],
+  "types": [
+    "rock",
+    "water"
+  ],
+  "heightDm": 13,
+  "weightHg": 405,
+  "eggGroups": [
+    "water1",
+    "water3"
+  ],
+  "hatchSteps": 7650,
+  "baseStats": {
+    "hp": 60,
+    "attack": 115,
+    "defense": 105,
+    "spAttack": 65,
+    "spDefense": 70,
+    "speed": 80
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 173,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "fury_cutter"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "absorb"
+    },
+    {
+      "level": 19,
+      "move": "leer"
+    },
+    {
+      "level": 25,
+      "move": "mud_shot"
+    },
+    {
+      "level": 31,
+      "move": "sand_attack"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 46,
+      "move": "metal_sound"
+    },
+    {
+      "level": 55,
+      "move": "mega_drain"
+    },
+    {
+      "level": 65,
+      "move": "ancient_power"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "surf",
+    "toxic"
+  ]
+}

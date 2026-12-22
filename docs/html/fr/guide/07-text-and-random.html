@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7. Texte, langues et hasard · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../en/guide/07-text-and-random.html">🇬🇧 English</a></li><li><a href="../../it/guide/07-text-and-random.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../es/guide/07-text-and-random.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/07-text-and-random.html">🇵🇹 Português</a></li><li><a href="../../de/guide/07-text-and-random.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/07-text-and-random.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/07-text-and-random.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../guide/06-battles.html">6. Combats</a></li>
+<li><a class="cur" href="../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Référence</a></li>
+<li><a href="../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../reference/04-world.html">4. Monde</a></li>
+<li><a href="../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="7-texte-langues-et-hasard">7. Texte, langues et hasard</h1>
+<p><a href="../../it/guide/07-text-and-random.html">Italiano</a> · <a href="../../en/guide/07-text-and-random.html">English</a> · <a href="../00-index.html">Index</a></p>
+<h2 id="en-bref">En bref</h2>
+<table>
+<thead>
+<tr>
+<th>Je veux...</th>
+<th>J'utilise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>un texte traduit</td>
+<td><code>localization().text("move.ember")</code></td>
+</tr>
+<tr>
+<td>changer de langue</td>
+<td><code>localization().setLanguage("fr")</code></td>
+</tr>
+<tr>
+<td>lancer un dé</td>
+<td><code>random().nextInt(1, 6)</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Événements qui partent :</strong> aucun</li>
+<li><strong>Tu peux changer :</strong> textes dans <code>locales/*.json</code> ; le seed avec <code>GameOptions::randomSeed</code></li>
+<li><strong>Tous les détails :</strong> <a href="../reference/01-context-data.html">textes et hasard</a></li>
+</ul>
+<h2 id="des-id-entrent-du-texte-sort">Des id entrent, du texte sort</h2>
+<p>Dans le code il n'y a pas de phrases pour le joueur. Les objets te donnent des id (<code>charmander</code>, <code>ember</code>), et la localisation les traduit.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">loc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">();</span>
+<span class="n">loc</span><span class="p">.</span><span class="n">text</span><span class="p">(</span><span class="s">"species."</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">pokemon</span><span class="p">.</span><span class="n">species</span><span class="p">().</span><span class="n">id</span><span class="p">);</span>
+<span class="n">loc</span><span class="p">.</span><span class="n">text</span><span class="p">(</span><span class="s">"move.thunderbolt"</span><span class="p">);</span>
+<span class="n">loc</span><span class="p">.</span><span class="n">text</span><span class="p">(</span><span class="s">"message.item.hp_restored"</span><span class="p">,</span><span class="w"> </span><span class="p">{{</span><span class="s">"pokemon"</span><span class="p">,</span><span class="w"> </span><span class="s">"Pikachu"</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="s">"amount"</span><span class="p">,</span><span class="w"> </span><span class="s">"20"</span><span class="p">}});</span>
+<span class="n">loc</span><span class="p">.</span><span class="n">setLanguage</span><span class="p">(</span><span class="s">"en"</span><span class="p">);</span><span class="w">   </span><span class="c1">// tu changes quand tu veux</span>
+</code></pre></div>
+
+<p>Pour le menu des langues : <code>loc.languages()</code> et <code>loc.languageName("fr")</code>.</p>
+<h2 id="les-clés">Les clés</h2>
+<table>
+<thead>
+<tr>
+<th>Quoi</th>
+<th>Clé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>espèce, capacité, objet</td>
+<td><code>species.&lt;id&gt;</code>, <code>move.&lt;id&gt;</code>, <code>item.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>description de l'espèce, groupe d'œufs</td>
+<td><code>species_description.&lt;id&gt;</code>, <code>egg_group.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>talent</td>
+<td><code>ability.&lt;id&gt;</code>, <code>ability_description.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>type, nature, statistique, statut, sexe</td>
+<td><code>type.&lt;id&gt;</code>, <code>nature.&lt;id&gt;</code>, <code>stat.&lt;id&gt;</code>, <code>status.&lt;id&gt;</code>, <code>gender.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>poches du sac</td>
+<td><code>category.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>cartes, bâtiments, tuiles</td>
+<td><code>map.name.&lt;id&gt;</code>, <code>building.name.&lt;id&gt;</code>, <code>building_kind.&lt;type&gt;</code>, <code>tile.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>moment de la journée, météo, terrain</td>
+<td><code>time_of_day.&lt;id&gt;</code>, <code>weather.&lt;id&gt;</code>, <code>terrain.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>dresseurs</td>
+<td><code>trainer.name.&lt;id&gt;</code>, <code>trainer_class.&lt;classe&gt;</code></td>
+</tr>
+<tr>
+<td>quêtes</td>
+<td><code>quest.name.&lt;id&gt;</code>, <code>quest.description.&lt;id&gt;</code>, <code>quest.objective.&lt;id&gt;.&lt;objectif&gt;</code></td>
+</tr>
+<tr>
+<td>boutiques</td>
+<td><code>shop.name.&lt;id&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<p>Tu peux ajouter <strong>tes propres clés</strong> (menus, dialogues) dans les mêmes fichiers et les lire avec <code>text</code>.</p>
+<p>Si une clé manque dans la langue choisie, on utilise l'anglais ; si elle manque aussi là, tu vois la clé à l'écran. Pas de crash, et l'erreur saute aux yeux.</p>
+<h2 id="hasard">Hasard</h2>
+<p>Tout le hasard passe par un seul service. Utilise-le aussi pour tes propres choses :</p>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">hasard</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">random</span><span class="p">();</span>
+<span class="n">hasard</span><span class="p">.</span><span class="n">nextInt</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">);</span><span class="w">   </span><span class="c1">// bornes comprises</span>
+<span class="n">hasard</span><span class="p">.</span><span class="n">chance</span><span class="p">(</span><span class="mi">25</span><span class="p">);</span><span class="w">      </span><span class="c1">// vrai une fois sur quatre</span>
+<span class="n">hasard</span><span class="p">.</span><span class="n">nextDouble</span><span class="p">();</span><span class="w">    </span><span class="c1">// entre 0 et 1</span>
+</code></pre></div>
+
+<p>Avec le même <code>randomSeed</code> et les mêmes choix, la partie se répète à l'identique : précieux pour les tests, les replays et pour reproduire un bug.</p>
+<p>Exemples : <code>localization_example</code>, <code>random_example</code>.</p>
+<p>Suite : <a href="08-saving.html">8. Sauvegarder</a></p>
+<div class="pager"><a href="../guide/06-battles.html">← 6. Combats</a><a href="../guide/08-saving.html">8. Sauvegarder et charger →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

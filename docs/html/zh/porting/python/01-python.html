@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../../en/porting/python/01-python.html">🇬🇧 English</a></li><li><a href="../../../it/porting/python/01-python.html">🇮🇹 Italiano</a></li><li><a href="../../../fr/porting/python/01-python.html">🇫🇷 Français</a></li><li><a href="../../../es/porting/python/01-python.html">🇪🇸 Español</a></li><li><a href="../../../pt/porting/python/01-python.html">🇵🇹 Português</a></li><li><a href="../../../de/porting/python/01-python.html">🇩🇪 Deutsch</a></li><li><a href="../../../ja/porting/python/01-python.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Pokélib 文档</a></li>
+<li><a href="../../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">通用原语</a></li>
+<li><a href="../../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../../guide/10-world.html">10. 世界</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a class="cur" href="../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. 参考</a></li>
+<li><a href="../../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../reference/04-world.html">4. 世界</a></li>
+<li><a href="../../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../reference/06-models.html">6. 模型</a></li>
+<li><a href="../../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="python">Python</h1>
+<p><a href="../../../it/porting/python/01-python.html">Italiano</a> · <a href="../../../en/porting/python/01-python.html">English</a> · <a href="../../../fr/porting/python/01-python.html">Français</a> · <a href="../../../es/porting/python/01-python.html">Español</a> · <a href="../../../de/porting/python/01-python.html">Deutsch</a> · <a href="../../../ja/porting/python/01-python.html">日本語</a> · <a href="../../00-index.html">目录</a></p>
+<p><code>porting/Python/</code> 用 pybind11 封装了 Pokélib 的<strong>全部公开 API</strong>（<code>include/pokelib/</code>），因此可以用 Python 在与 C++ 相同的规则、相同的数据和相同的存档文件之上编写游戏。指南里关于库的一切说法在 Python 里同样成立：本章只说明名字怎么变、什么地方不同。</p>
+<table>
+<thead>
+<tr>
+<th>页面</th>
+<th>包含什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Python</strong>（本页）</td>
+<td>构建、第一个程序、命名规则、对象的归属、线程、错误、类型</td>
+</tr>
+<tr>
+<td><a href="00-index.html">Python 指南和参考</a></td>
+<td>把 C++ 的全部指南和参考为 Python 重写：同样的章节、同样的说明、Python 代码</td>
+</tr>
+<tr>
+<td><a href="03-python-api-services.html">API：服务</a></td>
+<td>每个服务和每个成员，从包中生成</td>
+</tr>
+<tr>
+<td><a href="04-python-api-model.html">API：模型</a></td>
+<td><code>Pokemon</code>、<code>Player</code>、<code>Bag</code>、<code>GameState</code>、战斗视图和值类型</td>
+</tr>
+<tr>
+<td><a href="05-python-api-data.html">API：数据、值和枚举</a></td>
+<td>种类、招式、物品、地图、配置、结果、枚举、函数</td>
+</tr>
+<tr>
+<td><a href="06-python-examples.html">示例和测试</a></td>
+<td><code>porting/Python/examples/</code> 里的脚本，以及怎样检验这个包</td>
+</tr>
+</tbody>
+</table>
+<h2 id="构建">构建</h2>
+<p>需要库所需要的东西（GCC、CMake、Conan 2、Ninja），再加上一个带开发头文件的 Python：<code>uv</code> 的 Python，或者系统自带的 Python 加上它的 <code>-devel</code> 软件包。在 Linux 上用 Python 3.13 试过。</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>porting/Python
+uv<span class="w"> </span>venv<span class="w"> </span>-p<span class="w"> </span><span class="m">3</span>.13<span class="w"> </span>.venv
+conan<span class="w"> </span>install<span class="w"> </span>.<span class="w"> </span>-s<span class="w"> </span><span class="nv">build_type</span><span class="o">=</span>Release<span class="w"> </span>-s<span class="w"> </span>compiler.cppstd<span class="o">=</span><span class="m">23</span><span class="w"> </span>--build<span class="o">=</span>missing
+cmake<span class="w"> </span>--preset<span class="w"> </span>conan-release<span class="w"> </span>-DPython_EXECUTABLE<span class="o">=</span><span class="nv">$PWD</span>/.venv/bin/python
+cmake<span class="w"> </span>--build<span class="w"> </span>--preset<span class="w"> </span>conan-release
+ctest<span class="w"> </span>--test-dir<span class="w"> </span>build/Release<span class="w"> </span>--output-on-failure
+</code></pre></div>
+
+<p>包会生成在 <code>build/Release/python/pokelib</code>。把它的上级文件夹加到 <code>PYTHONPATH</code>：</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PYTHONPATH</span><span class="o">=</span><span class="nv">$PWD</span>/build/Release/python
+.venv/bin/python<span class="w"> </span>examples/battle_engine_example.py
+</code></pre></div>
+
+<p>包文件夹里有 <code>_native.*.so</code>（绑定）、<code>__init__.py</code>（用来继承的类）、<code>_native.pyi</code> 和 <code>py.typed</code>（类型，见<a href="#类型和自动补全">类型和自动补全</a>）。</p>
+<h2 id="一个小程序">一个小程序</h2>
+<div class="codehilite"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pokelib</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FirstMove</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleController</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_action</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAction</span><span class="o">.</span><span class="n">fight</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">battle</span><span class="o">.</span><span class="n">first_able_index</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Printer</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleObserver</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">text</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">text</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">on_event</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">describe_battle_event</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+
+
+<span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"Red"</span><span class="p">)</span>
+<span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
+
+<span class="n">wild</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"pidgey"</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="p">,</span> <span class="n">wild</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">FirstMove</span><span class="p">(),</span> <span class="n">Printer</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="p">))</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"save.json"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>create_game_context()</code> 只接受带名字的参数：<code>data_override_directory</code>（你的内容，见<a href="../../guide/09-your-content.html">第 9 章</a>）、<code>language</code> 和 <code>random_seed</code>。</p>
+<h2 id="命名规则">命名规则</h2>
+<p>对应关系是机械的，所以你可以读一章 C++，然后不查任何表就写出那一行 Python。</p>
+<table>
+<thead>
+<tr>
+<th>C++</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>createGameContext(options)</code></td>
+<td><code>create_game_context(data_override_directory=..., language=..., random_seed=...)</code></td>
+</tr>
+<tr>
+<td><code>game-&gt;pokemonFactory()</code></td>
+<td><code>game.pokemon_factory</code>：每个服务都是一个只读属性</td>
+</tr>
+<tr>
+<td><code>takeDamage</code>、<code>maxHp()</code>、<code>isFainted()</code></td>
+<td><code>take_damage</code>、<code>max_hp</code>、<code>is_fainted</code>：方法用 <code>snake_case</code>，没有参数的 getter 是<strong>属性</strong></td>
+</tr>
+<tr>
+<td><code>setNickname(mingzi)</code></td>
+<td><code>set_nickname(mingzi)</code>；某些对象上还有可写属性（<code>player.location = location</code>）</td>
+</tr>
+<tr>
+<td><code>Status::BadPoison</code>、<code>Direction::Up</code></td>
+<td><code>Status.BAD_POISON</code>、<code>Direction.UP</code>：枚举成员用 <code>大写加下划线</code></td>
+</tr>
+<tr>
+<td><code>OptionalRef&lt;const T&gt;</code>、<code>std::optional&lt;T&gt;</code></td>
+<td>那个值，或者 <code>None</code></td>
+</tr>
+<tr>
+<td><code>std::vector&lt;T&gt;</code>、<code>std::map&lt;K, V&gt;</code></td>
+<td><code>list</code>、<code>dict</code>（副本）</td>
+</tr>
+<tr>
+<td><code>std::filesystem::path</code></td>
+<td><code>str</code> 或 <code>pathlib.Path</code></td>
+</tr>
+<tr>
+<td><code>raise(player, level)</code>（<code>raise</code> 是 Python 的保留字）</td>
+<td><code>raise_level(player, level)</code></td>
+</tr>
+<tr>
+<td><code>TimePeriod::from</code>、<code>to</code>（<code>from</code> 是保留字）</td>
+<td><code>start_hour</code>、<code>end_hour</code></td>
+</tr>
+<tr>
+<td><code>IBattleController</code>、<code>IBattleObserver</code>、<code>IBattleAI</code></td>
+<td>继承 <code>BattleController</code>、<code>BattleObserver</code>、<code>BattleAI</code></td>
+</tr>
+<tr>
+<td><code>IGameEvent</code>、<code>IDescriptiveEvent</code>、<code>IStatusEffect</code></td>
+<td>继承 <code>GameEvent</code>、<code>DescriptiveEvent</code>、<code>StatusEffect</code></td>
+</tr>
+<tr>
+<td><code>createAiController(game-&gt;battleAis().create(id))</code></td>
+<td><code>game.battle_ais.create_controller(id)</code></td>
+</tr>
+<tr>
+<td><code>BattleSetup::againstWild(p, w).withWeather(id)</code></td>
+<td><code>BattleSetup.against_wild(p, w, weather=id)</code></td>
+</tr>
+<tr>
+<td><code>EventPayload{subject, index, amount}</code></td>
+<td><code>events.run</code> 的参数 <code>subject=</code>、<code>index=</code>、<code>amount=</code>；缺少时 <code>index</code> 为 <code>None</code></td>
+</tr>
+<tr>
+<td><code>DataError</code>、<code>SaveError</code>、<code>WorldError</code></td>
+<td>同名异常，全部派生自 <code>RuntimeError</code></td>
+</tr>
+<tr>
+<td><code>std::out_of_range</code>、<code>std::invalid_argument</code></td>
+<td><code>IndexError</code>、<code>ValueError</code></td>
+</tr>
+</tbody>
+</table>
+<p>每个服务在 API 章节里都有自己的小节，列出它的成员以及每个成员封装的 C++ 方法名，这样就可以在<a href="../../reference/00-index.html">参考</a>里查找。</p>
+<h2 id="暴露了什么">暴露了什么</h2>
+<p><code>IGameContext</code> 的所有服务：<code>data</code>、<code>localization</code>、<code>random</code>、<code>pokemon_factory</code>、<code>item_service</code>、<code>trainer_factory</code>、<code>battle_ais</code>、<code>battle_engine</code>、<code>battle_sessions</code>、<code>time_of_day</code>、<code>clock</code>、<code>defeat</code>、<code>pokemon_trade</code>、<code>breeding</code>、<code>evolutions</code>、<code>gifts</code>、<code>friendship</code>、<code>pokedex</code>、<code>obedience</code>、<code>status_effects</code>、<code>world</code>、<code>encounters</code>、<code>story</code>、<code>events</code>、<code>descriptive_events</code>、<code>interactions</code>、<code>exploration</code>、<code>quests</code>、<code>shops</code>、<code>center</code>、<code>trainer_encounters</code>、<code>save_service</code>，再加上 <code>new_game</code> 和 <code>save_slots</code>。</p>
+<p>凡是 C++ 允许的地方，你都可以从 Python <strong>替换或添加</strong>行为：游戏事件（<code>events.add</code>、<code>events.replace</code>）、描述性事件、战斗的 controller 和 observer、对手 AI（<code>battle_ais.add</code>），以及状态行为（<code>status_effects.add</code>、<code>status_effects.replace</code>）。事件的 observer 也可以用（<code>events.add_observer</code>）。见 <a href="guide/06-battles.html">Python 版战斗章节</a>。</p>
+<p>没有暴露的：<code>core/</code>（库的私有基础）和 C++ 的实现类（<code>src/</code>）。服务不能整个换成一个 Python 对象；请替换使用它们的事件和状态。</p>
+<h2 id="和-c-有什么不同">和 C++ 有什么不同</h2>
+<ul>
+<li><strong>副本。</strong> 把一只宝可梦交给队伍、电脑或培育屋，保存的是它的一个<em>副本</em>。之后改你的变量，不会改变保存的那个。</li>
+<li><strong>队伍格子是活的视图。</strong> <code>player.party[i]</code> 是<strong>格子</strong> <code>i</code> 的视图：它修改队伍，在交换或移除之后，显示该格子里现在的内容（如果为空则 <code>IndexError</code>）。要留住一只宝可梦，请用 <code>.copy()</code>。</li>
+<li><strong>从服务里出来的宝可梦是副本</strong>：战斗、电脑、培育屋、<code>encounters.roll</code>、<code>exploration.step</code> 里的那些。读取它们；不要指望修改会保留。要留下一只，就把它交给玩家。</li>
+<li><strong><code>battle</code> 视图会过期。</strong> 传给 controller 或 AI 的 <code>battle</code> 只在那次调用期间有效。之后再使用会抛出 <code>RuntimeError</code>。</li>
+<li><strong>列表和结构体是副本。</strong> 属性返回的东西（<code>player.badges</code>、<code>map.trainers</code>、<code>player.location</code>）是一个副本：用玩家的方法修改玩家，或者给属性赋值（<code>player.location = location</code>）。</li>
+<li><strong>生命周期替你管理。</strong> 每个对象都让它来自的上下文保持存活，所以 <code>species = create_game_context().data.species("pikachu")</code> 是安全的。</li>
+<li><strong>重载。</strong> C++ 有较短重载的地方，Python 有一个可选参数：<code>onInteract(player)</code> 和 <code>onInteract(player, direction)</code> 变成 <code>on_interact(player, direction=None)</code>。当两个重载接收不同东西时，两个都保留：<code>encounters.on_step(player, hour)</code> 和 <code>encounters.on_step(state)</code>。</li>
+</ul>
+<h2 id="错误">错误</h2>
+<p>C++ 异常会变成同名的 Python 异常：<code>pokelib.DataError</code>、<code>pokelib.SaveError</code>、<code>pokelib.WorldError</code>，全部派生自 <code>RuntimeError</code>。<code>std::out_of_range</code> 是 <code>IndexError</code>，<code>std::invalid_argument</code> 是 <code>ValueError</code>。</p>
+<p><strong>在你的某个 callback 里面</strong>抛出的异常（controller、AI、事件、observer、状态）会穿过 C++ 代码，到达启动这项工作的那一行：<code>game.battle_engine.run(...)</code> 会抛出你的 <code>KeyError</code>。战斗会话则把它放在 <code>BattleFinished.error</code> 里返回，因为会话运行在自己的线程上。</p>
+<h2 id="线程">线程</h2>
+<p><code>game.battle_sessions</code> 让每场战斗运行在<strong>后台线程</strong>上（和 C++ 一样）。Python 包在引擎工作时释放 GIL，每次调用你的代码时重新获取它，所以：</p>
+<ul>
+<li>你的 callback（事件、AI、observer）可能运行在那个线程上：在那里碰其他 Python 状态时要小心；</li>
+<li>会话结束之前，不要读取或修改会话里的 <code>Player</code>：战斗拥有它；</li>
+<li>丢弃会话对象会停止战斗，而不再等待决定。</li>
+</ul>
+<p><code>battle_engine.run</code> 和 <code>trainer_encounters.challenge</code> 在你的线程上同步运行。库的其余部分都是单线程的：同一时间只从一个线程调用它。</p>
+<h2 id="类型和自动补全">类型和自动补全</h2>
+<p>包里带有 <code>_native.pyi</code> 和一个 <code>py.typed</code> 标记，所以编辑器和 <code>mypy</code> 认识每个类、属性和签名。stub 由编译好的模块生成：</p>
+<div class="codehilite"><pre><span></span><code>python3<span class="w"> </span>scripts/build_python_stubs.py
+</code></pre></div>
+
+<p>同一个 stub 也为本文档的 API 页面提供内容（<code>python3 scripts/build_python_api.py</code>）。修改绑定之后两个都运行，然后用 <code>python3 scripts/build_docs.py</code> 重新生成 HTML。</p>
+<p>类型存根由 <code>pybind11-stubgen</code> 生成，需要在包的环境中安装一次：</p>
+<div class="codehilite"><pre><span></span><code>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--python<span class="w"> </span>porting/Python/.venv/bin/python<span class="w"> </span>pybind11-stubgen
+</code></pre></div>
+
+<p>在 Windows 上，解释器是 <code>porting\Python\.venv\Scripts\python.exe</code>：把它同时传给 <code>uv pip install --python</code> 和变量 <code>PYTHON</code>，并用 <code>py</code> 代替 <code>python3</code>。</p>
+<h2 id="限制">限制</h2>
+<ul>
+<li>Python 包需要能加载到数据：没有 <code>data_override_directory</code> 时，你只有库的基础数据（规则、宝可梦、招式），没有任何地图和训练家。示例使用内容更丰富的试验世界 <code>tests/data</code>。</li>
+<li>服务不能整体替换，只能替换上面列出的事件、状态、AI 和 controller。</li>
+<li><code>Battle</code> 对象是一个只读快照；只有引擎会修改战斗。</li>
+</ul>
+<div class="pager"><a href="../../porting/python/00-index.html">← Pokélib Python 文档</a><a href="../../porting/python/03-python-api-services.html">Python API：服务 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "id": "hm_rock_smash",
+  "category": "hiddenMachine",
+  "price": 0,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "rock_smash"
+    }
+  ]
+}

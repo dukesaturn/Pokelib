@@ -1,0 +1,17 @@
+{
+  "id": "marlow_mart",
+  "nameKey": "building.name.marlow_mart",
+  "kind": "shop",
+  "width": 10,
+  "height": 7,
+  "door": {
+    "x": 5,
+    "y": 6
+  },
+  "shop": "marlow_mart",
+  "interior": {
+    "map": "marlow_mart_inside",
+    "x": 7,
+    "y": 8
+  }
+}

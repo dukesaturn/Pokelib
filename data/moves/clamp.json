@@ -1,0 +1,14 @@
+{
+  "id": "clamp",
+  "type": "water",
+  "category": "physical",
+  "power": 35,
+  "accuracy": 85,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "trap"
+    }
+  ]
+}

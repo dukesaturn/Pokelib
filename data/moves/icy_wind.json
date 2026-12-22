@@ -1,0 +1,17 @@
+{
+  "id": "icy_wind",
+  "type": "ice",
+  "category": "special",
+  "power": 55,
+  "accuracy": 95,
+  "pp": 15,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": -1
+    }
+  ]
+}

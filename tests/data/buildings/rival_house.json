@@ -1,0 +1,16 @@
+{
+  "id": "rival_house",
+  "nameKey": "building.name.rival_house",
+  "kind": "house",
+  "width": 8,
+  "height": 6,
+  "door": {
+    "x": 4,
+    "y": 5
+  },
+  "interior": {
+    "map": "rival_house_inside",
+    "x": 6,
+    "y": 6
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "mew",
+  "dex": 151,
+  "genderless": true,
+  "abilities": [
+    "synchronize"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 4,
+  "weightHg": 40,
+  "baseStats": {
+    "hp": 100,
+    "attack": 100,
+    "defense": 100,
+    "spAttack": 100,
+    "spDefense": 100,
+    "speed": 100
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 270,
+  "catchRate": 45,
+  "evYield": {
+    "hp": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 10,
+      "move": "transform"
+    },
+    {
+      "level": 20,
+      "move": "mega_punch"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 50,
+      "move": "ancient_power"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "flash",
+    "fly",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

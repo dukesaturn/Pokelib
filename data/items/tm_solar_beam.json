@@ -1,0 +1,11 @@
+{
+  "id": "tm_solar_beam",
+  "category": "machine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "solar_beam"
+    }
+  ]
+}

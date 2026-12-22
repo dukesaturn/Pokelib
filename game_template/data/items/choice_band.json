@@ -1,0 +1,11 @@
+{
+  "id": "choice_band",
+  "category": "battle",
+  "price": 4000,
+  "held": {
+    "categoryBoost": {
+      "category": "physical",
+      "multiplier": 1.5
+    }
+  }
+}

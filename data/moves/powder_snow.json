@@ -1,0 +1,17 @@
+{
+  "id": "powder_snow",
+  "type": "ice",
+  "category": "special",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "freeze",
+      "chance": 10
+    }
+  ]
+}

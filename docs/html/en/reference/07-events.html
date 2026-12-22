@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7. Events · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇬🇧 English</summary><ul><li><strong>🇬🇧 English</strong></li><li><a href="../../it/reference/07-events.html">🇮🇹 Italiano</a></li><li><a href="../../fr/reference/07-events.html">🇫🇷 Français</a></li><li><a href="../../es/reference/07-events.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/07-events.html">🇵🇹 Português</a></li><li><a href="../../de/reference/07-events.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/07-events.html">🇯🇵 日本語</a></li><li><a href="../../zh/reference/07-events.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib documentation</a></li>
+<li><a href="../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Generic primitives</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. How the library thinks</a></li>
+<li><a href="../guide/01-first-steps.html">1. First steps</a></li>
+<li><a href="../guide/02-events.html">2. Events: the rules of the game</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Trainers, PC, Pokédex, trades and eggs</a></li>
+<li><a href="../guide/05-items.html">5. Items and bag</a></li>
+<li><a href="../guide/06-battles.html">6. Battles</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Text, languages and randomness</a></li>
+<li><a href="../guide/08-saving.html">8. Saving and loading</a></li>
+<li><a href="../guide/09-your-content.html">9. Your content</a></li>
+<li><a href="../guide/10-world.html">10. The world</a></li>
+<li><a href="../guide/11-places-and-people.html">11. People, places and story</a></li>
+<li><a href="../guide/12-game-loop.html">12. The game loop</a></li>
+<li><a href="../guide/13-data-editor.html">13. The data editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Pokélib for Python: documentation</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API: services</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API: models</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API: data, values and enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: examples and tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. How the library thinks</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. First steps</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Events: the rules of the game</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Trainers, PC, Pokédex, trades and eggs</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Items and bag</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Battles</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Text, languages and randomness</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Saving and loading</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. Your content</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. The world</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. People, places and story</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. The game loop</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. The data editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Context, data, text and saves</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon and trainers</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Battle</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. World</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Story and places</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Models</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Reference</a></li>
+<li><a href="../reference/01-context-data.html">1. Context, data, text and saves</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon and trainers</a></li>
+<li><a href="../reference/03-battle.html">3. Battle</a></li>
+<li><a href="../reference/04-world.html">4. World</a></li>
+<li><a href="../reference/05-story-places.html">5. Story and places</a></li>
+<li><a href="../reference/06-models.html">6. Models</a></li>
+<li><a class="cur" href="../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="7-events">7. Events</h1>
+<p><a href="../../it/reference/07-events.html">Italiano</a> · <a href="00-index.html">← Reference</a></p>
+<p>There are three families, different from one another.</p>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>What it is</th>
+<th>You write it to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>IGameEvent</code></td>
+<td>a rule that fires at a moment</td>
+<td>change what happens</td>
+</tr>
+<tr>
+<td><code>BattleEvent</code></td>
+<td>a message from the battle</td>
+<td>show the battle</td>
+</tr>
+<tr>
+<td><code>IDescriptiveEvent</code></td>
+<td>a scene with the world frozen</td>
+<td>tell a story</td>
+</tr>
+</tbody>
+</table>
+<p><strong>On this page</strong></p>
+<table>
+<thead>
+<tr>
+<th>Entry</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#igameevent">IGameEvent</a></td>
+<td>The rule of an action (you can replace it)</td>
+</tr>
+<tr>
+<td><a href="#battle-events">Battle events</a></td>
+<td><code>IBattleObserver</code> receives them</td>
+</tr>
+<tr>
+<td><a href="#scenes">Scenes</a></td>
+<td>See <a href="05-story-places.html#idescriptiveeventservice-descriptiveevents">IDescriptiveEventService</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="igameevent">IGameEvent</h2>
+<p>It has two methods: <code>id()</code> and <code>run(context)</code>. <code>EventContext</code> carries <code>game</code>, <code>player</code>, <code>subject</code>, <code>index</code> (position in the party, or <code>kNoPartyIndex</code>) and <code>amount</code> (a quantity).</p>
+<p>After every run the player receives the flag <code>event:&lt;id&gt;</code>.</p>
+<h3 id="standard-events">Standard events</h3>
+<p>They are <strong>all already registered</strong> when you create the context. They are changed with <code>replace</code>; <code>add</code> is only for ids of your own.</p>
+<p>Replacing an event means replacing its rule. If you rewrite <code>shop_bought</code> and do not take the money, the purchase costs nothing and delivers nothing.</p>
+<p>The class of every event has the name of the id (<code>shop_bought</code> is <code>ShopBoughtEvent</code>) and the constant <code>kId</code>. They are all included with <code>pokelib/events/StandardEvents.hpp</code>.</p>
+<h4 id="game-and-battle">Game and battle</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>When</th>
+<th><code>subject</code></th>
+<th>What it does by default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new_game</code></td>
+<td><code>newGame</code></td>
+<td></td>
+<td>party, bag, money, flags and position from <code>newgame.json</code></td>
+</tr>
+<tr>
+<td><code>defeat</code></td>
+<td><code>defeat().resolve</code></td>
+<td></td>
+<td>takes money, heals, moves</td>
+</tr>
+<tr>
+<td><code>victory</code></td>
+<td>trainer beaten</td>
+<td>trainer id</td>
+<td>evolutions, flags, badge</td>
+</tr>
+<tr>
+<td><code>wild_victory</code>, <code>caught</code>, <code>fled</code></td>
+<td>end of a wild battle</td>
+<td>species</td>
+<td>evolutions</td>
+</tr>
+<tr>
+<td><code>trainer_challenged</code></td>
+<td>start of a challenge</td>
+<td>trainer id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>level_up</code></td>
+<td>a level gained (<code>index</code>)</td>
+<td>species</td>
+<td>friendship</td>
+</tr>
+<tr>
+<td><code>level_cap_reached</code></td>
+<td>maximum level (<code>index</code>)</td>
+<td>species</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>move_learn_requested</code></td>
+<td>pending move in battle</td>
+<td>species</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>pokemon_fainted</code></td>
+<td>one of your Pokémon faints (<code>index</code>)</td>
+<td>species</td>
+<td>friendship -1</td>
+</tr>
+<tr>
+<td><code>evolution</code></td>
+<td>after an evolution</td>
+<td>new species</td>
+<td>records in the Pokédex</td>
+</tr>
+<tr>
+<td><code>status_applied</code></td>
+<td>one of your Pokémon gets a status in battle (<code>index</code>)</td>
+<td>status id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>status_cured</code></td>
+<td>one of your Pokémon recovers from a status in battle (<code>index</code>)</td>
+<td>status id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>badge_earned</code></td>
+<td>new badge (<code>amount</code> = level)</td>
+<td>badge id</td>
+<td><strong>raises obedience</strong></td>
+</tr>
+</tbody>
+</table>
+<p><code>wild_victory</code>, <code>caught</code> and <code>fled</code> fire with <code>battleSessions().wild</code> or with <code>exploration().finishWild</code>.</p>
+<h4 id="world">World</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>When</th>
+<th><code>subject</code></th>
+<th>What it does by default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>step_taken</code></td>
+<td>every step</td>
+<td>map id</td>
+<td>day care and eggs</td>
+</tr>
+<tr>
+<td><code>map_enter</code></td>
+<td>map change</td>
+<td>map id</td>
+<td>marks the map as visited</td>
+</tr>
+<tr>
+<td><code>map_exit</code></td>
+<td>map change</td>
+<td>map id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>building_enter</code>, <code>building_exit</code></td>
+<td>building</td>
+<td>building id</td>
+<td>turns the player up or down</td>
+</tr>
+<tr>
+<td><code>talk</code></td>
+<td>dialogue</td>
+<td>text key</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>item_found</code></td>
+<td>item picked up (<code>amount</code>)</td>
+<td>item id</td>
+<td><strong>bag</strong>, or PC if it is full</td>
+</tr>
+<tr>
+<td><code>shiny_found</code></td>
+<td>wild shiny</td>
+<td>species</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>field_move_used</code></td>
+<td>move used to get around</td>
+<td>move id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>fly_to</code></td>
+<td>Fly</td>
+<td>map id</td>
+<td>moves the player to the destination and turns them down</td>
+</tr>
+<tr>
+<td><code>time_of_day_changed</code></td>
+<td>slot change</td>
+<td>slot id</td>
+<td>nothing</td>
+</tr>
+</tbody>
+</table>
+<h4 id="places-collections-and-story">Places, collections and story</h4>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>When</th>
+<th><code>subject</code></th>
+<th>What it does by default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shop_bought</code></td>
+<td><code>shops().buy</code> (<code>amount</code>)</td>
+<td>item id</td>
+<td><strong>pays and delivers</strong></td>
+</tr>
+<tr>
+<td><code>shop_sold</code></td>
+<td><code>shops().sell</code> (<code>amount</code>)</td>
+<td>item id</td>
+<td><strong>takes away and collects</strong></td>
+</tr>
+<tr>
+<td><code>center_healed</code></td>
+<td><code>center().heal</code></td>
+<td>map id</td>
+<td><strong>heals</strong> and remembers the Center</td>
+</tr>
+<tr>
+<td><code>pc_opened</code></td>
+<td><code>center().openPc</code></td>
+<td>map id</td>
+<td><strong>opens the box</strong> with room</td>
+</tr>
+<tr>
+<td><code>pc_deposit</code></td>
+<td><code>center().deposit</code> (<code>index</code>)</td>
+<td>species</td>
+<td><strong>deposits</strong></td>
+</tr>
+<tr>
+<td><code>pc_withdraw</code></td>
+<td><code>center().withdraw</code> (<code>index</code> box, <code>amount</code> slot)</td>
+<td>species</td>
+<td><strong>withdraws</strong></td>
+</tr>
+<tr>
+<td><code>quest_started</code></td>
+<td><code>quests().start</code></td>
+<td>quest id</td>
+<td><strong>starts</strong> the quest</td>
+</tr>
+<tr>
+<td><code>quest_completed</code></td>
+<td><code>quests().complete</code></td>
+<td>quest id</td>
+<td><strong>rewards</strong> and closing</td>
+</tr>
+<tr>
+<td><code>pokemon_received</code></td>
+<td><code>gifts().give</code></td>
+<td>species</td>
+<td>Pokédex</td>
+</tr>
+<tr>
+<td><code>starter_chosen</code></td>
+<td><code>gifts().chooseStarter</code></td>
+<td>species</td>
+<td>flag <code>has_starter</code></td>
+</tr>
+<tr>
+<td><code>trade_completed</code></td>
+<td>trade, once per player</td>
+<td>species received</td>
+<td>Pokédex</td>
+</tr>
+<tr>
+<td><code>egg_hatched</code></td>
+<td>egg hatched (<code>index</code>)</td>
+<td>species</td>
+<td>Pokédex, friendship 120</td>
+</tr>
+<tr>
+<td><code>item_used</code></td>
+<td><code>useOnParty</code></td>
+<td>item id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>friendship_changed</code></td>
+<td>friendship (<code>index</code>)</td>
+<td>species</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>story_flag_set</code></td>
+<td>new flag</td>
+<td>the flag</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>game_won</code></td>
+<td>League won</td>
+<td><code>champion</code></td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>game_saved</code></td>
+<td><code>saveGame</code></td>
+<td>map id</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>game_loaded</code></td>
+<td>loading</td>
+<td></td>
+<td>if the map does not exist, takes you back to the start</td>
+</tr>
+<tr>
+<td><code>heal_party</code></td>
+<td>from a map</td>
+<td></td>
+<td>heals the party</td>
+</tr>
+<tr>
+<td><code>hall_of_fame</code></td>
+<td>from a map</td>
+<td></td>
+<td><code>champion</code> badge, 20000, <code>game_won</code></td>
+</tr>
+</tbody>
+</table>
+<p>The "nothing" events exist to be filled by you (texts, sounds, scenes) and can be <a href="../guide/02-events.html#observing-events-from-the-game">observed</a> without replacing them.</p>
+<h3 id="declaration">Declaration</h3>
+<div class="codehilite"><pre><span></span><code><span class="kr">inline</span><span class="w"> </span><span class="k">constexpr</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">static_cast</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="p">(</span><span class="mi">-1</span><span class="p">);</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="nc">EventPayload</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">subject</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="nc">EventContext</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">IGameContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">game</span><span class="p">;</span>
+<span class="w">    </span><span class="n">Player</span><span class="o">&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">subject</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">kNoPartyIndex</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">);</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<h3 id="example">Example</h3>
+<p>Replacing from scratch:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">SoftDefeat</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">DefeatEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">context</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">healAll</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">SoftDefeat</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>Keeping the base rule and adding one:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">VictoryWithPrize</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">VictoryEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">standard_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
+<span class="w">        </span><span class="n">context</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">add</span><span class="p">(</span><span class="s">"potion"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">VictoryEvent</span><span class="w"> </span><span class="n">standard_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">VictoryWithPrize</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>To add something to an event that does nothing, just replace it:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MapMusic</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MapEnterEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">standard_</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"music of "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">context</span><span class="p">.</span><span class="n">subject</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="n">MapEnterEvent</span><span class="w"> </span><span class="n">standard_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="p">.</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">MapMusic</span><span class="o">&gt;</span><span class="p">());</span>
+</code></pre></div>
+
+<p>There is <strong>one event per id</strong>. If you need two reactions, put them in the same class.</p>
+<h3 id="map-events">Map events</h3>
+<p>They are events with an id of your own, written in the map: they fire on the step or on the action key. The text is the key <code>event.&lt;id&gt;</code>. <code>events().missing()</code> lists the forgotten ones. See the <a href="../guide/11-places-and-people.html#writing-an-event">guide</a>.</p>
+<h3 id="what-you-can-do-with-it">What you can do with it</h3>
+<p>Objectives, music per map, statistics, autosave, economic rules of your own.</p>
+<h2 id="battle-events">Battle events</h2>
+<p><code>IBattleObserver</code> receives them. <code>describeBattleEvent(event, localization)</code> turns them into sentences.</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start and end</td>
+<td><code>start_wild</code>, <code>start_trainer</code>, <code>battle_won</code>, <code>battle_lost</code>, <code>ran_away</code>, <code>cannot_escape</code>, <code>money_gained</code></td>
+</tr>
+<tr>
+<td>field</td>
+<td><code>send_out</code>, <code>switch_out</code>, <code>fainted</code>, <code>form_changed</code>, <code>transformed</code>, <code>move_copied</code></td>
+</tr>
+<tr>
+<td>moves</td>
+<td><code>move_used</code>, <code>missed</code>, <code>no_effect</code>, <code>no_moves_left</code>, <code>charging</code>, <code>hit_count</code>, <code>one_hit_ko</code></td>
+</tr>
+<tr>
+<td>damage</td>
+<td><code>damage</code>, <code>critical</code>, <code>super_effective</code>, <code>not_very_effective</code>, <code>drained</code>, <code>recoil</code>, <code>hurt_itself</code>, <code>residual_damage</code></td>
+</tr>
+<tr>
+<td>statuses</td>
+<td><code>status_inflicted</code>, <code>status_failed</code>, <code>status_cured</code>, <code>asleep</code>, <code>woke_up</code>, <code>frozen_solid</code>, <code>thawed</code>, <code>full_paralysis</code>, <code>flinched</code></td>
+</tr>
+<tr>
+<td>volatile statuses</td>
+<td><code>confusion_inflicted</code>, <code>confused</code>, <code>confusion_ended</code>, <code>infatuated</code>, <code>in_love</code>, <code>immobilized_by_love</code>, <code>trapped</code>, <code>trap_damage</code>, <code>trap_ended</code></td>
+</tr>
+<tr>
+<td>stats</td>
+<td><code>stat_rose</code>, <code>stat_rose_sharply</code>, <code>stat_fell</code>, <code>stat_fell_sharply</code>, <code>stat_cant_go_higher</code>, <code>stat_cant_go_lower</code></td>
+</tr>
+<tr>
+<td>protections</td>
+<td><code>protect_up</code>, <code>protected</code>, <code>protect_failed</code>, <code>screen_up</code>, <code>screen_ended</code></td>
+</tr>
+<tr>
+<td>weather and terrain</td>
+<td><code>weather_started</code>, <code>weather_ended</code>, <code>weather_damage</code>, <code>terrain_started</code>, <code>terrain_ended</code>, <code>terrain_heal</code>, <code>terrain_blocked</code></td>
+</tr>
+<tr>
+<td>abilities and items</td>
+<td><code>ability_activated</code>, <code>ability_immune</code>, <code>ability_blocked</code>, <code>held_item_used</code>, <code>held_item_heal</code>, <code>held_item_survived</code>, <code>held_item_recoil</code>, <code>held_item_contact</code></td>
+</tr>
+<tr>
+<td>bag and catching</td>
+<td><code>item_used</code>, <code>foe_item_used</code>, <code>hp_restored</code>, <code>revived</code>, <code>ball_thrown</code>, <code>ball_shakes</code>, <code>broke_free</code>, <code>caught</code>, <code>sent_to_pc</code></td>
+</tr>
+<tr>
+<td>growth</td>
+<td><code>exp_gained</code>, <code>level_up</code>, <code>move_learned</code>, <code>wants_to_learn</code></td>
+</tr>
+</tbody>
+</table>
+<p>The most common parameters are <code>side</code>, <code>slot</code>, <code>index</code>, <code>species</code>, <code>nickname</code>, <code>hp</code>, <code>maxHp</code>, <code>move</code> and <code>amount</code>. Check with <code>has</code> before reading them.</p>
+<p><strong>Replace:</strong> the sentences are changed in <code>locales/</code>, under <code>battle.&lt;key&gt;</code>. The keys are fixed.</p>
+<h2 id="scenes">Scenes</h2>
+<p>See <a href="05-story-places.html#idescriptiveeventservice-descriptiveevents">IDescriptiveEventService</a>. They are added but not replaced. There are no ready-made scenes.</p>
+<div class="pager"><a href="../reference/06-models.html">← 6. Models</a><span></span></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

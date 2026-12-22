@@ -1,0 +1,88 @@
+{
+  "id": "tentacruel",
+  "dex": 73,
+  "malePercent": 50.0,
+  "abilities": [
+    "clear_body",
+    "liquid_ooze"
+  ],
+  "hiddenAbilities": [
+    "rain_dish"
+  ],
+  "types": [
+    "water",
+    "poison"
+  ],
+  "heightDm": 16,
+  "weightHg": 550,
+  "eggGroups": [
+    "water3"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 80,
+    "attack": 70,
+    "defense": 65,
+    "spAttack": 80,
+    "spDefense": 120,
+    "speed": 100
+  },
+  "growthRate": "slow",
+  "baseExperience": 180,
+  "catchRate": 60,
+  "evYield": {
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_sting"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "constrict"
+    },
+    {
+      "level": 19,
+      "move": "acid"
+    },
+    {
+      "level": 25,
+      "move": "bubble_beam"
+    },
+    {
+      "level": 30,
+      "move": "wrap"
+    },
+    {
+      "level": 38,
+      "move": "barrier"
+    },
+    {
+      "level": 47,
+      "move": "screech"
+    },
+    {
+      "level": 55,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "surf",
+    "toxic"
+  ]
+}

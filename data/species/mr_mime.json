@@ -1,0 +1,110 @@
+{
+  "id": "mr_mime",
+  "dex": 122,
+  "malePercent": 50.0,
+  "abilities": [
+    "soundproof",
+    "filter"
+  ],
+  "hiddenAbilities": [
+    "technician"
+  ],
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "heightDm": 13,
+  "weightHg": 545,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 65,
+    "spAttack": 100,
+    "spDefense": 120,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 161,
+  "catchRate": 45,
+  "evYield": {
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "barrier"
+    },
+    {
+      "level": 5,
+      "move": "confusion"
+    },
+    {
+      "level": 8,
+      "move": "substitute"
+    },
+    {
+      "level": 12,
+      "move": "meditate"
+    },
+    {
+      "level": 15,
+      "move": "double_slap"
+    },
+    {
+      "level": 19,
+      "move": "light_screen"
+    },
+    {
+      "level": 19,
+      "move": "reflect"
+    },
+    {
+      "level": 22,
+      "move": "magical_leaf"
+    },
+    {
+      "level": 26,
+      "move": "encore"
+    },
+    {
+      "level": 29,
+      "move": "psybeam"
+    },
+    {
+      "level": 33,
+      "move": "recycle"
+    },
+    {
+      "level": 36,
+      "move": "trick"
+    },
+    {
+      "level": 40,
+      "move": "role_play"
+    },
+    {
+      "level": 43,
+      "move": "psychic"
+    },
+    {
+      "level": 47,
+      "move": "baton_pass"
+    },
+    {
+      "level": 50,
+      "move": "safeguard"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "thunderbolt",
+    "toxic"
+  ]
+}

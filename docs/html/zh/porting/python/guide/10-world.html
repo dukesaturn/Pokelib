@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10. 世界 · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../../../en/porting/python/guide/10-world.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/10-world.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/10-world.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/10-world.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/10-world.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/10-world.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/10-world.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib 文档</a></li>
+<li><a href="../../../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">通用原语</a></li>
+<li><a href="../../../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../../../guide/10-world.html">10. 世界</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a class="cur" href="../../../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. 参考</a></li>
+<li><a href="../../../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../../reference/04-world.html">4. 世界</a></li>
+<li><a href="../../../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../../reference/06-models.html">6. 模型</a></li>
+<li><a href="../../../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="10-世界">10. 世界</h1>
+<p><a href="../../../../it/porting/python/guide/10-world.html">Italiano</a> · <a href="../../../../en/porting/python/guide/10-world.html">English</a> · <a href="../../../../fr/porting/python/guide/10-world.html">Français</a> · <a href="../../../../es/porting/python/guide/10-world.html">Español</a> · <a href="../../../../de/porting/python/guide/10-world.html">Deutsch</a> · <a href="../../../../ja/porting/python/guide/10-world.html">日本語</a> · <a href="../00-index.html">目录</a></p>
+<p>地图是一张<strong>网格</strong>：每一格就是一步。玩家站在一格上，朝一个方向看（<code>Up</code>、<code>Down</code>、<code>Left</code>、<code>Right</code>），然后移动一格。库决定他能做什么；你负责绘制。</p>
+<p><code>x</code> 向右增加，<code>y</code> 向下增加，从左上角的 <code>(0, 0)</code> 开始。</p>
+<h2 id="要点">要点</h2>
+<table>
+<thead>
+<tr>
+<th>我想要……</th>
+<th>使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>完整的一步</td>
+<td><code>exploration.step(state, pokelib.Direction.UP)</code></td>
+</tr>
+<tr>
+<td>只是移动</td>
+<td><code>world.move(player, pokelib.Direction.UP)</code></td>
+</tr>
+<tr>
+<td>一次遭遇</td>
+<td><code>encounters.on_step(state)</code></td>
+</tr>
+<tr>
+<td>钓鱼</td>
+<td><code>encounters.fish(state, "old_rod")</code></td>
+</tr>
+<tr>
+<td>让时间流逝</td>
+<td><code>clock.advance(state, 1)</code></td>
+</tr>
+<tr>
+<td>战败之后</td>
+<td><code>defeat.resolve(player, jieguo)</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>会触发的事件：</strong> <code>step_taken</code>、<code>map_enter</code>、<code>map_exit</code>、<code>building_enter</code>、<code>building_exit</code>、<code>fly_to</code>、<code>time_of_day_changed</code>、<code>defeat</code></li>
+<li><strong>你可以改变：</strong> 数据里的地图和 tile；每一步发生的事，用<a href="02-events.html">事件</a></li>
+<li><strong>全部细节：</strong> <a href="../reference/04-world.html">世界</a></li>
+</ul>
+<h2 id="行走">行走</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">world</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span>
+<span class="n">step</span> <span class="o">=</span> <span class="n">world</span><span class="o">.</span><span class="n">move</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">step</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">MOVED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># 向前一步</span>
+<span class="k">elif</span> <span class="n">step</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">WARPED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># 出口：现在你在另一张地图上了</span>
+<span class="k">elif</span> <span class="n">step</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">BLOCKED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># 墙：撞上去的声音</span>
+<span class="k">elif</span> <span class="n">step</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">NEEDS_MOVE</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># bu.requiredMove，例如 "surf"</span>
+</code></pre></div>
+
+<p>即使这一步被挡住，玩家也会转向。<code>check</code> 只回答，不移动。</p>
+<blockquote>
+<p>如果你想让门、野生宝可梦、事件和训练家自动触发，请使用 <a href="12-game-loop.html"><code>exploration.step</code></a>。</p>
+</blockquote>
+<h2 id="绘制地图">绘制地图</h2>
+<div class="codehilite"><pre><span></span><code><span class="nb">map</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">current_map</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">map</span><span class="o">.</span><span class="n">height</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">map</span><span class="o">.</span><span class="n">width</span><span class="p">):</span>
+        <span class="c1"># tile.id 选择图形</span>
+        <span class="n">tile</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">tile_at</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Position</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">y</span><span class="p">))</span>
+</code></pre></div>
+
+<p><code>tile_at</code> 已经考虑了玩家砍掉的灌木。</p>
+<h2 id="tile">tile</h2>
+<p>tile 的种类在 <code>config/world.json</code> 里；想加多少就加多少。</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ground"</span><span class="p">,</span><span class="w"> </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"walkable"</span><span class="w"> </span><span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">","</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"walkable"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"encounter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"encounterChance"</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"water"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"~"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"water"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"requiresMove"</span><span class="p">:</span><span class="w"> </span><span class="s2">"surf"</span>
+<span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"bush"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"b"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"breakable"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"breakWith"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cut"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"becomes"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ground"</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th><code>kind</code></th>
+<th>行为</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>walkable</code></td>
+<td>可以走过去</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>过不去</td>
+</tr>
+<tr>
+<td><code>water</code></td>
+<td>如果一只有战斗能力的宝可梦会所需的招式，就能过去</td>
+</tr>
+<tr>
+<td><code>air</code></td>
+<td>同上，用于深坑</td>
+</tr>
+<tr>
+<td><code>breakable</code></td>
+<td>在你把它破坏之前一直挡着</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">can_destroy</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">destroy</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>  <span class="c1"># 面前的那个 tile</span>
+</code></pre></div>
+
+<p>这个修改只对这局游戏有效，并且会被保存。</p>
+<h2 id="编写地图">编写地图</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dawnbrook"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map.name.dawnbrook"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"width"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"height"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"rows"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"TTTTTT"</span><span class="p">,</span><span class="w"> </span><span class="s2">"T..,,."</span><span class="p">,</span><span class="w"> </span><span class="s2">"TTTTTT"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"buildings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"building"</span><span class="p">:</span><span class="w"> </span><span class="s2">"professor_lab"</span><span class="p">,</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"exits"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toMap"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toX"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toY"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>rows</code> 里的每个字符都是某个 tile 的 <code>symbol</code>。这个片段展示的是形式：在真正的地图里，建筑必须放得进去。地图和起始的那一格是 <code>world.json</code> 里的 <code>startMap</code>、<code>startX</code>、<code>startY</code>。</p>
+<p>一个<strong>出口</strong>把玩家从一张地图的边缘带到另一张地图的某一格：每个方向放一个。</p>
+<h2 id="建筑和室内">建筑和室内</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"building.name.marlow_museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"width"</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"height"</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"door"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"interior"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_museum_inside"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>建筑占据一个矩形；只能从门进入。室内是一张普通的地图。<code>facade</code>（可选）是外观的 tile 图案，只给你自己的渲染器使用。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">world</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span>
+
+<span class="k">if</span> <span class="n">world</span><span class="o">.</span><span class="n">can_enter</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">world</span><span class="o">.</span><span class="n">enter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="n">fangzi</span> <span class="o">=</span> <span class="n">world</span><span class="o">.</span><span class="n">current_building</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">fangzi</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">fangzi</span><span class="o">.</span><span class="n">name_key</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">world</span><span class="o">.</span><span class="n">can_leave</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">world</span><span class="o">.</span><span class="n">leave</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<p>没有 <code>interior</code> 时，玩家停在门口，由你的游戏决定显示什么。</p>
+<h2 id="野生宝可梦">野生宝可梦</h2>
+<p>每个种类都会说明<a href="09-your-content.html#种类">它住在哪里</a>。其余的是自动的：</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">move</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">)</span>
+
+<span class="n">wild_pokemon</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span><span class="o">.</span><span class="n">on_step</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">wild_pokemon</span><span class="p">:</span>
+    <span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">wild_pokemon</span><span class="p">)</span>
+
+    <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">controller</span><span class="p">,</span> <span class="n">observer</span><span class="p">)</span>
+</code></pre></div>
+
+<ul>
+<li><code>on_step</code> 掷出该 tile 的概率：在草丛和水面之外，什么都不会发生。</li>
+<li><code>roll("route_1", "grass", shike)</code> 总能找到点什么：用于会动的灌木，或者剧情遭遇。</li>
+<li><code>table("route_1", "grass", shike)</code> 列出那里有谁：用于图鉴里的「在哪里能找到」页面。</li>
+</ul>
+<h3 id="群体">群体</h3>
+<p>为了让有时会同时冒出两三只野生宝可梦，在 <code>world.json</code> 里：</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"encounterGroups"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"grass"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>群体由 <a href="12-game-loop.html"><code>exploration.step</code></a> 组成。</p>
+<h2 id="钓鱼和驱虫">钓鱼和驱虫</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">encounters</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span>
+
+<span class="n">encounters</span><span class="o">.</span><span class="n">use_repel</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"repel"</span><span class="p">)</span>    <span class="c1"># 不会遇到比你的第一只更弱的宝可梦</span>
+
+<span class="k">if</span> <span class="n">encounters</span><span class="o">.</span><span class="n">can_fish</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">):</span>    <span class="c1"># 你有钓竿，并且面朝水面</span>
+    <span class="n">fish</span> <span class="o">=</span> <span class="n">encounters</span><span class="o">.</span><span class="n">fish</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">fish</span><span class="p">:</span>
+        <span class="o">...</span>    <span class="c1"># 上钩了</span>
+</code></pre></div>
+
+<p>对于钓竿，种类用钓竿所指定的名字作为 <code>kind</code>（<code>fishing_old</code>）。</p>
+<h2 id="飞行">飞行</h2>
+<p>玩家会记住去过的地图。目的地是 <code>world.json</code> 里的 <code>flyPoints</code>：</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"flyPoints"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow"</span><span class="p">,</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">can_fly</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">destination</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">fly_destinations</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+        <span class="o">...</span>    <span class="c1"># 飞行的地图</span>
+</code></pre></div>
+
+<p>然后是 <code>fly_to(player, mudidi)</code>。需要一只会 <code>fly</code> 的宝可梦，并且必须在室外。</p>
+<h2 id="时间">时间</h2>
+<p>库不会读取电脑的时钟：时间由你来推进。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># 过去了真实的一秒</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">hour</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">period</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="o">.</span><span class="n">id</span>  <span class="c1"># "dawn"、"day"、"evening"、"night"</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">skip_minutes</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">8</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>  <span class="c1"># 玩家睡觉</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">set_time</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>
+</code></pre></div>
+
+<p>在 <code>world.json</code> 里：</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"clock"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"startHour"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="nt">"gameSecondsPerSecond"</span><span class="p">:</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="p">},</span>
+<span class="nt">"timeOfDay"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"day"</span><span class="p">,</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"night"</span><span class="p">,</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p>设为 60 时，真实的一秒就是游戏里的一分钟。各个时间段必须没有空隙地覆盖 24 小时。如果你更喜欢真实的时间，就自己把它传给那些要求 <code>shike</code> 的函数，并使用 <code>time_of_day.period_at(shike)</code>。</p>
+<h2 id="战败">战败</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">outcome</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+    <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">wild_pokemon</span><span class="p">),</span>
+    <span class="n">controller</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">shibai</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">outcome</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">shibai</span><span class="p">:</span>
+    <span class="c1"># shibai.money_lost、shibai.at_last_center：显示你自己的消息</span>
+    <span class="o">...</span>
+</code></pre></div>
+
+<p>它会扣钱、治疗队伍，并把玩家送回去。规则在 <code>world.json</code> 里：</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"defeat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"moneyLossPercent"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"moneyLossMax"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"returnTo"</span><span class="p">:</span><span class="w"> </span><span class="s2">"lastCenter"</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>returnTo</code>：<code>lastCenter</code>、<code>start</code>，或者 <code>building</code>（带 <code>"building": "&lt;id&gt;"</code>）。对于完全不同的规则，<a href="12-game-loop.html#改变标准规则">替换事件 <code>defeat</code></a>。</p>
+<p>示例：<code>world_service_example</code>、<code>encounter_service_example</code>、<code>encounter_modifiers_example</code>、<code>clock_example</code>、<code>time_of_day_example</code>、<code>defeat_example</code>。</p>
+<p>继续：<a href="11-places-and-people.html">11. 人物、地点和故事</a></p>
+<div class="pager"><a href="../../../porting/python/guide/09-your-content.html">← 9. 你自己的内容</a><a href="../../../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "liechi_berry",
+  "category": "berry",
+  "price": 200,
+  "held": {
+    "trigger": "hpBelow",
+    "percent": 25,
+    "consume": true,
+    "stageBoost": {
+      "stat": "attack",
+      "stages": 1
+    }
+  }
+}

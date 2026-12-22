@@ -1,0 +1,11 @@
+{
+  "id": "magnet",
+  "category": "battle",
+  "price": 1000,
+  "held": {
+    "boost": {
+      "type": "electric",
+      "multiplier": 1.2
+    }
+  }
+}

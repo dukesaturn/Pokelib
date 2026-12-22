@@ -1,0 +1,127 @@
+{
+  "id": "marlow",
+  "nameKey": "map.name.marlow",
+  "width": 40,
+  "height": 38,
+  "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "Tccc..............ccc..............ccccT",
+    "Tccc..............ccc..............ccccT",
+    "T.................ccc..............ccccT",
+    "T..................c...............ccccT",
+    "T.T................c.................ccT",
+    "T....................................ccT",
+    "T....................................ccT",
+    "T..................T................T..T",
+    "T.T................................T...T",
+    "T...................T...............f..T",
+    "T.................................fffffT",
+    "TssssssssssssssssssssssssssssssssssssssT",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    ".ss...........ss..........s...........s.",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    "T.s...........ss..........s...........sT",
+    "T.sssssssssssssssssssssssssssssssssssssT",
+    "T.sssssssssssssssssssssssssssssssssssssT",
+    "T..T.~~~fffT.....T.__..T...~~~...T..Tb.T",
+    "T~~~~~~~~~~~~~~~~~~__~~~~~~~~~~~~~~~~~~T",
+    "T~~~~~~~~~~~~~~~~~~__~~~~~~~~~~~~~~~~~~T",
+    "T...........~~.....__.............~~~..T",
+    "T.T.............T..ss..T....,,,,,,,..r.T",
+    "T................T.ss...T..,,,,,,,,,...T",
+    "T..............fff.ss.....,,,,,,,,,,,..T",
+    "T.............fffffss....~,,,,,,,,,,,..T",
+    "T.............fffffss..~~~,,,,,,,,,,,..T",
+    "T.............fffffss.~~~~~,,,,,,,,,..TT",
+    "T..............Tff.ss..~~~~~,,,,,,,....T",
+    "T..................ss....~..........T..T",
+    "T.T......ssssssssssss..T...............T",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "buildings": [
+    {
+      "building": "marlow_museum",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "building": "marlow_hall",
+      "x": 22,
+      "y": 3,
+      "requires": [
+        "beat_flint"
+      ]
+    },
+    {
+      "building": "marlow_center",
+      "x": 4,
+      "y": 14
+    },
+    {
+      "building": "marlow_mart",
+      "x": 16,
+      "y": 14
+    },
+    {
+      "building": "marlow_gym",
+      "x": 28,
+      "y": 14
+    },
+    {
+      "building": "marlow_psychic_gym",
+      "x": 4,
+      "y": 29
+    }
+  ],
+  "exits": [
+    {
+      "x": 0,
+      "y": 15,
+      "toMap": "route_1",
+      "toX": 46,
+      "toY": 8
+    },
+    {
+      "x": 39,
+      "y": 15,
+      "toMap": "harbor",
+      "toX": 1,
+      "toY": 12
+    }
+  ],
+  "talkers": [
+    {
+      "id": "fisher",
+      "text": "talk.marlow.fisher",
+      "x": 17,
+      "y": 27
+    },
+    {
+      "id": "walker",
+      "text": "talk.marlow.walker",
+      "x": 24,
+      "y": 11
+    }
+  ],
+  "pickups": [
+    {
+      "id": "river_potion",
+      "item": "potion",
+      "quantity": 2,
+      "x": 36,
+      "y": 34
+    },
+    {
+      "id": "hill_balls",
+      "item": "poke_ball",
+      "quantity": 3,
+      "x": 36,
+      "y": 7
+    }
+  ]
+}

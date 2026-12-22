@@ -1,0 +1,62 @@
+{
+  "id": "arcanine",
+  "dex": 59,
+  "malePercent": 75.0,
+  "abilities": [
+    "intimidate",
+    "flash_fire"
+  ],
+  "hiddenAbilities": [
+    "justified"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 19,
+  "weightHg": 1550,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 90,
+    "attack": 110,
+    "defense": 80,
+    "spAttack": 100,
+    "spDefense": 80,
+    "speed": 95
+  },
+  "growthRate": "slow",
+  "baseExperience": 194,
+  "catchRate": 75,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "roar"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "odor_sleuth"
+    },
+    {
+      "level": 49,
+      "move": "extreme_speed"
+    }
+  ],
+  "machines": [
+    "rock_smash",
+    "strength",
+    "toxic"
+  ]
+}

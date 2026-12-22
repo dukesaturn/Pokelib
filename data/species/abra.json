@@ -1,0 +1,59 @@
+{
+  "id": "abra",
+  "dex": 63,
+  "malePercent": 75,
+  "abilities": [
+    "inner_focus"
+  ],
+  "hiddenAbilities": [
+    "synchronize"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 9,
+  "weightHg": 195,
+  "eggGroups": [
+    "human_like"
+  ],
+  "baseStats": {
+    "hp": 25,
+    "attack": 20,
+    "defense": 15,
+    "spAttack": 105,
+    "spDefense": 55,
+    "speed": 90
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 62,
+  "catchRate": 200,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 16,
+      "move": "hypnosis"
+    },
+    {
+      "level": 24,
+      "move": "calm_mind"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "kadabra",
+      "level": 16
+    }
+  ]
+}

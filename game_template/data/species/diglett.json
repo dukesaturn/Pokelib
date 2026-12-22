@@ -1,0 +1,98 @@
+{
+  "id": "diglett",
+  "dex": 50,
+  "malePercent": 50.0,
+  "abilities": [
+    "sand_veil",
+    "arena_trap"
+  ],
+  "hiddenAbilities": [
+    "sand_force"
+  ],
+  "types": [
+    "ground"
+  ],
+  "heightDm": 2,
+  "weightHg": 8,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 10,
+    "attack": 55,
+    "defense": 25,
+    "spAttack": 35,
+    "spDefense": 45,
+    "speed": 95
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 53,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sand_attack"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 17,
+      "move": "dig"
+    },
+    {
+      "level": 21,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 25,
+      "move": "mud_slap"
+    },
+    {
+      "level": 33,
+      "move": "slash"
+    },
+    {
+      "level": 41,
+      "move": "earthquake"
+    },
+    {
+      "level": 49,
+      "move": "fissure"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "rock_smash",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "dugtrio",
+      "level": 26
+    }
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 6,
+      "weight": 8,
+      "timeOfDay": [
+        "evening",
+        "night"
+      ]
+    }
+  ]
+}

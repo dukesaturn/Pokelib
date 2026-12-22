@@ -1,0 +1,11 @@
+{
+  "id": "tm_psychic",
+  "category": "machine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "psychic"
+    }
+  ]
+}

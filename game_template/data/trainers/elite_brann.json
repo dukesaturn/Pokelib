@@ -1,0 +1,58 @@
+{
+  "id": "elite_brann",
+  "nameKey": "trainer.name.elite_brann",
+  "class": "elite_four",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 5400,
+  "party": [
+    {
+      "species": "raticate",
+      "level": 51,
+      "moves": [
+        "hyper_fang",
+        "crunch",
+        "quick_attack",
+        "swords_dance"
+      ]
+    },
+    {
+      "species": "fearow",
+      "level": 52,
+      "moves": [
+        "wing_attack",
+        "slash",
+        "swift",
+        "quick_attack"
+      ]
+    },
+    {
+      "species": "snorlax",
+      "level": 54,
+      "moves": [
+        "body_slam",
+        "hyper_beam",
+        "earthquake",
+        "amnesia"
+      ]
+    },
+    {
+      "species": "pidgeot",
+      "level": 53,
+      "moves": [
+        "fly",
+        "wing_attack",
+        "swift",
+        "quick_attack"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.elite_brann.intro",
+    "defeat": "trainer.dialogue.elite_brann.defeat",
+    "victory": "trainer.dialogue.elite_brann.victory"
+  }
+}

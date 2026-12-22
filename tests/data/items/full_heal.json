@@ -1,0 +1,10 @@
+{
+  "id": "full_heal",
+  "category": "medicine",
+  "price": 400,
+  "effects": [
+    {
+      "type": "cureStatus"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "bindings": {
+    "house": {
+      "wall": "#ffd79a",
+      "roof": "#e8522c",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_plaster.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "center": {
+      "wall": "#d8e2f0",
+      "roof": "#e8432c",
+      "storey": 2.1,
+      "rise": 1.15,
+      "wallTexture": "facades/wall_panel.png",
+      "roofTexture": "facades/roof_tiles.png",
+      "design": "center",
+      "emblem": "facades/emblem_center.png"
+    },
+    "shop": {
+      "wall": "#e8edf8",
+      "roof": "#2466d8",
+      "storey": 2.1,
+      "rise": 1.15,
+      "wallTexture": "facades/wall_panel.png",
+      "roofTexture": "facades/roof_tiles.png",
+      "design": "mart",
+      "emblem": "facades/emblem_mart.png"
+    },
+    "laboratory": {
+      "wall": "#e6f8dc",
+      "roof": "#1fae72",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_panel.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "museum": {
+      "wall": "#f6e4c0",
+      "roof": "#8a50d0",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_brick.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "gym": {
+      "wall": "#eccf9c",
+      "roof": "#f2a814",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_stone.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "default": {
+      "wall": "#f2d8b0",
+      "roof": "#6c6e98",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_brick.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "rival_house": {
+      "wall": "#ffd79a",
+      "roof": "#1f72c8",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_plaster.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "coral_hut": {
+      "wall": "#f2c98a",
+      "roof": "#e0a13c",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wood.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "stone_house": {
+      "wall": "#d8ccc0",
+      "roof": "#7a5a8c",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wall_stone.png",
+      "roofTexture": "facades/roof_tiles.png"
+    },
+    "snow_cabin": {
+      "wall": "#c99a6a",
+      "roof": "#5a6c9c",
+      "storey": 2.0,
+      "rise": 1.2,
+      "wallTexture": "facades/wood.png",
+      "roofTexture": "facades/roof_tiles.png"
+    }
+  }
+}

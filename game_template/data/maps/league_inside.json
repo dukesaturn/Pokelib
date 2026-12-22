@@ -1,0 +1,249 @@
+{
+  "id": "league_inside",
+  "nameKey": "building.name.pokemon_league",
+  "width": 16,
+  "height": 25,
+  "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWW___WWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWW___WWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWW___WWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWW___WWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWW___WWWWWW",
+    "W______________W",
+    "W______________W",
+    "W______________W",
+    "WWWWWWWWWWWWWWWW"
+  ],
+  "trainers": [
+    {
+      "trainer": "elite_nyx",
+      "x": 8,
+      "y": 22,
+      "facing": "down",
+      "sight": 1,
+      "setsFlags": [
+        "beat_nyx"
+      ]
+    },
+    {
+      "trainer": "elite_brann",
+      "x": 8,
+      "y": 18,
+      "facing": "down",
+      "sight": 1,
+      "setsFlags": [
+        "beat_brann"
+      ]
+    },
+    {
+      "trainer": "elite_selene",
+      "x": 8,
+      "y": 14,
+      "facing": "down",
+      "sight": 1,
+      "setsFlags": [
+        "beat_selene"
+      ]
+    },
+    {
+      "trainer": "elite_ignis",
+      "x": 8,
+      "y": 10,
+      "facing": "down",
+      "sight": 1,
+      "setsFlags": [
+        "beat_ignis"
+      ]
+    },
+    {
+      "trainer": "champion_aurelio",
+      "x": 8,
+      "y": 6,
+      "facing": "down",
+      "sight": 1,
+      "setsFlags": [
+        "league_champion"
+      ],
+      "badge": "champion"
+    }
+  ],
+  "exits": [
+    {
+      "x": 7,
+      "y": 20,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 19,
+      "requires": [
+        "beat_nyx"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 20,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 19,
+      "requires": [
+        "beat_nyx"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 20,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 19,
+      "requires": [
+        "beat_nyx"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 16,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 15,
+      "requires": [
+        "beat_brann"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 16,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 15,
+      "requires": [
+        "beat_brann"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 16,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 15,
+      "requires": [
+        "beat_brann"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 12,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 11,
+      "requires": [
+        "beat_selene"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 11,
+      "requires": [
+        "beat_selene"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 12,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 11,
+      "requires": [
+        "beat_selene"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 7,
+      "requires": [
+        "beat_ignis"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 7,
+      "requires": [
+        "beat_ignis"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 7,
+      "requires": [
+        "beat_ignis"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 3,
+      "requires": [
+        "league_champion"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 3,
+      "requires": [
+        "league_champion"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "toMap": "league_inside",
+      "toX": 8,
+      "toY": 3,
+      "requires": [
+        "league_champion"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event": "hall_of_fame",
+      "x": 8,
+      "y": 2,
+      "trigger": "step",
+      "requires": [
+        "league_champion"
+      ]
+    }
+  ]
+}

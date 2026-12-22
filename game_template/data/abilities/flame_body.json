@@ -1,0 +1,10 @@
+{
+  "id": "flame_body",
+  "effects": [
+    {
+      "type": "contactStatus",
+      "status": "burn",
+      "chance": 30
+    }
+  ]
+}

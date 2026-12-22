@@ -1,0 +1,17 @@
+{
+  "id": "shadow_ball",
+  "type": "ghost",
+  "category": "special",
+  "power": 80,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": -1,
+      "chance": 20
+    }
+  ]
+}

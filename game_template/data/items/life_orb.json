@@ -1,0 +1,9 @@
+{
+  "id": "life_orb",
+  "category": "battle",
+  "price": 4000,
+  "held": {
+    "damageMultiplier": 1.3,
+    "recoilPercent": 10
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cross_chop",
+  "type": "fighting",
+  "category": "physical",
+  "power": 100,
+  "accuracy": 80,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "criticalStage",
+      "stage": 1
+    }
+  ]
+}

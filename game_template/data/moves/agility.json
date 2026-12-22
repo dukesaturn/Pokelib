@@ -1,0 +1,17 @@
+{
+  "id": "agility",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 30,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": 2,
+      "target": "self"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sunny_day",
+  "type": "fire",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "setWeather",
+      "weather": "sun"
+    }
+  ]
+}

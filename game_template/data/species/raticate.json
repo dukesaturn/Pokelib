@@ -1,0 +1,63 @@
+{
+  "id": "raticate",
+  "dex": 20,
+  "malePercent": 50,
+  "abilities": [
+    "run_away",
+    "limber"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 7,
+  "weightHg": 185,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 55,
+    "attack": 81,
+    "defense": 60,
+    "spAttack": 50,
+    "spDefense": 70,
+    "speed": 97
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 145,
+  "catchRate": 127,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 4,
+      "move": "quick_attack"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "hyper_fang"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "shadow_ball",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": []
+}

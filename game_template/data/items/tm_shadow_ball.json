@@ -1,0 +1,11 @@
+{
+  "id": "tm_shadow_ball",
+  "category": "machine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "shadow_ball"
+    }
+  ]
+}

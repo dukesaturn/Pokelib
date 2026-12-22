@@ -1,0 +1,15 @@
+{
+  "id": "supersonic",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 55,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 100
+    }
+  ]
+}

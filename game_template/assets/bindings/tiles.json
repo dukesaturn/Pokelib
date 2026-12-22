@@ -1,0 +1,304 @@
+{
+  "bindings": {
+    "default": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e3ae68"
+        }
+      ]
+    },
+    "ground": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e3ae68"
+        }
+      ]
+    },
+    "pebbles": {
+      "parts": [
+        {
+          "model": "models/tiles/pebbles.obj",
+          "color": "#d29a62"
+        }
+      ]
+    },
+    "floor": {
+      "parts": [
+        {
+          "model": "models/tiles/plank.obj",
+          "color": "#dc9b5c"
+        }
+      ]
+    },
+    "grass": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#82bd45"
+        }
+      ]
+    },
+    "tree": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e3ae68"
+        }
+      ]
+    },
+    "water": {
+      "parts": [
+        {
+          "model": "models/tiles/water.obj",
+          "color": "#1b86d4"
+        }
+      ]
+    },
+    "chasm": {
+      "parts": [
+        {
+          "model": "models/tiles/chasm.obj",
+          "color": "#3b2230"
+        }
+      ]
+    },
+    "bush": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e3ae68"
+        },
+        {
+          "model": "models/tiles/bush.obj",
+          "color": "#43a444"
+        }
+      ]
+    },
+    "rock": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e3ae68"
+        },
+        {
+          "model": "models/tiles/rock.obj",
+          "color": "#c28a6c"
+        }
+      ]
+    },
+    "wall": {
+      "parts": [
+        {
+          "model": "models/tiles/wall.obj",
+          "color": "#eaa872"
+        },
+        {
+          "model": "models/tiles/wall_cap.obj",
+          "color": "#b45a48"
+        }
+      ]
+    },
+    "wall_low": {
+      "parts": [
+        {
+          "model": "models/tiles/wall_low.obj",
+          "color": "#d28c60"
+        },
+        {
+          "model": "models/tiles/wall_low_cap.obj",
+          "color": "#984a40"
+        }
+      ]
+    },
+    "sand": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#f4dc9c"
+        }
+      ]
+    },
+    "meadow": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#79c455"
+        }
+      ]
+    },
+    "forest_ground": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#5f9a48"
+        }
+      ]
+    },
+    "seabed": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#1b6fb0"
+        }
+      ]
+    },
+    "stone_ground": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#b9a58c"
+        }
+      ]
+    },
+    "cave_floor": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#6f6478"
+        }
+      ]
+    },
+    "cave_mouth": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#4a4050"
+        }
+      ]
+    },
+    "sea": {
+      "parts": [
+        {
+          "model": "models/tiles/water.obj",
+          "color": "#19b4d8"
+        }
+      ]
+    },
+    "cliff": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#8d7a68"
+        },
+        {
+          "model": "models/tiles/cliff.obj",
+          "color": "#a98d74"
+        },
+        {
+          "model": "models/tiles/cliff_cap.obj",
+          "color": "#c7ac8c"
+        }
+      ]
+    },
+    "cave_wall": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#3e3648"
+        },
+        {
+          "model": "models/tiles/cliff.obj",
+          "color": "#5a4e6c"
+        },
+        {
+          "model": "models/tiles/cliff_cap.obj",
+          "color": "#776890"
+        }
+      ]
+    },
+    "stone_rock": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#b9a58c"
+        },
+        {
+          "model": "models/tiles/rock.obj",
+          "color": "#c28a6c"
+        }
+      ]
+    },
+    "cave_rock": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#6f6478"
+        },
+        {
+          "model": "models/tiles/rock.obj",
+          "color": "#8a7a96"
+        }
+      ]
+    },
+    "path": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#e9cf94"
+        }
+      ]
+    },
+    "town_ground": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#7fbf52"
+        }
+      ]
+    },
+    "snow_ground": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#dfe8f6"
+        }
+      ]
+    },
+    "ice": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#9fd8ee"
+        }
+      ]
+    },
+    "town_rock": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#7fbf52"
+        },
+        {
+          "model": "models/tiles/rock.obj",
+          "color": "#b8ab9c"
+        }
+      ]
+    },
+    "town_bush": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#7fbf52"
+        },
+        {
+          "model": "models/tiles/bush.obj",
+          "color": "#3f9a44"
+        }
+      ]
+    },
+    "snow_rock": {
+      "parts": [
+        {
+          "model": "models/tiles/ground.obj",
+          "color": "#dfe8f6"
+        },
+        {
+          "model": "models/tiles/rock.obj",
+          "color": "#8f93a8"
+        }
+      ]
+    }
+  }
+}

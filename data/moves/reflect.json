@@ -1,0 +1,16 @@
+{
+  "id": "reflect",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "target": "self",
+  "effects": [
+    {
+      "type": "screen",
+      "category": "physical"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "slash",
+  "type": "normal",
+  "category": "physical",
+  "power": 70,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "criticalStage",
+      "stage": 1
+    }
+  ]
+}

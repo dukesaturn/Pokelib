@@ -1,0 +1,87 @@
+{
+  "id": "nidorina",
+  "dex": 30,
+  "malePercent": 0.0,
+  "abilities": [
+    "poison_point",
+    "rivalry"
+  ],
+  "hiddenAbilities": [
+    "hustle"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 8,
+  "weightHg": 200,
+  "baseStats": {
+    "hp": 70,
+    "attack": 62,
+    "defense": 67,
+    "spAttack": 55,
+    "spDefense": 55,
+    "speed": 56
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 128,
+  "catchRate": 120,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 8,
+      "move": "tail_whip"
+    },
+    {
+      "level": 12,
+      "move": "double_kick"
+    },
+    {
+      "level": 18,
+      "move": "poison_sting"
+    },
+    {
+      "level": 22,
+      "move": "bite"
+    },
+    {
+      "level": 26,
+      "move": "helping_hand"
+    },
+    {
+      "level": 34,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 43,
+      "move": "flatter"
+    },
+    {
+      "level": 53,
+      "move": "crunch"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "nidoqueen",
+      "item": "moon_stone"
+    }
+  ]
+}

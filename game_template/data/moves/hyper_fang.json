@@ -1,0 +1,15 @@
+{
+  "id": "hyper_fang",
+  "type": "normal",
+  "category": "physical",
+  "power": 80,
+  "accuracy": 90,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 10
+    }
+  ]
+}

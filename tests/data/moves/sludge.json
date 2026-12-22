@@ -1,0 +1,16 @@
+{
+  "id": "sludge",
+  "type": "poison",
+  "category": "special",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 30
+    }
+  ]
+}

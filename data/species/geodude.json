@@ -1,0 +1,61 @@
+{
+  "id": "geodude",
+  "dex": 74,
+  "malePercent": 50,
+  "abilities": [
+    "sturdy"
+  ],
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "heightDm": 4,
+  "weightHg": 200,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 80,
+    "defense": 100,
+    "spAttack": 30,
+    "spDefense": 30,
+    "speed": 20
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 60,
+  "catchRate": 255,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 11,
+      "move": "rock_throw"
+    },
+    {
+      "level": 22,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "graveler",
+      "level": 25
+    }
+  ]
+}

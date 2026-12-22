@@ -1,0 +1,10 @@
+{
+  "id": "trick",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

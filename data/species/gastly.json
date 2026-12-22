@@ -1,0 +1,65 @@
+{
+  "id": "gastly",
+  "dex": 92,
+  "malePercent": 50,
+  "abilities": [
+    "levitate"
+  ],
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "heightDm": 13,
+  "weightHg": 1,
+  "eggGroups": [
+    "amorphous"
+  ],
+  "baseStats": {
+    "hp": 30,
+    "attack": 35,
+    "defense": 30,
+    "spAttack": 100,
+    "spDefense": 35,
+    "speed": 80
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 62,
+  "catchRate": 190,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 8,
+      "move": "will_o_wisp"
+    },
+    {
+      "level": 16,
+      "move": "confusion"
+    },
+    {
+      "level": 24,
+      "move": "shadow_ball"
+    }
+  ],
+  "machines": [
+    "psychic",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "haunter",
+      "level": 25
+    }
+  ]
+}

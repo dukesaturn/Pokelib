@@ -1,0 +1,16 @@
+{
+  "id": "self_destruct",
+  "type": "normal",
+  "category": "physical",
+  "power": 200,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "target": "allOthers",
+  "effects": [
+    {
+      "type": "recoilMaxHp",
+      "percent": 100
+    }
+  ]
+}

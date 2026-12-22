@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. 上下文、数据、文本和存档 · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇨🇳 简体中文</summary><ul><li><a href="../../../../en/porting/python/reference/01-context-data.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/01-context-data.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/reference/01-context-data.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/reference/01-context-data.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/reference/01-context-data.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/reference/01-context-data.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/reference/01-context-data.html">🇯🇵 日本語</a></li><li><strong>🇨🇳 简体中文</strong></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib 文档</a></li>
+<li><a href="../../../01-architecture.html">架构</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">通用原语</a></li>
+<li><a href="../../../core/03-resources.html">资源提供者</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../../guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../../guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../../guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../../guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../../guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../../guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../../../guide/10-world.html">10. 世界</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Pokélib Python 文档</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python API：服务</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python API：模型</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python API：数据、值和枚举</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python：示例和测试</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. 库是怎么思考的</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. 第一步</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. 事件：游戏的规则</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. 宝可梦</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. 训练家、电脑、图鉴、交换和蛋</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. 道具和背包</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. 战斗</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. 文本、语言和随机性</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. 保存和读取</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. 你自己的内容</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. 世界</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. 人物、地点和故事</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. 游戏循环</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. 数据编辑器</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. 参考</a></li>
+<li><a class="cur" href="../../../porting/python/reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. 世界</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. 模型</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. 事件</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. 参考</a></li>
+<li><a href="../../../reference/01-context-data.html">1. 上下文、数据、文本和存档</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. 宝可梦和训练家</a></li>
+<li><a href="../../../reference/03-battle.html">3. 战斗</a></li>
+<li><a href="../../../reference/04-world.html">4. 世界</a></li>
+<li><a href="../../../reference/05-story-places.html">5. 故事和地点</a></li>
+<li><a href="../../../reference/06-models.html">6. 模型</a></li>
+<li><a href="../../../reference/07-events.html">7. 事件</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="1-上下文数据文本和存档">1. 上下文、数据、文本和存档</h1>
+<p><a href="00-index.html">← 参考</a> · <a href="../../../../it/porting/python/reference/01-context-data.html">Italiano</a> · <a href="../../../../en/porting/python/reference/01-context-data.html">English</a> · <a href="../../../../fr/porting/python/reference/01-context-data.html">Français</a> · <a href="../../../../es/porting/python/reference/01-context-data.html">Español</a> · <a href="../../../../de/porting/python/reference/01-context-data.html">Deutsch</a> · <a href="../../../../ja/porting/python/reference/01-context-data.html">日本語</a></p>
+<p><strong>本页内容</strong></p>
+<table>
+<thead>
+<tr>
+<th>条目</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#gamecontext">GameContext</a></td>
+<td>通往所有服务的入口</td>
+</tr>
+<tr>
+<td><a href="#datarepository-data">DataRepository: <code>data</code></a></td>
+<td>读取 JSON 里的内容</td>
+</tr>
+<tr>
+<td><a href="#localizationservice-localization">LocalizationService: <code>localization</code></a></td>
+<td>翻译好的文本和语言</td>
+</tr>
+<tr>
+<td><a href="#random-random">Random: <code>random</code></a></td>
+<td>游戏进程的随机数</td>
+</tr>
+<tr>
+<td><a href="#saveservice-save_service">SaveService: <code>save_service</code></a></td>
+<td>保存和重新读取游戏进程</td>
+</tr>
+<tr>
+<td><a href="#saveslotservice-save_slots文件夹">SaveSlotService: <code>save_slots(文件夹)</code></a></td>
+<td>一个文件夹里的多个存档</td>
+</tr>
+</tbody>
+</table>
+<h2 id="gamecontext">GameContext</h2>
+<p>这是入口。用 <code>create_game_context()</code> 创建它，然后向它要服务。它必须比你从它那里得到的一切都活得更久。</p>
+<h3 id="方法">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>返回</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new_game(id, mingzi)</code></td>
+<td>一个新的 <code>GameState</code>，在事件 <code>new_game</code> 之后</td>
+</tr>
+<tr>
+<td><code>save_slots(wenjianjia)</code></td>
+<td>一个新的 <code>SaveSlotService</code>，归你所有</td>
+</tr>
+<tr>
+<td>其他所有</td>
+<td>对服务的引用</td>
+</tr>
+</tbody>
+</table>
+<h3 id="替换">替换</h3>
+<p>不行。接口是公开的，但库总是使用它自己的上下文。</p>
+<h2 id="datarepository-data">DataRepository: <code>data</code></h2>
+<p>读取 JSON 里的一切。</p>
+<h3 id="方法_1">方法</h3>
+<table>
+<thead>
+<tr>
+<th>内容</th>
+<th>列表</th>
+<th>查找（可能找不到）</th>
+<th>获取（缺少则报错）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>性格</td>
+<td><code>natures()</code></td>
+<td><code>find_nature</code></td>
+<td><code>nature</code></td>
+</tr>
+<tr>
+<td>成长曲线</td>
+<td><code>growth_rates()</code></td>
+<td><code>find_growth_rate</code></td>
+<td><code>growth_rate</code></td>
+</tr>
+<tr>
+<td>招式</td>
+<td><code>all_moves</code></td>
+<td><code>find_move</code></td>
+<td><code>move</code></td>
+</tr>
+<tr>
+<td>特性</td>
+<td><code>all_abilities()</code></td>
+<td><code>find_ability</code></td>
+<td><code>ability</code></td>
+</tr>
+<tr>
+<td>道具</td>
+<td><code>all_items()</code></td>
+<td><code>find_item</code></td>
+<td><code>item</code></td>
+</tr>
+<tr>
+<td>种类</td>
+<td><code>all_species()</code></td>
+<td><code>find_species</code>、<code>find_species_by_dex</code></td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td>训练家</td>
+<td><code>all_trainers()</code></td>
+<td><code>find_trainer</code></td>
+<td><code>trainer</code></td>
+</tr>
+<tr>
+<td>建筑</td>
+<td><code>all_buildings()</code></td>
+<td><code>find_building</code></td>
+<td><code>building</code></td>
+</tr>
+<tr>
+<td>地图</td>
+<td><code>all_maps()</code></td>
+<td><code>find_map</code></td>
+<td><code>map</code></td>
+</tr>
+<tr>
+<td>任务</td>
+<td><code>all_quests()</code></td>
+<td><code>find_quest</code></td>
+<td><code>quest</code></td>
+</tr>
+<tr>
+<td>商店</td>
+<td><code>all_shops()</code></td>
+<td><code>find_shop</code></td>
+<td><code>shop</code></td>
+</tr>
+</tbody>
+</table>
+<p>另外还有 <code>types</code>、<code>new_game_config()</code>、<code>world_config()</code>、<code>game_config()</code>、<code>battle_config()</code> 和 <code>is_known_flag(flag)</code>。</p>
+<h3 id="示例">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="n">species</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">all_species</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">species</span><span class="o">.</span><span class="n">dex_number</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">species</span><span class="o">.</span><span class="n">id</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">chart</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">types</span>
+<span class="n">multiplier</span> <span class="o">=</span> <span class="n">chart</span><span class="o">.</span><span class="n">effectiveness</span><span class="p">(</span><span class="s2">"water"</span><span class="p">,</span> <span class="s2">"fire"</span><span class="p">)</span>
+
+<span class="n">move</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">find_move</span><span class="p">(</span><span class="s2">"tackle"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">move</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">move</span><span class="o">.</span><span class="n">power</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么">你能用它做什么</h3>
+<ul>
+<li>一个带能力值和招式的完整图鉴。</li>
+<li>一个讲解道具或招式的界面。</li>
+<li>通过 <code>species.encounters</code> 知道一个种类住在哪些地图里。</li>
+<li>一张属性相克表。</li>
+</ul>
+<h3 id="替换_1">替换</h3>
+<p>不行。用 <code>data_override_directory</code> 更换数据。格式见<a href="../guide/09-your-content.html">你自己的内容</a>一章。错误的 JSON 会在启动时抛出 <code>DataError</code>。</p>
+<h3 id="库内部使用者">库内部使用者</h3>
+<p>几乎所有服务。</p>
+<h2 id="localizationservice-localization">LocalizationService: <code>localization</code></h2>
+<h3 id="方法_2">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>text(jian, canshu)</code></td>
+<td>翻译好的文本，其中的 <code>{name}</code> 会被替换</td>
+</tr>
+<tr>
+<td><code>has(jian)</code></td>
+<td>说明键是否存在</td>
+</tr>
+<tr>
+<td><code>language()</code>、<code>default_language</code></td>
+<td>当前语言和后备语言</td>
+</tr>
+<tr>
+<td><code>languages()</code>、<code>language_name(id)</code></td>
+<td>用于语言菜单</td>
+</tr>
+<tr>
+<td><code>set_language(id)</code></td>
+<td>即时切换语言</td>
+</tr>
+</tbody>
+</table>
+<p>如果当前语言里缺少某个键，就用英语。如果英语里也缺，就返回键本身。</p>
+<h3 id="示例_1">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="nb">id</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">languages</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">language_name</span><span class="p">(</span><span class="nb">id</span><span class="p">))</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">set_language</span><span class="p">(</span><span class="s2">"zh"</span><span class="p">)</span>
+<span class="n">name</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"species.pikachu"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_1">你能用它做什么</h3>
+<p>语言菜单、和库的文本放在同一个文件里的你自己的文本、种类和招式的名字。</p>
+<h3 id="替换_2">替换</h3>
+<p>在库内部不行。你可以修改 <code>locales/</code> 里的文本（哪怕只改一部分），或者添加一种语言。不过 <code>describe_battle_event</code> 接受任何 <code>LocalizationService</code>：在那里可以传入你自己的。</p>
+<h3 id="库内部使用者_1">库内部使用者</h3>
+<p><code>item_service</code>（消息）、<code>battle_sessions</code>（句子和菜单）。</p>
+<h2 id="random-random">Random: <code>random</code></h2>
+<h3 id="方法_3">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>next_int(min, max)</code></td>
+<td>一个整数，包含两端</td>
+</tr>
+<tr>
+<td><code>chance(baifenbi)</code></td>
+<td>以该概率返回 true</td>
+</tr>
+<tr>
+<td><code>next_double()</code></td>
+<td>0 到 1 之间</td>
+</tr>
+</tbody>
+</table>
+<h3 id="示例_2">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">chance</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+    <span class="s2">"稀有事件！</span><span class="se">\n</span><span class="s2">"</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_2">你能用它做什么</h3>
+<p>你自己的随机事件，同时遵守游戏进程的种子。</p>
+<h3 id="替换_3">替换</h3>
+<p>不行。你可以固定 <code>random_seed</code> 来得到可重复的游戏进程，对测试很有用。</p>
+<h3 id="库内部使用者_2">库内部使用者</h3>
+<p>宝可梦工厂、战斗引擎、AI、遭遇、培育屋、探索。</p>
+<h2 id="saveservice-save_service">SaveService: <code>save_service</code></h2>
+<h3 id="方法_4">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+<th>执行事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>save(state, file)</code></td>
+<td>写入游戏进程</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>save_game(state, file)</code></td>
+<td>同上</td>
+<td><code>game_saved</code></td>
+</tr>
+<tr>
+<td><code>load_state(file)</code></td>
+<td>重新读取游戏进程</td>
+<td><code>game_loaded</code></td>
+</tr>
+<tr>
+<td><code>serialize</code>、<code>deserialize_state</code></td>
+<td>对字符串做同样的事</td>
+<td>读取时 <code>game_loaded</code></td>
+</tr>
+<tr>
+<td><code>describe(file)</code></td>
+<td>不加载而得到一个 <code>SaveSummary</code> 摘要</td>
+<td>否</td>
+</tr>
+<tr>
+<td><code>save(player, file)</code>、<code>load</code>、<code>serialize(player)</code>、<code>deserialize</code></td>
+<td>只处理玩家，没有时钟和设置</td>
+<td>否</td>
+</tr>
+</tbody>
+</table>
+<p>错误是 <code>SaveError</code>。</p>
+<h3 id="示例_3">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save_game</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"save.json"</span><span class="p">)</span>
+<span class="n">loaded</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">load_state</span><span class="p">(</span><span class="s2">"save.json"</span><span class="p">)</span>
+
+<span class="n">text</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">serialize</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="n">summary</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="s2">"save.json"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">player_name</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">badges</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="你能用它做什么_3">你能用它做什么</h3>
+<p>自动存档、云存档（用字符串）、主菜单里的预览。</p>
+<h3 id="替换_4">替换</h3>
+<p>格式不能改。要写到别处（云端、数据库、加密），使用 <code>serialize</code> 和 <code>deserialize_state</code>，传输由你自己处理。你自己的数据用 <code>state.set_setting</code>。</p>
+<h3 id="库内部使用者_3">库内部使用者</h3>
+<p><code>save_slots()</code>。</p>
+<h2 id="saveslotservice-save_slots文件夹">SaveSlotService: <code>save_slots(文件夹)</code></h2>
+<h3 id="方法_5">方法</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>list()</code></td>
+<td>存档位，从最新的开始，包括损坏的（<code>valid == false</code>）</td>
+</tr>
+<tr>
+<td><code>save(slot, state)</code>、<code>load(slot)</code></td>
+<td>写入和读取</td>
+</tr>
+<tr>
+<td><code>exists(slot)</code>、<code>remove(slot)</code>、<code>path(slot)</code>、<code>directory</code></td>
+<td>管理</td>
+</tr>
+</tbody>
+</table>
+<p>存档位的名字最多 32 个字符：字母、数字、<code>_</code> 和 <code>-</code>。存档位的 <code>save</code> <strong>不</strong>执行 <code>game_saved</code>。<code>load</code> 执行 <code>game_loaded</code>。</p>
+<h3 id="示例_4">示例</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">slots</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_slots</span><span class="p">(</span><span class="s2">"saves"</span><span class="p">)</span>
+<span class="n">slots</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"slot-1"</span><span class="p">,</span> <span class="n">state</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">info</span> <span class="ow">in</span> <span class="n">slots</span><span class="o">.</span><span class="n">list</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">info</span><span class="o">.</span><span class="n">slot</span><span class="p">,</span> <span class="s2">""</span> <span class="k">if</span> <span class="n">info</span><span class="o">.</span><span class="n">valid</span> <span class="k">else</span> <span class="s2">"（已损坏）"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="替换_5">替换</h3>
+<p>可以，而且很容易：它是你的一个对象，你可以在 <code>serialize</code> 之上写另一个 <code>SaveSlotService</code> 实现。</p>
+<div class="pager"><a href="../../../porting/python/reference/00-index.html">← 0. 参考</a><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. 宝可梦和训练家 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

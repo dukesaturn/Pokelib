@@ -1,0 +1,10 @@
+{
+  "id": "rollout",
+  "type": "rock",
+  "category": "physical",
+  "power": 30,
+  "accuracy": 90,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

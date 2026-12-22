@@ -1,0 +1,29 @@
+{
+  "id": "stone_center",
+  "nameKey": "building.name.stone_center",
+  "kind": "center",
+  "width": 10,
+  "height": 7,
+  "door": {
+    "x": 5,
+    "y": 6
+  },
+  "services": [
+    "heal",
+    "pc"
+  ],
+  "interior": {
+    "map": "marlow_center_inside",
+    "x": 7,
+    "y": 8
+  },
+  "facade": [
+    "WWWWWWWWWW",
+    "WWWWWWWWWW",
+    "WWWWWWWWWW",
+    "WWWWWWWWWW",
+    "WWWWWWWWWW",
+    "WWWWWWWWWW",
+    "WWWWW_WWWW"
+  ]
+}

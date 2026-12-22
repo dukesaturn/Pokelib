@@ -1,0 +1,29 @@
+{
+  "natures": [
+    { "id": "hardy" },
+    { "id": "lonely", "increase": "attack", "decrease": "defense" },
+    { "id": "brave", "increase": "attack", "decrease": "speed" },
+    { "id": "adamant", "increase": "attack", "decrease": "spAttack" },
+    { "id": "naughty", "increase": "attack", "decrease": "spDefense" },
+    { "id": "bold", "increase": "defense", "decrease": "attack" },
+    { "id": "docile" },
+    { "id": "relaxed", "increase": "defense", "decrease": "speed" },
+    { "id": "impish", "increase": "defense", "decrease": "spAttack" },
+    { "id": "lax", "increase": "defense", "decrease": "spDefense" },
+    { "id": "timid", "increase": "speed", "decrease": "attack" },
+    { "id": "hasty", "increase": "speed", "decrease": "defense" },
+    { "id": "serious" },
+    { "id": "jolly", "increase": "speed", "decrease": "spAttack" },
+    { "id": "naive", "increase": "speed", "decrease": "spDefense" },
+    { "id": "modest", "increase": "spAttack", "decrease": "attack" },
+    { "id": "mild", "increase": "spAttack", "decrease": "defense" },
+    { "id": "quiet", "increase": "spAttack", "decrease": "speed" },
+    { "id": "bashful" },
+    { "id": "rash", "increase": "spAttack", "decrease": "spDefense" },
+    { "id": "calm", "increase": "spDefense", "decrease": "attack" },
+    { "id": "gentle", "increase": "spDefense", "decrease": "defense" },
+    { "id": "sassy", "increase": "spDefense", "decrease": "speed" },
+    { "id": "careful", "increase": "spDefense", "decrease": "spAttack" },
+    { "id": "quirky" }
+  ]
+}

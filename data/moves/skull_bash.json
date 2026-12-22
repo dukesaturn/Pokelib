@@ -1,0 +1,14 @@
+{
+  "id": "skull_bash",
+  "type": "normal",
+  "category": "physical",
+  "power": 100,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "charge"
+    }
+  ]
+}

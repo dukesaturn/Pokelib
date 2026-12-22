@@ -1,0 +1,11 @@
+{
+  "id": "great_ball",
+  "category": "ball",
+  "price": 600,
+  "effects": [
+    {
+      "type": "catch",
+      "multiplier": 1.5
+    }
+  ]
+}

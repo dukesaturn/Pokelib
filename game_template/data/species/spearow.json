@@ -1,0 +1,76 @@
+{
+  "id": "spearow",
+  "dex": 21,
+  "malePercent": 50,
+  "abilities": [
+    "keen_eye"
+  ],
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "heightDm": 3,
+  "weightHg": 20,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 60,
+    "defense": 30,
+    "spAttack": 31,
+    "spDefense": 31,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 52,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 15,
+      "move": "fury_attack"
+    },
+    {
+      "level": 22,
+      "move": "wing_attack"
+    }
+  ],
+  "machines": [
+    "fly",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "fearow",
+      "level": 20
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "grass",
+      "minLevel": 4,
+      "maxLevel": 6,
+      "weight": 15,
+      "timeOfDay": [
+        "day",
+        "evening"
+      ]
+    }
+  ]
+}

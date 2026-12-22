@@ -1,0 +1,15 @@
+{
+  "id": "stomp",
+  "type": "normal",
+  "category": "physical",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 30
+    }
+  ]
+}

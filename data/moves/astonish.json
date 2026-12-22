@@ -1,0 +1,15 @@
+{
+  "id": "astonish",
+  "type": "ghost",
+  "category": "physical",
+  "power": 30,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 30
+    }
+  ]
+}

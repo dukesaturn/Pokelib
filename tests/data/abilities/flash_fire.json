@@ -1,0 +1,9 @@
+{
+  "id": "flash_fire",
+  "effects": [
+    {
+      "type": "typeImmunity",
+      "moveType": "fire"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bubble_beam",
+  "type": "water",
+  "category": "special",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": -1,
+      "chance": 10
+    }
+  ]
+}

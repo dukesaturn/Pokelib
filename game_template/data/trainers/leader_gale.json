@@ -1,0 +1,50 @@
+{
+  "id": "leader_gale",
+  "nameKey": "trainer.name.leader_gale",
+  "class": "gym_leader",
+  "gender": "male",
+  "ai": "smart",
+  "reward": 2900,
+  "obedienceLevel": 60,
+  "party": [
+    {
+      "species": "fearow",
+      "level": 40,
+      "moves": [
+        "wing_attack",
+        "slash",
+        "swift",
+        "quick_attack"
+      ]
+    },
+    {
+      "species": "golbat",
+      "level": 42,
+      "moves": [
+        "wing_attack",
+        "supersonic",
+        "u_turn",
+        "leech_life"
+      ]
+    },
+    {
+      "species": "pidgeot",
+      "level": 44,
+      "moves": [
+        "fly",
+        "wing_attack",
+        "swift",
+        "quick_attack"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 1,
+    "hyper_potion": 1
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_gale.intro",
+    "defeat": "trainer.dialogue.leader_gale.defeat",
+    "victory": "trainer.dialogue.leader_gale.victory"
+  }
+}

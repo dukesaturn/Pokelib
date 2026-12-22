@@ -1,0 +1,16 @@
+{
+  "id": "mud_slap",
+  "type": "ground",
+  "category": "special",
+  "power": 20,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "accuracy",
+      "stages": -1
+    }
+  ]
+}

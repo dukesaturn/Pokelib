@@ -1,0 +1,24 @@
+{
+  "id": "rival_house_inside",
+  "nameKey": "building.name.rival_house",
+  "width": 12,
+  "height": 8,
+  "rows": [
+    "WWWWWWWWWWWW",
+    "W_WWW______W",
+    "W_WWW______W",
+    "W_______WW_W",
+    "W_______WW_W",
+    "W__________W",
+    "W__________W",
+    "WWWWWWWWWWWW"
+  ],
+  "talkers": [
+    {
+      "id": "sister",
+      "text": "talk.rival_house.sister",
+      "x": 5,
+      "y": 4
+    }
+  ]
+}

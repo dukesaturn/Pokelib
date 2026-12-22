@@ -1,0 +1,92 @@
+{
+  "id": "nidoran_m",
+  "dex": 32,
+  "malePercent": 100.0,
+  "abilities": [
+    "poison_point",
+    "rivalry"
+  ],
+  "hiddenAbilities": [
+    "hustle"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 5,
+  "weightHg": 90,
+  "eggGroups": [
+    "monster",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 46,
+    "attack": 57,
+    "defense": 40,
+    "spAttack": 40,
+    "spDefense": 40,
+    "speed": 50
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 55,
+  "catchRate": 235,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 8,
+      "move": "focus_energy"
+    },
+    {
+      "level": 12,
+      "move": "double_kick"
+    },
+    {
+      "level": 17,
+      "move": "poison_sting"
+    },
+    {
+      "level": 20,
+      "move": "horn_attack"
+    },
+    {
+      "level": 23,
+      "move": "helping_hand"
+    },
+    {
+      "level": 30,
+      "move": "fury_attack"
+    },
+    {
+      "level": 38,
+      "move": "flatter"
+    },
+    {
+      "level": 47,
+      "move": "horn_drill"
+    }
+  ],
+  "machines": [
+    "cut",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "nidorino",
+      "level": 16
+    }
+  ]
+}

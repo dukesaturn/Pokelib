@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. Primi passi · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../en/guide/01-first-steps.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../fr/guide/01-first-steps.html">🇫🇷 Français</a></li><li><a href="../../es/guide/01-first-steps.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/01-first-steps.html">🇵🇹 Português</a></li><li><a href="../../de/guide/01-first-steps.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/01-first-steps.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/01-first-steps.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a class="cur" href="../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Reference</a></li>
+<li><a href="../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="1-primi-passi">1. Primi passi</h1>
+<p><a href="../../en/guide/01-first-steps.html">English version</a> · <a href="../00-index.html">Indice</a></p>
+<h2 id="cosa-fa-la-libreria-e-cosa-fai-tu">Cosa fa la libreria e cosa fai tu</h2>
+<table>
+<thead>
+<tr>
+<th>Ci pensa Pokélib</th>
+<th>Ci pensi tu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>statistiche, esperienza, evoluzioni</td>
+<td>grafica, animazioni, suoni</td>
+</tr>
+<tr>
+<td>tutta la lotta, turno per turno</td>
+<td>i menu in cui il giocatore sceglie</td>
+</tr>
+<tr>
+<td>collisioni, porte, incontri selvatici</td>
+<td>la telecamera e i comandi</td>
+</tr>
+<tr>
+<td>negozi, quest, salvataggi</td>
+<td>quando e come mostrare tutto</td>
+</tr>
+</tbody>
+</table>
+<p>Non devi scrivere regole né il ciclo delle lotte. Fornisci due cose: le <strong>decisioni</strong> del giocatore e la <strong>presentazione</strong> di quello che succede.</p>
+<h2 id="lidea-in-un-minuto">L'idea in un minuto</h2>
+<p><strong>Pokélib decide, tu chiedi e disegni.</strong> Tutto il tuo codice sta in quattro posti:</p>
+<table>
+<thead>
+<tr>
+<th>Tu scrivi</th>
+<th>Serve a</th>
+<th>Obbligatorio?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>il ciclo di gioco</td>
+<td>leggere i tasti, chiamare un servizio, disegnare</td>
+<td>sì (<a href="12-game-loop.html">12</a>)</td>
+</tr>
+<tr>
+<td><code>IBattleController</code> e <code>IBattleObserver</code>, oppure una sessione</td>
+<td>scegliere le mosse e mostrare la lotta</td>
+<td>sì (<a href="06-battles.html">6</a>)</td>
+</tr>
+<tr>
+<td>i tuoi dati JSON</td>
+<td>mappe, città, negozi, allenatori, quest, starter, testi</td>
+<td>sì per il mondo: <code>data/</code> ha le 151 specie, le mosse e le regole, ma nessun contenuto di gioco (<a href="09-your-content.html">9</a>)</td>
+</tr>
+<tr>
+<td>i tuoi eventi</td>
+<td>cambiare cosa succede in un momento del gioco</td>
+<td>no (<a href="02-events.html">2</a>)</td>
+</tr>
+</tbody>
+</table>
+<p>Ogni azione segue la stessa strada:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">game</span><span class="o">-&gt;</span><span class="n">center</span><span class="p">().</span><span class="n">canHeal</span><span class="p">(</span><span class="n">player</span><span class="p">))</span>
+<span class="w">    </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">center</span><span class="p">().</span><span class="n">heal</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+</code></pre></div>
+
+<p><strong>Chiedi</strong> se si può, <strong>fai</strong>, e la libreria esegue l'<a href="02-events.html">evento</a> che contiene la regola.</p>
+<h2 id="cosa-serve">Cosa serve</h2>
+<p>Un compilatore C++23 (provato con GCC 15, per ora solo Linux), CMake 3.25+, Conan 2 (porta <code>nlohmann_json</code>) e Ninja.</p>
+<div class="codehilite"><pre><span></span><code>conan<span class="w"> </span>install<span class="w"> </span>.<span class="w"> </span>-s<span class="w"> </span><span class="nv">build_type</span><span class="o">=</span>Debug<span class="w"> </span>-s<span class="w"> </span>compiler.cppstd<span class="o">=</span><span class="m">23</span><span class="w"> </span>--build<span class="o">=</span>missing
+cmake<span class="w"> </span>--preset<span class="w"> </span>debug
+cmake<span class="w"> </span>--build<span class="w"> </span>--preset<span class="w"> </span>debug
+</code></pre></div>
+
+<h2 id="collegarla-al-tuo-gioco">Collegarla al tuo gioco</h2>
+<div class="codehilite"><pre><span></span><code><span class="nb">set</span><span class="p">(</span><span class="s">POKELIB_BUILD_TESTS</span><span class="w"> </span><span class="s">OFF</span><span class="p">)</span>
+<span class="nb">set</span><span class="p">(</span><span class="s">POKELIB_BUILD_EXAMPLES</span><span class="w"> </span><span class="s">OFF</span><span class="p">)</span>
+<span class="nb">set</span><span class="p">(</span><span class="s">POKELIB_BUILD_TOOLS</span><span class="w"> </span><span class="s">OFF</span><span class="p">)</span>
+<span class="nb">add_subdirectory</span><span class="p">(</span><span class="s">pokelib</span><span class="p">)</span>
+
+<span class="nb">add_executable</span><span class="p">(</span><span class="s">mio_gioco</span><span class="w"> </span><span class="s">main.cpp</span><span class="p">)</span>
+<span class="nb">target_link_libraries</span><span class="p">(</span><span class="s">mio_gioco</span><span class="w"> </span><span class="s">PRIVATE</span><span class="w"> </span><span class="s">pokelib::pokelib</span><span class="p">)</span>
+</code></pre></div>
+
+<p>In alternativa, <code>cmake --install</code> e poi <code>find_package(pokelib 0.1 REQUIRED)</code>.</p>
+<h2 id="il-contesto-di-gioco">Il contesto di gioco</h2>
+<p>Tutto parte da un solo oggetto:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">pokelib</span><span class="o">::</span><span class="n">GameOptions</span><span class="w"> </span><span class="n">options</span><span class="p">;</span>
+<span class="n">options</span><span class="p">.</span><span class="n">language</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"it"</span><span class="p">;</span><span class="w">   </span><span class="c1">// se non lo scrivi è "en"</span>
+<span class="n">options</span><span class="p">.</span><span class="n">randomSeed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">42</span><span class="p">;</span><span class="w">   </span><span class="c1">// toglilo per avere partite sempre diverse</span>
+<span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">createGameContext</span><span class="p">(</span><span class="n">options</span><span class="p">);</span>
+</code></pre></div>
+
+<p><code>game</code> è il tuo punto di accesso a tutto: gli chiedi un <strong>servizio</strong> e lo usi. All'avvio carica e controlla i dati; se un file è sbagliato lancia <code>pokelib::DataError</code> dicendoti quale file e quale campo.</p>
+<blockquote>
+<p><strong>Regola da ricordare:</strong> tieni vivo <code>game</code> finché usi qualcosa che ne è uscito (Pokémon, giocatori, lotte).</p>
+</blockquote>
+<h2 id="il-primo-programma">Il primo programma</h2>
+<p>Un giocatore, uno starter e il suo nome a schermo:</p>
+<div class="codehilite"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"pokelib/Services.hpp"</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">createGameContext</span><span class="p">();</span>
+<span class="w">    </span><span class="n">pokelib</span><span class="o">::</span><span class="n">GameState</span><span class="w"> </span><span class="n">state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">newGame</span><span class="p">(</span><span class="s">"player"</span><span class="p">,</span><span class="w"> </span><span class="s">"Rosso"</span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">().</span><span class="n">receivePokemon</span><span class="p">(</span><span class="n">game</span><span class="o">-&gt;</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"charmander"</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">));</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">starter</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">().</span><span class="n">party</span><span class="p">()[</span><span class="mi">0</span><span class="p">];</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="s">"species."</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">starter</span><span class="p">.</span><span class="n">species</span><span class="p">().</span><span class="n">id</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" Lv. "</span>
+<span class="w">              </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">starter</span><span class="p">.</span><span class="n">level</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"  PS "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">starter</span><span class="p">.</span><span class="n">hp</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"/"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">starter</span><span class="p">.</span><span class="n">maxHp</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Qui ci sono già le tre mosse che ripeterai sempre: <strong>chiedi un servizio</strong>, <strong>chiamalo</strong>, <strong>traduci il risultato</strong> prima di mostrarlo.</p>
+<p><code>state</code> è la tua partita: dentro ci sono il giocatore, il tempo di gioco, l'orologio del mondo e le impostazioni. È quello che salverai.</p>
+<h2 id="i-servizi">I servizi</h2>
+<table>
+<thead>
+<tr>
+<th>Servizio</th>
+<th>A cosa serve</th>
+<th>Cap.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pokemonFactory()</code></td>
+<td>creare Pokémon</td>
+<td><a href="03-pokemon.html">3</a></td>
+</tr>
+<tr>
+<td><code>trainerFactory()</code></td>
+<td>creare giocatore e allenatori</td>
+<td><a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>breeding()</code>, <code>pokemonTrade()</code></td>
+<td>pensione, uova, scambi</td>
+<td><a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>evolutions()</code>, <code>friendship()</code>, <code>gifts()</code></td>
+<td>evoluzioni, amicizia, Pokémon regalati</td>
+<td><a href="03-pokemon.html">3</a>, <a href="04-trainers.html">4</a></td>
+</tr>
+<tr>
+<td><code>events()</code></td>
+<td><a href="02-events.html">cambiare le regole del gioco</a></td>
+<td><a href="02-events.html">2</a></td>
+</tr>
+<tr>
+<td><code>itemService()</code></td>
+<td>usare strumenti</td>
+<td><a href="05-items.html">5</a></td>
+</tr>
+<tr>
+<td><code>battleEngine()</code>, <code>battleSessions()</code>, <code>battleAis()</code></td>
+<td>lotte e IA</td>
+<td><a href="06-battles.html">6</a></td>
+</tr>
+<tr>
+<td><code>localization()</code>, <code>random()</code></td>
+<td>testo e numeri casuali</td>
+<td><a href="07-text-and-random.html">7</a></td>
+</tr>
+<tr>
+<td><code>saveService()</code>, <code>saveSlots(cartella)</code></td>
+<td>salvataggi</td>
+<td><a href="08-saving.html">8</a></td>
+</tr>
+<tr>
+<td><code>data()</code></td>
+<td>leggere specie, mosse, strumenti...</td>
+<td><a href="09-your-content.html">9</a></td>
+</tr>
+<tr>
+<td><code>world()</code>, <code>encounters()</code></td>
+<td>mappe e selvatici</td>
+<td><a href="10-world.html">10</a></td>
+</tr>
+<tr>
+<td><code>timeOfDay()</code>, <code>clock()</code>, <code>defeat()</code></td>
+<td>ora del giorno, orologio, sconfitta</td>
+<td><a href="10-world.html">10</a></td>
+</tr>
+<tr>
+<td><code>shops()</code>, <code>center()</code></td>
+<td>negozi, cure, PC</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>trainerEncounters()</code>, <code>interactions()</code></td>
+<td>allenatori, persone, oggetti a terra</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>story()</code>, <code>quests()</code>, <code>events()</code>, <code>descriptiveEvents()</code></td>
+<td>la storia</td>
+<td><a href="11-places-and-people.html">11</a></td>
+</tr>
+<tr>
+<td><code>exploration()</code></td>
+<td>«ho premuto su»: fa tutto lui</td>
+<td><a href="12-game-loop.html">12</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="errori">Errori</h2>
+<table>
+<thead>
+<tr>
+<th>Eccezione</th>
+<th>Quando</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DataError</code></td>
+<td>dati mancanti o sbagliati, id sconosciuto</td>
+</tr>
+<tr>
+<td><code>SaveError</code></td>
+<td>salvataggio illeggibile o non scrivibile</td>
+</tr>
+<tr>
+<td><code>WorldError</code></td>
+<td>hai chiesto una cosa impossibile (curare fuori da un Centro)</td>
+</tr>
+</tbody>
+</table>
+<p>Quasi ogni azione che può fallire ha una domanda da fare prima (<code>canEnter</code>, <code>canUse</code>, <code>canBuy</code>...): usala per accendere e spegnere le voci dei menu.</p>
+<h2 id="se-ti-perdi">Se ti perdi</h2>
+<p>In <code>examples/</code> c'è un piccolo programma eseguibile per ogni funzione, e in <code>game_template/</code> un gioco completo da cui copiare.</p>
+<p>Avanti: <a href="02-events.html">2. Eventi</a></p>
+<div class="pager"><a href="../guide/00-concepts.html">← 0. Come ragiona la libreria</a><a href="../guide/02-events.html">2. Eventi: le regole del gioco →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

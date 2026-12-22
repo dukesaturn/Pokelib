@@ -1,0 +1,16 @@
+{
+  "id": "fire_blast",
+  "type": "fire",
+  "category": "special",
+  "power": 110,
+  "accuracy": 85,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "burn",
+      "chance": 10
+    }
+  ]
+}

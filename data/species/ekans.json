@@ -1,0 +1,64 @@
+{
+  "id": "ekans",
+  "dex": 23,
+  "malePercent": 50,
+  "abilities": [
+    "poison_point"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 20,
+  "weightHg": 69,
+  "eggGroups": [
+    "field",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 35,
+    "attack": 60,
+    "defense": 44,
+    "spAttack": 40,
+    "spDefense": 54,
+    "speed": 55
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 58,
+  "catchRate": 255,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "poison_sting"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "acid"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "arbok",
+      "level": 22
+    }
+  ]
+}

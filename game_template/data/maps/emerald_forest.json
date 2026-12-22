@@ -1,0 +1,90 @@
+{
+  "id": "emerald_forest",
+  "nameKey": "map.name.emerald_forest",
+  "width": 30,
+  "height": 28,
+  "rows": [
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..........PPPPPP",
+    "PPP,,,,,,,,,PP..........PPPPPP",
+    "PPP,P,,,,P,,PPPPPPPPPP..PPPPPP",
+    "PPP,,,,,,,,,PPPPPPPPPP..PPPPPP",
+    "PPP,,,,..,,,PPPPPPPPPP..PPPPPP",
+    "PPPPPPP..PPPPPPPPPPPPP..PPPPPP",
+    "PPPPPP..................PPPPPP",
+    "PPPPPP..................PPPPPP",
+    "PPPPPP..PPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPP..PPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPP..P,,,,,,,,,,,,~~~PPPPPP",
+    "PPPPPP..P,,P,,,,,,,,~~~~~PPPPP",
+    "PPPPPP....,,,,,,,,,,~~~~~~PPPP",
+    "PPPPPP....,,,,,,P,,,~~~~~PPPPP",
+    "PPPPPP..P,,,P,,,,,,,,~~~PPPPPP",
+    "PPPPPP..PPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPP..........PPffffffffPPPP",
+    "PPPPPP..........PPfffPffffPPPP",
+    "PPPPPPPPPPPPPP.....fffffffPPPP",
+    "PPPPPPPPPPPPPP.....fffffffPPPP",
+    "PPPPPPPPPPPPPP..PPffffffffPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPP..PPPPPPPPPPPPPP"
+  ],
+  "exits": [
+    {
+      "x": 14,
+      "y": 27,
+      "toMap": "dawnbrook",
+      "toX": 11,
+      "toY": 1
+    },
+    {
+      "x": 15,
+      "y": 27,
+      "toMap": "dawnbrook",
+      "toX": 12,
+      "toY": 1
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "toMap": "stone_village",
+      "toX": 14,
+      "toY": 20
+    },
+    {
+      "x": 15,
+      "y": 0,
+      "toMap": "stone_village",
+      "toX": 15,
+      "toY": 20
+    }
+  ],
+  "talkers": [
+    {
+      "id": "ranger",
+      "text": "talk.emerald_forest.ranger",
+      "x": 16,
+      "y": 21
+    }
+  ],
+  "pickups": [
+    {
+      "id": "hidden_balls",
+      "item": "poke_ball",
+      "quantity": 3,
+      "x": 3,
+      "y": 4
+    },
+    {
+      "id": "moss_potion",
+      "item": "potion",
+      "quantity": 1,
+      "x": 24,
+      "y": 22
+    }
+  ]
+}

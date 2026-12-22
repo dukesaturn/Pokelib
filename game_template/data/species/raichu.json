@@ -1,0 +1,65 @@
+{
+  "id": "raichu",
+  "dex": 26,
+  "malePercent": 50,
+  "abilities": [
+    "static"
+  ],
+  "types": [
+    "electric"
+  ],
+  "heightDm": 8,
+  "weightHg": 300,
+  "eggGroups": [
+    "field",
+    "fairy"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 90,
+    "defense": 55,
+    "spAttack": 90,
+    "spDefense": 80,
+    "speed": 110
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 218,
+  "catchRate": 75,
+  "evYield": {
+    "speed": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "quick_attack"
+    },
+    {
+      "level": 9,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 26,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 30,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "flash",
+    "rock_smash",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": []
+}

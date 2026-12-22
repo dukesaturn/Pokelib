@@ -1,0 +1,78 @@
+{
+  "id": "oddish",
+  "dex": 43,
+  "malePercent": 50,
+  "abilities": [
+    "poison_point"
+  ],
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "heightDm": 5,
+  "weightHg": 54,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseStats": {
+    "hp": 45,
+    "attack": 50,
+    "defense": 55,
+    "spAttack": 75,
+    "spDefense": 65,
+    "speed": 30
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 64,
+  "catchRate": 255,
+  "evYield": {
+    "spAttack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 7,
+      "move": "poison_powder"
+    },
+    {
+      "level": 14,
+      "move": "stun_spore"
+    },
+    {
+      "level": 16,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 23,
+      "move": "acid"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "gloom",
+      "level": 21
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "grass",
+      "minLevel": 4,
+      "maxLevel": 6,
+      "weight": 25,
+      "timeOfDay": [
+        "evening",
+        "night"
+      ]
+    }
+  ]
+}

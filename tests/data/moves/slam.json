@@ -1,0 +1,10 @@
+{
+  "id": "slam",
+  "type": "normal",
+  "category": "physical",
+  "power": 80,
+  "accuracy": 75,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

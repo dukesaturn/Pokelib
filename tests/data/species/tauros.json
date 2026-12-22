@@ -1,0 +1,93 @@
+{
+  "id": "tauros",
+  "dex": 128,
+  "malePercent": 100.0,
+  "abilities": [
+    "intimidate",
+    "anger_point"
+  ],
+  "hiddenAbilities": [
+    "sheer_force"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 14,
+  "weightHg": 884,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 75,
+    "attack": 100,
+    "defense": 95,
+    "spAttack": 40,
+    "spDefense": 70,
+    "speed": 110
+  },
+  "growthRate": "slow",
+  "baseExperience": 172,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 1,
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 4,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "horn_attack"
+    },
+    {
+      "level": 13,
+      "move": "scary_face"
+    },
+    {
+      "level": 19,
+      "move": "pursuit"
+    },
+    {
+      "level": 26,
+      "move": "swagger"
+    },
+    {
+      "level": 43,
+      "move": "thrash"
+    },
+    {
+      "level": 53,
+      "move": "take_down"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "solar_beam",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 13,
+      "maxLevel": 16,
+      "weight": 8
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12. ゲームループ · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../en/guide/12-game-loop.html">🇬🇧 English</a></li><li><a href="../../it/guide/12-game-loop.html">🇮🇹 Italiano</a></li><li><a href="../../fr/guide/12-game-loop.html">🇫🇷 Français</a></li><li><a href="../../es/guide/12-game-loop.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/12-game-loop.html">🇵🇹 Português</a></li><li><a href="../../de/guide/12-game-loop.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../zh/guide/12-game-loop.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a class="cur" href="../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../reference/06-models.html">6. モデル</a></li>
+<li><a href="../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="12-ゲームループ">12. ゲームループ</h1>
+<p><a href="../../it/guide/12-game-loop.html">Italiano</a> · <a href="../../en/guide/12-game-loop.html">English</a> · <a href="../../fr/guide/12-game-loop.html">Français</a> · <a href="../../es/guide/12-game-loop.html">Español</a> · <a href="../../de/guide/12-game-loop.html">Deutsch</a> · <a href="../00-index.html">目次</a></p>
+<p>部品は一通り見ました。いよいよ組み合わせます。ポケモンのゲームは、いつも同じことをします。</p>
+<pre class="mermaid">flowchart TD
+    input[&quot;プレイヤーの操作&quot;] --&gt; tipo{&quot;矢印かアクションか&quot;}
+    tipo -- 矢印 --&gt; step[&quot;exploration().step&quot;]
+    tipo -- アクション --&gt; confirm[&quot;exploration().confirm&quot;]
+    step --&gt; lotta{&quot;トレーナーか野生か&quot;}
+    lotta -- はい --&gt; sessione[&quot;バトルセッション&quot;]
+    lotta -- いいえ --&gt; disegna[&quot;exploration().view で描画&quot;]
+    confirm --&gt; disegna
+    sessione --&gt; disegna
+</pre>
+<h2 id="要点">要点</h2>
+<table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>使うもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>矢印キー</td>
+<td><code>exploration().step(state, houkou)</code></td>
+</tr>
+<tr>
+<td>アクションボタン</td>
+<td><code>exploration().confirm(state)</code></td>
+</tr>
+<tr>
+<td>何を描画するか</td>
+<td><code>exploration().view(player)</code></td>
+</tr>
+<tr>
+<td>始める</td>
+<td><code>newGame("player", "レッド")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>発動するイベント:</strong> ワールド、バトル、場所のもの。開始時に <code>new_game</code></li>
+<li><strong>変えられるもの:</strong> あらゆるルールを<a href="02-events.html">イベント</a>で</li>
+<li><strong>詳細:</strong> <a href="../reference/04-world.html"><code>exploration()</code></a></li>
+</ul>
+<h2 id="探索のための2つの呼び出し">探索のための2つの呼び出し</h2>
+<p><code>exploration()</code> を使えば、移動、ドア、イベント、トレーナー、野生ポケモンを手で組み合わせる必要はありません。</p>
+<p><strong>矢印が押されたとき:</strong></p>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">StepResult</span><span class="w"> </span><span class="n">ippo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">step</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">Direction</span><span class="o">::</span><span class="n">Up</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">outcome</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">StepOutcome</span><span class="o">::</span><span class="n">NeedsMove</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="cm">/* "必要: " + ippo.requiredMove */</span>
+<span class="p">}</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">event</span><span class="p">)</span>
+<span class="w">    </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">textKey</span><span class="p">);</span><span class="w">   </span><span class="c1">// イベントはすでに実行済み</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">trainerId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">batoru</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">battleSessions</span><span class="p">().</span><span class="n">trainer</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="o">*</span><span class="n">ippo</span><span class="p">.</span><span class="n">trainerId</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">wildEncounter</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">batoru</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">battleSessions</span><span class="p">().</span><span class="n">wild</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="n">ippo</span><span class="p">.</span><span class="n">wild</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>(セッションは、バトルが続く間保持しておく必要があります。この例では、あなたのゲームの変数に持たせてください。)</p>
+<p><code>step</code> は、ドアに着くと家に入り、入り口から下に出ると外に出て、イベントを実行し、見つかったかを調べ、遭遇を抽選します。トレーナーについては、バトルは始めず、知らせるだけです。</p>
+<p><strong>アクションボタン:</strong></p>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">ConfirmResult</span><span class="w"> </span><span class="n">akushon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">confirm</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+
+<span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">akushon</span><span class="p">.</span><span class="n">outcome</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">pokelib</span><span class="o">::</span><span class="no">ConfirmOutcome</span><span class="o">::</span><span class="no">Talk</span><span class="p">:</span>
+<span class="w">        </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="n">akushon</span><span class="p">.</span><span class="n">textKey</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">pokelib</span><span class="o">::</span><span class="no">ConfirmOutcome</span><span class="o">::</span><span class="no">Pickup</span><span class="p">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span><span class="w">   </span><span class="c1">// akushon.itemId、akushon.quantity</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">pokelib</span><span class="o">::</span><span class="no">ConfirmOutcome</span><span class="o">::</span><span class="no">PickupToPc</span><span class="p">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span><span class="w">   </span><span class="c1">// バッグがいっぱい: PCに入った</span>
+<span class="w">    </span><span class="c1">// どこにも入らない: 地面に残る</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">pokelib</span><span class="o">::</span><span class="no">ConfirmOutcome</span><span class="o">::</span><span class="no">PickupBagFull</span><span class="p">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">pokelib</span><span class="o">::</span><span class="no">ConfirmOutcome</span><span class="o">::</span><span class="no">Event</span><span class="p">:</span>
+<span class="w">        </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">localization</span><span class="p">().</span><span class="n">text</span><span class="p">(</span><span class="n">akushon</span><span class="p">.</span><span class="n">textKey</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">default</span><span class="o">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span><span class="w">   </span><span class="c1">// ドア、または何もなし</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<h2 id="描画のための1つの呼び出し">描画のための1つの呼び出し</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">WorldView</span><span class="w"> </span><span class="n">byuu</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">view</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">());</span>
+<span class="n">byuu</span><span class="p">.</span><span class="n">tiles</span><span class="p">;</span><span class="w">       </span><span class="c1">// タイルの id。行ごとに: tiles[y * width + x]</span>
+<span class="n">byuu</span><span class="p">.</span><span class="n">buildings</span><span class="p">;</span><span class="w">   </span><span class="c1">// 位置、大きさ、ドア、外観</span>
+<span class="n">byuu</span><span class="p">.</span><span class="n">trainers</span><span class="p">;</span><span class="w">    </span><span class="c1">// 誰がどこを見ているか(talkers と pickups も)</span>
+<span class="n">byuu</span><span class="p">.</span><span class="n">player</span><span class="p">;</span><span class="w">      </span><span class="c1">// 自分の位置</span>
+<span class="n">byuu</span><span class="p">.</span><span class="n">canEnter</span><span class="p">;</span><span class="w">    </span><span class="c1">// と canLeave、canHeal: 画面のヒント用</span>
+</code></pre></div>
+
+<p>建物の内部では <code>byuu.interior</code> が真になり、<code>byuu.roomKind</code> がどんな部屋かを教えます。ビューは写真です。変化があるたびに、もう一度取得してください。</p>
+<h2 id="新しいゲーム">新しいゲーム</h2>
+<p><code>game-&gt;newGame("player", namae)</code> は <code>new_game</code> イベントを実行し、それが <code>config/newgame.json</code> を読みます。</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"party"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"charmander"</span><span class="p">,</span><span class="w"> </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"bag"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"potion"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="nt">"poke_ball"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"money"</span><span class="p">:</span><span class="w"> </span><span class="mi">3000</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"flags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"has_starter"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dawnbrook"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"facing"</span><span class="p">:</span><span class="w"> </span><span class="s2">"down"</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>すべて任意です。<code>map</code> がなければ、ワールドの開始位置から始まります。</p>
+<h2 id="ゲーム全体を小さく">ゲーム全体を、小さく</h2>
+<div class="codehilite"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"pokelib/Services.hpp"</span>
+<span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">pokelib</span><span class="p">;</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">createGameContext</span><span class="p">();</span>
+<span class="w">    </span><span class="n">GameState</span><span class="w"> </span><span class="n">state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">newGame</span><span class="p">(</span><span class="s">"player"</span><span class="p">,</span><span class="w"> </span><span class="s">"レッド"</span><span class="p">);</span>
+<span class="w">    </span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">().</span><span class="n">receivePokemon</span><span class="p">(</span><span class="n">game</span><span class="o">-&gt;</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"charmander"</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">));</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">pairotto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">createAiController</span><span class="p">(</span><span class="n">game</span><span class="o">-&gt;</span><span class="n">battleAis</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"greedy"</span><span class="p">));</span>
+
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">char</span><span class="w"> </span><span class="n">kii</span><span class="p">;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">kii</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">kii</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="sc">'q'</span><span class="p">;)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">const</span><span class="w"> </span><span class="n">Direction</span><span class="w"> </span><span class="n">dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">kii</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'w'</span><span class="w">   </span><span class="o">?</span><span class="w"> </span><span class="n">Direction</span><span class="o">::</span><span class="n">Up</span>
+<span class="w">                              </span><span class="o">:</span><span class="w"> </span><span class="n">kii</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'s'</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">Direction</span><span class="o">::</span><span class="n">Down</span>
+<span class="w">                              </span><span class="o">:</span><span class="w"> </span><span class="n">kii</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'a'</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">Direction</span><span class="o">::</span><span class="n">Left</span>
+<span class="w">                                           </span><span class="o">:</span><span class="w"> </span><span class="n">Direction</span><span class="o">::</span><span class="n">Right</span><span class="p">;</span>
+<span class="w">        </span><span class="n">StepResult</span><span class="w"> </span><span class="n">ippo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">step</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="n">dir</span><span class="p">);</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">optional</span><span class="o">&lt;</span><span class="n">BattleOutcome</span><span class="o">&gt;</span><span class="w"> </span><span class="n">kekka</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">trainerId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">kekka</span><span class="w"> </span><span class="o">=</span>
+<span class="w">                </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">trainerEncounters</span><span class="p">().</span><span class="n">challenge</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="o">*</span><span class="n">ippo</span><span class="p">.</span><span class="n">trainerId</span><span class="p">,</span><span class="w"> </span><span class="o">*</span><span class="n">pairotto</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ippo</span><span class="p">.</span><span class="n">wildEncounter</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">kekka</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">battleEngine</span><span class="p">().</span><span class="n">run</span><span class="p">(</span>
+<span class="w">                </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">wildBattle</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="n">ippo</span><span class="p">.</span><span class="n">wild</span><span class="p">),</span><span class="w"> </span><span class="o">*</span><span class="n">pairotto</span><span class="p">);</span>
+<span class="w">            </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">finishWild</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="o">*</span><span class="n">kekka</span><span class="p">,</span><span class="w"> </span><span class="n">ippo</span><span class="p">.</span><span class="n">wild</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">kekka</span><span class="p">)</span>
+<span class="w">            </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">defeat</span><span class="p">().</span><span class="n">resolve</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">(),</span><span class="w"> </span><span class="o">*</span><span class="n">kekka</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">clock</span><span class="p">().</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">        </span><span class="k">const</span><span class="w"> </span><span class="n">WorldView</span><span class="w"> </span><span class="n">byuu</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">exploration</span><span class="p">().</span><span class="n">view</span><span class="p">(</span><span class="n">state</span><span class="p">.</span><span class="n">player</span><span class="p">());</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">byuu</span><span class="p">.</span><span class="n">mapId</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">' '</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">byuu</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">at</span><span class="p">.</span><span class="n">x</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">','</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">byuu</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">at</span><span class="p">.</span><span class="n">y</span>
+<span class="w">                  </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">save</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="s">"seebu.json"</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>キーボードをあなたの入力に、<code>pairotto</code> をあなたのメニューに、出力をあなたのグラフィックに置き換えてください。構造はそのままです。</p>
+<h2 id="標準ルールを変える">標準ルールを変える</h2>
+<p>ゲームの始まり方、勝ったとき、負けたときに起こること。これらは<a href="02-events.html">イベント</a>です。<code>newGame</code> を呼ぶ<strong>前</strong>に置き換えてください。</p>
+<div class="codehilite"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">"pokelib/events/StandardEvents.hpp"</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">IiburuDeSutaato</span><span class="w"> </span><span class="k">final</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">IGameEvent</span><span class="w"> </span><span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">id</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">NewGameEvent</span><span class="o">::</span><span class="n">kId</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">::</span><span class="n">EventContext</span><span class="o">&amp;</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">c</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">addMoney</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
+<span class="w">        </span><span class="n">c</span><span class="p">.</span><span class="n">player</span><span class="p">.</span><span class="n">receivePokemon</span><span class="p">(</span><span class="n">c</span><span class="p">.</span><span class="n">game</span><span class="p">.</span><span class="n">pokemonFactory</span><span class="p">().</span><span class="n">create</span><span class="p">(</span><span class="s">"eevee"</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">));</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">game</span><span class="o">-&gt;</span><span class="n">events</span><span class="p">().</span><span class="n">replace</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">make_unique</span><span class="o">&lt;</span><span class="n">IiburuDeSutaato</span><span class="o">&gt;</span><span class="p">());</span>
+<span class="n">pokelib</span><span class="o">::</span><span class="n">GameState</span><span class="w"> </span><span class="n">geemu</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">newGame</span><span class="p">(</span><span class="s">"player"</span><span class="p">,</span><span class="w"> </span><span class="s">"レッド"</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="サンプルゲーム">サンプルゲーム</h2>
+<p><code>game_template/</code> は raylib による完成した3Dゲームです。<code>game_template/logic/</code> が Pokélib を使って見せるべきものを準備し、<code>game_template/engine/</code> は描画だけを行います。コピーして使うのによいお手本です。</p>
+<p>例: <code>exploration_example</code>、<code>standard_rules_example</code>、<code>battle_session_example</code>。</p>
+<p>次へ: <a href="13-data-editor.html">13. データエディタ</a></p>
+<div class="pager"><a href="../guide/11-places-and-people.html">← 11. 人、場所、ストーリー</a><a href="../guide/13-data-editor.html">13. データエディタ →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "id": "karate_chop",
+  "type": "fighting",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "criticalStage",
+      "stage": 1
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5. Geschichte und Orte · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../../../en/porting/python/reference/05-story-places.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/05-story-places.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/reference/05-story-places.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/reference/05-story-places.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/reference/05-story-places.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../../../ja/porting/python/reference/05-story-places.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/reference/05-story-places.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../../../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../../../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a class="cur" href="../../../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../reference/04-world.html">4. Welt</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="5-geschichte-und-orte">5. Geschichte und Orte</h1>
+<p><a href="00-index.html">← Referenz</a></p>
+<p>Kapitel des Leitfadens: <a href="../guide/11-places-and-people.html">Personen, Orte und Geschichte</a>.</p>
+<p><strong>Auf dieser Seite</strong></p>
+<table>
+<thead>
+<tr>
+<th>Eintrag</th>
+<th>Wofür</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#storyservice-story">StoryService: <code>story</code></a></td>
+<td>Die Flags der Geschichte</td>
+</tr>
+<tr>
+<td><a href="#questservice-quests">QuestService: <code>quests</code></a></td>
+<td>Aufträge und Belohnungen</td>
+</tr>
+<tr>
+<td><a href="#eventservice-events">EventService: <code>events</code></a></td>
+<td>Registriert, ersetzt und führt Events aus</td>
+</tr>
+<tr>
+<td><a href="#descriptiveeventservice-descriptive_events">DescriptiveEventService: <code>descriptive_events</code></a></td>
+<td>Szenen, die die Welt anhalten</td>
+</tr>
+<tr>
+<td><a href="#shopservice-shops">ShopService: <code>shops</code></a></td>
+<td>Kaufen und verkaufen</td>
+</tr>
+<tr>
+<td><a href="#centerservice-center">CenterService: <code>center</code></a></td>
+<td>Pokémon-Center und PC</td>
+</tr>
+<tr>
+<td><a href="#defeatservice-defeat">DefeatService: <code>defeat</code></a></td>
+<td>Was passiert, wenn du verlierst</td>
+</tr>
+<tr>
+<td><a href="#trainerencounterservice-trainer_encounters">TrainerEncounterService: <code>trainer_encounters</code></a></td>
+<td>Die Trainer auf der Karte</td>
+</tr>
+</tbody>
+</table>
+<h2 id="storyservice-story">StoryService: <code>story</code></h2>
+<h3 id="methoden">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>has</code>, <code>set</code>, <code>clear</code></td>
+<td>ein Flag</td>
+</tr>
+<tr>
+<td><code>satisfied(player, voraussetzungen)</code></td>
+<td>alle wahr; <code>!flag</code> bedeutet „noch nicht“</td>
+</tr>
+<tr>
+<td><code>defeated_flag(trainerId)</code></td>
+<td>der Name des Siegflags</td>
+</tr>
+</tbody>
+</table>
+<p><code>set</code> und <code>clear</code> akzeptieren nur Flags, die in <code>config/world.json</code> deklariert sind. Ein neues Flag führt <code>story_flag_set</code> aus.</p>
+<h3 id="beispiel">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="ow">not</span> <span class="n">game</span><span class="o">.</span><span class="n">story</span><span class="o">.</span><span class="n">satisfied</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="p">{</span><span class="s2">"!hall_of_fame"</span><span class="p">}):</span>
+    <span class="s2">"Du bist der Champion</span><span class="se">\n</span><span class="s2">"</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst">Was du damit tun kannst</h3>
+<p>Gesperrte Wege, verschlossene Türen, Dialoge, die sich ändern.</p>
+<h3 id="ersetzen">Ersetzen</h3>
+<p>Nein.</p>
+<h3 id="von-der-bibliothek-benutzt-in">Von der Bibliothek benutzt in</h3>
+<p>Welt, Interaktionen, Events, Quests, Trainer.</p>
+<h2 id="questservice-quests">QuestService: <code>quests</code></h2>
+<h3 id="methoden_1">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>status(player, id)</code></td>
+<td><code>Unavailable</code>, <code>Available</code>, <code>Active</code>, <code>Completable</code>, <code>Completed</code></td>
+</tr>
+<tr>
+<td><code>objectives(player, id)</code></td>
+<td>die Ziele und ob sie erledigt sind</td>
+</tr>
+<tr>
+<td><code>start</code>, <code>complete</code></td>
+<td>von Hand: prüfen, dann das Event auslösen</td>
+</tr>
+<tr>
+<td><code>mark_started</code>, <code>grant_rewards</code></td>
+<td>reine Aktionen, benutzt von den Events <code>quest_started</code> und <code>quest_completed</code>: markieren die Quest und übergeben die Belohnungen (Geld, Items, Flags)</td>
+</tr>
+<tr>
+<td><code>available</code>, <code>active</code>, <code>completed</code></td>
+<td>Listen</td>
+</tr>
+<tr>
+<td><code>advance(player)</code></td>
+<td>startet und schließt alles ab, was möglich ist</td>
+</tr>
+</tbody>
+</table>
+<p>Er führt <code>quest_started</code> und <code>quest_completed</code> aus. Eine Belohnung, die nicht in den Beutel passt, landet in <code>not_given</code>.</p>
+<h3 id="beispiel_1">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">progress</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">quests</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">quest_id</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">quests</span><span class="o">.</span><span class="n">active</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">objective</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">quests</span><span class="o">.</span><span class="n">objectives</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">quest_id</span><span class="p">):</span>
+        <span class="n">mark</span> <span class="o">=</span> <span class="s2">"[x] "</span> <span class="k">if</span> <span class="n">objective</span><span class="o">.</span><span class="n">done</span> <span class="k">else</span> <span class="s2">"[ ] "</span>
+
+        <span class="nb">print</span><span class="p">(</span><span class="n">mark</span> <span class="o">+</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">objective</span><span class="o">.</span><span class="n">text_key</span><span class="p">))</span>
+</code></pre></div>
+
+<h3 id="was-du-damit-tun-kannst_1">Was du damit tun kannst</h3>
+<p>Questlog, Benachrichtigungen. Ohne <code>advance</code> kannst du sie von Hand von einem NPC annehmen lassen.</p>
+<h3 id="ersetzen_1">Ersetzen</h3>
+<p>Die Quests stehen in <code>quests/*.json</code>. <code>complete</code> prüft, ob es möglich ist, dann übergibt das Event <code>quest_completed</code> die Belohnungen: Ersetze es für andere Belohnungen. Wenn du es ersetzt und die Standardbelohnungen behalten willst, rufe <code>quests.grant_rewards(player, id)</code> auf: Es übergibt die Belohnungen und setzt das Flag <code>quest:&lt;id&gt;:completed</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in_1">Von der Bibliothek benutzt in</h3>
+<p>Keinem. Eine Hülle genügt.</p>
+<h2 id="eventservice-events">EventService: <code>events</code></h2>
+<h3 id="methoden_2">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>add(event)</code></td>
+<td>registriert; Fehler, wenn die Id schon existiert</td>
+</tr>
+<tr>
+<td><code>replace(event)</code></td>
+<td>registriert oder ersetzt</td>
+</tr>
+<tr>
+<td><code>has</code>, <code>missing()</code></td>
+<td><code>missing</code> listet die Events auf, die die Karten benutzen und die nicht registriert sind</td>
+</tr>
+<tr>
+<td><code>run(player, id, subjekt, index)</code> oder <code>run(player, id, EventPayload)</code></td>
+<td>führt aus; Fehler, wenn die Id nicht existiert</td>
+</tr>
+<tr>
+<td><code>on_step</code>, <code>on_interact</code></td>
+<td>welches Karten-Event ausgelöst wird</td>
+</tr>
+<tr>
+<td><code>has_run</code>, <code>text_key</code></td>
+<td>ob es schon passiert ist, und der Textschlüssel</td>
+</tr>
+<tr>
+<td><code>add_observer(funktion)</code>, <code>remove_observer(eintrag)</code></td>
+<td>hört <strong>jedes</strong> Event ab, auch die leeren. Die Funktion bekommt eine <code>EventNotice</code> (<code>id</code>, <code>subject</code>, <code>index</code>, <code>amount</code>) und den Spieler, <strong>nachdem</strong> das Event seinen Teil getan hat. Sie läuft auf dem Thread, der das Event ausgelöst hat</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ersetzen_2">Ersetzen</h3>
+<p><strong>Ein Event ersetzen:</strong> <code>replace</code>. Siehe <a href="07-events.html">Events</a>.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="nb">id</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">missing</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Das Event </span><span class="si">{</span><span class="nb">id</span><span class="si">}</span><span class="s2"> fehlt"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="von-der-bibliothek-benutzt-in_2">Von der Bibliothek benutzt in</h3>
+<p>Fast allen Services. Der Service wird nicht ersetzt, die einzelnen Events schon.</p>
+<h2 id="descriptiveeventservice-descriptive_events">DescriptiveEventService: <code>descriptive_events</code></h2>
+<p>Szenen, die die Welt anhalten, in zwei Schritten.</p>
+<h3 id="methoden_3">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>add(szene)</code></td>
+<td>registriert; lässt sich nicht ersetzen</td>
+</tr>
+<tr>
+<td><code>start(player, id)</code></td>
+<td>ruft <code>prepare</code> auf</td>
+</tr>
+<tr>
+<td><code>execute(player)</code></td>
+<td>ruft <code>run</code> und dann <code>finish</code> auf</td>
+</tr>
+<tr>
+<td><code>then(id)</code>, <code>has_next</code>, <code>start_next</code></td>
+<td>Kette von Szenen</td>
+</tr>
+<tr>
+<td><code>cancel()</code></td>
+<td>bricht alles ab</td>
+</tr>
+<tr>
+<td><code>active</code>, <code>phase</code>, <code>frozen</code>, <code>has_run</code></td>
+<td>Zustand</td>
+</tr>
+</tbody>
+</table>
+<h3 id="beispiel_2">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Einleitung</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">DescriptiveEvent</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"intro"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">add_money</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">descriptive_events</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Einleitung</span><span class="p">())</span>
+<span class="n">game</span><span class="o">.</span><span class="n">descriptive_events</span><span class="o">.</span><span class="n">start</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"intro"</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">descriptive_events</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Zwischen <code>start</code> und <code>execute</code> steht die Welt still: Du zeigst die Szene in Ruhe.</p>
+<h3 id="von-der-bibliothek-benutzt-in_3">Von der Bibliothek benutzt in</h3>
+<p><code>world</code>, um die Bewegung zu sperren.</p>
+<h2 id="shopservice-shops">ShopService: <code>shops</code></h2>
+<h3 id="methoden_4">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shop_here(player)</code></td>
+<td>der Laden des Gebäudes, in dem du bist</td>
+</tr>
+<tr>
+<td><code>sell_price(item)</code></td>
+<td>Verkaufspreis</td>
+</tr>
+<tr>
+<td><code>can_buy</code>, <code>buy</code>, <code>can_sell</code>, <code>sell</code></td>
+<td>geben ein <code>TradeResult</code> zurück</td>
+</tr>
+<tr>
+<td><code>settle_purchase</code>, <code>settle_sale</code></td>
+<td>reine Aktionen: bewegen Geld und Items, ohne Prüfungen und Events</td>
+</tr>
+</tbody>
+</table>
+<p><code>buy</code> und <code>sell</code> prüfen, dann übernehmen die Events <code>shop_bought</code> und <code>shop_sold</code> den Austausch von Geld und Gegenständen, indem sie <code>settle_purchase</code> und <code>settle_sale</code> aufrufen. Ein eigenes Event kann also „die Standardarbeit und dann etwas anderes“ tun, indem es genau diese aufruft.</p>
+<h3 id="beispiel_3">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">shop</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">shops</span><span class="o">.</span><span class="n">shop_here</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">shop</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">shop</span><span class="o">.</span><span class="n">stock</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">item_id</span><span class="p">,</span> <span class="n">entry</span><span class="o">.</span><span class="n">price</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">shops</span><span class="o">.</span><span class="n">buy</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"potion"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">TradeResult</span><span class="o">.</span><span class="n">NOT_ENOUGH_MONEY</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Not enough money"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ersetzen_3">Ersetzen</h3>
+<p>Ware und Preise in <code>shops/*.json</code>, Verkaufsprozentsatz in <code>config/world.json</code>. Den Austausch änderst du, indem du <code>shop_bought</code> und <code>shop_sold</code> ersetzt. Um eine Aktion zu verbieten, benutze die <a href="00-index.html#die-hülle">Hülle</a>.</p>
+<p>Zum Beispiel halber Preis, gespeichert in einem Flag:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Rabatt</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">GameEvent</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"shop_bought"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="n">shop</span> <span class="o">=</span> <span class="n">context</span><span class="o">.</span><span class="n">game</span><span class="o">.</span><span class="n">shops</span><span class="o">.</span><span class="n">shop_here</span><span class="p">(</span><span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">shop</span><span class="p">:</span>
+            <span class="k">return</span>
+
+        <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">shop</span><span class="o">.</span><span class="n">stock</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">entry</span><span class="o">.</span><span class="n">item_id</span> <span class="o">==</span> <span class="n">context</span><span class="o">.</span><span class="n">subject</span><span class="p">:</span>
+                <span class="n">price</span> <span class="o">=</span> <span class="n">entry</span><span class="o">.</span><span class="n">price</span> <span class="o">*</span> <span class="n">context</span><span class="o">.</span><span class="n">amount</span>
+
+                <span class="k">if</span> <span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">has_flag</span><span class="p">(</span><span class="s2">"sale"</span><span class="p">):</span>
+                    <span class="n">price</span> <span class="o">//=</span> <span class="mi">2</span>
+
+                <span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">spend_money</span><span class="p">(</span><span class="n">price</span><span class="p">)</span>
+                <span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">bag</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">context</span><span class="o">.</span><span class="n">subject</span><span class="p">,</span> <span class="n">context</span><span class="o">.</span><span class="n">amount</span><span class="p">)</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">Rabatt</span><span class="p">())</span>
+<span class="n">player</span><span class="o">.</span><span class="n">set_flag</span><span class="p">(</span><span class="s2">"sale"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="von-der-bibliothek-benutzt-in_4">Von der Bibliothek benutzt in</h3>
+<p>Keinem. Eine Hülle genügt.</p>
+<h2 id="centerservice-center">CenterService: <code>center</code></h2>
+<p>Er hat <strong>drei Ebenen</strong> von Methoden, wie jeder Service (<a href="../guide/00-concepts.html#3-die-services-zwei-ebenen">Erklärung</a>).</p>
+<h3 id="methoden_5">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Ebene</th>
+<th>Methoden</th>
+<th>Tun</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prüfungen</td>
+<td><code>can_heal</code>, <code>can_use_pc</code></td>
+<td>sagen, ob du in einem Gebäude mit diesem Service bist</td>
+</tr>
+<tr>
+<td>Einstiegspunkte</td>
+<td><code>heal</code>, <code>open_pc</code>, <code>deposit</code>, <code>withdraw</code></td>
+<td>prüfen und <strong>lösen das Event aus</strong></td>
+</tr>
+<tr>
+<td>reine Aktionen</td>
+<td><code>restore</code>, <code>store</code>, <code>fetch</code>, <code>open_storage</code>, <code>select_box</code></td>
+<td>handeln, ohne Prüfungen und Events</td>
+</tr>
+<tr>
+<td>Lesen</td>
+<td><code>current_box</code>, <code>box_contents</code></td>
+<td>keine Änderung</td>
+</tr>
+<tr>
+<td>Gegenstände</td>
+<td><code>receive_item</code></td>
+<td>legt ein Item in den Beutel oder in den PC</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Einstiegspunkt</th>
+<th>Event</th>
+<th>Aktion, die es ausführt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>heal</code></td>
+<td><code>center_healed</code></td>
+<td><code>restore</code>: heilt das Team und merkt sich das Center</td>
+</tr>
+<tr>
+<td><code>open_pc</code></td>
+<td><code>pc_opened</code></td>
+<td><code>open_storage</code>: wählt die Box mit Platz (die aktuelle, dann die nächste)</td>
+</tr>
+<tr>
+<td><code>deposit(player, teamIndex)</code></td>
+<td><code>pc_deposit</code></td>
+<td><code>store</code>: verschiebt das Pokémon in eine Box</td>
+</tr>
+<tr>
+<td><code>withdraw(player, box, feld)</code></td>
+<td><code>pc_withdraw</code></td>
+<td><code>fetch</code>: verschiebt das Pokémon aus der Box ins Team</td>
+</tr>
+</tbody>
+</table>
+<p><code>receive_item(player, item, menge)</code> gibt eine <code>ItemDestination</code> zurück: <code>Bag</code> (in den Beutel), <code>Pc</code> (in das Lager <code>player.pc_items</code>, weil der Beutel voll war) oder <code>None</code> (passte nirgends hinein). Genau das tut das Event <code>item_found</code>.</p>
+<p>Um den PC zu zeichnen: <code>box_contents(player, box)</code> liefert eine <code>list[PcSlotView]</code> mit <code>slot</code>, <code>species_id</code>, <code>nickname</code> und <code>level</code> jedes belegten Felds; <code>current_box</code> sagt, welche Box offen ist, und <code>select_box</code> wechselt sie (<code>IndexError</code>, wenn sie nicht existiert).</p>
+<h3 id="beispiel_4">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">can_heal</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">heal</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">can_use_pc</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">open_pc</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+    <span class="n">box</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">current_box</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">slot</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">box_contents</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">box</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">slot</span><span class="o">.</span><span class="n">slot</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">slot</span><span class="o">.</span><span class="n">nickname</span><span class="si">}</span><span class="s2"> Lv.</span><span class="si">{</span><span class="n">slot</span><span class="o">.</span><span class="n">level</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">center</span><span class="o">.</span><span class="n">withdraw</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">box</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ersetzen_4">Ersetzen</h3>
+<p><code>heal</code>, <code>deposit</code> und <code>withdraw</code> prüfen den Platz, dann handelt das Event. Ersetze <code>center_healed</code> für eine kostenpflichtige Heilung, <code>pc_deposit</code> oder <code>pc_withdraw</code> für Regeln am PC, <code>pc_opened</code>, um beim Öffnen eine andere Box zu wählen, <code>item_found</code> für ein anderes Schicksal der Gegenstände. In <code>pc_withdraw</code> ist <code>index</code> die Box und <code>amount</code> das Feld. Welche Gebäude heilen, entscheidest du in <code>buildings/*.json</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in_5">Von der Bibliothek benutzt in</h3>
+<p>Erkundung (<code>view().can_heal</code>) und dem Event <code>item_found</code>.</p>
+<h2 id="defeatservice-defeat">DefeatService: <code>defeat</code></h2>
+<p><code>resolve(player, ergebnis)</code> wirkt nur, wenn du verloren hast. <code>handle_defeat(player)</code> wirkt immer. Beide führen das Event <code>defeat</code> aus und sagen, wie viel du verloren hast und wo du bist.</p>
+<h3 id="beispiel_5">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">defeat</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleOutcome</span><span class="o">.</span><span class="n">LOST</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">defeat</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">defeat</span><span class="o">.</span><span class="n">money_lost</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ersetzen_5">Ersetzen</h3>
+<p>Prozentsatz, Maximum und Ziel in <code>config/world.json</code>. Für andere Regeln ersetze das Event <code>defeat</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in_6">Von der Bibliothek benutzt in</h3>
+<p>Keinem. Eine Hülle genügt.</p>
+<h2 id="trainerencounterservice-trainer_encounters">TrainerEncounterService: <code>trainer_encounters</code></h2>
+<h3 id="methoden_6">Methoden</h3>
+<table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>spotter(player)</code></td>
+<td>wer dich sieht</td>
+</tr>
+<tr>
+<td><code>is_active</code>, <code>defeated</code>, <code>can_challenge</code></td>
+<td>Zustand</td>
+</tr>
+<tr>
+<td><code>challenge(player, id, controller, observer)</code></td>
+<td>Kampf, mit <code>trainer_challenged</code> und <code>victory</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="beispiel_6">Beispiel</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">automatic</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_ais</span><span class="o">.</span><span class="n">create_controller</span><span class="p">(</span><span class="s2">"greedy"</span><span class="p">)</span>
+<span class="nb">id</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_encounters</span><span class="o">.</span><span class="n">spotter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+<span class="k">if</span> <span class="nb">id</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">trainer_encounters</span><span class="o">.</span><span class="n">challenge</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="nb">id</span><span class="p">,</span> <span class="n">automatic</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ersetzen_6">Ersetzen</h3>
+<p>Position, Sicht, Orden und Flags stehen in der Karte. Um zu ändern, was nach dem Sieg passiert, ersetze <code>victory</code>.</p>
+<h3 id="von-der-bibliothek-benutzt-in_7">Von der Bibliothek benutzt in</h3>
+<p>Erkundung und Kampfsitzungen.</p>
+<div class="pager"><a href="../../../porting/python/reference/04-world.html">← 4. Welt</a><a href="../../../porting/python/reference/06-models.html">6. Modelle →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

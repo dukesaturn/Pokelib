@@ -1,0 +1,10 @@
+{
+  "id": "future_sight",
+  "type": "psychic",
+  "category": "special",
+  "power": 120,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

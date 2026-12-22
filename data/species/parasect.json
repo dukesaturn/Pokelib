@@ -1,0 +1,91 @@
+{
+  "id": "parasect",
+  "dex": 47,
+  "malePercent": 50.0,
+  "abilities": [
+    "effect_spore",
+    "dry_skin"
+  ],
+  "hiddenAbilities": [
+    "damp"
+  ],
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "heightDm": 10,
+  "weightHg": 295,
+  "eggGroups": [
+    "bug",
+    "plant"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 60,
+    "attack": 95,
+    "defense": 80,
+    "spAttack": 60,
+    "spDefense": 80,
+    "speed": 30
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 142,
+  "catchRate": 75,
+  "evYield": {
+    "attack": 2,
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "stun_spore"
+    },
+    {
+      "level": 1,
+      "move": "poison_powder"
+    },
+    {
+      "level": 7,
+      "move": "stun_spore"
+    },
+    {
+      "level": 13,
+      "move": "poison_powder"
+    },
+    {
+      "level": 19,
+      "move": "leech_life"
+    },
+    {
+      "level": 27,
+      "move": "spore"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    },
+    {
+      "level": 43,
+      "move": "growth"
+    },
+    {
+      "level": 51,
+      "move": "giga_drain"
+    },
+    {
+      "level": 59,
+      "move": "aromatherapy"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "rock_smash",
+    "solar_beam",
+    "toxic"
+  ]
+}

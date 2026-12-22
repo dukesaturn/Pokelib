@@ -1,0 +1,16 @@
+{
+  "id": "hypnosis",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 60,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "sleep",
+      "chance": 100
+    }
+  ]
+}

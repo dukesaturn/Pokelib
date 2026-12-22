@@ -1,0 +1,70 @@
+{
+  "id": "eevee",
+  "dex": 133,
+  "malePercent": 87.5,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 3,
+  "weightHg": 65,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 55,
+    "attack": 55,
+    "defense": 50,
+    "spAttack": 45,
+    "spDefense": 65,
+    "speed": 55
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 45,
+  "evYield": {
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 8,
+      "move": "quick_attack"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 36,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "vaporeon",
+      "item": "water_stone"
+    },
+    {
+      "to": "jolteon",
+      "item": "thunder_stone"
+    },
+    {
+      "to": "flareon",
+      "item": "fire_stone"
+    }
+  ]
+}

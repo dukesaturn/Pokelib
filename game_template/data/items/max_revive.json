@@ -1,0 +1,11 @@
+{
+  "id": "max_revive",
+  "category": "medicine",
+  "price": 4000,
+  "effects": [
+    {
+      "type": "revive",
+      "percent": 100
+    }
+  ]
+}

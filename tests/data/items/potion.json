@@ -1,0 +1,11 @@
+{
+  "id": "potion",
+  "category": "medicine",
+  "price": 200,
+  "effects": [
+    {
+      "type": "healHp",
+      "amount": 20
+    }
+  ]
+}

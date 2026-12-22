@@ -1,0 +1,10 @@
+{
+  "id": "shadow_punch",
+  "type": "ghost",
+  "category": "physical",
+  "power": 60,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

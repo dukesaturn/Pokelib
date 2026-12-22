@@ -1,0 +1,101 @@
+{
+  "id": "sandshrew",
+  "dex": 27,
+  "malePercent": 50.0,
+  "abilities": [
+    "sand_veil"
+  ],
+  "hiddenAbilities": [
+    "sand_rush"
+  ],
+  "types": [
+    "ground"
+  ],
+  "heightDm": 6,
+  "weightHg": 120,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 75,
+    "defense": 85,
+    "spAttack": 20,
+    "spDefense": 30,
+    "speed": 40
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 60,
+  "catchRate": 255,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 6,
+      "move": "defense_curl"
+    },
+    {
+      "level": 11,
+      "move": "sand_attack"
+    },
+    {
+      "level": 17,
+      "move": "poison_sting"
+    },
+    {
+      "level": 23,
+      "move": "slash"
+    },
+    {
+      "level": 30,
+      "move": "swift"
+    },
+    {
+      "level": 37,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 45,
+      "move": "sand_tomb"
+    },
+    {
+      "level": 53,
+      "move": "sandstorm"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "sandslash",
+      "level": 22
+    }
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 8
+    },
+    {
+      "map": "snow_valley",
+      "kind": "grass",
+      "minLevel": 8,
+      "maxLevel": 11,
+      "weight": 30
+    }
+  ]
+}

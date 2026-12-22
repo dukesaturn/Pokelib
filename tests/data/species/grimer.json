@@ -1,0 +1,92 @@
+{
+  "id": "grimer",
+  "dex": 88,
+  "malePercent": 50.0,
+  "abilities": [
+    "stench",
+    "sticky_hold"
+  ],
+  "hiddenAbilities": [
+    "poison_touch"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 9,
+  "weightHg": 300,
+  "eggGroups": [
+    "indeterminate"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 80,
+    "attack": 80,
+    "defense": 50,
+    "spAttack": 40,
+    "spDefense": 50,
+    "speed": 25
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 65,
+  "catchRate": 190,
+  "evYield": {
+    "hp": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_gas"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 13,
+      "move": "sludge"
+    },
+    {
+      "level": 19,
+      "move": "minimize"
+    },
+    {
+      "level": 26,
+      "move": "screech"
+    },
+    {
+      "level": 34,
+      "move": "acid_armor"
+    },
+    {
+      "level": 43,
+      "move": "sludge_bomb"
+    },
+    {
+      "level": 53,
+      "move": "memento"
+    }
+  ],
+  "machines": [
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "muk",
+      "level": 38
+    }
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    }
+  ]
+}

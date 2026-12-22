@@ -1,0 +1,49 @@
+{
+  "id": "leader_flora",
+  "nameKey": "trainer.name.leader_flora",
+  "class": "gym_leader",
+  "gender": "female",
+  "ai": "smart",
+  "reward": 2500,
+  "obedienceLevel": 50,
+  "party": [
+    {
+      "species": "ivysaur",
+      "level": 35,
+      "moves": [
+        "vine_whip",
+        "razor_leaf",
+        "sleep_powder",
+        "poison_powder"
+      ]
+    },
+    {
+      "species": "vileplume",
+      "level": 36,
+      "moves": [
+        "giga_drain",
+        "sleep_powder",
+        "stun_spore",
+        "solar_beam"
+      ]
+    },
+    {
+      "species": "venusaur",
+      "level": 40,
+      "moves": [
+        "solar_beam",
+        "razor_leaf",
+        "sleep_powder",
+        "sludge_bomb"
+      ]
+    }
+  ],
+  "bag": {
+    "hyper_potion": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_flora.intro",
+    "defeat": "trainer.dialogue.leader_flora.defeat",
+    "victory": "trainer.dialogue.leader_flora.victory"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "psychic",
+  "type": "psychic",
+  "category": "special",
+  "power": 90,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "spDefense",
+      "stages": -1,
+      "chance": 10
+    }
+  ]
+}

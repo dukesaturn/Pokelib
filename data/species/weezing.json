@@ -1,0 +1,91 @@
+{
+  "id": "weezing",
+  "dex": 110,
+  "malePercent": 50.0,
+  "abilities": [
+    "levitate",
+    "neutralizing_gas"
+  ],
+  "hiddenAbilities": [
+    "stench"
+  ],
+  "types": [
+    "poison"
+  ],
+  "heightDm": 12,
+  "weightHg": 95,
+  "eggGroups": [
+    "indeterminate"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 120,
+    "spAttack": 85,
+    "spDefense": 70,
+    "speed": 60
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 172,
+  "catchRate": 60,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_gas"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "self_destruct"
+    },
+    {
+      "level": 9,
+      "move": "smog"
+    },
+    {
+      "level": 17,
+      "move": "self_destruct"
+    },
+    {
+      "level": 21,
+      "move": "sludge"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 33,
+      "move": "haze"
+    },
+    {
+      "level": 44,
+      "move": "explosion"
+    },
+    {
+      "level": 51,
+      "move": "destiny_bond"
+    },
+    {
+      "level": 58,
+      "move": "memento"
+    }
+  ],
+  "machines": [
+    "flash",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hypno",
+  "dex": 97,
+  "malePercent": 50.0,
+  "abilities": [
+    "insomnia",
+    "forewarn"
+  ],
+  "hiddenAbilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 16,
+  "weightHg": 756,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 85,
+    "attack": 73,
+    "defense": 70,
+    "spAttack": 73,
+    "spDefense": 115,
+    "speed": 67
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 169,
+  "catchRate": 75,
+  "evYield": {
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "headbutt"
+    },
+    {
+      "level": 21,
+      "move": "poison_gas"
+    },
+    {
+      "level": 29,
+      "move": "meditate"
+    },
+    {
+      "level": 35,
+      "move": "psychic"
+    },
+    {
+      "level": 49,
+      "move": "swagger"
+    },
+    {
+      "level": 57,
+      "move": "future_sight"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ]
+}

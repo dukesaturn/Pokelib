@@ -1,0 +1,16 @@
+{
+  "id": "spark",
+  "type": "electric",
+  "category": "physical",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 30
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "soft_boiled",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 5,
+  "priority": 0,
+  "target": "self",
+  "effects": [
+    {
+      "type": "heal",
+      "percent": 50
+    }
+  ]
+}

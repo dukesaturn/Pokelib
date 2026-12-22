@@ -1,0 +1,11 @@
+{
+  "id": "endure",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 10,
+  "priority": 4,
+  "target": "self",
+  "effects": []
+}

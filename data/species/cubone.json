@@ -1,0 +1,98 @@
+{
+  "id": "cubone",
+  "dex": 104,
+  "malePercent": 50.0,
+  "abilities": [
+    "rock_head",
+    "lightning_rod"
+  ],
+  "hiddenAbilities": [
+    "battle_armor"
+  ],
+  "types": [
+    "ground"
+  ],
+  "heightDm": 4,
+  "weightHg": 65,
+  "eggGroups": [
+    "monster"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 50,
+    "defense": 95,
+    "spAttack": 40,
+    "spDefense": 50,
+    "speed": 35
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 64,
+  "catchRate": 190,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "tail_whip"
+    },
+    {
+      "level": 9,
+      "move": "bone_club"
+    },
+    {
+      "level": 13,
+      "move": "headbutt"
+    },
+    {
+      "level": 17,
+      "move": "leer"
+    },
+    {
+      "level": 21,
+      "move": "focus_energy"
+    },
+    {
+      "level": 25,
+      "move": "bonemerang"
+    },
+    {
+      "level": 29,
+      "move": "rage"
+    },
+    {
+      "level": 33,
+      "move": "false_swipe"
+    },
+    {
+      "level": 37,
+      "move": "thrash"
+    },
+    {
+      "level": 41,
+      "move": "bone_rush"
+    },
+    {
+      "level": 45,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "marowak",
+      "level": 28
+    }
+  ]
+}

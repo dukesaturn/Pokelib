@@ -1,0 +1,33 @@
+{
+  "id": "player_house_inside",
+  "nameKey": "building.name.player_house",
+  "width": 12,
+  "height": 8,
+  "rows": [
+    "WWWWWWWWWWWW",
+    "W_WWW______W",
+    "W_WWW______W",
+    "W_______WW_W",
+    "W_______WW_W",
+    "W__________W",
+    "W__________W",
+    "WWWWWWWWWWWW"
+  ],
+  "talkers": [
+    {
+      "id": "mom",
+      "text": "talk.home.mom",
+      "x": 6,
+      "y": 3
+    }
+  ],
+  "pickups": [
+    {
+      "id": "snack",
+      "item": "potion",
+      "quantity": 2,
+      "x": 10,
+      "y": 1
+    }
+  ]
+}

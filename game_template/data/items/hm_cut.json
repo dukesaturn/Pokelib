@@ -1,0 +1,11 @@
+{
+  "id": "hm_cut",
+  "category": "hiddenMachine",
+  "price": 0,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "cut"
+    }
+  ]
+}

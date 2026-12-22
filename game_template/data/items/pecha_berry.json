@@ -1,0 +1,15 @@
+{
+  "id": "pecha_berry",
+  "category": "berry",
+  "price": 100,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "poison"
+    }
+  ],
+  "held": {
+    "trigger": "status",
+    "consume": true
+  }
+}

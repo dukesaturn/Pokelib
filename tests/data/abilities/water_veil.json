@@ -1,0 +1,11 @@
+{
+  "id": "water_veil",
+  "effects": [
+    {
+      "type": "statusImmunity",
+      "statuses": [
+        "burn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "illuminate",
+  "effects": [
+    {
+      "type": "encounterRate",
+      "percent": 200
+    }
+  ]
+}

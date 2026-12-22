@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9. O seu conteúdo · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇵🇹 Português</summary><ul><li><a href="../../en/guide/09-your-content.html">🇬🇧 English</a></li><li><a href="../../it/guide/09-your-content.html">🇮🇹 Italiano</a></li><li><a href="../../fr/guide/09-your-content.html">🇫🇷 Français</a></li><li><a href="../../es/guide/09-your-content.html">🇪🇸 Español</a></li><li><strong>🇵🇹 Português</strong></li><li><a href="../../de/guide/09-your-content.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/09-your-content.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/09-your-content.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentação do Pokélib</a></li>
+<li><a href="../01-architecture.html">Arquitetura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a class="cur" href="../guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../guide/10-world.html">10. O mundo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentação do Pokélib para Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: serviços</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelos</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dados, valores e enums</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: exemplos e testes</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. O mundo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Referência</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Referência</a></li>
+<li><a href="../reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="9-o-seu-conteúdo">9. O seu conteúdo</h1>
+<p><a href="../../it/guide/09-your-content.html">Italiano</a> · <a href="../../en/guide/09-your-content.html">English</a> · <a href="../../fr/guide/09-your-content.html">Français</a> · <a href="../../es/guide/09-your-content.html">Español</a> · <a href="../../de/guide/09-your-content.html">Deutsch</a> · <a href="../../ja/guide/09-your-content.html">日本語</a> · <a href="../../zh/guide/09-your-content.html">简体中文</a></p>
+<p>Espécies, golpes, mapas, missões: são todos arquivos JSON (só os <a href="11-places-and-people.html#eventos">eventos</a> são código). <strong>Um jogo novo é em grande parte uma pasta <code>data/</code> nova.</strong> Se você prefere formulários a texto, use o <a href="13-data-editor.html">editor</a>.</p>
+<blockquote>
+<p><strong>O que há nos dados padrão.</strong> A pasta <code>data/</code> é a base de partida: as 151 espécies, todos os golpes (293), as habilidades, os itens, os tipos, as naturezas, as curvas e as regras. <strong>Não há nenhum conteúdo de jogo</strong>: nada de missões, treinadores, lojas, prédios, encontros nem iniciais, e um único mapa vazio <code>start</code> (o carregamento exige um mapa de partida). Mapas, cidades, lojas e iniciais você cria, à mão ou com o editor. Os exemplos deste guia que mencionam <code>route_1</code>, Flint, a Liga ou <code>marlow</code> vêm do mundo de teste em <code>tests/data/</code> (usado também pelos exemplos executáveis).</p>
+</blockquote>
+<h2 id="em-resumo">Em resumo</h2>
+<table>
+<thead>
+<tr>
+<th>Quero...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>usar os seus dados</td>
+<td><code>options.dataOverrideDirectory = "meu_jogo/data"</code></td>
+</tr>
+<tr>
+<td>ler uma espécie</td>
+<td><code>data().species("pikachu")</code></td>
+</tr>
+<tr>
+<td>buscar sem erros</td>
+<td><code>data().findMove("ember")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventos que disparam:</strong> nenhum</li>
+<li><strong>Você pode mudar:</strong> tudo o que está em <code>data/</code></li>
+<li><strong>Todos os detalhes:</strong> <a href="../reference/01-context-data.html"><code>data()</code></a>, <a href="../reference/06-models.html">dados de jogo</a></li>
+</ul>
+<h2 id="como-começar">Como começar</h2>
+<ol>
+<li>Copie <code>data/</code> para <code>meu_jogo/data/</code>.</li>
+<li>Diga à biblioteca para usá-la:</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="n">pokelib</span><span class="o">::</span><span class="n">GameOptions</span><span class="w"> </span><span class="n">options</span><span class="p">;</span>
+<span class="n">options</span><span class="p">.</span><span class="n">dataOverrideDirectory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"meu_jogo/data"</span><span class="p">;</span>
+<span class="k">auto</span><span class="w"> </span><span class="n">game</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">createGameContext</span><span class="p">(</span><span class="n">options</span><span class="p">);</span>
+</code></pre></div>
+
+<p>Os dados de exemplo estão embutidos na biblioteca; a sua pasta os <strong>sobrescreve arquivo por arquivo</strong>. Basta manter o que você altera ou acrescenta.</p>
+<div class="codehilite"><pre><span></span><code>data/
+  config/     regras gerais, tipos, mundo, novo jogo
+  species/    abilities/   moves/   items/
+  trainers/   shops/       maps/    buildings/
+  quests/     locales/
+</code></pre></div>
+
+<p>Os ids são em minúsculas com sublinhados (<code>thunder_stone</code>). As estatísticas se chamam <code>hp</code>, <code>attack</code>, <code>defense</code>, <code>spAttack</code>, <code>spDefense</code>, <code>speed</code>.</p>
+<h2 id="ler-os-dados-a-partir-do-jogo">Ler os dados a partir do jogo</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">dados</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">();</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">especie</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">dados</span><span class="p">.</span><span class="n">allSpecies</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="cm">/* a sua tela da Pokédex */</span>
+<span class="p">}</span>
+<span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">MoveData</span><span class="o">&amp;</span><span class="w"> </span><span class="n">golpe</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dados</span><span class="p">.</span><span class="n">move</span><span class="p">(</span><span class="s">"ember"</span><span class="p">);</span><span class="w">   </span><span class="c1">// DataError se não existir</span>
+<span class="c1">// ou pergunte antes</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dados</span><span class="p">.</span><span class="n">findSpecies</span><span class="p">(</span><span class="s">"mew"</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">s</span><span class="o">-&gt;</span><span class="n">get</span><span class="p">();</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Funciona da mesma forma para itens, habilidades, treinadores, mapas, prédios, lojas, missões, naturezas e tipos.</p>
+<h2 id="espécies">Espécies</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pikachu"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"dex"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"types"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"electric"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"malePercent"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"abilities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"static"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"baseStats"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"hp"</span><span class="p">:</span><span class="w"> </span><span class="mi">35</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"attack"</span><span class="p">:</span><span class="w"> </span><span class="mi">55</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"defense"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spAttack"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"spDefense"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">90</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"growthRate"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medium_fast"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"baseExperience"</span><span class="p">:</span><span class="w"> </span><span class="mi">112</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"catchRate"</span><span class="p">:</span><span class="w"> </span><span class="mi">190</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"evYield"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"learnset"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_shock"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"machines"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"thunderbolt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"flash"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"evolutions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"raichu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thunder_stone"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"encounters"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"minLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"maxLevel"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"timeOfDay"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"dawn"</span><span class="p">,</span><span class="w"> </span><span class="s2">"day"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li>Um ou dois tipos. <code>"genderless": true</code> no lugar de <code>malePercent</code> para quem não tem sexo.</li>
+<li>Opcionais: <code>hiddenAbilities</code>, <code>heightDm</code>, <code>weightHg</code>, <code>eggGroups</code> (sem ele, nada de ovos), <code>hatchSteps</code>.</li>
+<li><code>encounters</code> diz <a href="10-world.html#selvagens">onde se encontra</a>; sem <code>timeOfDay</code>, vale sempre.</li>
+<li><code>learnset</code> são os golpes que se aprendem <strong>subindo de nível</strong>.</li>
+<li><code>machines</code> são os golpes que se aprendem com uma <strong>TM ou HM</strong>: a lista dos ids dos golpes. Opcional: sem ela, a espécie não pode aprender nenhum golpe por máquina. Cada golpe precisa existir, precisa haver pelo menos uma TM ou HM que o ensine, e não pode haver repetições. Uma TM não pode ser usada em um Pokémon cuja espécie não a liste (<code>itemService().canUse</code> responde <code>false</code>).</li>
+<li>As duas listas são separadas de propósito: um golpe pode ser aprendido por TM sem aparecer no <code>learnset</code>, e vice-versa. Para perguntar a um Pokémon se ele pode aprender um golpe por máquina, use <code>pokemon.canLearnByMachine("thunderbolt")</code>.</li>
+</ul>
+<p>Uma evolução tem um único gatilho:</p>
+<table>
+<thead>
+<tr>
+<th>Gatilho</th>
+<th>JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nível</td>
+<td><code>"level": 16</code></td>
+</tr>
+<tr>
+<td>item</td>
+<td><code>"item": "fire_stone"</code></td>
+</tr>
+<tr>
+<td>afeto</td>
+<td><code>"friendship": 220</code>, com <code>"period": "night"</code> opcional</td>
+</tr>
+<tr>
+<td>troca</td>
+<td><code>"trade": true</code>, com <code>"heldItem"</code> opcional</td>
+</tr>
+</tbody>
+</table>
+<h3 id="formas-em-batalha">Formas em batalha</h3>
+<div class="codehilite"><pre><span></span><code><span class="nt">"battleForms"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"castform_sunny"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"trigger"</span><span class="p">:</span><span class="w"> </span><span class="s2">"weather"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"weather"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sun"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p><code>trigger</code> pode ser <code>weather</code>, <code>heldItem</code> (com <code>item</code>, como uma megaevolução) ou <code>hpBelow</code> (com <code>percent</code>). A forma é uma espécie à parte com <code>"formOf": "castform"</code> e o mesmo número da Pokédex. No fim da batalha ela desaparece.</p>
+<h2 id="golpes">Golpes</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ember"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fire"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"special"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"power"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"accuracy"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"pp"</span><span class="p">:</span><span class="w"> </span><span class="mi">25</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"inflictStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"burn"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code> é <code>physical</code>, <code>special</code> ou <code>status</code>. <code>accuracy</code> 0 quer dizer que nunca erra. <code>target</code> é <code>selected</code> (normal), <code>self</code>, <code>allOpponents</code> ou <code>allOthers</code>. <code>"hm": true</code> o torna um golpe de HM. <code>"typeless": true</code> ignora os tipos.</p>
+<p>Um golpe novo se constrói <strong>combinando efeitos</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Efeito</th>
+<th>Campos</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>inflictStatus</code></td>
+<td><code>status</code>, <code>chance</code>, <code>target</code></td>
+<td>dá um status</td>
+</tr>
+<tr>
+<td><code>statStage</code></td>
+<td><code>stat</code>, <code>stages</code>, <code>chance</code>, <code>target</code></td>
+<td>aumenta ou reduz uma estatística</td>
+</tr>
+<tr>
+<td><code>inflictConfusion</code></td>
+<td><code>chance</code>, <code>target</code></td>
+<td>confunde</td>
+</tr>
+<tr>
+<td><code>infatuate</code></td>
+<td><code>chance</code></td>
+<td>apaixona</td>
+</tr>
+<tr>
+<td><code>flinch</code></td>
+<td><code>chance</code></td>
+<td>faz hesitar</td>
+</tr>
+<tr>
+<td><code>multiHit</code></td>
+<td><code>min</code>, <code>max</code></td>
+<td>acerta várias vezes</td>
+</tr>
+<tr>
+<td><code>criticalStage</code></td>
+<td><code>stage</code></td>
+<td>mais acertos críticos</td>
+</tr>
+<tr>
+<td><code>fixedDamage</code></td>
+<td><code>amount</code> ou <code>level: true</code></td>
+<td>dano fixo</td>
+</tr>
+<tr>
+<td><code>ohko</code></td>
+<td></td>
+<td>nocaute em um golpe</td>
+</tr>
+<tr>
+<td><code>drain</code></td>
+<td><code>percent</code></td>
+<td>recupera parte do dano</td>
+</tr>
+<tr>
+<td><code>recoil</code></td>
+<td><code>percent</code></td>
+<td>recuo sobre o dano</td>
+</tr>
+<tr>
+<td><code>recoilMaxHp</code></td>
+<td><code>percent</code></td>
+<td>recuo sobre os HP máximos</td>
+</tr>
+<tr>
+<td><code>heal</code></td>
+<td><code>percent</code></td>
+<td>cura a si mesmo</td>
+</tr>
+<tr>
+<td><code>protect</code></td>
+<td></td>
+<td>se protege (com <code>priority</code> 4, <code>target</code> <code>self</code>)</td>
+</tr>
+<tr>
+<td><code>screen</code></td>
+<td><code>category</code>, <code>turns</code>, <code>multiplier</code></td>
+<td>Reflect, Light Screen</td>
+</tr>
+<tr>
+<td><code>charge</code></td>
+<td><code>skipWeather</code></td>
+<td>um turno de carga</td>
+</tr>
+<tr>
+<td><code>trap</code></td>
+<td><code>minTurns</code>, <code>maxTurns</code></td>
+<td>prende</td>
+</tr>
+<tr>
+<td><code>switchOut</code></td>
+<td></td>
+<td>depois do golpe, troca de Pokémon</td>
+</tr>
+<tr>
+<td><code>setWeather</code></td>
+<td><code>weather</code></td>
+<td>muda o clima</td>
+</tr>
+<tr>
+<td><code>setTerrain</code></td>
+<td><code>terrain</code></td>
+<td>muda o terreno</td>
+</tr>
+<tr>
+<td><code>transform</code></td>
+<td></td>
+<td>vira uma cópia do alvo</td>
+</tr>
+<tr>
+<td><code>copyMove</code></td>
+<td><code>pp</code></td>
+<td>aprende na hora o último golpe do alvo</td>
+</tr>
+<tr>
+<td><code>callMove</code></td>
+<td><code>source</code>: <code>target</code> ou <code>anyone</code></td>
+<td>repete o último golpe usado</td>
+</tr>
+</tbody>
+</table>
+<p><code>target</code> dentro de um efeito é <code>target</code> ou <code>self</code>. <code>chance</code> omitida vale 100.</p>
+<p>Um comportamento que ainda não existe exige um novo handler em C++ (<code>src/impl/battle/MoveEffects.cpp</code>); depois, qualquer golpe pode usá-lo pelo JSON.</p>
+<h2 id="habilidades">Habilidades</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"static"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"contactStatus"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"paralysis"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th>Efeito</th>
+<th>Campos</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>typeImmunity</code></td>
+<td><code>moveType</code></td>
+<td>Levitate</td>
+</tr>
+<tr>
+<td><code>lowHpBoost</code></td>
+<td><code>moveType</code>, <code>hpBelowPercent</code>, <code>multiplier</code></td>
+<td>Blaze</td>
+</tr>
+<tr>
+<td><code>contactStatus</code></td>
+<td><code>status</code>, <code>chance</code></td>
+<td>Static</td>
+</tr>
+<tr>
+<td><code>statusImmunity</code></td>
+<td><code>statuses</code></td>
+<td>Immunity</td>
+</tr>
+<tr>
+<td><code>entryStatStage</code></td>
+<td><code>stat</code>, <code>stages</code></td>
+<td>Intimidate</td>
+</tr>
+<tr>
+<td><code>reflectStatus</code></td>
+<td></td>
+<td>Synchronize</td>
+</tr>
+<tr>
+<td><code>encounterRate</code></td>
+<td><code>percent</code></td>
+<td>Stench (50), Illuminate (200)</td>
+</tr>
+</tbody>
+</table>
+<p><code>effects</code> pode ser vazio. São necessários <code>ability.&lt;id&gt;</code> e <code>ability_description.&lt;id&gt;</code> em cada idioma.</p>
+<h2 id="itens">Itens</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medicine"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"price"</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"healHp"</span><span class="p">,</span><span class="w"> </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>category</code>: <code>medicine</code>, <code>ball</code>, <code>machine</code>, <code>hiddenMachine</code>, <code>evolution</code>, <code>battle</code>, <code>berry</code>, <code>key</code>, <code>misc</code>. <code>price</code> 0 = não se vende. <code>maxStack</code> opcional.</p>
+<p>Efeitos: <code>healHp</code> (<code>amount</code> ou <code>full: true</code>), <code>cureStatus</code> (<code>status</code>, ou nada para todos), <code>revive</code> (<code>percent</code>), <code>restorePp</code> (<code>amount</code>, <code>allMoves</code>), <code>gainLevels</code> (<code>levels</code>), <code>addEv</code> (<code>stat</code>, <code>amount</code>, <code>limit</code>), <code>raisePp</code> (<code>percent</code>, <code>maxUps</code>), <code>evolve</code>, <code>teachMove</code> (<code>move</code>), <code>catch</code> (<code>multiplier</code> ou <code>guaranteed</code>).</p>
+<p>Vara e repelente são itens com uma chave a mais:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"rod"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"encounter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fishing_old"</span><span class="p">,</span><span class="w"> </span><span class="nt">"biteChance"</span><span class="p">:</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">"repel"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"steps"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+
+<p>Um item <strong>segurado</strong> tem um objeto <code>held</code>:</p>
+<table>
+<thead>
+<tr>
+<th><code>held</code></th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 50, "consume": true }</code></td>
+<td>usa os seus <code>effects</code> quando os HP caem</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "status", "consume": true }</code></td>
+<td>usa os seus <code>effects</code> quando chega um status</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "hpBelow", "percent": 25, "consume": true, "stageBoost": { "stat": "attack", "stages": 1 } }</code></td>
+<td>aumenta uma estatística</td>
+</tr>
+<tr>
+<td><code>{ "trigger": "endOfTurn", "healPercent": 6 }</code></td>
+<td>cura no fim do turno</td>
+</tr>
+<tr>
+<td><code>{ "boost": { "type": "fire", "multiplier": 1.2 } }</code></td>
+<td>fortalece um tipo</td>
+</tr>
+<tr>
+<td><code>{ "categoryBoost": { "category": "physical", "multiplier": 1.5 } }</code></td>
+<td>fortalece os golpes físicos ou especiais</td>
+</tr>
+<tr>
+<td><code>{ "damageMultiplier": 1.3, "recoilPercent": 10 }</code></td>
+<td>mais dano, mas com recuo</td>
+</tr>
+<tr>
+<td><code>{ "contactDamagePercent": 17 }</code></td>
+<td>fere quem o toca</td>
+</tr>
+<tr>
+<td><code>{ "surviveAtFull": true }</code></td>
+<td>resiste a um golpe com HP cheios</td>
+</tr>
+<tr>
+<td><code>{ "shareExperience": 50 }</code></td>
+<td>experiência mesmo sem lutar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="treinadores">Treinadores</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.name.rival_blue"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"class"</span><span class="p">:</span><span class="w"> </span><span class="s2">"rival"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"gender"</span><span class="p">:</span><span class="w"> </span><span class="s2">"male"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"ai"</span><span class="p">:</span><span class="w"> </span><span class="s2">"smart"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"reward"</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"party"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pidgeotto"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nature"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jolly"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"nickname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Asa"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"bag"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"potion"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"dialogue"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"intro"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trainer.dialogue.rival_blue.intro"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Cada membro da equipe aceita <code>species</code>, <code>level</code>, <code>nature</code>, <code>ivs</code>, <code>nickname</code>, <code>moves</code>, <code>ability</code>, <code>gender</code>, <code>heldItem</code>. <code>activePerSide: 2</code> torna a batalha dele em dupla. Um líder de ginásio ou o campeão também tem <code>"obedienceLevel": 20</code>: o nível até o qual os Pokémon obedecem quando o jogador obtém a insígnia dele (de 1 a <code>maxLevel</code>).</p>
+<h2 id="mapas-prédios-lojas-missões">Mapas, prédios, lojas, missões</h2>
+<p>São explicados onde são usados: <a href="10-world.html">mapas e prédios</a>, <a href="11-places-and-people.html#lojas">lojas</a>, <a href="11-places-and-people.html#missões">missões</a>, <a href="12-game-loop.html#o-novo-jogo">novo jogo</a>.</p>
+<h2 id="a-pasta-config">A pasta config</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Contém</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>types.json</code></td>
+<td>os tipos e as eficácias: <code>"fire": { "grass": 2, "water": 0.5 }</code>; o que falta vale 1, 0 é imunidade</td>
+</tr>
+<tr>
+<td><code>natures.json</code></td>
+<td><code>{ "id": "adamant", "increase": "attack", "decrease": "spAttack" }</code></td>
+</tr>
+<tr>
+<td><code>growth_rates.json</code></td>
+<td>a experiência total exigida para cada nível</td>
+</tr>
+<tr>
+<td><code>game.json</code></td>
+<td>equipe, golpes, boxes, pilhas, IV, EV, afeto inicial, <code>maxLevel</code>, <code>shinyOdds</code>, ovos</td>
+</tr>
+<tr>
+<td><code>battle.json</code></td>
+<td>dano, críticos, status, captura, IA, batalhas em dupla, clima, terrenos, imunidade a status</td>
+</tr>
+<tr>
+<td><code>world.json</code></td>
+<td>tiles, horas do dia, flags, pontos de voo, derrota, relógio, preço de venda</td>
+</tr>
+<tr>
+<td><code>newgame.json</code></td>
+<td>com o que o jogador começa</td>
+</tr>
+</tbody>
+</table>
+<p><code>shinyOdds</code> é 0 por padrão (nada de shinies): coloque 4096 para tê-los.</p>
+<h3 id="gamejson">game.json</h3>
+<p>Todos são opcionais.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Base</th>
+<th>O que ajusta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxPartySize</code>, <code>maxMoves</code></td>
+<td>6, 4</td>
+<td>equipe e golpes por Pokémon</td>
+</tr>
+<tr>
+<td><code>maxItemStack</code></td>
+<td>99</td>
+<td>quantos itens iguais na mochila</td>
+</tr>
+<tr>
+<td><code>pcBoxCount</code>, <code>pcBoxSize</code></td>
+<td>8, 30</td>
+<td>boxes do PC</td>
+</tr>
+<tr>
+<td><code>maxLevel</code></td>
+<td>100</td>
+<td>nível máximo</td>
+</tr>
+<tr>
+<td><code>maxIv</code>, <code>maxEvPerStat</code>, <code>maxEvTotal</code></td>
+<td>31, 252, 510</td>
+<td>IVs e EVs</td>
+</tr>
+<tr>
+<td><code>natureIncreasePercent</code>, <code>natureDecreasePercent</code></td>
+<td>110, 90</td>
+<td>peso da natureza</td>
+</tr>
+<tr>
+<td><code>baseFriendship</code></td>
+<td>70</td>
+<td>afeto inicial</td>
+</tr>
+<tr>
+<td><code>shinyOdds</code></td>
+<td>0</td>
+<td>um shiny a cada N</td>
+</tr>
+<tr>
+<td><code>defaultHatchSteps</code></td>
+<td>1280</td>
+<td>passos para um ovo, se a espécie não disser</td>
+</tr>
+<tr>
+<td><code>eggCheckSteps</code></td>
+<td>256</td>
+<td>a cada quantos passos a creche tenta gerar um ovo</td>
+</tr>
+<tr>
+<td><code>eggSameSpeciesPercent</code>, <code>eggDifferentSpeciesPercent</code></td>
+<td>70, 50</td>
+<td>probabilidade do ovo</td>
+</tr>
+<tr>
+<td><code>eggInheritedIvs</code></td>
+<td>3</td>
+<td>IVs herdados dos pais</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUp</code></td>
+<td><code>[{below:100,gain:5},{below:200,gain:4}]</code></td>
+<td>afeto ganho ao subir de nível: vale a primeira faixa cujo <code>below</code> esteja acima do afeto atual</td>
+</tr>
+<tr>
+<td><code>friendshipOnLevelUpOtherwise</code></td>
+<td>3</td>
+<td>afeto ganho se nenhuma faixa valer</td>
+</tr>
+<tr>
+<td><code>friendshipOnFaint</code>, <code>friendshipOnHatch</code></td>
+<td>-1, 120</td>
+<td>afeto quando é nocauteado; afeto mínimo de um Pokémon recém-chocado</td>
+</tr>
+<tr>
+<td><code>hallOfFameMoney</code>, <code>hallOfFameBadge</code></td>
+<td>20000, <code>champion</code></td>
+<td>prêmio e insígnia do Hall da Fama</td>
+</tr>
+<tr>
+<td><code>dayCareCapacity</code></td>
+<td>2</td>
+<td>quantos Pokémon a creche guarda</td>
+</tr>
+<tr>
+<td><code>baseObedienceLevel</code></td>
+<td>10</td>
+<td>nível de obediência no início da partida</td>
+</tr>
+<tr>
+<td><code>statBaseMultiplier</code>, <code>statEvDivisor</code>, <code>statLevelDivisor</code></td>
+<td>2, 4, 100</td>
+<td>fórmula das estatísticas: <code>(multiplicador·base + IV + EV/divisor)·nível/divisor de nível</code></td>
+</tr>
+<tr>
+<td><code>hpLevelBonus</code>, <code>statFlatBonus</code></td>
+<td>10, 5</td>
+<td>bônus dos HP (mais o nível) e das outras estatísticas</td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlejson">battle.json</h3>
+<table>
+<thead>
+<tr>
+<th>Campos</th>
+<th>O que ajustam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stabMultiplier</code>, <code>criticalMultiplier</code>, <code>criticalStageDenominators</code></td>
+<td>bônus de tipo e acertos críticos</td>
+</tr>
+<tr>
+<td><code>randomDamageMinPercent</code>, <code>randomDamageMaxPercent</code></td>
+<td>variação aleatória do dano</td>
+</tr>
+<tr>
+<td><code>statStageLimit</code>, <code>burnAttackMultiplier</code></td>
+<td>limite dos aumentos, penalidade da queimadura</td>
+</tr>
+<tr>
+<td><code>paralysisFullParalysisPercent</code>, <code>thawPercent</code>, <code>sleepMinTurns</code>, <code>sleepMaxTurns</code></td>
+<td>paralisia, congelamento, sono</td>
+</tr>
+<tr>
+<td><code>burnDamageDenominator</code>, <code>poisonDamageDenominator</code>, <code>badPoisonDamageDenominator</code>, <code>trapDamageDenominator</code></td>
+<td>dano no fim do turno: HP máximos divididos pelo número</td>
+</tr>
+<tr>
+<td><code>confusionMinTurns</code>, <code>confusionMaxTurns</code>, <code>confusionSelfHitPercent</code>, <code>confusionSelfHitPower</code></td>
+<td>confusão</td>
+</tr>
+<tr>
+<td><code>infatuationImmobilizePercent</code></td>
+<td>atração</td>
+</tr>
+<tr>
+<td><code>catchSleepFreezeBonus</code>, <code>catchOtherStatusBonus</code></td>
+<td>captura: bônus dos status</td>
+</tr>
+<tr>
+<td><code>catchShakes</code>, <code>catchGuaranteedAbove</code>, <code>catchShakeNumerator</code>, <code>catchShakeDenominator</code>, <code>catchRollRange</code></td>
+<td>fórmula da captura: balanços necessários, valor acima do qual é garantida e constantes da probabilidade de cada balanço</td>
+</tr>
+<tr>
+<td><code>escapeSpeedFactor</code>, <code>escapeAttemptBonus</code>, <code>escapeRollRange</code></td>
+<td>fórmula da fuga</td>
+</tr>
+<tr>
+<td><code>experienceDivisor</code>, <code>trainerExperiencePercent</code></td>
+<td>experiência: <code>baseExp·nível/divisor</code>, e porcentagem contra um treinador (150 = ×1,5)</td>
+</tr>
+<tr>
+<td><code>customStatuses</code></td>
+<td>ids de status novos, cujo comportamento você escreve em código (<a href="06-battles.html#os-status">explicação</a>)</td>
+</tr>
+<tr>
+<td><code>aiSwitchThreatMultiplier</code>, <code>aiSwitchChancePercent</code>, <code>aiHealBelowPercent</code></td>
+<td>comportamento do <code>smart</code></td>
+</tr>
+<tr>
+<td><code>activePerSide</code>, <code>spreadDamageMultiplier</code></td>
+<td>batalhas em dupla</td>
+</tr>
+<tr>
+<td><code>struggleMove</code></td>
+<td>o golpe usado quando os PP acabam</td>
+</tr>
+<tr>
+<td><code>weathers</code></td>
+<td>por id: <code>turns</code>, <code>damageMultipliers</code>, <code>residualDenominator</code>, <code>immuneTypes</code></td>
+</tr>
+<tr>
+<td><code>terrains</code></td>
+<td>por id: <code>turns</code>, <code>damageMultipliers</code>, <code>healDenominator</code>, <code>blockedStatuses</code></td>
+</tr>
+<tr>
+<td><code>groundedExceptType</code></td>
+<td>o tipo que não toca o chão e ignora os terrenos</td>
+</tr>
+<tr>
+<td><code>statusImmunities</code></td>
+<td>quais tipos não recebem cada status</td>
+</tr>
+</tbody>
+</table>
+<h2 id="idiomas">Idiomas</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Italiano"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"texts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"move"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"ember"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Braciere"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>O aninhamento vira a chave <code>move.ember</code>; os marcadores se escrevem <code>{nome}</code>. Para um idioma novo, acrescente <code>locales/&lt;código&gt;.json</code>. O inglês é o idioma de reserva.</p>
+<h2 id="lista-de-verificação">Lista de verificação</h2>
+<table>
+<thead>
+<tr>
+<th>Ao adicionar...</th>
+<th>Lembre-se de...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>uma espécie</td>
+<td><code>species.&lt;id&gt;</code>, <code>species_description.&lt;id&gt;</code> e um <code>egg_group.&lt;id&gt;</code> para cada grupo de ovo novo</td>
+</tr>
+<tr>
+<td>um golpe</td>
+<td><code>move.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>uma habilidade</td>
+<td>nome, descrição, e atribuí-la a uma espécie</td>
+</tr>
+<tr>
+<td>um item</td>
+<td><code>item.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td>um treinador</td>
+<td>nome, classe, falas, e colocá-lo em um mapa</td>
+</tr>
+<tr>
+<td>um mapa ou um prédio</td>
+<td>nome, e conectá-lo com uma saída</td>
+</tr>
+</tbody>
+</table>
+<p>Se algo estiver inconsistente (um golpe que não existe, uma porta fora do prédio), a inicialização falha indicando o arquivo e o problema.</p>
+<p>Exemplo: <code>data_repository_example</code>.</p>
+<p>A seguir: <a href="10-world.html">10. O mundo</a></p>
+<div class="pager"><a href="../guide/08-saving.html">← 8. Salvar e carregar</a><a href="../guide/10-world.html">10. O mundo →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

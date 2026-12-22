@@ -1,0 +1,16 @@
+{
+  "id": "player_house",
+  "nameKey": "building.name.player_house",
+  "kind": "house",
+  "width": 8,
+  "height": 6,
+  "door": {
+    "x": 4,
+    "y": 5
+  },
+  "interior": {
+    "map": "player_house_inside",
+    "x": 6,
+    "y": 6
+  }
+}

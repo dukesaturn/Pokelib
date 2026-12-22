@@ -1,0 +1,27 @@
+{
+  "id": "route_rookie",
+  "nameKey": "quest.name.route_rookie",
+  "objectives": [
+    {
+      "id": "joey",
+      "requires": [
+        "defeated:youngster_joey"
+      ]
+    },
+    {
+      "id": "rick",
+      "requires": [
+        "defeated:bug_catcher_rick"
+      ]
+    }
+  ],
+  "rewards": {
+    "money": 500,
+    "items": [
+      {
+        "item": "potion",
+        "quantity": 3
+      }
+    ]
+  }
+}

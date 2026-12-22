@@ -1,0 +1,15 @@
+{
+  "id": "rain_dance",
+  "type": "water",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "setWeather",
+      "weather": "rain"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11. Pessoas, lugares e história · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇵🇹 Português</summary><ul><li><a href="../../../../en/porting/python/guide/11-places-and-people.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/11-places-and-people.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/11-places-and-people.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/11-places-and-people.html">🇪🇸 Español</a></li><li><strong>🇵🇹 Português</strong></li><li><a href="../../../../de/porting/python/guide/11-places-and-people.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/11-places-and-people.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/11-places-and-people.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentação do Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Arquitetura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../../guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../../guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../../guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../../guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../../guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../../guide/10-world.html">10. O mundo</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentação do Pokélib para Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python: serviços</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python: modelos</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python: dados, valores e enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: exemplos e testes</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. O mundo</a></li>
+<li><a class="cur" href="../../../porting/python/guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Referência</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referência</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../../reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="11-pessoas-lugares-e-história">11. Pessoas, lugares e história</h1>
+<p><a href="../../../../it/porting/python/guide/11-places-and-people.html">Italiano</a> · <a href="../../../../en/porting/python/guide/11-places-and-people.html">English</a> · <a href="../../../../fr/porting/python/guide/11-places-and-people.html">Français</a> · <a href="../../../../es/porting/python/guide/11-places-and-people.html">Español</a> · <a href="../../../../de/porting/python/guide/11-places-and-people.html">Deutsch</a> · <a href="../../../../ja/porting/python/guide/11-places-and-people.html">日本語</a> · <a href="../../../../zh/porting/python/guide/11-places-and-people.html">简体中文</a></p>
+<p>Aqui o mapa ganha vida. Tudo se prende a mapas e prédios; o seu jogo mostra os menus.</p>
+<h2 id="em-resumo">Em resumo</h2>
+<table>
+<thead>
+<tr>
+<th>Quero...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>comprar</td>
+<td><code>shops.buy(player, "potion", 3)</code></td>
+</tr>
+<tr>
+<td>curar</td>
+<td><code>center.heal(player)</code></td>
+</tr>
+<tr>
+<td>saber quem viu você</td>
+<td><code>trainer_encounters.spotter(player)</code></td>
+</tr>
+<tr>
+<td>registrar um fato</td>
+<td><code>story.set(player, "has_starter")</code></td>
+</tr>
+<tr>
+<td>gerenciar as missões</td>
+<td><code>quests.advance(player)</code></td>
+</tr>
+<tr>
+<td>conversar e recolher</td>
+<td><code>interactions.interact(player)</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventos que disparam:</strong> <code>shop_bought</code>, <code>center_healed</code>, <code>pc_deposit</code>, <code>trainer_challenged</code>, <code>victory</code>, <code>badge_earned</code>, <code>quest_started</code>, <code>quest_completed</code>, <code>story_flag_set</code></li>
+<li><strong>Você pode mudar:</strong> as regras com os <a href="02-events.html">eventos</a>; mercadoria, treinadores e missões nos dados</li>
+<li><strong>Todos os detalhes:</strong> <a href="../reference/05-story-places.html">história e lugares</a></li>
+</ul>
+<h2 id="lojas">Lojas</h2>
+<p>Um prédio indica a sua loja (<code>"shop": "marlow_mart"</code>), e a loja diz o que vende:</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_mart"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"shop.name.marlow_mart"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"stock"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ether"</span><span class="p">,</span><span class="w"> </span><span class="nt">"price"</span><span class="p">:</span><span class="w"> </span><span class="mi">1500</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="n">shops</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">shops</span>
+<span class="n">shop</span> <span class="o">=</span> <span class="n">shops</span><span class="o">.</span><span class="n">shop_here</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">shop</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">entrada</span> <span class="ow">in</span> <span class="n">shop</span><span class="o">.</span><span class="n">stock</span><span class="p">:</span>
+        <span class="o">...</span>    <span class="c1"># entrada.itemId, entrada.price</span>
+
+    <span class="n">resultado</span> <span class="o">=</span> <span class="n">shops</span><span class="o">.</span><span class="n">buy</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"potion"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+    <span class="n">shops</span><span class="o">.</span><span class="n">sell</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"potion"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>buy</code> e <code>sell</code> respondem <code>Ok</code> ou o motivo da recusa: <code>NotHere</code>, <code>NotInStock</code>, <code>NotEnoughMoney</code>, <code>BagFull</code>, <code>NotSellable</code>, <code>NotInBag</code>, <code>InvalidQuantity</code>. <code>can_buy</code>, <code>can_sell</code> e <code>sell_price</code> servem ao menu. Vende-se por <code>sell_percent</code> do preço (50%).</p>
+<h2 id="centro-pokémon-e-pc">Centro Pokémon e PC</h2>
+<p>Um prédio oferece serviços: <code>"services": ["heal", "pc"]</code>.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">center</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">center</span>
+<span class="k">if</span> <span class="n">center</span><span class="o">.</span><span class="n">can_heal</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">center</span><span class="o">.</span><span class="n">heal</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">center</span><span class="o">.</span><span class="n">can_use_pc</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">center</span><span class="o">.</span><span class="n">deposit</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># da equipe para o PC</span>
+    <span class="n">center</span><span class="o">.</span><span class="n">withdraw</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>  <span class="c1"># box, espaço</span>
+</code></pre></div>
+
+<p>Quem se cura aqui vai lembrar deste Centro em caso de derrota.</p>
+<h3 id="abrir-o-pc-e-folhear-os-boxes">Abrir o PC e folhear os boxes</h3>
+<p>Para o menu do PC não é preciso mexer no modelo: o serviço já tem as operações.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">center</span><span class="o">.</span><span class="n">open_pc</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>                  <span class="c1"># evento pc_opened: escolhe o box com lugar</span>
+<span class="n">box</span> <span class="o">=</span> <span class="n">center</span><span class="o">.</span><span class="n">current_box</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>        <span class="c1"># qual box está aberto</span>
+
+<span class="k">for</span> <span class="n">view</span> <span class="ow">in</span> <span class="n">center</span><span class="o">.</span><span class="n">box_contents</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">box</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">view</span><span class="o">.</span><span class="n">slot</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">view</span><span class="o">.</span><span class="n">nickname</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">view</span><span class="o">.</span><span class="n">species_id</span><span class="si">}</span><span class="s2">) Lv.</span><span class="si">{</span><span class="n">view</span><span class="o">.</span><span class="n">level</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">center</span><span class="o">.</span><span class="n">select_box</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>            <span class="c1"># troca de box (IndexError se não existir)</span>
+<span class="n">center</span><span class="o">.</span><span class="n">withdraw</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">box</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>         <span class="c1"># retira o espaço 0</span>
+</code></pre></div>
+
+<p><code>open_pc</code> escolhe o box atual se houver lugar, senão o primeiro depois dele que tenha (em círculo, voltando ao início). Se você quiser outro critério, substitua o evento <code>pc_opened</code>.</p>
+<h3 id="os-itens-no-pc">Os itens no PC</h3>
+<p>Quando você pega um item e a mochila está cheia, ele não se perde: vai para o <strong>depósito de itens do PC</strong> (<code>player.pc_items</code>, um <code>Bag</code> que é salvo com a partida).</p>
+<div class="codehilite"><pre><span></span><code><span class="n">where</span> <span class="o">=</span> <span class="n">center</span><span class="o">.</span><span class="n">receive_item</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"potion"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">where</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">ItemDestination</span><span class="o">.</span><span class="n">BAG</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># na mochila</span>
+<span class="k">elif</span> <span class="n">where</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">ItemDestination</span><span class="o">.</span><span class="n">PC</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># mochila cheia: no PC</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># não cabe em lugar nenhum</span>
+
+<span class="k">if</span> <span class="n">player</span><span class="o">.</span><span class="n">pc_items</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"potion"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># mostre no menu do PC</span>
+</code></pre></div>
+
+<p>Para trazer um item de volta à mochila, use os métodos de <code>Bag</code> (<code>pc_items.remove</code>, <code>bag.add</code>).</p>
+<h2 id="flags-de-história">Flags de história</h2>
+<p>Uma flag é um “aconteceu sim/não” salvo com a partida. Primeiro declare-as em <code>flags</code> de <code>world.json</code>, depois:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">story</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"has_starter"</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">story</span><span class="o">.</span><span class="n">has</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"has_starter"</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">story</span><span class="o">.</span><span class="n">clear</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"has_starter"</span><span class="p">)</span>
+</code></pre></div>
+
+<p>A força delas está nos dados: <code>requires</code> fecha portas, saídas, treinadores, eventos e missões enquanto as condições não valem. <code>!</code> quer dizer “ainda não”.</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"building"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_hall"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">22</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"beat_flint"</span><span class="p">]</span>
+<span class="p">}</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"toMap"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"toX"</span><span class="p">:</span><span class="w"> </span><span class="mi">46</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"toY"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"has_starter"</span><span class="p">,</span><span class="w"> </span><span class="s2">"!met_rival"</span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>A biblioteca cria algumas sozinha, utilizáveis em qualquer <code>requires</code>: <code>defeated:&lt;treinador&gt;</code>, <code>event:&lt;evento&gt;</code>, <code>descriptive:&lt;cena&gt;</code>.</p>
+<h2 id="pessoas-e-itens-no-chão">Pessoas e itens no chão</h2>
+<p>Em um arquivo de mapa:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"talkers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hiker"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"talk.route_1.hiker"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"setsFlags"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">],</span>
+<span class="nt">"pickups"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion_1"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"quantity"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p>Quando o jogador aperta “ação”:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">trovato</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">interactions</span><span class="o">.</span><span class="n">interact</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">trovato</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">TALK</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">trovato</span><span class="o">.</span><span class="n">text_key</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">trovato</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">PICKUP</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># já está na mochila</span>
+<span class="k">elif</span> <span class="n">trovato</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">PICKUP_TO_PC</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># mochila cheia: foi para o PC</span>
+<span class="k">elif</span> <span class="n">trovato</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">PICKUP_BAG_FULL</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># mochila cheia, fica lá</span>
+<span class="k">elif</span> <span class="n">trovato</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">EVENT</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">trovato</span><span class="o">.</span><span class="n">event_id</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="o">...</span>
+</code></pre></div>
+
+<h2 id="treinadores-no-mapa">Treinadores no mapa</h2>
+<div class="codehilite"><pre><span></span><code><span class="nt">"trainers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"trainer"</span><span class="p">:</span><span class="w"> </span><span class="s2">"leader_flint"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"facing"</span><span class="p">:</span><span class="w"> </span><span class="s2">"down"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"sight"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"setsFlags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"beat_flint"</span><span class="p">],</span>
+<span class="w">    </span><span class="nt">"badge"</span><span class="p">:</span><span class="w"> </span><span class="s2">"boulder"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p>O treinador olha à sua frente até <code>sight</code> casas; paredes e outros obstáculos tapam a visão.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">desafios</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_encounters</span>
+<span class="n">trainer_id</span> <span class="o">=</span> <span class="n">desafios</span><span class="o">.</span><span class="n">spotter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>    <span class="c1"># alguém viu você</span>
+
+<span class="k">if</span> <span class="n">trainer_id</span><span class="p">:</span>
+    <span class="n">outcome</span> <span class="o">=</span> <span class="n">desafios</span><span class="o">.</span><span class="n">challenge</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">trainer_id</span><span class="p">,</span> <span class="n">controller</span><span class="p">,</span> <span class="n">observer</span><span class="p">)</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">outcome</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Se você vencer, <code>challenge</code> registra a vitória, define as flags e entrega a insígnia: o ginásio está feito. A insígnia dispara <code>badge_earned</code>, que também aumenta o <strong>nível de obediência</strong> do jogador: o valor é <code>"obedienceLevel"</code> no JSON do líder de ginásio (por exemplo, 20 para Flint). Para desafiar alguém conversando, use <code>can_challenge(player, id)</code>. Nos jogos por quadros use <a href="06-battles.html#batalhas-em-um-jogo-por-quadros"><code>battle_sessions.trainer</code></a>.</p>
+<h3 id="ginásios-e-liga-pokémon">Ginásios e Liga Pokémon</h3>
+<p>O mundo de teste em <code>tests/data/</code> (não <code>data/</code>, que não tem conteúdo de jogo) tem um circuito completo, todo em JSON que você pode copiar e mudar:</p>
+<table>
+<thead>
+<tr>
+<th>Onde</th>
+<th>O quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marlow</td>
+<td>Flint (pedra, <code>boulder</code>) e Vera (psíquico, <code>mind</code>)</td>
+</tr>
+<tr>
+<td>Cidade do Porto</td>
+<td>Marina (água, <code>cascade</code>) e Volt (elétrico, <code>spark</code>)</td>
+</tr>
+<tr>
+<td>Cinderburgo</td>
+<td>Brace (fogo, <code>flame</code>) e Veleno (veneno, <code>toxin</code>)</td>
+</tr>
+<tr>
+<td>Verdalia</td>
+<td>Flora (grama, <code>leaf</code>) e Raffica (voador, <code>feather</code>), e a <strong>Liga Pokémon</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Um ginásio é um prédio com um mapa interno e o seu líder posicionado com <code>sets_flags</code> (<code>beat_&lt;nome&gt;</code>) e <code>badge</code>, como o Flint acima. Os nomes das insígnias são textos sob <code>badge.&lt;id&gt;</code>.</p>
+<p>A Liga é um prédio que exige as oito flags <code>beat_*</code> (<code>requires</code> no seu posicionamento em <code>verdant</code>). Lá dentro, <code>league_inside</code> é uma sala alta formada por cinco câmaras: quatro membros da Elite dos Quatro (<code>elite_nyx</code>, <code>elite_brann</code>, <code>elite_selene</code>, <code>elite_ignis</code>) e o campeão <code>champion_aurelio</code>. Cada câmara é fechada por <code>exits</code> que exigem a flag do treinador que está dentro, então não dá para evitar um confronto:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"exits"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"toMap"</span><span class="p">:</span><span class="w"> </span><span class="s2">"league_inside"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"toX"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"toY"</span><span class="p">:</span><span class="w"> </span><span class="mi">19</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"beat_nyx"</span><span class="p">]</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p>Vencer o campeão define <code>league_champion</code> e abre a última sala, onde um evento de passo executa <code>hall_of_fame</code> (a insígnia <code>champion</code>, 20000 moedas, a flag <code>hall_of_fame</code>). Substitua esse evento para fazer a sua cerimônia.</p>
+<h2 id="eventos">Eventos</h2>
+<p>Um evento é “algo que acontece”. Ele é colocado no mapa:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"events"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"event"</span><span class="p">:</span><span class="w"> </span><span class="s2">"choose_starter"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"trigger"</span><span class="p">:</span><span class="w"> </span><span class="s2">"step"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"!has_starter"</span><span class="p">]</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"event"</span><span class="p">:</span><span class="w"> </span><span class="s2">"notice_board"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"trigger"</span><span class="p">:</span><span class="w"> </span><span class="s2">"interact"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"once"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p><code>step</code> dispara ao andar por cima, <code>interact</code> ao apertar ação de frente. <code>once</code> (normalmente verdadeiro) faz acontecer uma única vez.</p>
+<h3 id="escrever-um-evento">Escrever um evento</h3>
+<p>Um evento é uma pequena classe: um id e um <code>run</code>.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">EscolherInicial</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">GameEvent</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"choose_starter"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">context</span><span class="o">.</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+        <span class="n">context</span><span class="o">.</span><span class="n">game</span><span class="o">.</span><span class="n">story</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">context</span><span class="o">.</span><span class="n">player</span><span class="p">,</span> <span class="s2">"has_starter"</span><span class="p">)</span>
+
+
+<span class="c1"># uma vez, na inicialização</span>
+<span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">EscolherInicial</span><span class="p">())</span>
+</code></pre></div>
+
+<p>Dentro de <code>run</code> você tem o jogo inteiro (<code>c.game</code>) e o jogador (<code>c.player</code>). Como os eventos são escritos, substituídos e combinados está explicado no <a href="02-events.html">capítulo 2</a>.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">events</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">events</span>
+
+<span class="n">event_id</span> <span class="o">=</span> <span class="n">events</span><span class="o">.</span><span class="n">on_step</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">event_id</span><span class="p">:</span>
+    <span class="n">events</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">event_id</span><span class="p">)</span>
+
+<span class="n">event_id</span> <span class="o">=</span> <span class="n">events</span><span class="o">.</span><span class="n">on_interact</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">event_id</span><span class="p">:</span>
+    <span class="n">events</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">event_id</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">event_id</span> <span class="ow">in</span> <span class="n">events</span><span class="o">.</span><span class="n">missing</span><span class="p">():</span>
+    <span class="o">...</span>    <span class="c1"># o mapa o usa mas você não o escreveu</span>
+</code></pre></div>
+
+<p>A frase a mostrar é a chave <code>event.&lt;id&gt;</code>, que você obtém com <code>eventos.text_key(id)</code>.</p>
+<h3 id="os-eventos-já-prontos">Os eventos já prontos</h3>
+<p>Além dos seus, há os 46 padrão, para vitórias, compras, curas, passos e mais: a lista está no <a href="02-events.html#quais-momentos-existem">capítulo 2</a>.</p>
+<h2 id="missões">Missões</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"first_steps"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"quest.name.first_steps"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"objectives"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"get_starter"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"has_starter"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"beat_flint"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"requires"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"beat_flint"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"rewards"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"money"</span><span class="p">:</span><span class="w"> </span><span class="mi">500</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"items"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"item"</span><span class="p">:</span><span class="w"> </span><span class="s2">"potion"</span><span class="p">,</span><span class="w"> </span><span class="nt">"quantity"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>As metas são flags: você não precisa atualizar nada à mão. Um <code>requires</code> na missão decide quando ela está disponível.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">quests</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">quests</span>
+<span class="n">quests</span><span class="o">.</span><span class="n">start</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"first_steps"</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">objective</span> <span class="ow">in</span> <span class="n">quests</span><span class="o">.</span><span class="n">objectives</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"first_steps"</span><span class="p">):</span>
+    <span class="o">...</span>    <span class="c1"># t.textKey, t.done</span>
+
+<span class="k">if</span> <span class="n">quests</span><span class="o">.</span><span class="n">status</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"first_steps"</span><span class="p">)</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">QuestStatus</span><span class="o">.</span><span class="n">COMPLETABLE</span><span class="p">:</span>
+    <span class="n">quests</span><span class="o">.</span><span class="n">complete</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"first_steps"</span><span class="p">)</span>    <span class="c1"># entrega os prêmios</span>
+</code></pre></div>
+
+<p><code>available</code>, <code>active</code> e <code>completed</code> preenchem o diário. <code>advance(player)</code> inicia e completa sozinha tudo o que puder, e diz o que aconteceu.</p>
+<h2 id="cenas-que-param-o-mundo">Cenas que param o mundo</h2>
+<p>Para a introdução, o Hall da Fama, um vídeo: um <code>DescriptiveEvent</code>. Enquanto ele está ativo, o jogador não se move, e <strong>você decide quando rodar o código</strong> (depois de um fade, por exemplo).</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Introducao</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">DescriptiveEvent</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"intro"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">prepare</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="c1"># a continuação</span>
+        <span class="n">context</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">then</span><span class="p">(</span><span class="s2">"primeiro_presente"</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="o">...</span>    <span class="c1"># a sua cena</span>
+
+
+<span class="n">cenas</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">descriptive_events</span>
+<span class="n">cenas</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Introducao</span><span class="p">())</span>
+
+<span class="n">cenas</span><span class="o">.</span><span class="n">start</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"intro"</span><span class="p">)</span>    <span class="c1"># prepare(): mundo parado</span>
+<span class="n">cenas</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>           <span class="c1"># run() e finish()</span>
+
+<span class="k">if</span> <span class="n">cenas</span><span class="o">.</span><span class="n">has_next</span><span class="p">():</span>
+    <span class="n">cenas</span><span class="o">.</span><span class="n">start_next</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<p>O evento enfileirado (<code>primeiro_presente</code>) também precisa ser adicionado com <code>add</code>. <code>frozen</code> diz se é preciso bloquear os controles, <code>has_run</code> se a cena já aconteceu, <code>cancel()</code> cancela tudo.</p>
+<p>Exemplos: <code>shop_service_example</code>, <code>center_service_example</code>, <code>story_service_example</code>, <code>interaction_example</code>, <code>trainer_encounter_example</code>, <code>event_service_example</code>, <code>quest_example</code>, <code>descriptive_event_example</code>.</p>
+<p>A seguir: <a href="12-game-loop.html">12. O ciclo do jogo</a></p>
+<div class="pager"><a href="../../../porting/python/guide/10-world.html">← 10. O mundo</a><a href="../../../porting/python/guide/12-game-loop.html">12. O ciclo do jogo →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

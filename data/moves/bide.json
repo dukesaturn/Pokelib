@@ -1,0 +1,11 @@
+{
+  "id": "bide",
+  "type": "normal",
+  "category": "physical",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 10,
+  "priority": 1,
+  "target": "self",
+  "effects": []
+}

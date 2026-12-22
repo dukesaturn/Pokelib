@@ -1,0 +1,10 @@
+{
+  "id": "safeguard",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 25,
+  "priority": 0,
+  "effects": []
+}

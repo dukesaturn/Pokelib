@@ -1,0 +1,16 @@
+{
+  "id": "start",
+  "nameKey": "map.name.start",
+  "width": 8,
+  "height": 8,
+  "rows": [
+    "TTTTTTTT",
+    "T......T",
+    "T......T",
+    "T......T",
+    "T......T",
+    "T......T",
+    "T......T",
+    "TTTTTTTT"
+  ]
+}

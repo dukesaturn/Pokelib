@@ -1,0 +1,9 @@
+{
+  "id": "lightning_rod",
+  "effects": [
+    {
+      "type": "typeImmunity",
+      "moveType": "electric"
+    }
+  ]
+}

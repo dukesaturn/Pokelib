@@ -1,0 +1,16 @@
+{
+  "id": "poison_powder",
+  "type": "poison",
+  "category": "status",
+  "power": 0,
+  "accuracy": 75,
+  "pp": 35,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 100
+    }
+  ]
+}

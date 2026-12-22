@@ -1,0 +1,11 @@
+{
+  "id": "ether",
+  "category": "medicine",
+  "price": 1200,
+  "effects": [
+    {
+      "type": "restorePp",
+      "amount": 10
+    }
+  ]
+}

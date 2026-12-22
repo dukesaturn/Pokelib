@@ -1,0 +1,11 @@
+{
+  "id": "teleport",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 20,
+  "priority": -6,
+  "target": "self",
+  "effects": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "screech",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 85,
+  "pp": 40,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": -2
+    }
+  ]
+}

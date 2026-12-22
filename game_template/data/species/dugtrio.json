@@ -1,0 +1,91 @@
+{
+  "id": "dugtrio",
+  "dex": 51,
+  "malePercent": 50.0,
+  "abilities": [
+    "sand_veil",
+    "arena_trap"
+  ],
+  "hiddenAbilities": [
+    "sand_force"
+  ],
+  "types": [
+    "ground"
+  ],
+  "heightDm": 7,
+  "weightHg": 333,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 35,
+    "attack": 100,
+    "defense": 50,
+    "spAttack": 50,
+    "spDefense": 70,
+    "speed": 120
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 149,
+  "catchRate": 50,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tri_attack"
+    },
+    {
+      "level": 1,
+      "move": "sand_attack"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 17,
+      "move": "dig"
+    },
+    {
+      "level": 21,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 25,
+      "move": "mud_slap"
+    },
+    {
+      "level": 26,
+      "move": "sand_tomb"
+    },
+    {
+      "level": 38,
+      "move": "slash"
+    },
+    {
+      "level": 51,
+      "move": "earthquake"
+    },
+    {
+      "level": 64,
+      "move": "fissure"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "rock_smash",
+    "toxic"
+  ]
+}

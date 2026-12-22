@@ -1,0 +1,16 @@
+{
+  "id": "poison_sting",
+  "type": "poison",
+  "category": "physical",
+  "power": 15,
+  "accuracy": 100,
+  "pp": 35,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 30
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "slowpoke",
+  "dex": 79,
+  "malePercent": 50.0,
+  "abilities": [
+    "oblivious",
+    "own_tempo"
+  ],
+  "hiddenAbilities": [
+    "regenerator"
+  ],
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "heightDm": 12,
+  "weightHg": 360,
+  "eggGroups": [
+    "monster",
+    "water1"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 90,
+    "attack": 65,
+    "defense": 65,
+    "spAttack": 40,
+    "spDefense": 40,
+    "speed": 15
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 63,
+  "catchRate": 190,
+  "evYield": {
+    "hp": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 13,
+      "move": "water_gun"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "slowbro",
+      "level": 37
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 8
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "leader_flint",
+  "nameKey": "trainer.name.leader_flint",
+  "class": "gym_leader",
+  "gender": "male",
+  "ai": "greedy",
+  "reward": 2000,
+  "obedienceLevel": 20,
+  "party": [
+    {
+      "species": "geodude",
+      "level": 30,
+      "nature": "adamant",
+      "moves": [
+        "rock_slide",
+        "earthquake",
+        "tackle",
+        "harden"
+      ]
+    },
+    {
+      "species": "graveler",
+      "level": 32,
+      "nature": "impish",
+      "moves": [
+        "rock_slide",
+        "earthquake",
+        "double_edge",
+        "harden"
+      ]
+    },
+    {
+      "species": "golem",
+      "level": 36,
+      "nature": "adamant",
+      "heldItem": "sitrus_berry",
+      "moves": [
+        "earthquake",
+        "rock_slide",
+        "double_edge",
+        "harden"
+      ],
+      "ability": "sturdy",
+      "gender": "male"
+    }
+  ],
+  "bag": {
+    "hyper_potion": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_flint.intro",
+    "defeat": "trainer.dialogue.leader_flint.defeat",
+    "victory": "trainer.dialogue.leader_flint.victory"
+  }
+}

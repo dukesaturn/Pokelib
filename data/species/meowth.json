@@ -1,0 +1,90 @@
+{
+  "id": "meowth",
+  "dex": 52,
+  "malePercent": 50.0,
+  "abilities": [
+    "pickup",
+    "technician"
+  ],
+  "hiddenAbilities": [
+    "unnerve"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 4,
+  "weightHg": 42,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 35,
+    "spAttack": 40,
+    "spDefense": 40,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 58,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 10,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "pay_day"
+    },
+    {
+      "level": 25,
+      "move": "feint_attack"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "fury_swipes"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 43,
+      "move": "fake_out"
+    },
+    {
+      "level": 45,
+      "move": "swagger"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "persian",
+      "level": 28
+    }
+  ]
+}

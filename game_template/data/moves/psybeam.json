@@ -1,0 +1,15 @@
+{
+  "id": "psybeam",
+  "type": "psychic",
+  "category": "special",
+  "power": 65,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 10
+    }
+  ]
+}

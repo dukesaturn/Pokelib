@@ -1,0 +1,93 @@
+{
+  "id": "farfetchd",
+  "dex": 83,
+  "malePercent": 50.0,
+  "abilities": [
+    "keen_eye",
+    "inner_focus"
+  ],
+  "hiddenAbilities": [
+    "defiant"
+  ],
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "heightDm": 8,
+  "weightHg": 150,
+  "eggGroups": [
+    "flying",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 52,
+    "attack": 90,
+    "defense": 55,
+    "spAttack": 58,
+    "spDefense": 62,
+    "speed": 60
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 132,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 6,
+      "move": "sand_attack"
+    },
+    {
+      "level": 11,
+      "move": "leer"
+    },
+    {
+      "level": 16,
+      "move": "fury_attack"
+    },
+    {
+      "level": 21,
+      "move": "knock_off"
+    },
+    {
+      "level": 26,
+      "move": "fury_cutter"
+    },
+    {
+      "level": 31,
+      "move": "swords_dance"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 41,
+      "move": "slash"
+    },
+    {
+      "level": 46,
+      "move": "false_swipe"
+    }
+  ],
+  "machines": [
+    "cut",
+    "fly",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 8,
+      "maxLevel": 11,
+      "weight": 8
+    }
+  ]
+}

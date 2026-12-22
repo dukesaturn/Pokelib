@@ -1,0 +1,18 @@
+{
+  "id": "marlow_mart_inside",
+  "nameKey": "building.name.marlow_mart",
+  "width": 14,
+  "height": 10,
+  "rows": [
+    "WWWWWWWWWWWWWW",
+    "W____________W",
+    "W_WW______WW_W",
+    "W_WW______WW_W",
+    "W_WW______WW_W",
+    "W_WW______WW_W",
+    "W_WW______WW_W",
+    "W____________W",
+    "W____________W",
+    "WWWWWWWWWWWWWW"
+  ]
+}

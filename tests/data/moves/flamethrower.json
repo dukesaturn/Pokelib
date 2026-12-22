@@ -1,0 +1,16 @@
+{
+  "id": "flamethrower",
+  "type": "fire",
+  "category": "special",
+  "power": 90,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "burn",
+      "chance": 10
+    }
+  ]
+}

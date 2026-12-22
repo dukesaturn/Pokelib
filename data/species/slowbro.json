@@ -1,0 +1,102 @@
+{
+  "id": "slowbro",
+  "dex": 80,
+  "malePercent": 50.0,
+  "abilities": [
+    "oblivious",
+    "own_tempo"
+  ],
+  "hiddenAbilities": [
+    "regenerator"
+  ],
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "heightDm": 16,
+  "weightHg": 785,
+  "eggGroups": [
+    "monster",
+    "water1"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 95,
+    "attack": 75,
+    "defense": 110,
+    "spAttack": 100,
+    "spDefense": 80,
+    "speed": 30
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 172,
+  "catchRate": 75,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "curse"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 13,
+      "move": "water_gun"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 24,
+      "move": "disable"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 37,
+      "move": "withdraw"
+    },
+    {
+      "level": 44,
+      "move": "psychic"
+    },
+    {
+      "level": 55,
+      "move": "psych_up"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "flash",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "shadow_ball",
+    "strength",
+    "surf",
+    "toxic"
+  ]
+}

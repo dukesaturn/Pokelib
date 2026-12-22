@@ -1,0 +1,10 @@
+{
+  "id": "splash",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 40,
+  "priority": 0,
+  "effects": []
+}

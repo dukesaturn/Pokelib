@@ -1,0 +1,16 @@
+{
+  "id": "verdant_grass_gym",
+  "nameKey": "building.name.verdant_grass_gym",
+  "kind": "gym",
+  "width": 10,
+  "height": 7,
+  "door": {
+    "x": 5,
+    "y": 6
+  },
+  "interior": {
+    "map": "verdant_grass_gym_inside",
+    "x": 8,
+    "y": 10
+  }
+}

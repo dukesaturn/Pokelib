@@ -1,0 +1,97 @@
+{
+  "id": "tangela",
+  "dex": 114,
+  "malePercent": 50.0,
+  "abilities": [
+    "chlorophyll",
+    "leaf_guard"
+  ],
+  "hiddenAbilities": [
+    "regenerator"
+  ],
+  "types": [
+    "grass"
+  ],
+  "heightDm": 10,
+  "weightHg": 350,
+  "eggGroups": [
+    "plant"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 65,
+    "attack": 55,
+    "defense": 115,
+    "spAttack": 100,
+    "spDefense": 40,
+    "speed": 60
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 87,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 4,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 10,
+      "move": "absorb"
+    },
+    {
+      "level": 13,
+      "move": "growth"
+    },
+    {
+      "level": 19,
+      "move": "poison_powder"
+    },
+    {
+      "level": 22,
+      "move": "vine_whip"
+    },
+    {
+      "level": 28,
+      "move": "bind"
+    },
+    {
+      "level": 31,
+      "move": "mega_drain"
+    },
+    {
+      "level": 37,
+      "move": "stun_spore"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 46,
+      "move": "tickle"
+    }
+  ],
+  "machines": [
+    "cut",
+    "flash",
+    "rock_smash",
+    "solar_beam",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 11,
+      "maxLevel": 14,
+      "weight": 8
+    }
+  ]
+}

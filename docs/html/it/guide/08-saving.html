@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8. Salvare e caricare · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../en/guide/08-saving.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../fr/guide/08-saving.html">🇫🇷 Français</a></li><li><a href="../../es/guide/08-saving.html">🇪🇸 Español</a></li><li><a href="../../pt/guide/08-saving.html">🇵🇹 Português</a></li><li><a href="../../de/guide/08-saving.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/guide/08-saving.html">🇯🇵 日本語</a></li><li><a href="../../zh/guide/08-saving.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a class="cur" href="../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Reference</a></li>
+<li><a href="../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="8-salvare-e-caricare">8. Salvare e caricare</h1>
+<p><a href="../../en/guide/08-saving.html">English version</a> · <a href="../00-index.html">Indice</a></p>
+<h2 id="in-breve">In breve</h2>
+<table>
+<thead>
+<tr>
+<th>Voglio...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>salvare</td>
+<td><code>saveService().saveGame(state, file)</code></td>
+</tr>
+<tr>
+<td>caricare</td>
+<td><code>saveService().loadState(file)</code></td>
+</tr>
+<tr>
+<td>più slot</td>
+<td><code>saveSlots("saves")-&gt;list()</code></td>
+</tr>
+<tr>
+<td>dati tuoi</td>
+<td><code>state.setSetting("chiave", "valore")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventi che partono:</strong> <code>game_saved</code>, <code>game_loaded</code></li>
+<li><strong>Puoi cambiare:</strong> dove scrivere, con <code>serialize</code>; il formato no</li>
+<li><strong>Tutti i dettagli:</strong> <a href="../reference/01-context-data.html">salvataggi</a></li>
+</ul>
+<h2 id="una-riga-per-salvare-una-per-caricare">Una riga per salvare, una per caricare</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">save</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="s">"salvataggio.json"</span><span class="p">);</span>
+<span class="n">pokelib</span><span class="o">::</span><span class="n">GameState</span><span class="w"> </span><span class="n">ripresa</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">loadState</span><span class="p">(</span><span class="s">"salvataggio.json"</span><span class="p">);</span>
+</code></pre></div>
+
+<p>Si salva tutto: squadra, PC, zaino, soldi, medaglie, Pokédex, pensione, posizione, cespugli tagliati, flag di storia, quest, tempo di gioco, orologio e impostazioni. Gli NPC non servono: si ricostruiscono dai dati. <strong>La lotta in corso non si salva</strong>: salva prima o dopo.</p>
+<p>La scrittura è atomica: se salta la corrente, il vecchio file resta intero.</p>
+<p>Se vuoi reagire al salvataggio (un messaggio, un suono) usa <code>saveGame</code>: scrive lo stesso file ed esegue l'evento <code>game_saved</code>.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">saveGame</span><span class="p">(</span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="s">"salvataggio.json"</span><span class="p">);</span>
+</code></pre></div>
+
+<p><code>save</code> e gli slot non eseguono l'evento. Caricando parte sempre <code>game_loaded</code>.</p>
+<h2 id="più-slot">Più slot</h2>
+<p>Per il classico menu «Continua / Nuova partita»:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">auto</span><span class="w"> </span><span class="n">slot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveSlots</span><span class="p">(</span><span class="s">"salvataggi"</span><span class="p">);</span>
+<span class="n">slot</span><span class="o">-&gt;</span><span class="n">save</span><span class="p">(</span><span class="s">"uno"</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">SaveSlotInfo</span><span class="o">&amp;</span><span class="w"> </span><span class="n">info</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">slot</span><span class="o">-&gt;</span><span class="n">list</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w">   </span><span class="c1">// dal più recente</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">info</span><span class="p">.</span><span class="n">valid</span><span class="p">)</span>
+<span class="w">        </span><span class="k">continue</span><span class="p">;</span><span class="w">   </span><span class="c1">// info.error dice perché</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">info</span><span class="p">.</span><span class="n">slot</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">": "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">info</span><span class="p">.</span><span class="n">summary</span><span class="p">.</span><span class="n">playerName</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">", medaglie "</span>
+<span class="w">              </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">info</span><span class="p">.</span><span class="n">summary</span><span class="p">.</span><span class="n">badges</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">pokelib</span><span class="o">::</span><span class="n">GameState</span><span class="w"> </span><span class="n">caricata</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">slot</span><span class="o">-&gt;</span><span class="n">load</span><span class="p">(</span><span class="s">"uno"</span><span class="p">);</span>
+<span class="n">slot</span><span class="o">-&gt;</span><span class="n">remove</span><span class="p">(</span><span class="s">"uno"</span><span class="p">);</span>
+</code></pre></div>
+
+<p><code>list()</code> non carica le partite: legge solo il riassunto (nome, soldi, medaglie, squadra, catturati, tempo, mappa). I nomi degli slot sono di 1-32 lettere, cifre, <code>_</code> o <code>-</code>.</p>
+<h2 id="le-tue-impostazioni">Le tue impostazioni</h2>
+<p><code>GameState</code> ha un piccolo dizionario per ciò che vuoi ricordare:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span><span class="p">.</span><span class="n">setSetting</span><span class="p">(</span><span class="s">"velocita_testo"</span><span class="p">,</span><span class="w"> </span><span class="s">"alta"</span><span class="p">);</span>
+<span class="n">state</span><span class="p">.</span><span class="n">setting</span><span class="p">(</span><span class="s">"velocita_testo"</span><span class="p">,</span><span class="w"> </span><span class="s">"normale"</span><span class="p">);</span><span class="w">   </span><span class="c1">// "normale" se non esiste</span>
+</code></pre></div>
+
+<h2 id="quando-qualcosa-va-storto">Quando qualcosa va storto</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">partita</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">loadState</span><span class="p">(</span><span class="s">"salvataggio.json"</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">pokelib</span><span class="o">::</span><span class="n">SaveError</span><span class="o">&amp;</span><span class="w"> </span><span class="n">errore</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cerr</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">errore</span><span class="p">.</span><span class="n">what</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span><span class="w">   </span><span class="c1">// dice quale campo è sbagliato</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Il file viene controllato per intero: un salvataggio manomesso o con contenuti che non esistono più viene rifiutato, non caricato a metà. Attenzione se <strong>togli</strong> specie, mosse o strumenti dai dati dopo aver pubblicato il gioco.</p>
+<p>I salvataggi delle versioni precedenti del formato (da 1 a 5) si leggono ancora.</p>
+<h2 id="senza-file">Senza file</h2>
+<p>Per il cloud o una console con le sue API, lavora con le stringhe:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">testo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">serialize</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+<span class="k">auto</span><span class="w"> </span><span class="n">ripresa</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="o">-&gt;</span><span class="n">saveService</span><span class="p">().</span><span class="n">deserializeState</span><span class="p">(</span><span class="n">testo</span><span class="p">);</span>
+</code></pre></div>
+
+<p>Esempi: <code>save_service_example</code>, <code>save_slots_example</code>, <code>game_state_example</code>.</p>
+<p>Avanti: <a href="09-your-content.html">9. I tuoi contenuti</a></p>
+<div class="pager"><a href="../guide/07-text-and-random.html">← 7. Testo, lingue e casualità</a><a href="../guide/09-your-content.html">9. I tuoi contenuti →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

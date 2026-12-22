@@ -1,0 +1,13 @@
+{
+  "id": "protein",
+  "category": "medicine",
+  "price": 9800,
+  "effects": [
+    {
+      "type": "addEv",
+      "stat": "attack",
+      "amount": 10,
+      "limit": 100
+    }
+  ]
+}

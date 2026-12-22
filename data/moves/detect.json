@@ -1,0 +1,15 @@
+{
+  "id": "detect",
+  "type": "fighting",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 5,
+  "priority": 4,
+  "target": "self",
+  "effects": [
+    {
+      "type": "protect"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "omanyte",
+  "dex": 138,
+  "malePercent": 87.5,
+  "abilities": [
+    "swift_swim",
+    "shell_armor"
+  ],
+  "hiddenAbilities": [
+    "weak_armor"
+  ],
+  "types": [
+    "rock",
+    "water"
+  ],
+  "heightDm": 4,
+  "weightHg": 75,
+  "eggGroups": [
+    "water1",
+    "water3"
+  ],
+  "hatchSteps": 7650,
+  "baseStats": {
+    "hp": 35,
+    "attack": 40,
+    "defense": 100,
+    "spAttack": 90,
+    "spDefense": 55,
+    "speed": 35
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 71,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "water_gun"
+    },
+    {
+      "level": 25,
+      "move": "mud_shot"
+    },
+    {
+      "level": 31,
+      "move": "leer"
+    },
+    {
+      "level": 37,
+      "move": "protect"
+    },
+    {
+      "level": 43,
+      "move": "tickle"
+    },
+    {
+      "level": 49,
+      "move": "ancient_power"
+    },
+    {
+      "level": 55,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "rock_smash",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "omastar",
+      "level": 40
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 7,
+      "maxLevel": 10,
+      "weight": 8
+    }
+  ]
+}

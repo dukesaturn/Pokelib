@@ -1,0 +1,16 @@
+{
+  "id": "bonemerang",
+  "type": "ground",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "multiHit",
+      "min": 2,
+      "max": 2
+    }
+  ]
+}

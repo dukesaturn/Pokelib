@@ -1,0 +1,14 @@
+{
+  "id": "lum_berry",
+  "category": "berry",
+  "price": 200,
+  "effects": [
+    {
+      "type": "cureStatus"
+    }
+  ],
+  "held": {
+    "trigger": "status",
+    "consume": true
+  }
+}

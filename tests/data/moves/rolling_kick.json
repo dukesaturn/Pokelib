@@ -1,0 +1,15 @@
+{
+  "id": "rolling_kick",
+  "type": "fighting",
+  "category": "physical",
+  "power": 60,
+  "accuracy": 85,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 30
+    }
+  ]
+}

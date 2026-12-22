@@ -1,0 +1,11 @@
+{
+  "id": "paralyze_heal",
+  "category": "medicine",
+  "price": 200,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "paralysis"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pp_up",
+  "category": "medicine",
+  "price": 9800,
+  "effects": [
+    {
+      "type": "raisePp"
+    }
+  ]
+}

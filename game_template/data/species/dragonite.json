@@ -1,0 +1,97 @@
+{
+  "id": "dragonite",
+  "dex": 149,
+  "malePercent": 50.0,
+  "abilities": [
+    "inner_focus"
+  ],
+  "hiddenAbilities": [
+    "multiscale"
+  ],
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "heightDm": 22,
+  "weightHg": 2100,
+  "eggGroups": [
+    "water1",
+    "dragon"
+  ],
+  "hatchSteps": 10200,
+  "baseStats": {
+    "hp": 91,
+    "attack": 134,
+    "defense": 95,
+    "spAttack": 100,
+    "spDefense": 100,
+    "speed": 80
+  },
+  "growthRate": "slow",
+  "baseExperience": 270,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 8,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 15,
+      "move": "twister"
+    },
+    {
+      "level": 22,
+      "move": "dragon_rage"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 55,
+      "move": "wing_attack"
+    },
+    {
+      "level": 61,
+      "move": "outrage"
+    },
+    {
+      "level": 75,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "fly",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

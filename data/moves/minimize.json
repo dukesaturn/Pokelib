@@ -1,0 +1,18 @@
+{
+  "id": "minimize",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 10,
+  "priority": 0,
+  "target": "self",
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "evasion",
+      "stages": 2,
+      "target": "self"
+    }
+  ]
+}

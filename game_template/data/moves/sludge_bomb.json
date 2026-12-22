@@ -1,0 +1,16 @@
+{
+  "id": "sludge_bomb",
+  "type": "poison",
+  "category": "special",
+  "power": 90,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "poison",
+      "chance": 30
+    }
+  ]
+}

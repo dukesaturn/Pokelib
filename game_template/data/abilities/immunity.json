@@ -1,0 +1,12 @@
+{
+  "id": "immunity",
+  "effects": [
+    {
+      "type": "statusImmunity",
+      "statuses": [
+        "poison",
+        "badPoison"
+      ]
+    }
+  ]
+}

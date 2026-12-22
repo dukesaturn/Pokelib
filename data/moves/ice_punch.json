@@ -1,0 +1,16 @@
+{
+  "id": "ice_punch",
+  "type": "ice",
+  "category": "physical",
+  "power": 75,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "freeze",
+      "chance": 10
+    }
+  ]
+}

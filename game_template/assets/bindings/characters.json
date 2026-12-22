@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "default": {"hair": "short", "skin": "#ffcc99", "hairColor": "#6c4c34", "shirt": "#788c98", "sleeves": "#788c98", "pants": "#3c4448", "shoes": "#37323e"},
+    "player": {"hair": "cap", "skin": "#ffcc99", "hairColor": "#8a5228", "shirt": "#f4ece4", "sleeves": "#4c6c4c", "pants": "#38506c", "shoes": "#a8384c", "cap": "#e06c5c", "vest": "#c4503c", "bag": "#f0b828", "emblem": "#c4503c", "capFront": "#f4f0f4"},
+    "youngster_joey": {"hair": "cap", "skin": "#ffcc99", "hairColor": "#6c4428", "shirt": "#f0c93a", "sleeves": "#f0c93a", "pants": "#3b5a8a", "shoes": "#3f7fd0", "cap": "#3f7fd0", "capFront": "#f4f0f4", "emblem": "#3f7fd0"},
+    "bug_catcher_rick": {"hair": "cap", "skin": "#ffcc99", "hairColor": "#6c4428", "shirt": "#79ad45", "sleeves": "#79ad45", "pants": "#6e5238", "shoes": "#558b2f", "cap": "#e8d9a0", "capFront": "#f4f0f4", "emblem": "#e8d9a0"},
+    "rival_blue": {"hair": "short", "skin": "#ffcc99", "hairColor": "#c98a3a", "shirt": "#4256b0", "sleeves": "#4256b0", "pants": "#45454f", "shoes": "#5a5a66", "collar": "#e8e8f0"},
+    "hiker_dave": {"hair": "cap", "skin": "#c98a5c", "hairColor": "#4a3020", "shirt": "#c9975a", "sleeves": "#c9975a", "pants": "#5a4434", "shoes": "#3c2c20", "cap": "#a8582e", "bag": "#6b4a30", "capFront": "#f4f0f4", "emblem": "#a8582e"},
+    "lass_miriam": {"hair": "long", "skin": "#ffcc99", "hairColor": "#ecc64a", "shirt": "#e0608c", "sleeves": "#f4f0ec", "pants": "#8c2f58", "shoes": "#8c2f58", "coat": "#e0608c"},
+    "ace_trainer_kai": {"hair": "short", "skin": "#c98a5c", "hairColor": "#34303c", "shirt": "#6c6c76", "sleeves": "#6c6c76", "pants": "#3a3844", "shoes": "#c8403c", "vest": "#c8403c"},
+    "leader_flint": {"hair": "bald", "skin": "#c98a5c", "hairColor": "#4a3a34", "shirt": "#8a6450", "sleeves": "#c98a5c", "pants": "#45403c", "shoes": "#d98a30", "vest": "#5d4037"},
+    "leader_vera": {"hair": "long", "skin": "#ffcc99", "hairColor": "#7048a8", "shirt": "#a05cc0", "sleeves": "#a05cc0", "pants": "#4c2870", "shoes": "#4c2870", "coat": "#a05cc0"},
+    "leader_marina": {"hair": "long", "skin": "#ffcc99", "hairColor": "#2f88c8", "shirt": "#58c0d0", "sleeves": "#f4f4f4", "pants": "#24587c", "shoes": "#f4f4f4"},
+    "leader_volt": {"hair": "short", "skin": "#ffcc99", "hairColor": "#f0d030", "shirt": "#464652", "sleeves": "#f0d030", "pants": "#34343e", "shoes": "#f0d030", "vest": "#464652"},
+    "leader_flora": {"hair": "bun", "skin": "#ffcc99", "hairColor": "#4f9a48", "shirt": "#a8d070", "sleeves": "#a8d070", "pants": "#55703c", "shoes": "#e86890", "coat": "#a8d070"},
+    "leader_venom": {"hair": "long", "skin": "#ffcc99", "hairColor": "#56306c", "shirt": "#6c4478", "sleeves": "#90c850", "pants": "#32243c", "shoes": "#32243c"},
+    "leader_gale": {"hair": "short", "skin": "#ffcc99", "hairColor": "#a8c4dc", "shirt": "#7894c0", "sleeves": "#f4f4f4", "pants": "#48587c", "shoes": "#7894c0", "collar": "#f4f4f4"},
+    "leader_ember": {"hair": "bun", "skin": "#ffcc99", "hairColor": "#d84828", "shirt": "#e87838", "sleeves": "#e87838", "pants": "#6c2c24", "shoes": "#f0c840"},
+    "elite_brann": {"hair": "bald", "skin": "#c98a5c", "hairColor": "#5a3c2c", "shirt": "#a04838", "sleeves": "#a04838", "pants": "#403430", "shoes": "#c8a060", "vest": "#c8a060"},
+    "elite_ignis": {"hair": "short", "skin": "#ffcc99", "hairColor": "#b82c2c", "shirt": "#383038", "sleeves": "#383038", "pants": "#282428", "shoes": "#e87830", "vest": "#e87830"},
+    "elite_nyx": {"hair": "long", "skin": "#ffcc99", "hairColor": "#26202e", "shirt": "#3c3450", "sleeves": "#3c3450", "pants": "#1e1a28", "shoes": "#8868b8", "coat": "#3c3450"},
+    "elite_selene": {"hair": "long", "skin": "#ffcc99", "hairColor": "#d8dce8", "shirt": "#6878b8", "sleeves": "#6878b8", "pants": "#384070", "shoes": "#e8e0a0", "coat": "#6878b8"},
+    "champion_aurelio": {"hair": "short", "skin": "#ffcc99", "hairColor": "#e0a830", "shirt": "#f0ece4", "sleeves": "#b83840", "pants": "#343c60", "shoes": "#b83840", "coat": "#b83840", "collar": "#f0ece4"},
+    "hiker": {"hair": "cap", "skin": "#c98a5c", "hairColor": "#34303c", "shirt": "#8c6a50", "sleeves": "#8c6a50", "pants": "#4c3c30", "shoes": "#3c2c20", "cap": "#6c9838", "bag": "#d8a838", "capFront": "#f4f0f4", "emblem": "#6c9838"},
+    "mom": {"hair": "long", "skin": "#ffcc99", "hairColor": "#7a4a2c", "shirt": "#e0705c", "sleeves": "#e0705c", "pants": "#6c4434", "shoes": "#6c4434", "coat": "#f4ece4"},
+    "professor": {"hair": "bald", "skin": "#ffcc99", "hairColor": "#a8a8b0", "shirt": "#c04844", "sleeves": "#eceef2", "pants": "#54606c", "shoes": "#5a4434", "coat": "#eceef2"},
+    "sister": {"hair": "bun", "skin": "#ffcc99", "hairColor": "#e07c28", "shirt": "#e890b0", "sleeves": "#e890b0", "pants": "#6c3484", "shoes": "#f4f0f4", "coat": "#e890b0"},
+    "nurse": {"hair": "cap", "skin": "#ffcc99", "hairColor": "#e06c90", "shirt": "#f0a8bc", "sleeves": "#f0a8bc", "pants": "#c0506c", "shoes": "#c0506c", "cap": "#f4f0f0", "coat": "#f4f0f4", "emblem": "#d8404c", "capFront": "#f4f0f4"},
+    "clerk": {"hair": "short", "skin": "#ffcc99", "hairColor": "#d86c24", "shirt": "#2c9cac", "sleeves": "#2c9cac", "pants": "#384448", "shoes": "#37323e", "vest": "#f4f4f4"},
+    "curator": {"hair": "short", "skin": "#ffcc99", "hairColor": "#989ca4", "shirt": "#4c7c60", "sleeves": "#4c7c60", "pants": "#38343c", "shoes": "#5a4434", "vest": "#d0a838"}
+  }
+}

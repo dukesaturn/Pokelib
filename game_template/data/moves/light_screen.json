@@ -1,0 +1,16 @@
+{
+  "id": "light_screen",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 30,
+  "priority": 0,
+  "target": "self",
+  "effects": [
+    {
+      "type": "screen",
+      "category": "special"
+    }
+  ]
+}

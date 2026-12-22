@@ -1,0 +1,63 @@
+{
+  "id": "cloyster",
+  "dex": 91,
+  "malePercent": 50.0,
+  "abilities": [
+    "shell_armor",
+    "skill_link"
+  ],
+  "hiddenAbilities": [
+    "overcoat"
+  ],
+  "types": [
+    "water",
+    "ice"
+  ],
+  "heightDm": 15,
+  "weightHg": 1325,
+  "eggGroups": [
+    "water3"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 95,
+    "defense": 180,
+    "spAttack": 85,
+    "spDefense": 45,
+    "speed": 70
+  },
+  "growthRate": "slow",
+  "baseExperience": 184,
+  "catchRate": 60,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "aurora_beam"
+    },
+    {
+      "level": 1,
+      "move": "protect"
+    },
+    {
+      "level": 43,
+      "move": "spike_cannon"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "toxic"
+  ]
+}

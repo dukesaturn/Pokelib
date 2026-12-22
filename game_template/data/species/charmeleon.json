@@ -1,0 +1,70 @@
+{
+  "id": "charmeleon",
+  "dex": 5,
+  "malePercent": 87.5,
+  "abilities": [
+    "blaze"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 11,
+  "weightHg": 190,
+  "eggGroups": [
+    "monster",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "spAttack": 80,
+    "spDefense": 65,
+    "speed": 80
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 142,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 1,
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "swords_dance"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    }
+  ],
+  "machines": [
+    "cut",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "charizard",
+      "level": 36
+    }
+  ]
+}

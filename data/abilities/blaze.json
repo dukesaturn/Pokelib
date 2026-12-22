@@ -1,0 +1,11 @@
+{
+  "id": "blaze",
+  "effects": [
+    {
+      "type": "lowHpBoost",
+      "moveType": "fire",
+      "hpBelowPercent": 34,
+      "multiplier": 1.5
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "first_steps",
+  "nameKey": "quest.name.first_steps",
+  "objectives": [
+    {
+      "id": "get_starter",
+      "requires": [
+        "has_starter"
+      ]
+    },
+    {
+      "id": "meet_rival",
+      "requires": [
+        "met_rival"
+      ]
+    },
+    {
+      "id": "beat_flint",
+      "requires": [
+        "beat_flint"
+      ]
+    }
+  ],
+  "rewards": {
+    "money": 500,
+    "items": [
+      {
+        "item": "potion",
+        "quantity": 3
+      }
+    ]
+  }
+}

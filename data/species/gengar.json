@@ -1,0 +1,62 @@
+{
+  "id": "gengar",
+  "dex": 94,
+  "malePercent": 50,
+  "abilities": [
+    "levitate"
+  ],
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "heightDm": 15,
+  "weightHg": 405,
+  "eggGroups": [
+    "amorphous"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 65,
+    "defense": 60,
+    "spAttack": 130,
+    "spDefense": 75,
+    "speed": 110
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 225,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "shadow_ball"
+    },
+    {
+      "level": 38,
+      "move": "sludge_bomb"
+    },
+    {
+      "level": 50,
+      "move": "psychic"
+    }
+  ],
+  "machines": [
+    "psychic",
+    "rock_smash",
+    "shadow_ball",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": []
+}

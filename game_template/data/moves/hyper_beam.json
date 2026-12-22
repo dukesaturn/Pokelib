@@ -1,0 +1,10 @@
+{
+  "id": "hyper_beam",
+  "type": "normal",
+  "category": "special",
+  "power": 150,
+  "accuracy": 90,
+  "pp": 5,
+  "priority": 0,
+  "effects": []
+}

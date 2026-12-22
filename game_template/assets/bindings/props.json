@@ -1,0 +1,380 @@
+{
+  "bindings": {
+    "default": {
+      "parts": [
+        {
+          "model": "models/props/pickup.obj",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "pickup": {
+      "parts": [
+        {
+          "model": "models/props/pickup.obj",
+          "color": "#ffd23f"
+        },
+        {
+          "model": "models/props/pickup_band.obj",
+          "color": "#7e57c2"
+        }
+      ]
+    },
+    "mat": {
+      "parts": [
+        {
+          "model": "models/props/mat.obj",
+          "color": "#e4483a"
+        }
+      ]
+    },
+    "rug": {
+      "parts": [
+        {
+          "model": "models/props/rug.obj",
+          "color": "#7b4fd0"
+        },
+        {
+          "model": "models/props/rug_center.obj",
+          "color": "#f0b45c"
+        }
+      ]
+    },
+    "bed": {
+      "parts": [
+        {
+          "model": "models/props/bed_frame.obj",
+          "color": "#8a5540"
+        },
+        {
+          "model": "models/props/bed_sheet.obj",
+          "color": "#5a8fd0"
+        },
+        {
+          "model": "models/props/bed_pillow.obj",
+          "color": "#f4eee2"
+        }
+      ]
+    },
+    "table": {
+      "parts": [
+        {
+          "model": "models/props/table_top.obj",
+          "color": "#b57a4c"
+        },
+        {
+          "model": "models/props/table_legs.obj",
+          "color": "#7c4c36"
+        },
+        {
+          "model": "models/props/table_items.obj",
+          "color": "#d8503c"
+        }
+      ]
+    },
+    "shelf": {
+      "parts": [
+        {
+          "model": "models/props/shelf_body.obj",
+          "color": "#8a5a44"
+        },
+        {
+          "model": "models/props/shelf_boards.obj",
+          "color": "#c99668"
+        },
+        {
+          "model": "models/props/shelf_goods.obj",
+          "color": "#5fc4d8"
+        }
+      ]
+    },
+    "counter": {
+      "parts": [
+        {
+          "model": "models/props/counter_body.obj",
+          "color": "#b5604a"
+        },
+        {
+          "model": "models/props/counter_top.obj",
+          "color": "#f0dcc0"
+        }
+      ]
+    },
+    "machine": {
+      "parts": [
+        {
+          "model": "models/props/machine_body.obj",
+          "color": "#c9ced8"
+        },
+        {
+          "model": "models/props/machine_screen.obj",
+          "color": "#46e0c8"
+        }
+      ]
+    },
+    "case": {
+      "parts": [
+        {
+          "model": "models/props/case_base.obj",
+          "color": "#6b4c66"
+        },
+        {
+          "model": "models/props/case_glass.obj",
+          "color": "#bfe8f0"
+        },
+        {
+          "model": "models/props/case_item.obj",
+          "color": "#d9b376"
+        }
+      ]
+    },
+    "plant": {
+      "parts": [
+        {
+          "model": "models/props/pot.obj",
+          "color": "#dc6c40"
+        },
+        {
+          "model": "models/props/leaves.obj",
+          "color": "#3eae4e"
+        }
+      ]
+    },
+    "window": {
+      "parts": [
+        {
+          "model": "models/props/window_frame.obj",
+          "color": "#6b3f3a"
+        },
+        {
+          "model": "models/props/window_glass.obj",
+          "color": "#8fd8ea"
+        }
+      ]
+    },
+    "arena_floor": {
+      "parts": [
+        {
+          "model": "models/props/arena_floor.obj",
+          "color": "#6c52a0"
+        },
+        {
+          "model": "models/props/arena_inner.obj",
+          "color": "#eebc78"
+        },
+        {
+          "model": "models/props/arena_emblem.obj",
+          "color": "#ff9526"
+        },
+        {
+          "model": "models/props/arena_emblem_core.obj",
+          "color": "#9a5cb0"
+        },
+        {
+          "model": "models/props/arena_emblem_dot.obj",
+          "color": "#ffd94e"
+        }
+      ]
+    },
+    "stands": {
+      "parts": [
+        {
+          "model": "models/props/stand_wall.obj",
+          "color": "#c4644c"
+        },
+        {
+          "model": "models/props/stand_rail.obj",
+          "color": "#ffac30"
+        },
+        {
+          "model": "models/props/stand_low.obj",
+          "color": "#8a5a9c"
+        },
+        {
+          "model": "models/props/stand_mid.obj",
+          "color": "#74488c"
+        },
+        {
+          "model": "models/props/stand_high.obj",
+          "color": "#5e3a7c"
+        },
+        {
+          "model": "models/props/stand_outer.obj",
+          "color": "#b0564a"
+        }
+      ]
+    },
+    "pillar": {
+      "parts": [
+        {
+          "model": "models/props/pillar.obj",
+          "color": "#de9060"
+        },
+        {
+          "model": "models/props/pillar_light.obj",
+          "color": "#ffc23a"
+        }
+      ]
+    },
+    "banner": {
+      "parts": [
+        {
+          "model": "models/props/banner.obj",
+          "color": "#6c38c4"
+        },
+        {
+          "model": "models/props/banner_mark.obj",
+          "color": "#ffad24"
+        }
+      ]
+    },
+    "mesa": {
+      "parts": [
+        {
+          "model": "models/props/mesa.obj",
+          "color": "#dd7442"
+        },
+        {
+          "model": "models/props/mesa_band.obj",
+          "color": "#ffb567"
+        }
+      ]
+    },
+    "cactus": {
+      "parts": [
+        {
+          "model": "models/props/cactus.obj",
+          "color": "#38a85a"
+        },
+        {
+          "model": "models/props/cactus_flower.obj",
+          "color": "#ff6f9f"
+        }
+      ]
+    },
+    "grass": {
+      "parts": [
+        {
+          "model": "models/props/grass_blades.obj",
+          "color": "#55a834"
+        },
+        {
+          "model": "models/props/grass_tips.obj",
+          "color": "#a6da45"
+        }
+      ]
+    },
+    "palm": {
+      "parts": [
+        {
+          "model": "models/props/palm_trunk.obj",
+          "color": "#a8743f"
+        },
+        {
+          "model": "models/props/palm_leaves.obj",
+          "color": "#2fae55"
+        },
+        {
+          "model": "models/props/palm_nuts.obj",
+          "color": "#7a4b2a"
+        }
+      ]
+    },
+    "pine": {
+      "parts": [
+        {
+          "model": "models/props/pine_trunk.obj",
+          "color": "#7a4e33"
+        },
+        {
+          "model": "models/props/pine_leaves.obj",
+          "color": "#2f7d46"
+        }
+      ]
+    },
+    "crystal": {
+      "parts": [
+        {
+          "model": "models/props/crystal_base.obj",
+          "color": "#53496a"
+        },
+        {
+          "model": "models/props/crystal.obj",
+          "color": "#68e6f4"
+        }
+      ]
+    },
+    "flowers": {
+      "parts": [
+        {
+          "model": "models/props/flower_stems.obj",
+          "color": "#3f9a3a"
+        },
+        {
+          "model": "models/props/flower_heads.obj",
+          "color": "#ff6f9f"
+        },
+        {
+          "model": "models/props/flower_hearts.obj",
+          "color": "#ffd94e"
+        }
+      ]
+    },
+    "arch": {
+      "parts": [
+        {
+          "model": "models/props/arch_dark.obj",
+          "color": "#14101c"
+        },
+        {
+          "model": "models/props/arch.obj",
+          "color": "#b8a088"
+        }
+      ]
+    },
+    "oak": {
+      "parts": [
+        {
+          "model": "models/props/oak_trunk.obj",
+          "color": "#8a5a38"
+        },
+        {
+          "model": "models/props/oak_leaves.obj",
+          "color": "#3f9e4a"
+        }
+      ]
+    },
+    "snowpine": {
+      "parts": [
+        {
+          "model": "models/props/pine_trunk.obj",
+          "color": "#6e4a3a"
+        },
+        {
+          "model": "models/props/pine_leaves.obj",
+          "color": "#2f6a62"
+        },
+        {
+          "model": "models/props/pine_snow.obj",
+          "color": "#f2f7ff"
+        }
+      ]
+    },
+    "buoy": {
+      "parts": [
+        {
+          "model": "models/props/buoy_body.obj",
+          "color": "#e8432c"
+        },
+        {
+          "model": "models/props/buoy_stripe.obj",
+          "color": "#f6f2ea"
+        },
+        {
+          "model": "models/props/buoy_lamp.obj",
+          "color": "#ffd23f"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8. Speichern und Laden · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../../../en/porting/python/guide/08-saving.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/08-saving.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/08-saving.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/08-saving.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/08-saving.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../../../ja/porting/python/guide/08-saving.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/08-saving.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../../../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../../../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a class="cur" href="../../../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../../reference/04-world.html">4. Welt</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="8-speichern-und-laden">8. Speichern und Laden</h1>
+<p><a href="../../../../it/porting/python/guide/08-saving.html">Italiano</a> · <a href="../../../../en/porting/python/guide/08-saving.html">English</a> · <a href="../../../../fr/porting/python/guide/08-saving.html">Français</a> · <a href="../../../../es/porting/python/guide/08-saving.html">Español</a> · <a href="../00-index.html">Index</a></p>
+<h2 id="kurz-gesagt">Kurz gesagt</h2>
+<table>
+<thead>
+<tr>
+<th>Ich will...</th>
+<th>Ich benutze</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>speichern</td>
+<td><code>save_service.save_game(state, file)</code></td>
+</tr>
+<tr>
+<td>laden</td>
+<td><code>save_service.load_state(file)</code></td>
+</tr>
+<tr>
+<td>mehrere Slots</td>
+<td><code>save_slots("saves").list()</code></td>
+</tr>
+<tr>
+<td>eigene Daten</td>
+<td><code>state.set_setting("schluessel", "wert")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Events, die ausgelöst werden:</strong> <code>game_saved</code>, <code>game_loaded</code></li>
+<li><strong>Das kannst du ändern:</strong> wohin geschrieben wird, mit <code>serialize</code>; das Format nicht</li>
+<li><strong>Alle Details:</strong> <a href="../reference/01-context-data.html">Spielstände</a></li>
+</ul>
+<h2 id="eine-zeile-zum-speichern-eine-zum-laden">Eine Zeile zum Speichern, eine zum Laden</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"spielstand.json"</span><span class="p">)</span>
+<span class="n">fortsetzung</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">load_state</span><span class="p">(</span><span class="s2">"spielstand.json"</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Es wird alles gespeichert: Team, PC, Beutel, Geld, Orden, Pokédex, Pension, Position, geschnittene Büsche, Story-Flags, Quests, Spielzeit, Uhr und Einstellungen. Die NPCs werden nicht gebraucht: Sie werden aus den Daten rekonstruiert. <strong>Der laufende Kampf wird nicht gespeichert</strong>: Speichere davor oder danach.</p>
+<p>Das Schreiben ist atomar: Fällt der Strom aus, bleibt die alte Datei unversehrt.</p>
+<p>Wenn du auf das Speichern reagieren willst (eine Meldung, einen Sound), benutze <code>save_game</code>: Es schreibt dieselbe Datei und führt das Event <code>game_saved</code> aus.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save_game</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"spielstand.json"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>save</code> und die Slots führen das Event nicht aus. Beim Laden wird immer <code>game_loaded</code> ausgelöst.</p>
+<h2 id="mehrere-slots">Mehrere Slots</h2>
+<p>Für das klassische Menü „Fortsetzen / Neues Spiel“:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">slot</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_slots</span><span class="p">(</span><span class="s2">"spielstaende"</span><span class="p">)</span>
+<span class="n">slot</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"eins"</span><span class="p">,</span> <span class="n">state</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">info</span> <span class="ow">in</span> <span class="n">slot</span><span class="o">.</span><span class="n">list</span><span class="p">():</span>  <span class="c1"># vom neuesten an</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">info</span><span class="o">.</span><span class="n">valid</span><span class="p">:</span>
+        <span class="k">continue</span>  <span class="c1"># info.error sagt, warum</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">info</span><span class="o">.</span><span class="n">slot</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">info</span><span class="o">.</span><span class="n">summary</span><span class="o">.</span><span class="n">player_name</span><span class="si">}</span><span class="s2">, Orden </span><span class="si">{</span><span class="n">info</span><span class="o">.</span><span class="n">summary</span><span class="o">.</span><span class="n">badges</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">geladen</span> <span class="o">=</span> <span class="n">slot</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">"eins"</span><span class="p">)</span>
+<span class="n">slot</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">"eins"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>list()</code> lädt die Spielstände nicht: Es liest nur die Zusammenfassung (Name, Geld, Orden, Team, Gefangene, Zeit, Karte). Die Namen der Slots bestehen aus 1-32 Buchstaben, Ziffern, <code>_</code> oder <code>-</code>.</p>
+<h2 id="deine-einstellungen">Deine Einstellungen</h2>
+<p><code>GameState</code> hat ein kleines Wörterbuch für das, was du dir merken willst:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span><span class="o">.</span><span class="n">set_setting</span><span class="p">(</span><span class="s2">"textgeschwindigkeit"</span><span class="p">,</span> <span class="s2">"hoch"</span><span class="p">)</span>
+<span class="n">state</span><span class="o">.</span><span class="n">setting</span><span class="p">(</span><span class="s2">"textgeschwindigkeit"</span><span class="p">,</span> <span class="s2">"normal"</span><span class="p">)</span>  <span class="c1"># "normal", wenn es nicht existiert</span>
+</code></pre></div>
+
+<h2 id="wenn-etwas-schiefgeht">Wenn etwas schiefgeht</h2>
+<div class="codehilite"><pre><span></span><code><span class="k">try</span><span class="p">:</span>
+    <span class="n">spiel</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">load_state</span><span class="p">(</span><span class="s2">"save.json"</span><span class="p">)</span>
+<span class="k">except</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">SaveError</span> <span class="k">as</span> <span class="n">fehler</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">fehler</span><span class="p">)</span>    <span class="c1"># sagt, welches Feld falsch ist</span>
+</code></pre></div>
+
+<p>Die Datei wird vollständig geprüft: Ein manipulierter Spielstand oder einer mit Inhalten, die es nicht mehr gibt, wird abgelehnt, nicht halb geladen. Vorsicht, wenn du Arten, Attacken oder Items nach der Veröffentlichung des Spiels aus den Daten <strong>entfernst</strong>.</p>
+<p>Die Spielstände der früheren Versionen des Formats (von 1 bis 5) lassen sich weiterhin lesen.</p>
+<h2 id="ohne-datei">Ohne Datei</h2>
+<p>Für die Cloud oder eine Konsole mit eigenen APIs arbeitest du mit Strings:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">text</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">serialize</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="n">fortsetzung</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">deserialize_state</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Beispiele: <code>save_service_example</code>, <code>save_slots_example</code>, <code>game_state_example</code>.</p>
+<p>Weiter: <a href="09-your-content.html">9. Deine Inhalte</a></p>
+<div class="pager"><a href="../../../porting/python/guide/07-text-and-random.html">← 7. Text, Sprachen und Zufall</a><a href="../../../porting/python/guide/09-your-content.html">9. Deine Inhalte →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "cinder_poison_gym",
+  "nameKey": "building.name.cinder_poison_gym",
+  "kind": "gym",
+  "width": 10,
+  "height": 7,
+  "door": {
+    "x": 5,
+    "y": 6
+  },
+  "interior": {
+    "map": "cinder_poison_gym_inside",
+    "x": 8,
+    "y": 10
+  }
+}

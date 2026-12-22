@@ -1,0 +1,8 @@
+{
+  "id": "focus_sash",
+  "category": "battle",
+  "price": 3000,
+  "held": {
+    "surviveAtFull": true
+  }
+}

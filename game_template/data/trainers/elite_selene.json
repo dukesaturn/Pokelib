@@ -1,0 +1,58 @@
+{
+  "id": "elite_selene",
+  "nameKey": "trainer.name.elite_selene",
+  "class": "elite_four",
+  "gender": "female",
+  "ai": "smart",
+  "reward": 5600,
+  "party": [
+    {
+      "species": "butterfree",
+      "level": 51,
+      "moves": [
+        "confusion",
+        "sleep_powder",
+        "stun_spore",
+        "gust"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "level": 51,
+      "moves": [
+        "psychic",
+        "shadow_ball",
+        "recover",
+        "calm_mind"
+      ]
+    },
+    {
+      "species": "ninetales",
+      "level": 53,
+      "moves": [
+        "flamethrower",
+        "confuse_ray",
+        "calm_mind",
+        "quick_attack"
+      ]
+    },
+    {
+      "species": "alakazam",
+      "level": 55,
+      "moves": [
+        "psychic",
+        "shadow_ball",
+        "recover",
+        "calm_mind"
+      ]
+    }
+  ],
+  "bag": {
+    "full_restore": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.elite_selene.intro",
+    "defeat": "trainer.dialogue.elite_selene.defeat",
+    "victory": "trainer.dialogue.elite_selene.victory"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "intimidate",
+  "effects": [
+    {
+      "type": "entryStatStage",
+      "stat": "attack",
+      "stages": -1
+    }
+  ]
+}

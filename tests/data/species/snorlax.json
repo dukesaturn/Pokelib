@@ -1,0 +1,71 @@
+{
+  "id": "snorlax",
+  "dex": 143,
+  "malePercent": 87.5,
+  "abilities": [
+    "immunity"
+  ],
+  "hiddenAbilities": [
+    "sturdy"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 21,
+  "weightHg": 4600,
+  "eggGroups": [
+    "monster"
+  ],
+  "baseStats": {
+    "hp": 160,
+    "attack": 110,
+    "defense": 65,
+    "spAttack": 65,
+    "spDefense": 110,
+    "speed": 30
+  },
+  "growthRate": "slow",
+  "baseExperience": 189,
+  "catchRate": 25,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 9,
+      "move": "body_slam"
+    },
+    {
+      "level": 25,
+      "move": "amnesia"
+    },
+    {
+      "level": 35,
+      "move": "crunch"
+    },
+    {
+      "level": 48,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": []
+}

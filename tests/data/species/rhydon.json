@@ -1,0 +1,97 @@
+{
+  "id": "rhydon",
+  "dex": 112,
+  "malePercent": 50.0,
+  "abilities": [
+    "lightning_rod",
+    "rock_head"
+  ],
+  "hiddenAbilities": [
+    "reckless"
+  ],
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "heightDm": 19,
+  "weightHg": 1200,
+  "eggGroups": [
+    "monster",
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 105,
+    "attack": 130,
+    "defense": 120,
+    "spAttack": 45,
+    "spDefense": 45,
+    "speed": 40
+  },
+  "growthRate": "slow",
+  "baseExperience": 170,
+  "catchRate": 60,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "horn_attack"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 1,
+      "move": "stomp"
+    },
+    {
+      "level": 1,
+      "move": "fury_attack"
+    },
+    {
+      "level": 10,
+      "move": "stomp"
+    },
+    {
+      "level": 15,
+      "move": "fury_attack"
+    },
+    {
+      "level": 24,
+      "move": "scary_face"
+    },
+    {
+      "level": 29,
+      "move": "rock_blast"
+    },
+    {
+      "level": 38,
+      "move": "horn_drill"
+    },
+    {
+      "level": 46,
+      "move": "take_down"
+    },
+    {
+      "level": 58,
+      "move": "earthquake"
+    },
+    {
+      "level": 66,
+      "move": "megahorn"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

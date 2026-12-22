@@ -1,0 +1,26 @@
+{
+  "id": "marlow_center_inside",
+  "nameKey": "building.name.marlow_center",
+  "width": 14,
+  "height": 10,
+  "rows": [
+    "WWWWWWWWWWWWWW",
+    "WW_W_WWWWW_WWW",
+    "W____W___W___W",
+    "W____WW_WW___W",
+    "W____________W",
+    "WWW________WWW",
+    "WWW__________W",
+    "WWW__________W",
+    "WW__________WW",
+    "WWWWWWWWWWWWWW"
+  ],
+  "talkers": [
+    {
+      "id": "nurse",
+      "text": "talk.center.nurse",
+      "x": 7,
+      "y": 3
+    }
+  ]
+}

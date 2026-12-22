@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. Contexto, dados, textos e salvamentos · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇵🇹 Português</summary><ul><li><a href="../../../../en/porting/python/reference/01-context-data.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/01-context-data.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/reference/01-context-data.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/reference/01-context-data.html">🇪🇸 Español</a></li><li><strong>🇵🇹 Português</strong></li><li><a href="../../../../de/porting/python/reference/01-context-data.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/reference/01-context-data.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/reference/01-context-data.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentação do Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Arquitetura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../../guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../../guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../../guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../../guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../../guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../../guide/10-world.html">10. O mundo</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentação do Pokélib para Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python: serviços</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python: modelos</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python: dados, valores e enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: exemplos e testes</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Como a biblioteca pensa</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Primeiros passos</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Eventos: as regras do jogo</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Treinadores, PC, Pokédex, trocas e ovos</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Itens e mochila</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Batalhas</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Texto, idiomas e aleatoriedade</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Salvar e carregar</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. O seu conteúdo</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. O mundo</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Pessoas, lugares e história</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. O ciclo do jogo</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. O editor de dados</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Referência</a></li>
+<li><a class="cur" href="../../../porting/python/reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referência</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contexto, dados, textos e salvamentos</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon e treinadores</a></li>
+<li><a href="../../../reference/03-battle.html">3. Batalha</a></li>
+<li><a href="../../../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../reference/05-story-places.html">5. História e lugares</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="1-contexto-dados-textos-e-salvamentos">1. Contexto, dados, textos e salvamentos</h1>
+<p><a href="00-index.html">← Referência</a></p>
+<p><strong>Nesta página</strong></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Para que serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#gamecontext">GameContext</a></td>
+<td>A porta de entrada para todos os serviços</td>
+</tr>
+<tr>
+<td><a href="#datarepository-data">DataRepository: <code>data</code></a></td>
+<td>Lê o que está nos JSONs</td>
+</tr>
+<tr>
+<td><a href="#localizationservice-localization">LocalizationService: <code>localization</code></a></td>
+<td>Textos traduzidos e idiomas</td>
+</tr>
+<tr>
+<td><a href="#random-random">Random: <code>random</code></a></td>
+<td>Os números aleatórios da partida</td>
+</tr>
+<tr>
+<td><a href="#saveservice-save_service">SaveService: <code>save_service</code></a></td>
+<td>Salva e recarrega a partida</td>
+</tr>
+<tr>
+<td><a href="#saveslotservice-save_slotspasta">SaveSlotService: <code>save_slots(pasta)</code></a></td>
+<td>Vários salvamentos em uma pasta</td>
+</tr>
+</tbody>
+</table>
+<h2 id="gamecontext">GameContext</h2>
+<p>É a porta de entrada. Você o cria com <code>create_game_context()</code> e pede os serviços a ele. Ele precisa viver mais que tudo o que você obteve dele.</p>
+<h3 id="métodos">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Retorna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>new_game(id, nome)</code></td>
+<td>um <code>GameState</code> novo, depois do evento <code>new_game</code></td>
+</tr>
+<tr>
+<td><code>save_slots(pasta)</code></td>
+<td>um novo <code>SaveSlotService</code>, seu</td>
+</tr>
+<tr>
+<td>todos os outros</td>
+<td>uma referência ao serviço</td>
+</tr>
+</tbody>
+</table>
+<h3 id="substituir">Substituir</h3>
+<p>Não. A interface é pública, mas a biblioteca sempre usa o próprio contexto.</p>
+<h2 id="datarepository-data">DataRepository: <code>data</code></h2>
+<p>Lê tudo o que está nos JSONs.</p>
+<h3 id="métodos_1">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Conteúdo</th>
+<th>Lista</th>
+<th>Busca (pode não encontrar)</th>
+<th>Pega (erro se faltar)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>naturezas</td>
+<td><code>natures()</code></td>
+<td><code>find_nature</code></td>
+<td><code>nature</code></td>
+</tr>
+<tr>
+<td>curvas de crescimento</td>
+<td><code>growth_rates()</code></td>
+<td><code>find_growth_rate</code></td>
+<td><code>growth_rate</code></td>
+</tr>
+<tr>
+<td>golpes</td>
+<td><code>all_moves</code></td>
+<td><code>find_move</code></td>
+<td><code>move</code></td>
+</tr>
+<tr>
+<td>habilidades</td>
+<td><code>all_abilities()</code></td>
+<td><code>find_ability</code></td>
+<td><code>ability</code></td>
+</tr>
+<tr>
+<td>itens</td>
+<td><code>all_items()</code></td>
+<td><code>find_item</code></td>
+<td><code>item</code></td>
+</tr>
+<tr>
+<td>espécies</td>
+<td><code>all_species()</code></td>
+<td><code>find_species</code>, <code>find_species_by_dex</code></td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td>treinadores</td>
+<td><code>all_trainers()</code></td>
+<td><code>find_trainer</code></td>
+<td><code>trainer</code></td>
+</tr>
+<tr>
+<td>prédios</td>
+<td><code>all_buildings()</code></td>
+<td><code>find_building</code></td>
+<td><code>building</code></td>
+</tr>
+<tr>
+<td>mapas</td>
+<td><code>all_maps()</code></td>
+<td><code>find_map</code></td>
+<td><code>map</code></td>
+</tr>
+<tr>
+<td>missões</td>
+<td><code>all_quests()</code></td>
+<td><code>find_quest</code></td>
+<td><code>quest</code></td>
+</tr>
+<tr>
+<td>lojas</td>
+<td><code>all_shops()</code></td>
+<td><code>find_shop</code></td>
+<td><code>shop</code></td>
+</tr>
+</tbody>
+</table>
+<p>Há ainda <code>types</code>, <code>new_game_config()</code>, <code>world_config()</code>, <code>game_config()</code>, <code>battle_config()</code> e <code>is_known_flag(flag)</code>.</p>
+<h3 id="exemplo">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="n">species</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">all_species</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">species</span><span class="o">.</span><span class="n">dex_number</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">species</span><span class="o">.</span><span class="n">id</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">chart</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">types</span>
+<span class="n">multiplier</span> <span class="o">=</span> <span class="n">chart</span><span class="o">.</span><span class="n">effectiveness</span><span class="p">(</span><span class="s2">"water"</span><span class="p">,</span> <span class="s2">"fire"</span><span class="p">)</span>
+
+<span class="n">move</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">find_move</span><span class="p">(</span><span class="s2">"tackle"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">move</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">move</span><span class="o">.</span><span class="n">power</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele">O que você pode fazer com ele</h3>
+<ul>
+<li>Uma Pokédex completa com estatísticas e golpes.</li>
+<li>Uma tela que explica um item ou um golpe.</li>
+<li>Saber em quais mapas vive uma espécie, a partir de <code>species.encounters</code>.</li>
+<li>Uma tabela de tipos.</li>
+</ul>
+<h3 id="substituir_1">Substituir</h3>
+<p>Não. Você muda os dados com <code>data_override_directory</code>. Os formatos estão no capítulo <a href="../guide/09-your-content.html">O seu conteúdo</a>. Um JSON errado lança <code>DataError</code> na inicialização.</p>
+<h3 id="usado-pela-biblioteca-por">Usado pela biblioteca por</h3>
+<p>Quase todos os serviços.</p>
+<h2 id="localizationservice-localization">LocalizationService: <code>localization</code></h2>
+<h3 id="métodos_2">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>text(chave, parametros)</code></td>
+<td>o texto traduzido, com <code>{nome}</code> substituídos</td>
+</tr>
+<tr>
+<td><code>has(chave)</code></td>
+<td>diz se a chave existe</td>
+</tr>
+<tr>
+<td><code>language()</code>, <code>default_language</code></td>
+<td>idioma atual e de reserva</td>
+</tr>
+<tr>
+<td><code>languages()</code>, <code>language_name(id)</code></td>
+<td>para o menu de idiomas</td>
+</tr>
+<tr>
+<td><code>set_language(id)</code></td>
+<td>troca de idioma na hora</td>
+</tr>
+</tbody>
+</table>
+<p>Se uma chave faltar no idioma atual, usa o inglês. Se faltar lá também, retorna a própria chave.</p>
+<h3 id="exemplo_1">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="nb">id</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">languages</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">language_name</span><span class="p">(</span><span class="nb">id</span><span class="p">))</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">set_language</span><span class="p">(</span><span class="s2">"it"</span><span class="p">)</span>
+<span class="n">name</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"species.pikachu"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_1">O que você pode fazer com ele</h3>
+<p>Menu de idiomas, textos seus no mesmo arquivo dos da biblioteca, nomes de espécies e golpes.</p>
+<h3 id="substituir_2">Substituir</h3>
+<p>Dentro da biblioteca, não. Você muda os textos em <code>locales/</code>, mesmo só alguns, ou adiciona um idioma. Mas <code>describe_battle_event</code> aceita qualquer <code>LocalizationService</code>: ali você pode passar o seu.</p>
+<h3 id="usado-pela-biblioteca-por_1">Usado pela biblioteca por</h3>
+<p><code>item_service</code> (mensagens), <code>battle_sessions</code> (frases e menus).</p>
+<h2 id="random-random">Random: <code>random</code></h2>
+<h3 id="métodos_3">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>next_int(min, max)</code></td>
+<td>um inteiro, extremos incluídos</td>
+</tr>
+<tr>
+<td><code>chance(porcentagem)</code></td>
+<td>verdadeiro com essa probabilidade</td>
+</tr>
+<tr>
+<td><code>next_double()</code></td>
+<td>entre 0 e 1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="exemplo_2">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">chance</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+    <span class="s2">"Evento raro!</span><span class="se">\n</span><span class="s2">"</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_2">O que você pode fazer com ele</h3>
+<p>Eventos aleatórios seus que respeitam a seed da partida.</p>
+<h3 id="substituir_3">Substituir</h3>
+<p>Não. Você pode fixar <code>random_seed</code> para ter partidas reproduzíveis, útil nos testes.</p>
+<h3 id="usado-pela-biblioteca-por_2">Usado pela biblioteca por</h3>
+<p>Fábrica de Pokémon, motor de batalha, IA, encontros, creche, exploração.</p>
+<h2 id="saveservice-save_service">SaveService: <code>save_service</code></h2>
+<h3 id="métodos_4">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+<th>Executa o evento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>save(state, file)</code></td>
+<td>grava a partida</td>
+<td>não</td>
+</tr>
+<tr>
+<td><code>save_game(state, file)</code></td>
+<td>como acima</td>
+<td><code>game_saved</code></td>
+</tr>
+<tr>
+<td><code>load_state(file)</code></td>
+<td>relê a partida</td>
+<td><code>game_loaded</code></td>
+</tr>
+<tr>
+<td><code>serialize</code>, <code>deserialize_state</code></td>
+<td>o mesmo sobre uma string</td>
+<td><code>game_loaded</code> na leitura</td>
+</tr>
+<tr>
+<td><code>describe(file)</code></td>
+<td>um resumo <code>SaveSummary</code> sem carregar</td>
+<td>não</td>
+</tr>
+<tr>
+<td><code>save(player, file)</code>, <code>load</code>, <code>serialize(player)</code>, <code>deserialize</code></td>
+<td>só o jogador, sem relógio nem configurações</td>
+<td>não</td>
+</tr>
+</tbody>
+</table>
+<p>Os erros são <code>SaveError</code>.</p>
+<h3 id="exemplo_3">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">save_game</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"save.json"</span><span class="p">)</span>
+<span class="n">loaded</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">load_state</span><span class="p">(</span><span class="s2">"save.json"</span><span class="p">)</span>
+
+<span class="n">text</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">serialize</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="n">summary</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_service</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="s2">"save.json"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">player_name</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">badges</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="o-que-você-pode-fazer-com-ele_3">O que você pode fazer com ele</h3>
+<p>Salvamento automático, salvamento na nuvem (com a string), prévia no menu principal.</p>
+<h3 id="substituir_4">Substituir</h3>
+<p>O formato, não. Para gravar em outro lugar (nuvem, banco de dados, criptografia), use <code>serialize</code> e <code>deserialize_state</code> e cuide você do transporte. Para dados seus, use <code>state.set_setting</code>.</p>
+<h3 id="usado-pela-biblioteca-por_3">Usado pela biblioteca por</h3>
+<p><code>save_slots()</code>.</p>
+<h2 id="saveslotservice-save_slotspasta">SaveSlotService: <code>save_slots(pasta)</code></h2>
+<h3 id="métodos_5">Métodos</h3>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>list()</code></td>
+<td>os slots, do mais recente, inclusive os corrompidos (<code>valid == false</code>)</td>
+</tr>
+<tr>
+<td><code>save(slot, state)</code>, <code>load(slot)</code></td>
+<td>grava e lê</td>
+</tr>
+<tr>
+<td><code>exists(slot)</code>, <code>remove(slot)</code>, <code>path(slot)</code>, <code>directory</code></td>
+<td>gerenciamento</td>
+</tr>
+</tbody>
+</table>
+<p>O nome de um slot tem no máximo 32 caracteres: letras, dígitos, <code>_</code> e <code>-</code>. O <code>save</code> dos slots <strong>não</strong> executa <code>game_saved</code>. <code>load</code> executa <code>game_loaded</code>.</p>
+<h3 id="exemplo_4">Exemplo</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">slots</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">save_slots</span><span class="p">(</span><span class="s2">"saves"</span><span class="p">)</span>
+<span class="n">slots</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"slot-1"</span><span class="p">,</span> <span class="n">state</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">info</span> <span class="ow">in</span> <span class="n">slots</span><span class="o">.</span><span class="n">list</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">info</span><span class="o">.</span><span class="n">slot</span><span class="p">,</span> <span class="s2">""</span> <span class="k">if</span> <span class="n">info</span><span class="o">.</span><span class="n">valid</span> <span class="k">else</span> <span class="s2">" (corrompido)"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="substituir_5">Substituir</h3>
+<p>Sim, facilmente: é um objeto seu, você pode escrever outra implementação de <code>SaveSlotService</code> sobre <code>serialize</code>.</p>
+<div class="pager"><a href="../../../porting/python/reference/00-index.html">← 0. Referência</a><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e treinadores →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "id": "poliwag",
+  "dex": 60,
+  "malePercent": 50.0,
+  "abilities": [
+    "water_absorb",
+    "damp"
+  ],
+  "hiddenAbilities": [
+    "swift_swim"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 6,
+  "weightHg": 124,
+  "eggGroups": [
+    "water1"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 40,
+    "attack": 50,
+    "defense": 40,
+    "spAttack": 40,
+    "spDefense": 40,
+    "speed": 90
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 60,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 7,
+      "move": "hypnosis"
+    },
+    {
+      "level": 13,
+      "move": "water_gun"
+    },
+    {
+      "level": 19,
+      "move": "double_slap"
+    },
+    {
+      "level": 25,
+      "move": "rain_dance"
+    },
+    {
+      "level": 31,
+      "move": "body_slam"
+    },
+    {
+      "level": 43,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "psychic",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "poliwhirl",
+      "level": 25
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 8
+    },
+    {
+      "map": "emerald_forest",
+      "kind": "water",
+      "minLevel": 7,
+      "maxLevel": 10,
+      "weight": 30
+    }
+  ]
+}

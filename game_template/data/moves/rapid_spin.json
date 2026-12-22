@@ -1,0 +1,17 @@
+{
+  "id": "rapid_spin",
+  "type": "normal",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 100,
+  "pp": 40,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": 1,
+      "target": "self"
+    }
+  ]
+}

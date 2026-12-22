@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6. Lotte · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../../../en/porting/python/guide/06-battles.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../../../fr/porting/python/guide/06-battles.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/06-battles.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/06-battles.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/06-battles.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/06-battles.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/06-battles.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../../../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a class="cur" href="../../../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Reference</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../../../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../../../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../../../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="6-lotte">6. Lotte</h1>
+<p><a href="../../../../en/porting/python/guide/06-battles.html">English version</a> · <a href="../00-index.html">Indice</a></p>
+<p>Il ciclo della lotta è già scritto. Tu rispondi a due domande: <strong>cosa fa il giocatore?</strong> e <strong>come mostro quello che succede?</strong></p>
+<pre class="mermaid">sequenceDiagram
+    participant G as Il tuo gioco
+    participant M as Motore di lotta
+    G-&gt;&gt;M: run(setup, controller, observer)
+    loop ogni turno
+        M-&gt;&gt;G: choose_action (controller)
+        M-&gt;&gt;G: on_event, on_event... (observer)
+    end
+    M--&gt;&gt;G: esito: vinta, persa, catturato, fuggito
+</pre>
+<h2 id="in-breve">In breve</h2>
+<table>
+<thead>
+<tr>
+<th>Voglio...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lotta da terminale o test</td>
+<td><code>battle_engine.run(setup, controller, observer)</code></td>
+</tr>
+<tr>
+<td>lotta in un gioco a fotogrammi</td>
+<td><code>battle_sessions.wild(player, selvatici)</code></td>
+</tr>
+<tr>
+<td>allenatore sulla mappa</td>
+<td><code>trainer_encounters.challenge(player, id, controller, observer)</code></td>
+</tr>
+<tr>
+<td>un giocatore automatico</td>
+<td><code>battle_ais.create_controller("smart")</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventi che partono:</strong> <code>level_up</code>, <code>pokemon_fainted</code>, <code>move_learn_requested</code>; alla fine <code>victory</code>, <code>wild_victory</code>, <code>caught</code> o <code>fled</code></li>
+<li><strong>Puoi cambiare:</strong> controller, observer e IA con classi tue; numeri e meteo in <code>battle.json</code></li>
+<li><strong>Tutti i dettagli:</strong> <a href="../reference/03-battle.html">lotta</a></li>
+</ul>
+<h2 id="la-lotta-più-semplice">La lotta più semplice</h2>
+<p>Le decisioni stanno nel <strong>controller</strong>, la presentazione nell'<strong>observer</strong>:</p>
+<div class="codehilite"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pokelib</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PrimaMossa</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleController</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_action</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAction</span><span class="o">.</span><span class="n">fight</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">battle</span><span class="o">.</span><span class="n">first_able_index</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Stampa</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleObserver</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">text</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">text</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">on_event</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">describe_battle_event</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+
+
+<span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"Rosso"</span><span class="p">)</span>
+<span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="o">.</span><span class="n">receive_pokemon</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
+
+<span class="n">wild</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"pidgey"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="p">,</span> <span class="n">wild</span><span class="p">)</span>
+<span class="n">outcome</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">PrimaMossa</span><span class="p">(),</span> <span class="n">Stampa</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="p">))</span>
+
+<span class="c1"># se hai perso, applica le conseguenze</span>
+<span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">state</span><span class="o">.</span><span class="n">player</span><span class="p">,</span> <span class="n">outcome</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Questo è il controllo più basso: <code>run</code> esegue la lotta e basta. Dopo una lotta selvatica chiama <code>finish_wild</code>, che fa scattare <code>wild_victory</code>, <code>caught</code> o <code>fled</code> (e quindi le evoluzioni):</p>
+<div class="codehilite"><pre><span></span><code><span class="n">nemici</span> <span class="o">=</span> <span class="p">[</span><span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"pidgey"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)]</span>
+
+<span class="n">risultato</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+    <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">nemici</span><span class="p">),</span>
+    <span class="n">controller</span><span class="p">,</span>
+    <span class="n">observer</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">exploration</span><span class="o">.</span><span class="n">finish_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">risultato</span><span class="p">,</span> <span class="n">nemici</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">risultato</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>battle_sessions.wild</code> lo fa già da solo.</p>
+<p>Contro un allenatore cambia solo la preparazione:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">rivale</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">trainer_factory</span><span class="o">.</span><span class="n">create_npc</span><span class="p">(</span><span class="s2">"rival_blue"</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_trainer</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">rivale</span><span class="p">),</span> <span class="n">controller</span><span class="p">,</span> <span class="n">observer</span><span class="p">)</span>
+</code></pre></div>
+
+<p>(Per gli allenatori sulla mappa è più comodo <a href="11-places-and-people.html#allenatori-sulla-mappa"><code>challenge</code></a>, che registra anche la vittoria.)</p>
+<h2 id="le-azioni-del-giocatore">Le azioni del giocatore</h2>
+<table>
+<thead>
+<tr>
+<th>Azione</th>
+<th>Cosa fa</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BattleAction.fight(casella)</code></td>
+<td>usa una mossa</td>
+<td>serve almeno 1 PP</td>
+</tr>
+<tr>
+<td><code>BattleAction.switch_to(posto)</code></td>
+<td>cambia Pokémon</td>
+<td>non se è intrappolato</td>
+</tr>
+<tr>
+<td><code>BattleAction.use_item(id, posto)</code></td>
+<td>usa uno strumento</td>
+<td>su un membro della squadra</td>
+</tr>
+<tr>
+<td><code>BattleAction.throw_ball(id)</code></td>
+<td>lancia una Ball</td>
+<td>solo selvatici</td>
+</tr>
+<tr>
+<td><code>BattleAction.run()</code></td>
+<td>fugge</td>
+<td>solo selvatici</td>
+</tr>
+</tbody>
+</table>
+<p>Finiti tutti i PP, il Pokémon usa da solo Scontro.</p>
+<p>Un'azione impossibile non fa perdere il turno: il motore la richiede. Dopo 8 risposte sbagliate di fila lancia <code>RuntimeError</code>, quindi controlla bene il menu.</p>
+<h2 id="cosa-può-leggere-il-controller">Cosa può leggere il controller</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">battle</span><span class="o">.</span><span class="n">active</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>  <span class="c1"># il tuo Pokémon in campo</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">active</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># l'avversario</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">stage</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">StageStat</span><span class="o">.</span><span class="n">ATTACK</span><span class="p">)</span>  <span class="c1"># potenziamenti</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">weather</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">terrain</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">turn</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">kind</span>  <span class="c1"># selvatica o allenatore</span>
+<span class="n">battle</span><span class="o">.</span><span class="n">history</span><span class="o">.</span><span class="n">last_move</span><span class="p">()</span>  <span class="c1"># cosa è successo prima</span>
+</code></pre></div>
+
+<p>Il lato 0 è il giocatore, il lato 1 l'avversario.</p>
+<h2 id="mostrare-gli-eventi">Mostrare gli eventi</h2>
+<p>Ogni cosa che accade arriva come <code>BattleEvent</code>: una chiave più dei parametri. Per un testo pronto c'è <code>describe_battle_event</code>. Per le animazioni guardi la chiave:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">animate</span><span class="p">(</span><span class="n">e</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"damage"</span><span class="p">:</span>
+        <span class="n">lato</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">number</span><span class="p">(</span><span class="s2">"side"</span><span class="p">)</span>
+        <span class="n">ps</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">number</span><span class="p">(</span><span class="s2">"hp"</span><span class="p">)</span>
+        <span class="n">massimo</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">number</span><span class="p">(</span><span class="s2">"maxHp"</span><span class="p">)</span>
+        <span class="c1"># fai scendere la barra</span>
+</code></pre></div>
+
+<p>Le chiavi più utili: <code>send_out</code>, <code>switch_out</code>, <code>move_used</code>, <code>missed</code>, <code>damage</code>, <code>critical</code>, <code>super_effective</code>, <code>fainted</code>, <code>status_inflicted</code>, <code>stat_rose</code>, <code>stat_fell</code>, <code>ball_thrown</code>, <code>ball_shakes</code>, <code>caught</code>, <code>exp_gained</code>, <code>level_up</code>, <code>wants_to_learn</code>, <code>money_gained</code>, <code>battle_won</code>, <code>battle_lost</code>. L'elenco completo sono le voci <code>battle.*</code> di <code>data/locales/it.json</code>.</p>
+<h2 id="lotte-in-un-gioco-a-fotogrammi">Lotte in un gioco a fotogrammi</h2>
+<p><code>run</code> non ritorna finché la lotta non è finita: perfetto da terminale, scomodo se devi disegnare 60 volte al secondo. Usa una <strong>sessione</strong>: la lotta gira per conto suo e tu la interroghi a ogni fotogramma.</p>
+<div class="codehilite"><pre><span></span><code><span class="c1"># oppure wild(player, selvatici)</span>
+<span class="n">sessione</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_sessions</span><span class="o">.</span><span class="n">trainer</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"youngster_joey"</span><span class="p">)</span>
+
+<span class="c1"># dentro il tuo ciclo di disegno:</span>
+<span class="n">novita</span> <span class="o">=</span> <span class="n">sessione</span><span class="o">.</span><span class="n">poll</span><span class="p">()</span>
+
+<span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">novita</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleStep</span><span class="p">):</span>
+    <span class="c1"># passo.message: la frase</span>
+    <span class="c1"># passo.change: cosa animare (entra, esce, perde PS, KO, attacca)</span>
+    <span class="o">...</span>
+<span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">novita</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattlePrompt</span><span class="p">):</span>
+    <span class="c1"># scelta.menu: mosse, riserve, strumenti, se si può fuggire</span>
+    <span class="c1"># scelta.fighters: chi è in campo</span>
+    <span class="c1"># quando il giocatore ha scelto</span>
+    <span class="n">sessione</span><span class="o">.</span><span class="n">answer</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAction</span><span class="o">.</span><span class="n">fight</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+<span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">novita</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleFinished</span><span class="p">):</span>
+    <span class="c1"># fine.outcome; fine.error se qualcosa è andato storto</span>
+    <span class="o">...</span>
+</code></pre></div>
+
+<ul>
+<li><code>poll()</code> non aspetta mai: restituisce la prossima novità, o nulla.</li>
+<li>Il menu è già pronto: nomi tradotti, solo gli strumenti che hanno senso, solo i cambi possibili.</li>
+<li>Mentre la lotta è in corso <strong>non modificare il giocatore</strong>: ci sta lavorando il motore. Aspetta <code>BattleFinished</code>.</li>
+<li>Distruggere la sessione interrompe la lotta.</li>
+</ul>
+<h2 id="lavversario-lia">L'avversario: l'IA</h2>
+<p>Ogni allenatore sceglie la sua nel file (<code>"ai": "smart"</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Come gioca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>random</code></td>
+<td>a caso (i selvatici)</td>
+</tr>
+<tr>
+<td><code>greedy</code></td>
+<td>la mossa che fa più danno</td>
+</tr>
+<tr>
+<td><code>smart</code></td>
+<td>come <code>greedy</code>, ma cambia Pokémon e usa le cure</td>
+</tr>
+</tbody>
+</table>
+<p>Vuoi la tua? Implementa <code>BattleAI</code> e registrala all'avvio:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Testarda</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAI</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_action</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">,</span> <span class="n">side</span><span class="p">,</span> <span class="n">slot</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleAction</span><span class="o">.</span><span class="n">fight</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">battle</span><span class="p">,</span> <span class="n">side</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">battle</span><span class="o">.</span><span class="n">first_able_index</span><span class="p">(</span><span class="n">side</span><span class="p">)</span>
+
+
+<span class="n">game</span><span class="o">.</span><span class="n">battle_ais</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"testarda"</span><span class="p">,</span> <span class="n">Testarda</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Un'IA può anche giocare <strong>al posto del giocatore</strong> (demo, test, lotte automatiche):</p>
+<div class="codehilite"><pre><span></span><code><span class="n">pilota</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_ais</span><span class="o">.</span><span class="n">create_controller</span><span class="p">(</span><span class="s2">"greedy"</span><span class="p">)</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">wild_pokemon</span><span class="p">),</span> <span class="n">pilota</span><span class="p">)</span>
+</code></pre></div>
+
+<h2 id="lotte-in-doppio-e-oltre">Lotte in doppio e oltre</h2>
+<p>Quanti Pokémon per lato è un dato: in <code>config/battle.json</code>, nel file dell'allenatore, oppure per la singola lotta.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_trainer</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">rivale</span><span class="p">,</span> <span class="n">active_per_side</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">controller</span><span class="p">,</span> <span class="n">observer</span><span class="p">)</span>
+</code></pre></div>
+
+<ul>
+<li><code>chooseAction</code> viene chiamata una volta per ogni tuo Pokémon in campo; <code>battle.acting_slot</code> dice quale.</li>
+<li>Il bersaglio si sceglie così: <code>BattleAction.fight(0).at(1, 1)</code> (lato 1, posto 1).</li>
+<li>Alcune mosse colpiscono tutti, e a ciascuno fanno meno danno.</li>
+<li>Per una lotta doppia tra selvatici passa un list of <code>Pokemon</code> ad <code>againstWild</code>.</li>
+</ul>
+<h2 id="gli-stati-alterati">Gli stati alterati</h2>
+<p>Scottatura, congelamento, paralisi, veleno, veleno grave e sonno sono <strong>comportamenti in codice</strong>, uno per classe, registrati per id. Il motore, a ogni turno, chiede allo stato che il Pokémon ha addosso cosa fare.</p>
+<pre class="mermaid">flowchart TD
+    turno[&quot;Inizio del turno di un Pokémon&quot;] --&gt; early{&quot;Stato della fase&lt;br/&gt;BeforeFlinch?&quot;}
+    early -- &quot;sì (sonno, gelo)&quot; --&gt; a1[&quot;beforeAction: può agire?&quot;]
+    early -- no --&gt; flinch
+    a1 -- sì --&gt; flinch[&quot;Tentennamento&quot;]
+    a1 -- no --&gt; fine[&quot;Salta il turno&quot;]
+    flinch --&gt; late{&quot;Stato della fase&lt;br/&gt;AfterFlinch?&quot;}
+    late -- &quot;sì (paralisi)&quot; --&gt; a2[&quot;beforeAction: può agire?&quot;]
+    a2 -- sì --&gt; mossa[&quot;Usa la mossa&quot;]
+    a2 -- no --&gt; fine
+    late -- no --&gt; mossa
+    mossa --&gt; res[&quot;A fine turno: residualDamage&quot;]
+</pre>
+<p>I sei standard (scottatura, congelamento, paralisi, veleno, veleno grave, sonno) sono già registrati. <strong>I numeri</strong> (percentuali, durate, frazioni di danno) restano nel JSON: sono quelli di <code>battle.json</code>, e la classe li legge da lì.</p>
+<p>Un comportamento (<code>StatusEffect</code>) può definire, tutti facoltativi:</p>
+<table>
+<thead>
+<tr>
+<th>Metodo</th>
+<th>Quando lo chiama il motore</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>initial_counter(random, config)</code></td>
+<td>quando lo stato viene applicato: durata o contatore iniziale</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>phase</code></td>
+<td>se il controllo di inizio turno va prima o dopo il tentennamento</td>
+<td><code>AfterFlinch</code></td>
+</tr>
+<tr>
+<td><code>before_action(counter, random, config)</code></td>
+<td>a inizio turno: ritorna <code>StatusTurn{acts, cure, event}</code>: può agire, va curato, che messaggio mostrare</td>
+<td>agisce</td>
+</tr>
+<tr>
+<td><code>residual_damage(counter, maxHp, config)</code></td>
+<td>a fine turno: i PS da togliere (0 = niente)</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>modify_speed(speed)</code></td>
+<td>quando si calcola l'ordine di turno</td>
+<td>invariata</td>
+</tr>
+<tr>
+<td><code>physical_attack_multiplier(config)</code></td>
+<td>quando un fisico attacca</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>catch_bonus(config)</code></td>
+<td>quando lo lanci una Poké Ball</td>
+<td><code>catchOtherStatusBonus</code></td>
+</tr>
+<tr>
+<td><code>cured_by(stato)</code></td>
+<td>quando uno strumento cura: l'Antidoto cura anche il veleno grave</td>
+<td>cura solo il proprio</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sostituire-uno-stato-standard">Sostituire uno stato standard</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ScottaturaPesante</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">StatusEffect</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"burn"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">physical_attack_multiplier</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">config</span><span class="p">):</span>
+        <span class="k">return</span> <span class="mf">0.25</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">residual_damage</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">counter</span><span class="p">,</span> <span class="n">max_hp</span><span class="p">,</span> <span class="n">config</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">max_hp</span> <span class="o">//</span> <span class="mi">4</span><span class="p">)</span>
+
+
+<span class="n">game</span><span class="o">.</span><span class="n">status_effects</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">ScottaturaPesante</span><span class="p">())</span>
+</code></pre></div>
+
+<p>Da ora la scottatura toglie un quarto dei PS e porta l'attacco fisico al 25%. Se vuoi tenere la regola base e aggiungere qualcosa, tieni una <code>BurnStatusEffect</code> dentro la tua classe e chiamala, come per gli eventi.</p>
+<h3 id="aggiungere-uno-stato-nuovo">Aggiungere uno stato nuovo</h3>
+<p>Servono tre cose: <strong>dichiarare l'id</strong> nei dati, <strong>scrivere il comportamento</strong> e <strong>usarlo</strong>.</p>
+<ol>
+<li>In <code>config/battle.json</code>, l'elenco <code>"customStatuses": ["drowsy"]</code>. Gli id non possono essere vuoti, ripetuti o uguali a uno standard. Aggiungi anche il testo <code>status.drowsy</code> nelle lingue, così lo vedi nelle schermate.</li>
+<li>Scrivi la classe e registrala. L'id deve essere stato dichiarato, altrimenti <code>add</code> lancia <code>ValueError</code>:</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Sonnolenza</span><span class="p">(</span><span class="n">pokelib</span><span class="o">.</span><span class="n">StatusEffect</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">"drowsy"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">phase</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">StatusPhase</span><span class="o">.</span><span class="n">BEFORE_FLINCH</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">before_action</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">counter</span><span class="p">,</span> <span class="n">random</span><span class="p">,</span> <span class="n">config</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">random</span><span class="o">.</span><span class="n">chance</span><span class="p">(</span><span class="mi">50</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">StatusTurn</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">"dozing"</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">StatusTurn</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">modify_speed</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">speed</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">speed</span> <span class="o">*</span> <span class="mi">3</span> <span class="o">//</span> <span class="mi">4</span>
+
+
+<span class="n">game</span><span class="o">.</span><span class="n">status_effects</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Sonnolenza</span><span class="p">())</span>
+</code></pre></div>
+
+<ol start="3">
+<li>In una mossa, uno strumento o un'abilità usa <code>"status": "drowsy"</code> come per quelli standard.</li>
+</ol>
+<p><code>dozing</code> è la chiave dell'evento di lotta che compare quando il Pokémon salta il turno: la tua interfaccia può mostrarla (la lista di quelle di serie è in <a href="#mostrare-gli-eventi">Mostrare gli eventi</a>).</p>
+<p>Se dichiari uno stato e dimentichi di registrarne il comportamento, <strong>non succede niente di grave</strong>: lo stato si applica, si salva e si carica, ma non fa nulla. <code>game.status_effects.missing()</code> ti elenca quelli senza comportamento: controllalo all'avvio.</p>
+<p>Il salvataggio ricorda lo stato come testo, quindi gli stati nuovi si salvano e si caricano da soli. Ricorda però che un salvataggio con <code>drowsy</code> si <strong>rifiuta</strong> se poi togli <code>drowsy</code> da <code>customStatuses</code>.</p>
+<p>Dal gioco puoi ascoltare <code>status_applied</code> e <code>status_cured</code> (eventi vuoti, vedi <a href="02-events.html#osservare-gli-eventi-dal-gioco">Eventi</a>): il <code>subject</code> è l'id dello stato e <code>index</code> il Pokémon in squadra. Partono solo per i <strong>tuoi</strong> Pokémon, sul thread della lotta.</p>
+<p>Esempio completo: <code>status_effects_example</code>.</p>
+<h2 id="meteo-e-campi">Meteo e campi</h2>
+<p>Una lotta può iniziare con un'atmosfera, per esempio in un deserto:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span>
+    <span class="n">player</span><span class="p">,</span>
+    <span class="n">wild_pokemon</span><span class="p">,</span>
+    <span class="n">weather</span><span class="o">=</span><span class="s2">"sandstorm"</span><span class="p">,</span>    <span class="c1"># rain, sun, sandstorm, hail</span>
+    <span class="n">terrain</span><span class="o">=</span><span class="s2">"grassy"</span><span class="p">,</span>       <span class="c1"># grassy, electric, misty</span>
+<span class="p">)</span>
+</code></pre></div>
+
+<p>Durante la lotta sono le mosse a cambiarli. Ne puoi inventare di nuovi nei dati.</p>
+<h2 id="cosa-gestisce-il-motore">Cosa gestisce il motore</h2>
+<p>Priorità e velocità, colpi critici, tipi, stati, potenziamenti, meteo, campi, abilità, strumenti tenuti, mosse a più colpi, a due turni, che intrappolano, confusione, attrazione, protezione, schermi, Trasformazione, Mimica, Copione, forme in lotta, cattura, fuga, esperienza, punti base e premio in denaro.</p>
+<p>Cosa <strong>non</strong> fa <code>run</code> da solo: gli eventi di fine lotta (<code>finish_wild</code> per i selvatici, <code>challenge</code> per gli allenatori) e le conseguenze della sconfitta (<a href="10-world.html#sconfitta"><code>defeat</code></a>).</p>
+<p>Esempi: <code>battle_engine_example</code>, <code>battle_session_example</code>, <code>battle_mechanics_example</code>.</p>
+<p>Avanti: <a href="07-text-and-random.html">7. Testo e casualità</a></p>
+<div class="pager"><a href="../../../porting/python/guide/05-items.html">← 5. Strumenti e zaino</a><a href="../../../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

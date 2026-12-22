@@ -1,0 +1,15 @@
+{
+  "id": "cheri_berry",
+  "category": "berry",
+  "price": 100,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "paralysis"
+    }
+  ],
+  "held": {
+    "trigger": "status",
+    "consume": true
+  }
+}

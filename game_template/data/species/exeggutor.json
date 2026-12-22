@@ -1,0 +1,64 @@
+{
+  "id": "exeggutor",
+  "dex": 103,
+  "malePercent": 50.0,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hiddenAbilities": [
+    "harvest"
+  ],
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "heightDm": 20,
+  "weightHg": 1200,
+  "eggGroups": [
+    "plant"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 95,
+    "attack": 95,
+    "defense": 85,
+    "spAttack": 125,
+    "spDefense": 75,
+    "speed": 55
+  },
+  "growthRate": "slow",
+  "baseExperience": 186,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "barrage"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 19,
+      "move": "stomp"
+    },
+    {
+      "level": 31,
+      "move": "egg_bomb"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "solar_beam",
+    "strength",
+    "toxic"
+  ]
+}

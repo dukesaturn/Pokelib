@@ -1,0 +1,71 @@
+{
+  "id": "poliwrath",
+  "dex": 62,
+  "malePercent": 50.0,
+  "abilities": [
+    "water_absorb",
+    "damp"
+  ],
+  "hiddenAbilities": [
+    "swift_swim"
+  ],
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "heightDm": 13,
+  "weightHg": 540,
+  "eggGroups": [
+    "water1"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 90,
+    "attack": 95,
+    "defense": 95,
+    "spAttack": 70,
+    "spDefense": 90,
+    "speed": 70
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 230,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 3
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "water_gun"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "double_slap"
+    },
+    {
+      "level": 1,
+      "move": "submission"
+    },
+    {
+      "level": 35,
+      "move": "submission"
+    },
+    {
+      "level": 51,
+      "move": "mind_reader"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "default": {
+    "tree": "cactus",
+    "backdrop": "mesa",
+    "surround": "desert",
+    "base": "ground"
+  },
+  "coral_isle": {
+    "tree": "palm",
+    "surround": "sea",
+    "base": "seabed",
+    "backdrop": "",
+    "snow": false,
+    "tiles": {
+      "ground": "meadow",
+      "water": "sea",
+      "tree": "sand"
+    },
+    "fringe": "sand"
+  },
+  "emerald_forest": {
+    "tree": "pine",
+    "surround": "forest",
+    "base": "forest_ground",
+    "backdrop": "",
+    "tiles": {
+      "ground": "forest_ground"
+    }
+  },
+  "stone_village": {
+    "tree": "pine",
+    "surround": "mountain",
+    "base": "stone_ground",
+    "backdrop": "mesa",
+    "tiles": {
+      "ground": "stone_ground",
+      "rock": "stone_rock"
+    }
+  },
+  "crystal_cave": {
+    "tree": "crystal",
+    "surround": "cave",
+    "base": "cave_floor",
+    "backdrop": "",
+    "dark": true,
+    "tiles": {
+      "ground": "cave_floor",
+      "cliff": "cave_wall",
+      "rock": "cave_rock"
+    }
+  },
+  "marlow": {
+    "tree": "oak",
+    "surround": "forest",
+    "base": "town_ground",
+    "backdrop": "",
+    "tiles": {
+      "ground": "town_ground",
+      "sand": "path",
+      "rock": "town_rock",
+      "bush": "town_bush"
+    }
+  },
+  "snow_valley": {
+    "tree": "snowpine",
+    "surround": "forest",
+    "base": "snow_ground",
+    "backdrop": "",
+    "frozen": true,
+    "tiles": {
+      "ground": "snow_ground",
+      "sand": "path",
+      "rock": "snow_rock"
+    }
+  }
+}

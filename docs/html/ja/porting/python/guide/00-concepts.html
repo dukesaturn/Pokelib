@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0. ライブラリの考え方 · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇯🇵 日本語</summary><ul><li><a href="../../../../en/porting/python/guide/00-concepts.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/00-concepts.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/00-concepts.html">🇫🇷 Français</a></li><li><a href="../../../../es/porting/python/guide/00-concepts.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/00-concepts.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/00-concepts.html">🇩🇪 Deutsch</a></li><li><strong>🇯🇵 日本語</strong></li><li><a href="../../../../zh/porting/python/guide/00-concepts.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Pokélib ドキュメント</a></li>
+<li><a href="../../../01-architecture.html">アーキテクチャ</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">汎用プリミティブ</a></li>
+<li><a href="../../../core/03-resources.html">リソースプロバイダ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Python 向け Pokélib ドキュメント</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">Python API: サービス</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">Python API: モデル</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">Python API: データ、値、enum</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: サンプルとテスト</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a class="cur" href="../../../porting/python/guide/00-concepts.html">0. ライブラリの考え方</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. はじめの一歩</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. イベント: ゲームのルール</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. ポケモン</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. トレーナー、PC、ポケモン図鑑、交換、タマゴ</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. どうぐとバッグ</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. バトル</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. テキスト、言語、乱数</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. セーブとロード</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. あなたのコンテンツ</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. ワールド</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. 人、場所、ストーリー</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. ゲームループ</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. データエディタ</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. イベント</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. リファレンス</a></li>
+<li><a href="../../../reference/01-context-data.html">1. コンテキスト、データ、テキスト、セーブ</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. ポケモンとトレーナー</a></li>
+<li><a href="../../../reference/03-battle.html">3. バトル</a></li>
+<li><a href="../../../reference/04-world.html">4. ワールド</a></li>
+<li><a href="../../../reference/05-story-places.html">5. ストーリーと場所</a></li>
+<li><a href="../../../reference/06-models.html">6. モデル</a></li>
+<li><a href="../../../reference/07-events.html">7. イベント</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="0-ライブラリの考え方">0. ライブラリの考え方</h1>
+<p><a href="../../../../it/porting/python/guide/00-concepts.html">Italiano</a> · <a href="../../../../en/porting/python/guide/00-concepts.html">English</a> · <a href="../../../../fr/porting/python/guide/00-concepts.html">Français</a> · <a href="../../../../es/porting/python/guide/00-concepts.html">Español</a> · <a href="../../../../de/porting/python/guide/00-concepts.html">Deutsch</a> · <a href="../00-index.html">目次</a> · <a href="01-first-steps.html">はじめの一歩</a></p>
+<p>この章は特定の関数の使い方を教えるものではありません。<strong>ライブラリがどう作られているか</strong>、どんな部品があって、それらがどう会話するかを説明します。一度読んでおけば、ほかの章はどれも当たり前に思えるはずです。逆に、ここを飛ばしてしまい、「このデータはどこにあるの?」「このルールは誰が実行しているの?」と迷ったときは、答えはこの章にあります。</p>
+<p>あえて長く書いてあります。各節は単独で読めます。</p>
+<h2 id="1ページでわかる全体像">1ページでわかる全体像</h2>
+<p>Pokélib は<strong>5種類のもの</strong>でできています。ほかのものはすべて、そのどれかの特殊なケースです。</p>
+<table>
+<thead>
+<tr>
+<th>種類</th>
+<th>例</th>
+<th>役割</th>
+<th>誰が作るか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>コンテキスト</strong></td>
+<td><code>GameContext</code></td>
+<td>唯一の入口。ほかのものはすべてここから手に入れる</td>
+<td>あなた。<code>create_game_context()</code> で</td>
+</tr>
+<tr>
+<td><strong>データ</strong></td>
+<td><code>DataRepository</code>、JSON ファイル</td>
+<td><em>起こりうる世界</em>を記述する。どんな種族、わざ、マップがあるか</td>
+<td>ライブラリ。<code>data/</code> を読んで</td>
+</tr>
+<tr>
+<td><strong>モデル</strong></td>
+<td><code>Pokemon</code>、<code>Player</code>、<code>Bag</code>、<code>PcStorage</code>、<code>Pokedex</code>、<code>GameState</code></td>
+<td><em>ゲームの現実の世界</em>を記述する。このポケモン、このバッグ</td>
+<td>サービス(ときにはあなた)</td>
+</tr>
+<tr>
+<td><strong>サービス</strong></td>
+<td><code>ShopService</code>、<code>CenterService</code>、<code>BattleEngine</code>...</td>
+<td><strong>ものごとのやり方を知っている</strong>。可否を調べ、純粋なアクションを持つ</td>
+<td>コンテキスト</td>
+</tr>
+<tr>
+<td><strong>イベント</strong></td>
+<td><code>GameEvent</code> と標準の46クラス</td>
+<td>何かが起きたとき、サービスを呼んで<strong>何が起こるかを決める</strong></td>
+<td>ライブラリ(置き換えた場合はあなた)</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart TD
+    tu[&quot;あなたのゲーム&quot;] --&gt;|&quot;呼び出す&quot;| ctx[&quot;IGameContext&quot;]
+    ctx --&gt; srv[&quot;サービス&lt;br/&gt;(チェック + アクション)&quot;]
+    srv --&gt;|&quot;読む&quot;| dati[&quot;JSON データ&lt;br/&gt;(読み取り専用)&quot;]
+    srv --&gt;|&quot;変更する&quot;| mod[&quot;モデル&lt;br/&gt;(Player, Pokemon, GameState...)&quot;]
+    srv --&gt;|&quot;発動する&quot;| ev[&quot;イベント&lt;br/&gt;(ルール)&quot;]
+    ev --&gt;|&quot;アクションを呼ぶ&quot;| srv
+    ev -.-&gt;|&quot;通知する&quot;| oss[&quot;オブザーバー&lt;br/&gt;(あなたのゲーム)&quot;]
+</pre>
+<p>覚えておきたいのは、この一文です。</p>
+<blockquote>
+<p><strong>サービスはロジックを公開する。イベントは、そのときが来たらロジックを実行する。</strong></p>
+</blockquote>
+<p>この章の残りは、この一文を掘り下げたものです。</p>
+<h2 id="1-データとゲームは別の世界">1. データとゲームは別の世界</h2>
+<p>これは最も大事で、最も忘れられやすい区別です。</p>
+<ul>
+<li><strong>データ</strong>は、JSON ファイルに書かれたすべてです。「ヒトカゲという種族があり、基礎ステータスはこれで、レベル7で ひのこ を覚える」。どのプレイヤーでも同じで、プレイ中に変わらず、<code>game.data</code> で読み、<strong>セーブされません</strong>(すでにゲームのファイルの中にあるからです)。</li>
+<li><strong>ゲーム</strong>(プレイ中のデータ)は、<em>このプレイヤー</em>に属するすべてです。「レベル12で ホノオ という名前のヒトカゲを持っていて、キズぐすりを3個持っていて、フリントに勝った」。一歩ごとに変わり、<code>new_game</code> で作られ、<strong>セーブされます</strong>。</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="c1"># データ: いつも同じ</span>
+<span class="n">shuzoku</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">species</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">)</span>
+<span class="c1"># ゲーム: これは「あなたの」ヒトカゲ</span>
+<span class="n">honoo</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+</code></pre></div>
+
+<p>実際に何が変わるか:</p>
+<ul>
+<li>種族を追加するには JSON を1つ書くだけです。再コンパイルも、セーブデータに手を加えることも要りません。</li>
+<li>セーブデータにはヒトカゲのステータスは入っておらず、「この個体値を持つレベル12のヒトカゲ」だけが入っています。そのため、ゲームを公開したあとでデータから種族を<strong>削除</strong>すると、その種族を含む古いセーブデータは拒否されます(<a href="08-saving.html">セーブとロード</a>を参照)。</li>
+<li>ゲームのモデルはすべて、データへの参照を保持しています。そのためコンテキストは、自分が作り出した <code>Pokemon</code>、<code>Player</code>、<code>GameState</code> のどれよりも<strong>長く生きている</strong>必要があります。実際には、プログラムの最初にコンテキストを作り、最後に破棄します。</li>
+</ul>
+<h2 id="2-gamecontext-入口">2. <code>GameContext</code>: 入口</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+</code></pre></div>
+
+<p><code>create_game_context()</code> は、次の3つを一度に行います。</p>
+<ol>
+<li>データを探します(ライブラリに埋め込まれたもの、またはあなた自身の上書き用フォルダ。<a href="09-your-content.html">あなたのコンテンツ</a>を参照)。</li>
+<li>それらを<strong>すべて読み込んで検証します</strong>。ファイルに誤りがあると(存在しないわざ、負のレベルなど)、ファイル名とフィールドを示す <code>DataError</code> で即座に作成が失敗します。動作中のゲームが、中途半端に有効なデータに出会うことはありません。</li>
+<li>すべてのサービスを組み立て、標準の46個のイベントを登録します。</li>
+</ol>
+<p>オプションを渡すこともできます。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">(</span>
+    <span class="n">language</span><span class="o">=</span><span class="s2">"it"</span><span class="p">,</span>
+    <span class="n">random_seed</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span>
+    <span class="n">data_override_directory</span><span class="o">=</span><span class="s2">"mai_geemu/data"</span><span class="p">,</span>
+<span class="p">)</span>
+</code></pre></div>
+
+<p><code>GameContext</code> は<strong>アクセサの一覧</strong>にすぎません。<code>data</code>、<code>localization</code>、<code>random</code>、<code>pokemon_factory</code>、<code>item_service</code>、<code>trainer_factory</code>、<code>battle_engine</code>、<code>battle_sessions</code>、<code>clock</code>、<code>world</code>、<code>exploration</code>、<code>events</code>、<code>shops</code>、<code>center</code>、<code>quests</code>、<code>save_service</code>、<code>pokedex</code>、<code>obedience</code>、<code>friendship</code>、<code>evolutions</code>、<code>gifts</code> などです。ルールは含まれていません。ルールはサービスとイベントの中にあります。</p>
+<p>なぜサービスを自分で組み立てられないのでしょうか。ライブラリがサービスを作り、互いに矛盾しないように保っていて、内部の動き方を、あなたのコードに気づかれずに変えられるからです。そのため、<strong>ライブラリの中のサービスを置き換えることはできません</strong>。<code>create_game_context</code> が自分でサービスを作るからです。置き換えられるのは<strong>イベント</strong>で、ルールを変える場所としてはこちらが正解です(<a href="02-events.html">イベント</a>を参照)。</p>
+<h2 id="3-サービス-2つのレベル">3. サービス: 2つのレベル</h2>
+<p>どのサービス(<code>ShopService</code>、<code>CenterService</code>、<code>FriendshipService</code>...)も、<strong>2つのレベル</strong>のメソッドを持つオブジェクトです。</p>
+<table>
+<thead>
+<tr>
+<th>レベル</th>
+<th>何をするか</th>
+<th>例</th>
+<th>イベントは発動するか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>チェック</strong></td>
+<td>何も変えずに「できる?」に答える</td>
+<td><code>shops.can_buy(...)</code>、<code>center.can_heal(...)</code>、<code>center.can_use_pc(...)</code></td>
+<td>いいえ</td>
+</tr>
+<tr>
+<td><strong>純粋なアクション</strong></td>
+<td>チェックも通知もせず、モデルを変える</td>
+<td><code>shops.settle_purchase(...)</code>、<code>center.restore(...)</code>、<code>center.fetch(...)</code></td>
+<td>いいえ</td>
+</tr>
+<tr>
+<td><strong>エントリーポイント</strong></td>
+<td>チェックしてから<strong>イベントを発動する</strong></td>
+<td><code>shops.buy(...)</code>、<code>center.heal(...)</code>、<code>center.withdraw(...)</code></td>
+<td><strong>はい</strong></td>
+</tr>
+</tbody>
+</table>
+<p>通常、あなたのゲームが呼ぶのはエントリーポイントです。いつも同じ3ステップで動きます。</p>
+<pre class="mermaid">flowchart LR
+    a[&quot;buy(player, &#x27;potion&#x27;, 3)&quot;] --&gt; b{&quot;canBuy?&quot;}
+    b -- いいえ --&gt; c[&quot;理由を示す結果を返す&lt;br/&gt;何も起こらない&quot;]
+    b -- はい --&gt; d[&quot;イベント&lt;br/&gt;shop_bought を発動&quot;]
+    d --&gt; e[&quot;イベントが&lt;br/&gt;shops().settlePurchase を呼ぶ&quot;]
+    e --&gt; f[&quot;お金とバッグが変わる&quot;]
+</pre>
+<p>すべてをこなす関数を1つ用意せず、なぜこんなに構造化するのでしょうか。理由は3つあります。</p>
+<ol>
+<li><strong>チェックを書き直さずにルールを変えられる。</strong> 買い物で10%値引きしたいとします。<code>shop_bought</code> イベントを置き換えればよく、チェック(「お金は足りる?」)はライブラリのものがそのまま残ります。</li>
+<li><strong>アクションを再利用できる。</strong> あなたのイベントが <code>settle_purchase</code> を呼んで標準の処理をさせ、そのあとで何か(効果音、統計)を足せます。</li>
+<li><strong>観察できる。</strong> 重要なことはすべてイベントを通るので、あなたのゲームは1か所で聞いているだけですべてに気づけます(第6節)。</li>
+</ol>
+<p>反対に、純粋なアクションやモデルのメソッド(<code>player.deposit_to_pc(...)</code>、<code>pokemon.evolve_to(...)</code>)を直接呼ぶと、<strong>イベントは発動しません</strong>。こっそり何かをしたいときには便利ですが、「なぜ自分のイベントが発動しないのか」の原因として最も多いのもこれです。一覧は<a href="02-events.html#なぜ自分のイベントが発動しないのか">こちら</a>です。</p>
+<h3 id="サービスの種類">サービスの種類</h3>
+<table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>アクセサ</th>
+<th>担当</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>データ</td>
+<td><code>data</code></td>
+<td>種族、わざ、どうぐ、マップ、トレーナーの読み取り</td>
+</tr>
+<tr>
+<td>テキスト</td>
+<td><code>localization</code></td>
+<td>キーを選んだ言語に翻訳する</td>
+</tr>
+<tr>
+<td>乱数</td>
+<td><code>random</code></td>
+<td>乱数の唯一の出どころ(シードで再現可能)</td>
+</tr>
+<tr>
+<td>ファクトリー</td>
+<td><code>pokemon_factory</code>、<code>trainer_factory</code></td>
+<td>ポケモン、プレイヤー、対戦相手を作る</td>
+</tr>
+<tr>
+<td>どうぐ</td>
+<td><code>item_service</code></td>
+<td>ポケモンにどうぐを使う</td>
+</tr>
+<tr>
+<td>バトル</td>
+<td><code>battle_engine</code>、<code>battle_sessions</code>、<code>battle_ais</code>、<code>status_effects</code></td>
+<td>バトルを進める(ブロック単位またはフレーム単位)。状態異常の働き</td>
+</tr>
+<tr>
+<td>ワールド</td>
+<td><code>world</code>、<code>exploration</code>、<code>encounters</code>、<code>interactions</code></td>
+<td>移動、ドア、遭遇、話す、拾う</td>
+</tr>
+<tr>
+<td>時間</td>
+<td><code>clock</code>、<code>time_of_day</code></td>
+<td>ワールドの時刻と時間帯</td>
+</tr>
+<tr>
+<td>場所と人</td>
+<td><code>shops</code>、<code>center</code>、<code>quests</code>、<code>trainer_encounters</code></td>
+<td>ショップ、センターとPC、クエスト、勝負</td>
+</tr>
+<tr>
+<td>ポケモン関連</td>
+<td><code>evolutions</code>、<code>friendship</code>、<code>breeding</code>、<code>pokemon_trade</code>、<code>gifts</code>、<code>pokedex</code>、<code>obedience</code></td>
+<td>進化、なつき度、タマゴ、交換、プレゼント、ポケモン図鑑、言うことを聞く度合い</td>
+</tr>
+<tr>
+<td>ストーリー</td>
+<td><code>story</code>、<code>events</code>、<code>descriptive_events</code></td>
+<td>フラグ、イベント、シーン</td>
+</tr>
+<tr>
+<td>敗北とセーブ</td>
+<td><code>defeat</code>、<code>save_service</code>、<code>save_slots(...)</code></td>
+<td>負けたときの処理、ファイルへの書き込み</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-モデル-ゲームのオブジェクト">4. モデル: ゲームのオブジェクト</h2>
+<p>モデルは<strong>データと少しの振る舞いを持つオブジェクト</strong>で、複雑なゲームルールは持ちません。<code>Pokemon</code> は自分のステータスを計算したり、わざを覚えたりできますが、<em>いつ</em>進化するかは知りません。それを決めるのは <code>evolutions</code> です。</p>
+<pre class="mermaid">flowchart TD
+    gs[&quot;GameState&lt;br/&gt;ゲーム全体&quot;] --&gt; pl[&quot;Player&lt;br/&gt;プレイヤー&quot;]
+    gs --&gt; tempo[&quot;プレイ時間&lt;br/&gt;ワールドの時刻&quot;]
+    gs --&gt; imp[&quot;あなたの設定&quot;]
+    pl --&gt; party[&quot;手持ち: Pokemon (最大6匹)&quot;]
+    pl --&gt; bag[&quot;Bag: バッグ&quot;]
+    pl --&gt; pc[&quot;PcStorage: ボックス&quot;]
+    pl --&gt; pci[&quot;pcItems: PCのどうぐ&quot;]
+    pl --&gt; dex[&quot;Pokedex&quot;]
+    pl --&gt; dc[&quot;DayCare: そだてや&quot;]
+    pl --&gt; misc[&quot;お金、バッジ、フラグ、&lt;br/&gt;位置、言うことを聞く度合い...&quot;]
+</pre>
+<h3 id="player-と-trainer"><code>Player</code> と <code>Trainer</code></h3>
+<p><code>Trainer</code> は基底クラスで、id、お金、バッグ、手持ちを持ちます。<code>Player</code> は主人公にだけ必要なものを加えます。名前、PC、ポケモン図鑑、そだてや、バッジ、ストーリーのフラグ、マップ上の位置、訪れたマップ、最後に寄ったポケモンセンター、むしよけスプレー、変更されたタイル(切られた草むら)、言うことを聞く度合いのレベル、PC内のどうぐです。対戦相手(<code>Npc</code>)は、<code>Trainer</code> に JSON から読んだデータを加えたものです。</p>
+<p>プレイヤーには <strong>id</strong>(<code>player.id</code>)もあり、<code>new_game</code> に渡した文字列がそれです。これでポケモンの元のトレーナーが誰か(<code>pokemon.original_trainer_id</code>)を判別します。交換や、言うことを聞く度合いで重要になります。</p>
+<h3 id="バッグpcpc内のどうぐ">バッグ、PC、PC内のどうぐ</h3>
+<p>どうぐの置き場所は<strong>2つ</strong>あります。</p>
+<table>
+<thead>
+<tr>
+<th>場所</th>
+<th>何か</th>
+<th>上限</th>
+<th>入れ方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player.bag</code></td>
+<td>毎日使うバッグ</td>
+<td>データで決まる1スタックあたりの最大数(<code>max_stack</code>)</td>
+<td><code>bag.add</code>、<code>bag.can_add</code></td>
+</tr>
+<tr>
+<td><code>player.pc_items</code></td>
+<td>PCのどうぐ預かり</td>
+<td>スタックごとに同じ上限</td>
+<td>バッグがいっぱいのとき <code>center.receive_item</code></td>
+</tr>
+</tbody>
+</table>
+<p>地面のどうぐを拾うと、<code>item_found</code> イベントが <code>center.receive_item</code> を呼び、どこに入ったか(<code>pokelib.ItemDestination.BAG</code>、<code>Pc</code>、<code>None</code>)を返します。まずバッグに入り、入らなければPCに入ります。どこにも入らなければ、どうぐは<strong>マップに残ります</strong>。</p>
+<p>一方、<strong>ポケモン</strong>は手持ち(最大 <code>max_party_size</code>)に入り、そのあとPCのボックスに入ります。<code>center.box_contents(player, box)</code> は描画できる状態のビューを返し、<code>center.current_box</code>、<code>select_box</code>、<code>open_storage</code> はどのボックスが開いているかを管理します。PCを開く(<code>pc_opened</code>)と、空きのあるボックスが選ばれます。</p>
+<h3 id="gamestate-ゲーム全体"><code>GameState</code>: ゲーム全体</h3>
+<p><code>GameState</code> は<strong>セーブしてロードするもの</strong>です。「いま、このゲーム」を定義するすべてをまとめた入れ物です。</p>
+<table>
+<thead>
+<tr>
+<th>含むもの</th>
+<th>使い方</th>
+<th>備考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>プレイヤー</strong></td>
+<td><code>state.player</code></td>
+<td>手持ち、バッグ、PC、お金、バッジ、フラグ、位置、ポケモン図鑑...</td>
+</tr>
+<tr>
+<td><strong>プレイ時間</strong></td>
+<td><code>state.play_time_seconds</code></td>
+<td>実時間の秒数。増やすのは <code>clock.advance</code></td>
+</tr>
+<tr>
+<td><strong>ワールドの時刻</strong></td>
+<td><code>state.game_seconds</code></td>
+<td>ゲーム開始からのゲーム内の秒数。ここから日、時、分、時間帯を求める</td>
+</tr>
+<tr>
+<td><strong>あなたの設定</strong></td>
+<td><code>state.set_setting</code>、<code>state.setting</code>、<code>state.clear_setting</code></td>
+<td>テキスト → テキストの小さな辞書。ほかのものと一緒にセーブされる</td>
+</tr>
+</tbody>
+</table>
+<p>すでに <code>Player</code> があるのに、なぜこれが存在するのでしょうか。ゲームを記述するにはプレイヤーだけでは<strong>足りない</strong>からです。プレイ時間とワールドの時刻はキャラクターではなくワールドに属し、設定(テキストの速さ、難易度、言語)はどちらにも属しません。すべてを1つのオブジェクトにまとめれば、<strong>セーブは1行</strong>で済み、一部を保存し忘れることもありません。</p>
+<p>作り方:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"レッド"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>new_game</code> は <code>Player</code> を作り、<code>new_game</code> イベントを実行し(<code>config/newgame.json</code> から手持ち、バッグ、お金、初期位置を与える)、それを <code>GameState</code> で包みます。テストを書いているのでなければ、手で組み立てないでください。</p>
+<p>何が必要になるか:</p>
+<table>
+<thead>
+<tr>
+<th>呼ぶもの</th>
+<th>必要なもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exploration.step</code>、<code>confirm</code></td>
+<td><code>GameState&amp;</code>(時計が進んだり歩数が数えられたりするため)</td>
+</tr>
+<tr>
+<td><code>clock.advance</code>、<code>skip_minutes</code>、<code>set_time</code>、<code>day</code>、<code>hour</code>、<code>period</code></td>
+<td><code>GameState&amp;</code></td>
+</tr>
+<tr>
+<td><code>save_service.save_game</code>、<code>load_state</code>、<code>serialize</code>、<code>deserialize_state</code></td>
+<td><code>GameState</code></td>
+</tr>
+<tr>
+<td><code>shops</code>、<code>center</code>、<code>quests</code>、<code>battle_engine</code>、<code>evolutions</code>...</td>
+<td><code>Player&amp;</code> だけ。<code>state.player</code> で得られる</td>
+</tr>
+</tbody>
+</table>
+<p>実用上のルールは、<strong>関数がワールドの時間やセーブを必要とするなら <code>GameState</code>、そうでなければ <code>Player</code> を欲しがる</strong>、です。</p>
+<p>時計はこう動きます。フレームごと、または一歩ごとに <code>clock.advance(state, jissai_byou)</code> を呼びます。するとプレイ時間が増え、ワールドの時刻が進みます(速さは <code>world.json</code> の <code>gameSecondsPerSecond</code>)。時間帯(あけがた、昼、夕方、夜)が変わると <code>time_of_day_changed</code> イベントが発動します。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># 1秒経過した</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">hour</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">minute</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">period</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>  <span class="c1"># "dawn", "day", "evening", "night"</span>
+<span class="n">state</span><span class="o">.</span><span class="n">set_setting</span><span class="p">(</span><span class="s2">"moji_sokudo"</span><span class="p">,</span> <span class="s2">"alta"</span><span class="p">)</span>  <span class="c1"># あなたのデータ。自動でセーブされる</span>
+</code></pre></div>
+
+<p>設定は<strong>テキストだけ</strong>です。数値が必要なら自分で変換してください。キーを空にすることはできません。</p>
+<h3 id="モデルはイベントを実行しない">モデルはイベントを実行しない</h3>
+<p>混乱のもとなので繰り返します。モデルのメソッド(<code>add_money</code>、<code>receive_pokemon</code>、<code>evolve_to</code>、<code>set_flag</code>...)は、名前のとおりのことを<strong>それだけ</strong>行います。イベントもルールのチェックもありません。ルールも適用したいなら、サービスを通してください。例:</p>
+<table>
+<thead>
+<tr>
+<th>直接呼ぶと</th>
+<th>起こること</th>
+<th>サービスを通すと</th>
+<th>さらに起こること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player.receive_pokemon(p)</code></td>
+<td>ポケモンが手持ちに入る</td>
+<td><code>gifts.give(player, pokemon)</code></td>
+<td><code>pokemon_received</code> イベント、ポケモン図鑑</td>
+</tr>
+<tr>
+<td><code>pokemon.evolve_to("charmeleon")</code></td>
+<td>種族が変わる</td>
+<td><code>evolutions.evolve(player, i)</code></td>
+<td><code>evolution</code> イベント、ポケモン図鑑</td>
+</tr>
+<tr>
+<td><code>player.set_flag("x")</code></td>
+<td>フラグが立つ</td>
+<td><code>story.set(player, "x")</code></td>
+<td><code>story_flag_set</code> イベント</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-イベント-ルールの居場所">5. イベント: ルールの居場所</h2>
+<p><strong>イベント</strong>は、id と <code>run</code> メソッドを持つクラスです。たとえば敗北、勝利、買い物、回復、マップへの出入りがイベントです。</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">GameEvent</span><span class="p">(</span><span class="n">ABC</span><span class="p">):</span>
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="o">...</span>
+
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="o">...</span>
+</code></pre></div>
+
+<p><code>EventContext</code> には必要なものがすべて入っています。<code>game</code>(サービスを呼ぶためのコンテキスト)、<code>player</code>、そして<em>何が</em>起きたかを示す3つの情報です。</p>
+<table>
+<thead>
+<tr>
+<th>フィールド</th>
+<th>中身</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>subject</code></td>
+<td>イベントの主役(テキスト)</td>
+<td>買ったどうぐ、マップ、種族の id</td>
+</tr>
+<tr>
+<td><code>index</code></td>
+<td>位置。たいていは手持ちの中(不要なら <code>None</code>)</td>
+<td>どのポケモンがレベルアップしたか</td>
+</tr>
+<tr>
+<td><code>amount</code></td>
+<td>数値</td>
+<td>どうぐの個数、言うことを聞く度合いのレベル、PCのマス</td>
+</tr>
+</tbody>
+</table>
+<p>ライブラリは<strong>標準イベントを46個</strong>登録します。すべてコンテキストの作成時に登録されます(<code>pokelib.StandardEvent(id)</code> で1つ作ることもできます)。2つのグループに分かれます。</p>
+<ul>
+<li><strong>標準のルールがあるもの</strong>(31個): ポケモンのゲームがするとおりのことをします。<code>shop_bought</code> は支払って渡す。<code>defeat</code> はお金を減らし、回復し、センターに連れ戻す。<code>item_found</code> はどうぐをバッグに入れ、いっぱいならPCに入れる。<code>badge_earned</code> は言うことを聞く度合いのレベルを上げる。<code>pc_opened</code> は空きのあるボックスを開く。</li>
+<li><strong>空のもの</strong>(15個): あなたに埋めてもらうために存在します。<code>talk</code>、<code>shiny_found</code>、<code>map_exit</code>、<code>game_saved</code>... これらにはポケモンの「標準ルール」がないので、初期状態では<strong>何もしません</strong>が、登録されていて観察できます。</li>
+</ul>
+<p>標準イベントは<strong>モデルを直接触らず、サービスのアクションを呼びます</strong>。たとえば <code>ShopBoughtEvent</code> は1行で、<code>shops.settle_purchase(...)</code> です。これがあるから、基本のルールを残したまま何かを<em>足す</em>イベントも、すべてを<em>置き換える</em>イベントも書けるのです。</p>
+<p>置き換えの完全な例は、<a href="02-events.html">2. イベント</a>の章を見てください。</p>
+<h3 id="状態異常はイベントではなくサービス">状態異常はイベントではなくサービス</h3>
+<p>どく、やけど、ねむりなどは、ターンの途中で<strong>問いに答える</strong>必要のある振る舞いを持ちます。「動ける?」「すばやさはいくつ?」「ターン終了時にHPをいくつ失う?」。イベントは何も返さないので、ここではルールは id で登録される <code>StatusEffect</code> クラスの中にあり、<code>game.status_effects</code> で得られます。標準の6つ(<code>BurnStatusEffect</code>、<code>FreezeStatusEffect</code>、<code>ParalysisStatusEffect</code>、<code>PoisonStatusEffect</code>、<code>BadPoisonStatusEffect</code>、<code>SleepStatusEffect</code>)は <code>include/pokelib/status/</code> にあり、<code>replace</code> で置き換えたり、新しいものを追加したりできます。数値(ダメージの割合、確率、継続ターン)は JSON に残ります。<code>status_applied</code> と <code>status_cured</code> イベントは<strong>観察</strong>のためだけのものです。自分用のものの書き方は、<a href="06-battles.html#状態異常">バトル</a>の章で説明します。</p>
+<h2 id="6-観察する-あなたのゲームがすべてに気づく方法">6. 観察する: あなたのゲームがすべてに気づく方法</h2>
+<p>あなたのゲームは反応する必要があります。洞窟に入ったら音楽を変える、バッジを手に入れたらメッセージを出す、ポケモンがレベルアップしたら効果音を鳴らす。そのためにイベントを置き換える必要はありません。<strong>購読する</strong>だけです。</p>
+<div class="codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">on_notice</span><span class="p">(</span><span class="n">tsuuchi</span><span class="p">,</span> <span class="n">player</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">tsuuchi</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"map_enter"</span><span class="p">:</span>
+        <span class="n">ongaku_kirikae</span><span class="p">(</span><span class="n">tsuuchi</span><span class="o">.</span><span class="n">subject</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">tsuuchi</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"badge_earned"</span><span class="p">:</span>
+        <span class="n">badge_hyouji</span><span class="p">(</span><span class="n">tsuuchi</span><span class="o">.</span><span class="n">subject</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">tsuuchi</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"level_up"</span><span class="p">:</span>
+        <span class="n">suono</span><span class="p">(</span><span class="s2">"level"</span><span class="p">)</span>
+
+
+<span class="n">koumoku</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">add_observer</span><span class="p">(</span><span class="n">on_notice</span><span class="p">)</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">remove_observer</span><span class="p">(</span><span class="n">koumoku</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>EventNotice</code> は <code>id</code>、<code>subject</code>、<code>index</code>、<code>amount</code> を持ちます。イベントと同じデータです。あなたの関数は、イベントがロジックを実行した<strong>あとで</strong>呼ばれるので、モデルはすでに更新されています。</p>
+<p>知っておくことが3つあります。</p>
+<ol>
+<li><strong>すべての</strong>イベントに有効で、15個の空のイベントも含みます。空のイベントが存在する理由はこれです。何もしませんが、知らせてくれます。</li>
+<li>オブザーバーは結果を<strong>変えません</strong>。見るだけです。何が起こるかを変えたいなら、イベントを置き換えてください。</li>
+<li>関数は<strong>イベントを発動したスレッドで</strong>動きます。<code>battle_sessions</code> を使うとバトルは専用のスレッドで動き、バトルのイベント(<code>level_up</code>、<code>pokemon_fainted</code>、<code>victory</code>...)はそこから届きます。そのため、フレーム単位のゲームでは、<strong>オブザーバーの中で描画しないでください</strong>。メッセージをキューに入れ、メインループで空にします。</li>
+</ol>
+<h2 id="7-一歩がゲームになるまで">7. 一歩がゲームになるまで</h2>
+<p>具体例で部品をつなげてみましょう。プレイヤーが上キーを押し、草むらのタイルに乗ります。</p>
+<pre class="mermaid">sequenceDiagram
+    participant G as あなたのゲーム
+    participant E as exploration()
+    participant W as world()
+    participant V as events()
+    participant B as breeding()
+    G-&gt;&gt;E: step(state, Up)
+    E-&gt;&gt;W: move(player, Up)
+    W--&gt;&gt;E: プレイヤーが移動した
+    E-&gt;&gt;V: &quot;step_taken&quot; を実行
+    V-&gt;&gt;B: そだてやとタマゴが進む
+    E-&gt;&gt;E: 自分を見つけたトレーナーを調べる
+    E-&gt;&gt;E: 野生の遭遇を抽選する
+    E--&gt;&gt;G: StepResult { wild: [...] }
+    G-&gt;&gt;G: バトルを開始する
+</pre>
+<p>誰が何をするのか:</p>
+<ul>
+<li><strong><code>exploration.step</code></strong> は<em>調整役</em>です。自分のルールは持たず、移動、イベント、トレーナー、遭遇を順番に並べます。</li>
+<li><strong><code>world.move</code></strong> はサービスです。タイルが通れるかを知っていて(なみのりが必要なら <code>NeedsMove</code> を返す)、誰にも通知しません。</li>
+<li><strong><code>step_taken</code></strong> はイベントです。「一歩ごとにそだてやとタマゴが進む」というルールを持ち、<code>breeding</code> を呼んで実行します。</li>
+<li><strong>あなたのゲーム</strong>は、結果をどうするかを決めます。描画する、バトルを始める、メッセージを出す。</li>
+</ul>
+<p>起こることはすべて同じ形です。ルールがどこにあるか探すときは、自問してください。<em>これはチェック(サービス)か、アクション(サービス)か、それともいつ行うかの判断(イベント)か。</em></p>
+<h2 id="8-バトル-ブロック単位かフレーム単位か">8. バトル: ブロック単位かフレーム単位か</h2>
+<p>バトルの進め方は2通りあります。</p>
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>やり方</th>
+<th>使う場面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ブロック単位</strong></td>
+<td><code>battle_engine.run(batoru, controller)</code>: バトルが終わったら戻る</td>
+<td>テキストゲーム、テスト、コマンドラインツール</td>
+</tr>
+<tr>
+<td><strong>フレーム単位</strong></td>
+<td><code>battle_sessions.trainer(...)</code> または <code>.wild(...)</code>: バトルは内部のスレッドで動き、あなたはそれを聞く</td>
+<td>止まってはいけないグラフィックのゲーム</td>
+</tr>
+</tbody>
+</table>
+<p>どちらの場合も、わざの選択は <code>BattleController</code> が行います。AI(<code>create_ai_controller</code>)でも、メニューを読むあなた自身のクラスでも、テスト用の偽コントローラーでもかまいません。バトルが終わると、結果(<code>BattleOutcome</code>)は、負けたなら <code>defeat.resolve</code> に渡され、<code>victory</code>、<code>wild_victory</code>、<code>caught</code>、<code>fled</code> イベントが報酬、進化、バッジを与えます。詳しくは<a href="06-battles.html">6. バトル</a>の章を見てください。</p>
+<h2 id="9-裏側のデータ">9. 裏側のデータ</h2>
+<p>念のため、JSON ファイルに何が起こるかを説明します。</p>
+<ol>
+<li>ライブラリをコンパイルするたびに、CMake がすべての <code>data/**/*.json</code> を読み、<strong>ネイティブモジュールに埋め込みます</strong>。フォルダを配布する必要はありません。</li>
+<li><code>data/</code> は<strong>土台</strong>です。種族、わざ、とくせい、どうぐ、タイプ、ルール、テキストを含みます。読み込みに必要な空のマップ <code>start</code> を除き、ゲームのコンテンツ(マップ、ショップ、クエスト、トレーナー、最初のポケモン)は含みません。それらはあなたが上書き用フォルダに追加します。見本にできる完全なワールドは <code>tests/data/</code> にあります。</li>
+<li>実行時に上書き用フォルダを指定していると、ライブラリはまずそこを探し、次に埋め込みデータを探します。そのため<strong>1つのファイルだけ</strong>(1つの種族、1つのマップ)を置き換え、残りはすべて引き継げます。</li>
+<li><code>DataRepository</code> は JSON を読み、<strong>検証し</strong>、型付きのオブジェクトに変換します。</li>
+</ol>
+<p>検証はわざと厳しくしてあります。すべての参照が存在しなければならず(わざを挙げた種族、トレーナーを挙げたマップ、アイテムを売るショップ)、すべての数値は範囲内でなければなりません。エラーは必ず<strong>ファイルとフィールド</strong>を示します。コンテンツのガイドからの例: 種族が <code>"machines": ["thunderbolt"]</code> を持てるのは、<code>thunderbolt</code> を教えるわざマシンまたはひでんマシンが存在するときだけです。</p>
+<p>テキストはコンテンツの JSON には入っていません。名前やセリフはすべて<strong>キー</strong>(<code>species.name.charmander</code>)で、<code>localization</code> が言語に応じて翻訳します。そのため、新しい言語はファイルを1つ増やすだけで、コードの変更は要りません。</p>
+<h2 id="10-エラーと黄金律">10. エラーと黄金律</h2>
+<table>
+<thead>
+<tr>
+<th>状況</th>
+<th>起こること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>データファイルが間違っている</td>
+<td>コンテキスト作成時に、ファイルとフィールドつきで <code>DataError</code></td>
+</tr>
+<tr>
+<td>セーブデータが間違っている、または改ざんされている</td>
+<td><code>SaveError</code>。<strong>途中までロードされることはない</strong></td>
+</tr>
+<tr>
+<td>モデルに不可能な引数を渡す(<code>level</code> が -1、手持ちの範囲外のインデックス)</td>
+<td><code>ValueError</code> または <code>IndexError</code></td>
+</tr>
+<tr>
+<td>サービスがアクションを実行できない(お金が足りない、手持ちがいっぱい)</td>
+<td>メソッドが理由を示す結果(<code>TradeResult</code>、<code>false</code>...)を返す。<strong>例外は投げない</strong>。ゲームでは普通の状況だから</td>
+</tr>
+</tbody>
+</table>
+<p>黄金律:</p>
+<ol>
+<li>ルールを効かせたいときは、モデルではなく<strong>サービスを通す</strong>。</li>
+<li>サービスを置き換えようとせず、<strong>ルールはイベントで変える</strong>。</li>
+<li><strong>あなたのコンテキストは、それが作ったすべてのものより長く生きる。</strong></li>
+<li><strong>ゲームに触れるスレッドは一度に1つだけ。</strong> ライブラリは複数のスレッドから同時に呼ばれることを想定していません。唯一の例外は <code>battle_sessions</code> のバトルで、専用のスレッドで動きますが、結果をいつ読めるかを教えてくれます。</li>
+<li><strong>コードにテキストを書かない</strong>。すべての文字列は <code>localization</code> を通す。</li>
+<li><strong>探す場所を知っておく</strong>。「Xのとき何が起こるか」→<a href="02-events.html">イベント</a>の章。「Yはどう作られているか」→<a href="../reference/00-index.html">リファレンス</a>。「コンテンツをどう作るか」→<a href="09-your-content.html">あなたのコンテンツ</a>。</li>
+</ol>
+<p>次へ: <a href="01-first-steps.html">1. はじめの一歩</a></p>
+<div class="pager"><a href="../../../porting/python/06-python-examples.html">← Python: サンプルとテスト</a><a href="../../../porting/python/guide/01-first-steps.html">1. はじめの一歩 →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

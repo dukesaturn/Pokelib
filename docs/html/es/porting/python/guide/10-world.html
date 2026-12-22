@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10. El mundo · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇪🇸 Español</summary><ul><li><a href="../../../../en/porting/python/guide/10-world.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/10-world.html">🇮🇹 Italiano</a></li><li><a href="../../../../fr/porting/python/guide/10-world.html">🇫🇷 Français</a></li><li><strong>🇪🇸 Español</strong></li><li><a href="../../../../pt/porting/python/guide/10-world.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/10-world.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/10-world.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/10-world.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentación de Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Arquitectura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitivas genéricas</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Cómo razona la biblioteca</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Primeros pasos</a></li>
+<li><a href="../../../guide/02-events.html">2. Eventos: las reglas del juego</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Entrenadores, PC, Pokédex, intercambios y huevos</a></li>
+<li><a href="../../../guide/05-items.html">5. Objetos y mochila</a></li>
+<li><a href="../../../guide/06-battles.html">6. Combates</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Texto, idiomas y azar</a></li>
+<li><a href="../../../guide/08-saving.html">8. Guardar y cargar</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Tus contenidos</a></li>
+<li><a href="../../../guide/10-world.html">10. El mundo</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Personas, lugares e historia</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. El bucle de juego</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. El editor de datos</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentación de Pokélib para Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API de Python: servicios</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API de Python: modelos</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API de Python: datos, valores y enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python: ejemplos y pruebas</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Cómo razona la biblioteca</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Primeros pasos</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Eventos: las reglas del juego</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Entrenadores, PC, Pokédex, intercambios y huevos</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Objetos y mochila</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Combates</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Texto, idiomas y azar</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Guardar y cargar</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Tus contenidos</a></li>
+<li><a class="cur" href="../../../porting/python/guide/10-world.html">10. El mundo</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Personas, lugares e historia</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. El bucle de juego</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. El editor de datos</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Referencia</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contexto, datos, textos y guardados</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon y entrenadores</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Combate</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Historia y lugares</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Referencia</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contexto, datos, textos y guardados</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon y entrenadores</a></li>
+<li><a href="../../../reference/03-battle.html">3. Combate</a></li>
+<li><a href="../../../reference/04-world.html">4. Mundo</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Historia y lugares</a></li>
+<li><a href="../../../reference/06-models.html">6. Modelos</a></li>
+<li><a href="../../../reference/07-events.html">7. Eventos</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="10-el-mundo">10. El mundo</h1>
+<p><a href="../../../../it/porting/python/guide/10-world.html">Italiano</a> · <a href="../../../../en/porting/python/guide/10-world.html">English</a> · <a href="../../../../fr/porting/python/guide/10-world.html">Français</a> · <a href="../00-index.html">Índice</a></p>
+<p>Un mapa es una <strong>cuadrícula</strong>: cada casilla es un paso. El jugador está en una casilla, mira en una dirección (<code>Up</code>, <code>Down</code>, <code>Left</code>, <code>Right</code>) y se mueve una. La biblioteca decide qué puede hacer; tú dibujas.</p>
+<p><code>x</code> crece hacia la derecha, <code>y</code> hacia abajo, desde <code>(0, 0)</code> arriba a la izquierda.</p>
+<h2 id="en-breve">En breve</h2>
+<table>
+<thead>
+<tr>
+<th>Quiero...</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>un paso completo</td>
+<td><code>exploration.step(state, pokelib.Direction.UP)</code></td>
+</tr>
+<tr>
+<td>solo mover</td>
+<td><code>world.move(player, pokelib.Direction.UP)</code></td>
+</tr>
+<tr>
+<td>un encuentro</td>
+<td><code>encounters.on_step(state)</code></td>
+</tr>
+<tr>
+<td>pescar</td>
+<td><code>encounters.fish(state, "old_rod")</code></td>
+</tr>
+<tr>
+<td>hacer pasar el tiempo</td>
+<td><code>clock.advance(state, 1)</code></td>
+</tr>
+<tr>
+<td>después de una derrota</td>
+<td><code>defeat.resolve(player, resultado)</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Eventos que se lanzan:</strong> <code>step_taken</code>, <code>map_enter</code>, <code>map_exit</code>, <code>building_enter</code>, <code>building_exit</code>, <code>fly_to</code>, <code>time_of_day_changed</code>, <code>defeat</code></li>
+<li><strong>Puedes cambiar:</strong> mapas y tiles en los datos; qué ocurre en cada paso con los <a href="02-events.html">eventos</a></li>
+<li><strong>Todos los detalles:</strong> <a href="../reference/04-world.html">mundo</a></li>
+</ul>
+<h2 id="caminar">Caminar</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">world</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span>
+<span class="n">paso</span> <span class="o">=</span> <span class="n">world</span><span class="o">.</span><span class="n">move</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">paso</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">MOVED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># un paso adelante</span>
+<span class="k">elif</span> <span class="n">paso</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">WARPED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># salida: ahora estás en otro mapa</span>
+<span class="k">elif</span> <span class="n">paso</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">BLOCKED</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># muro: sonido de golpe</span>
+<span class="k">elif</span> <span class="n">paso</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">MoveOutcome</span><span class="o">.</span><span class="n">NEEDS_MOVE</span><span class="p">:</span>
+    <span class="o">...</span>    <span class="c1"># paso.requiredMove, por ejemplo "surf"</span>
+</code></pre></div>
+
+<p>El jugador gira también si el paso está bloqueado. <code>check</code> responde sin mover.</p>
+<blockquote>
+<p>Si quieres que puertas, salvajes, eventos y entrenadores se activen solos, usa <a href="12-game-loop.html"><code>exploration.step</code></a>.</p>
+</blockquote>
+<h2 id="dibujar-el-mapa">Dibujar el mapa</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">mapa</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">current_map</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">mapa</span><span class="o">.</span><span class="n">height</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">mapa</span><span class="o">.</span><span class="n">width</span><span class="p">):</span>
+        <span class="c1"># tile.id elige el gráfico</span>
+        <span class="n">tile</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">tile_at</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Position</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">y</span><span class="p">))</span>
+</code></pre></div>
+
+<p><code>tileAt</code> ya tiene en cuenta los arbustos que el jugador ha cortado.</p>
+<h2 id="los-tiles">Los tiles</h2>
+<p>Los tipos de tile están en <code>config/world.json</code>; añade tantos como quieras.</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ground"</span><span class="p">,</span><span class="w"> </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"walkable"</span><span class="w"> </span><span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">","</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"walkable"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"encounter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"grass"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"encounterChance"</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"water"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"~"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"water"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"requiresMove"</span><span class="p">:</span><span class="w"> </span><span class="s2">"surf"</span>
+<span class="p">},</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"bush"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"b"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"breakable"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"breakWith"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cut"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"becomes"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ground"</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th><code>kind</code></th>
+<th>Comportamiento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>walkable</code></td>
+<td>caminas por él</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>no pasas</td>
+</tr>
+<tr>
+<td><code>water</code></td>
+<td>pasas si un Pokémon en condiciones conoce el movimiento requerido</td>
+</tr>
+<tr>
+<td><code>air</code></td>
+<td>igual que el anterior, para los precipicios</td>
+</tr>
+<tr>
+<td><code>breakable</code></td>
+<td>bloquea hasta que lo destruyes</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">can_destroy</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">destroy</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>  <span class="c1"># el tile de delante</span>
+</code></pre></div>
+
+<p>El cambio vale para esa partida y se guarda.</p>
+<h2 id="escribir-un-mapa">Escribir un mapa</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dawnbrook"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map.name.dawnbrook"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"width"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"height"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"rows"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"TTTTTT"</span><span class="p">,</span><span class="w"> </span><span class="s2">"T..,,."</span><span class="p">,</span><span class="w"> </span><span class="s2">"TTTTTT"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"buildings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"building"</span><span class="p">:</span><span class="w"> </span><span class="s2">"professor_lab"</span><span class="p">,</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"exits"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toMap"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route_1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toX"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"toY"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Cada carácter de <code>rows</code> es el <code>symbol</code> de un tile. El fragmento muestra la forma: en los mapas de verdad los edificios deben caber dentro. El mapa y la casilla de inicio son <code>startMap</code>, <code>startX</code>, <code>startY</code> en <code>world.json</code>.</p>
+<p>Una <strong>salida</strong> lleva del borde de un mapa a una casilla de otro: pon una por dirección.</p>
+<h2 id="edificios-e-interiores">Edificios e interiores</h2>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"nameKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"building.name.marlow_museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"museum"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"width"</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"height"</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"door"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"interior"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow_museum_inside"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>El edificio ocupa un rectángulo; se entra solo por la puerta. El interior es un mapa normal. <code>facade</code> (opcional) es un dibujo de tiles del exterior, solo para tu renderer.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">world</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span>
+
+<span class="k">if</span> <span class="n">world</span><span class="o">.</span><span class="n">can_enter</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">world</span><span class="o">.</span><span class="n">enter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="n">casa</span> <span class="o">=</span> <span class="n">world</span><span class="o">.</span><span class="n">current_building</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">casa</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">casa</span><span class="o">.</span><span class="n">name_key</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">world</span><span class="o">.</span><span class="n">can_leave</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">world</span><span class="o">.</span><span class="n">leave</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Sin <code>interior</code> el jugador se queda en la puerta y tu juego decide qué mostrar.</p>
+<h2 id="salvajes">Salvajes</h2>
+<p>Cada especie dice <a href="09-your-content.html#especies">dónde vive</a>. El resto es automático:</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">move</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">)</span>
+
+<span class="n">salvaje</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span><span class="o">.</span><span class="n">on_step</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">salvaje</span><span class="p">:</span>
+    <span class="n">setup</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">salvaje</span><span class="p">)</span>
+
+    <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">setup</span><span class="p">,</span> <span class="n">controller</span><span class="p">,</span> <span class="n">observer</span><span class="p">)</span>
+</code></pre></div>
+
+<ul>
+<li><code>on_step</code> tira la probabilidad del tile: fuera de la hierba y del agua no ocurre nada.</li>
+<li><code>roll("route_1", "grass", hora)</code> siempre encuentra algo: para arbustos que se mueven o encuentros de historia.</li>
+<li><code>table("route_1", "grass", hora)</code> enumera quién hay: para la página «dónde se encuentra» de la Pokédex.</li>
+</ul>
+<h3 id="grupos">Grupos</h3>
+<p>Para que a veces aparezcan dos o tres salvajes juntos, en <code>world.json</code>:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"encounterGroups"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"grass"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>Los grupos los compone <a href="12-game-loop.html"><code>exploration.step</code></a>.</p>
+<h2 id="pesca-y-repelentes">Pesca y repelentes</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">encuentros</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span>
+
+<span class="n">encuentros</span><span class="o">.</span><span class="n">use_repel</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"repel"</span><span class="p">)</span>    <span class="c1"># ningún Pokémon más débil que tu primero</span>
+
+<span class="k">if</span> <span class="n">encuentros</span><span class="o">.</span><span class="n">can_fish</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">):</span>    <span class="c1"># tienes la caña y miras el agua</span>
+    <span class="n">pez</span> <span class="o">=</span> <span class="n">encuentros</span><span class="o">.</span><span class="n">fish</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">pez</span><span class="p">:</span>
+        <span class="o">...</span>    <span class="c1"># ha picado</span>
+</code></pre></div>
+
+<p>Para la caña, las especies usan como <code>kind</code> el nombre indicado por la caña (<code>fishing_old</code>).</p>
+<h2 id="vuelo">Vuelo</h2>
+<p>El jugador recuerda los mapas visitados. Los destinos son los <code>flyPoints</code> de <code>world.json</code>:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"flyPoints"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"map"</span><span class="p">:</span><span class="w"> </span><span class="s2">"marlow"</span><span class="p">,</span><span class="w"> </span><span class="nt">"x"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="nt">"y"</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">can_fly</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">destino</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">fly_destinations</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+        <span class="o">...</span>    <span class="c1"># el mapa del vuelo</span>
+</code></pre></div>
+
+<p>Después <code>fly_to(player, meta)</code>. Hace falta un Pokémon que conozca <code>fly</code>, y hay que estar al aire libre.</p>
+<h2 id="el-tiempo">El tiempo</h2>
+<p>La biblioteca no lee el reloj del ordenador: el tiempo lo haces avanzar tú.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># ha pasado un segundo real</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">hour</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">period</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="o">.</span><span class="n">id</span>  <span class="c1"># "dawn", "day", "evening", "night"</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">skip_minutes</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">8</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>  <span class="c1"># el jugador duerme</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">set_time</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>
+</code></pre></div>
+
+<p>En <code>world.json</code>:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"clock"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"startHour"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="nt">"gameSecondsPerSecond"</span><span class="p">:</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="p">},</span>
+<span class="nt">"timeOfDay"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"day"</span><span class="p">,</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"night"</span><span class="p">,</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<p>Con 60, un segundo real es un minuto de juego. Las franjas deben cubrir las 24 horas sin huecos. Si prefieres la hora real, pásala tú a las funciones que piden <code>hora</code> y usa <code>time_of_day.period_at(hora)</code>.</p>
+<h2 id="derrota">Derrota</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">resultado</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_engine</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+    <span class="n">pokelib</span><span class="o">.</span><span class="n">BattleSetup</span><span class="o">.</span><span class="n">against_wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">salvaje</span><span class="p">),</span>
+    <span class="n">controller</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">derrota</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">defeat</span><span class="o">.</span><span class="n">resolve</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">resultado</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">derrota</span><span class="p">:</span>
+    <span class="c1"># derrota.moneyLost, derrota.atLastCenter: muestra tu mensaje</span>
+    <span class="o">...</span>
+</code></pre></div>
+
+<p>Quita dinero, cura al equipo y devuelve al jugador atrás. La regla está en <code>world.json</code>:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"defeat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"moneyLossPercent"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"moneyLossMax"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"returnTo"</span><span class="p">:</span><span class="w"> </span><span class="s2">"lastCenter"</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>returnTo</code>: <code>lastCenter</code>, <code>start</code>, o <code>building</code> (con <code>"building": "&lt;id&gt;"</code>). Para reglas totalmente distintas, <a href="12-game-loop.html#cambiar-las-reglas-estándar">sustituye el evento <code>defeat</code></a>.</p>
+<p>Ejemplos: <code>world_service_example</code>, <code>encounter_service_example</code>, <code>encounter_modifiers_example</code>, <code>clock_example</code>, <code>time_of_day_example</code>, <code>defeat_example</code>.</p>
+<p>Siguiente: <a href="11-places-and-people.html">11. Personas, lugares e historia</a></p>
+<div class="pager"><a href="../../../porting/python/guide/09-your-content.html">← 9. Tus contenidos</a><a href="../../../porting/python/guide/11-places-and-people.html">11. Personas, lugares e historia →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

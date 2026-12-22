@@ -1,0 +1,16 @@
+{
+  "id": "zap_cannon",
+  "type": "electric",
+  "category": "special",
+  "power": 120,
+  "accuracy": 50,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "paralysis",
+      "chance": 100
+    }
+  ]
+}

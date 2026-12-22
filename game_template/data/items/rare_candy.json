@@ -1,0 +1,11 @@
+{
+  "id": "rare_candy",
+  "category": "medicine",
+  "price": 4800,
+  "effects": [
+    {
+      "type": "gainLevels",
+      "levels": 1
+    }
+  ]
+}

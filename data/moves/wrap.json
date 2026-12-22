@@ -1,0 +1,14 @@
+{
+  "id": "wrap",
+  "type": "normal",
+  "category": "physical",
+  "power": 15,
+  "accuracy": 90,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "trap"
+    }
+  ]
+}

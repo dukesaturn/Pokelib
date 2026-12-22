@@ -1,0 +1,16 @@
+{
+  "id": "sitrus_berry",
+  "category": "berry",
+  "price": 100,
+  "effects": [
+    {
+      "type": "healHp",
+      "amount": 30
+    }
+  ],
+  "held": {
+    "trigger": "hpBelow",
+    "percent": 50,
+    "consume": true
+  }
+}

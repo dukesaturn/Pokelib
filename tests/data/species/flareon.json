@@ -1,0 +1,61 @@
+{
+  "id": "flareon",
+  "dex": 136,
+  "malePercent": 87.5,
+  "abilities": [
+    "flame_body"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 9,
+  "weightHg": 250,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 65,
+    "attack": 130,
+    "defense": 60,
+    "spAttack": 95,
+    "spDefense": 110,
+    "speed": 65
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 184,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 27,
+      "move": "fire_fang"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 45,
+      "move": "fire_blast"
+    }
+  ],
+  "machines": [
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "seaking",
+  "dex": 119,
+  "malePercent": 50.0,
+  "abilities": [
+    "swift_swim",
+    "water_veil"
+  ],
+  "hiddenAbilities": [
+    "lightning_rod"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 13,
+  "weightHg": 390,
+  "eggGroups": [
+    "water2"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 80,
+    "attack": 92,
+    "defense": 65,
+    "spAttack": 65,
+    "spDefense": 80,
+    "speed": 68
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 158,
+  "catchRate": 60,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "supersonic"
+    },
+    {
+      "level": 15,
+      "move": "horn_attack"
+    },
+    {
+      "level": 29,
+      "move": "fury_attack"
+    },
+    {
+      "level": 41,
+      "move": "waterfall"
+    },
+    {
+      "level": 49,
+      "move": "horn_drill"
+    },
+    {
+      "level": 61,
+      "move": "agility"
+    },
+    {
+      "level": 69,
+      "move": "megahorn"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "toxic"
+  ]
+}

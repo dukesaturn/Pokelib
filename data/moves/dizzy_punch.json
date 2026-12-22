@@ -1,0 +1,15 @@
+{
+  "id": "dizzy_punch",
+  "type": "normal",
+  "category": "physical",
+  "power": 70,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 20
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "peck",
+  "type": "flying",
+  "category": "physical",
+  "power": 35,
+  "accuracy": 100,
+  "pp": 35,
+  "priority": 0,
+  "effects": []
+}

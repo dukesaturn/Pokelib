@@ -1,0 +1,61 @@
+{
+  "id": "crystal_cave",
+  "nameKey": "map.name.crystal_cave",
+  "width": 24,
+  "height": 20,
+  "rows": [
+    "cccccccccccccccccccccccc",
+    "cccccccccccccccccccccccc",
+    "cccccccggggggggkgccccccc",
+    "cccccggggggggkgggggccccc",
+    "ccccggggkgcccgggggggcccc",
+    "cccgggggggcccgg~~~~ggccc",
+    "ccggggccgggggg~~~~~~ggcc",
+    "ccggkgccggggggg~~~~gggcc",
+    "ccggggccggggrgggggggggcc",
+    "cgggggccgggggggggggkgggc",
+    "cgggggccggggggcccccggggc",
+    "ccgkggggggggggcccccgggcc",
+    "ccgggrgggkggggggggggkgcc",
+    "ccggggggggggggggggrgggcc",
+    "cccgggkggggggggggkgggccc",
+    "ccccggggggggggggggggcccc",
+    "cccccggggggggggggggccccc",
+    "cccccccggggggggggccccccc",
+    "ccccccccccggggcccccccccc",
+    "cccccccccccmcccccccccccc"
+  ],
+  "exits": [
+    {
+      "x": 11,
+      "y": 19,
+      "toMap": "stone_village",
+      "toX": 21,
+      "toY": 4
+    }
+  ],
+  "talkers": [
+    {
+      "id": "spelunker",
+      "text": "talk.crystal_cave.spelunker",
+      "x": 13,
+      "y": 16
+    }
+  ],
+  "pickups": [
+    {
+      "id": "deep_balls",
+      "item": "poke_ball",
+      "quantity": 5,
+      "x": 3,
+      "y": 9
+    },
+    {
+      "id": "crystal_potion",
+      "item": "potion",
+      "quantity": 3,
+      "x": 20,
+      "y": 8
+    }
+  ]
+}

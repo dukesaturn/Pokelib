@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4. Monde · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../../../en/porting/python/reference/04-world.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/reference/04-world.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../../../es/porting/python/reference/04-world.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/reference/04-world.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/reference/04-world.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/reference/04-world.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/reference/04-world.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../../guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a class="cur" href="../../../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Référence</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../../../reference/04-world.html">4. Monde</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="4-monde">4. Monde</h1>
+<p><a href="00-index.html">← Référence</a></p>
+<p>Chapitres du guide : <a href="../guide/10-world.html">Le monde</a>, <a href="../guide/12-game-loop.html">La boucle de jeu</a>.</p>
+<p><strong>Dans cette page</strong></p>
+<table>
+<thead>
+<tr>
+<th>Entrée</th>
+<th>À quoi elle sert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#explorationservice--exploration">ExplorationService : <code>exploration</code></a></td>
+<td>Une touche appuyée, un appel</td>
+</tr>
+<tr>
+<td><a href="#worldservice--world">WorldService : <code>world</code></a></td>
+<td>Position, cases, bâtiments et Vol</td>
+</tr>
+<tr>
+<td><a href="#encounterservice--encounters">EncounterService : <code>encounters</code></a></td>
+<td>Pokémon sauvages, pêche et repousses</td>
+</tr>
+<tr>
+<td><a href="#interactionservice--interactions">InteractionService : <code>interactions</code></a></td>
+<td>Parler et ramasser</td>
+</tr>
+<tr>
+<td><a href="#clockservice--clock">ClockService : <code>clock</code></a></td>
+<td>L'heure de jeu</td>
+</tr>
+<tr>
+<td><a href="#timeofdayservice--time_of_day">TimeOfDayService : <code>time_of_day</code></a></td>
+<td>Les plages horaires</td>
+</tr>
+</tbody>
+</table>
+<h2 id="explorationservice--exploration">ExplorationService : <code>exploration</code></h2>
+<p>C'est le service de haut niveau : une touche appuyée, un appel.</p>
+<h3 id="méthodes">Méthodes</h3>
+<table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>step(state, direction)</code></td>
+<td>portes, déplacement, événements, dresseurs, rencontres</td>
+</tr>
+<tr>
+<td><code>confirm(state)</code></td>
+<td>la touche action : portes, dialogues, objets, événements</td>
+</tr>
+<tr>
+<td><code>view(player)</code></td>
+<td>une <code>WorldView</code> à dessiner</td>
+</tr>
+<tr>
+<td><code>fly_to(player, carte)</code></td>
+<td>Vol, avec ses événements</td>
+</tr>
+<tr>
+<td><code>wild_battle(player, sauvages)</code></td>
+<td>le <code>BattleSetup</code> prêt</td>
+</tr>
+<tr>
+<td><code>finish_wild(player, issue, ennemis)</code></td>
+<td>exécute <code>wild_victory</code>, <code>caught</code> ou <code>fled</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="exemple">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">result</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">exploration</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">UP</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">outcome</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">StepOutcome</span><span class="o">.</span><span class="n">NEEDS_MOVE</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Il faut </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">required_move</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">wild_encounter</span><span class="p">:</span>
+    <span class="n">session</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_sessions</span><span class="o">.</span><span class="n">wild</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">wild</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">trainer_id</span><span class="p">:</span>
+    <span class="n">session</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">battle_sessions</span><span class="o">.</span><span class="n">trainer</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">trainer_id</span><span class="p">)</span>
+<span class="n">view</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">exploration</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ce-que-tu-peux-en-faire">Ce que tu peux en faire</h3>
+<p>Toute la boucle d'une aventure, en 2D ou 3D.</p>
+<h3 id="remplacer">Remplacer</h3>
+<p>Si l'ordre des règles ne te convient pas, écris ta propre boucle en utilisant <code>world</code>, <code>events</code>, <code>trainer_encounters</code> et <code>encounters</code>. Sache qu'ainsi <code>map_enter</code>, <code>talk</code>, <code>step_taken</code> et similaires ne partent pas tout seuls : tu les exécutes toi-même avec <code>events.run</code>.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans">Utilisé par la bibliothèque dans</h3>
+<p>Aucun. Une enveloppe suffit.</p>
+<h2 id="worldservice--world">WorldService : <code>world</code></h2>
+<p>C'est le bas niveau : position et cases, sans événements.</p>
+<h3 id="méthodes_1">Méthodes</h3>
+<table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>current_map</code>, <code>current_building</code>, <code>tile_at</code></td>
+<td>où tu es</td>
+</tr>
+<tr>
+<td><code>check(player, direction)</code></td>
+<td>ce qui se passerait</td>
+</tr>
+<tr>
+<td><code>move(player, direction)</code></td>
+<td>se déplace</td>
+</tr>
+<tr>
+<td><code>can_destroy</code>, <code>destroy</code></td>
+<td>Coupe, Éclate-Roc</td>
+</tr>
+<tr>
+<td><code>fly_destinations</code>, <code>can_fly</code>, <code>fly_to</code></td>
+<td>Vol</td>
+</tr>
+<tr>
+<td><code>can_enter</code>, <code>enter</code>, <code>can_leave</code>, <code>leave</code></td>
+<td>bâtiments</td>
+</tr>
+<tr>
+<td><code>mark_visited(player, carte)</code></td>
+<td>marque la carte visitée (utile au Vol) : c'est l'événement <code>map_enter</code> qui le fait</td>
+</tr>
+<tr>
+<td><code>turn(player, direction)</code></td>
+<td>tourne le joueur : le font <code>building_enter</code>, <code>building_exit</code> et <code>fly_to</code></td>
+</tr>
+<tr>
+<td><code>location_exists(player)</code>, <code>move_to_start(player)</code></td>
+<td>la carte sauvegardée existe-t-elle encore ? et remets-le au début : les utilise <code>game_loaded</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>MoveCheck</code> dit <code>Moved</code>, <code>Warped</code>, <code>Blocked</code> ou <code>NeedsMove</code>. Pendant une scène tout est bloqué.</p>
+<h3 id="exemple_1">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">can_destroy</span><span class="p">(</span><span class="n">player</span><span class="p">):</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">destroy</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">check</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">LEFT</span><span class="p">)</span><span class="o">.</span><span class="n">allowed</span><span class="p">:</span>
+    <span class="n">game</span><span class="o">.</span><span class="n">world</span><span class="o">.</span><span class="n">move</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">Direction</span><span class="o">.</span><span class="n">LEFT</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ce-que-tu-peux-en-faire_1">Ce que tu peux en faire</h3>
+<p>Mini-carte, trajets automatiques, curseur qui montre où l'on peut aller.</p>
+<h3 id="remplacer_1">Remplacer</h3>
+<p>Non. Cases, cartes et points de Vol sont dans les JSON.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans_1">Utilisé par la bibliothèque dans</h3>
+<p>Événements, interactions, exploration, rencontres, boutiques, Centre, dresseurs.</p>
+<h2 id="encounterservice--encounters">EncounterService : <code>encounters</code></h2>
+<h3 id="méthodes_2">Méthodes</h3>
+<table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>table(carte, type, heure)</code></td>
+<td>qui on peut rencontrer, avec des poids</td>
+</tr>
+<tr>
+<td><code>roll(carte, type, heure)</code></td>
+<td>en tire un</td>
+</tr>
+<tr>
+<td><code>on_step(state)</code></td>
+<td>le tirage à chaque pas : case, talent, repousse</td>
+</tr>
+<tr>
+<td><code>can_fish</code>, <code>fish</code></td>
+<td>pêche</td>
+</tr>
+<tr>
+<td><code>use_repel(player, objet)</code></td>
+<td>repousse</td>
+</tr>
+</tbody>
+</table>
+<h3 id="exemple_2">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"route_1"</span><span class="p">,</span> <span class="s2">"grass"</span><span class="p">,</span> <span class="mi">12</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">entry</span><span class="o">.</span><span class="n">species_id</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">entry</span><span class="o">.</span><span class="n">weight</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span><span class="o">.</span><span class="n">can_fish</span><span class="p">(</span><span class="n">player</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">):</span>
+    <span class="n">hooked</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encounters</span><span class="o">.</span><span class="n">fish</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="s2">"old_rod"</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ce-que-tu-peux-en-faire_2">Ce que tu peux en faire</h3>
+<p>Page habitat du Pokédex, herbe qui bruisse, rencontres forcées.</p>
+<h3 id="remplacer_2">Remplacer</h3>
+<p>Non. Qui apparaît et où se décide dans <code>encounters</code> dans les JSON des espèces. La probabilité dans les cases de <code>config/world.json</code>.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans_2">Utilisé par la bibliothèque dans</h3>
+<p>Exploration.</p>
+<h2 id="interactionservice--interactions">InteractionService : <code>interactions</code></h2>
+<p><code>interact(player, direction)</code> regarde la case devant : parle, ramasse ou trouve un événement. Il pose les drapeaux et, pour un objet au sol, fait partir l'événement <code>item_found</code>, qui le met dans le sac ou, s'il est plein, dans le PC (<code>pokelib.InteractionKind.PICKUP_TO_PC</code>). S'il ne rentre nulle part (<code>PickupBagFull</code>), il reste sur la carte. Il renvoie l'id de l'événement mais <strong>ne l'exécute pas</strong> : c'est <code>exploration.confirm</code> qui le fait.</p>
+<h3 id="exemple_3">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">found</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">interactions</span><span class="o">.</span><span class="n">interact</span><span class="p">(</span><span class="n">player</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">found</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">InteractionKind</span><span class="o">.</span><span class="n">TALK</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">localization</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">found</span><span class="o">.</span><span class="n">text_key</span><span class="p">))</span>
+</code></pre></div>
+
+<h3 id="remplacer_3">Remplacer</h3>
+<p>Non. Personnages et objets sont dans les JSON des cartes.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans_3">Utilisé par la bibliothèque dans</h3>
+<p>Exploration.</p>
+<h2 id="clockservice--clock">ClockService : <code>clock</code></h2>
+<h3 id="méthodes_3">Méthodes</h3>
+<table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>day</code>, <code>hour</code>, <code>minute</code>, <code>period</code></td>
+<td>lisent l'heure de jeu</td>
+</tr>
+<tr>
+<td><code>advance(state, secondesReelles)</code></td>
+<td>fait passer le temps, compte le temps de jeu</td>
+</tr>
+<tr>
+<td><code>skip_minutes(state, minutes)</code></td>
+<td>saute en avant</td>
+</tr>
+<tr>
+<td><code>set_time(state, heure, minute)</code></td>
+<td>règle l'heure</td>
+</tr>
+</tbody>
+</table>
+<p>Exécute <code>time_of_day_changed</code>. L'horloge n'avance que si tu l'appelles.</p>
+<h3 id="exemple_4">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">set_time</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">22</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">period</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="ce-que-tu-peux-en-faire_3">Ce que tu peux en faire</h3>
+<p>Lumière du jour, dormir, événements nocturnes.</p>
+<h3 id="remplacer_4">Remplacer</h3>
+<p>Vitesse et heure initiale dans <code>config/world.json</code>. Tu peux utiliser l'heure de l'ordinateur en appelant <code>set_time</code>.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans_4">Utilisé par la bibliothèque dans</h3>
+<p>Rencontres, exploration.</p>
+<h2 id="timeofdayservice--time_of_day">TimeOfDayService : <code>time_of_day</code></h2>
+<p><code>periods</code>, <code>period_at(heure)</code>, <code>matches(idPeriodes, heure)</code>.</p>
+<h3 id="exemple_5">Exemple</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">now</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">time_of_day</span><span class="o">.</span><span class="n">period_at</span><span class="p">(</span><span class="mi">21</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+</code></pre></div>
+
+<h3 id="remplacer_5">Remplacer</h3>
+<p>Les plages sont dans <code>config/world.json</code>.</p>
+<h3 id="utilisé-par-la-bibliothèque-dans_5">Utilisé par la bibliothèque dans</h3>
+<p>Horloge, rencontres.</p>
+<div class="pager"><a href="../../../porting/python/reference/03-battle.html">← 3. Combat</a><a href="../../../porting/python/reference/05-story-places.html">5. Histoire et lieux →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

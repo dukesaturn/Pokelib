@@ -1,0 +1,16 @@
+{
+  "id": "sing",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 55,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "sleep",
+      "chance": 100
+    }
+  ]
+}

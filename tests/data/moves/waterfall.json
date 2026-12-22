@@ -1,0 +1,15 @@
+{
+  "id": "waterfall",
+  "type": "water",
+  "category": "physical",
+  "power": 80,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "flinch",
+      "chance": 20
+    }
+  ]
+}

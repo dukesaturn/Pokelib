@@ -1,0 +1,67 @@
+{
+  "id": "kadabra",
+  "dex": 64,
+  "malePercent": 75,
+  "abilities": [
+    "inner_focus"
+  ],
+  "hiddenAbilities": [
+    "synchronize"
+  ],
+  "types": [
+    "psychic"
+  ],
+  "heightDm": 13,
+  "weightHg": 565,
+  "eggGroups": [
+    "human_like"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 35,
+    "defense": 30,
+    "spAttack": 120,
+    "spDefense": 70,
+    "speed": 105
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 140,
+  "catchRate": 100,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "calm_mind"
+    },
+    {
+      "level": 26,
+      "move": "shadow_ball"
+    },
+    {
+      "level": 31,
+      "move": "psychic"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "alakazam",
+      "trade": true
+    }
+  ]
+}

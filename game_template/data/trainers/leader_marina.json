@@ -1,0 +1,49 @@
+{
+  "id": "leader_marina",
+  "nameKey": "trainer.name.leader_marina",
+  "class": "gym_leader",
+  "gender": "female",
+  "ai": "greedy",
+  "reward": 1800,
+  "obedienceLevel": 30,
+  "party": [
+    {
+      "species": "wartortle",
+      "level": 25,
+      "moves": [
+        "water_gun",
+        "bubble_beam",
+        "withdraw",
+        "tackle"
+      ]
+    },
+    {
+      "species": "vaporeon",
+      "level": 27,
+      "moves": [
+        "surf",
+        "water_gun",
+        "quick_attack",
+        "bite"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "level": 30,
+      "moves": [
+        "surf",
+        "bite",
+        "dragon_rage",
+        "hydro_pump"
+      ]
+    }
+  ],
+  "bag": {
+    "super_potion": 2
+  },
+  "dialogue": {
+    "intro": "trainer.dialogue.leader_marina.intro",
+    "defeat": "trainer.dialogue.leader_marina.defeat",
+    "victory": "trainer.dialogue.leader_marina.victory"
+  }
+}

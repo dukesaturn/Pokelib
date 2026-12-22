@@ -1,0 +1,8 @@
+{
+  "id": "rocky_helmet",
+  "category": "battle",
+  "price": 3000,
+  "held": {
+    "contactDamagePercent": 17
+  }
+}

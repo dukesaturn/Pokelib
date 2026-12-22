@@ -1,0 +1,9 @@
+{
+  "id": "water_absorb",
+  "effects": [
+    {
+      "type": "typeImmunity",
+      "moveType": "water"
+    }
+  ]
+}

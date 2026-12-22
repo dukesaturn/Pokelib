@@ -1,0 +1,95 @@
+{
+  "id": "hitmonlee",
+  "dex": 106,
+  "malePercent": 100.0,
+  "abilities": [
+    "limber",
+    "reckless"
+  ],
+  "hiddenAbilities": [
+    "unburden"
+  ],
+  "types": [
+    "fighting"
+  ],
+  "heightDm": 15,
+  "weightHg": 498,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 50,
+    "attack": 120,
+    "defense": 53,
+    "spAttack": 35,
+    "spDefense": 110,
+    "speed": 87
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "double_kick"
+    },
+    {
+      "level": 6,
+      "move": "meditate"
+    },
+    {
+      "level": 11,
+      "move": "rolling_kick"
+    },
+    {
+      "level": 16,
+      "move": "jump_kick"
+    },
+    {
+      "level": 20,
+      "move": "brick_break"
+    },
+    {
+      "level": 21,
+      "move": "focus_energy"
+    },
+    {
+      "level": 26,
+      "move": "high_jump_kick"
+    },
+    {
+      "level": 31,
+      "move": "mind_reader"
+    },
+    {
+      "level": 36,
+      "move": "foresight"
+    },
+    {
+      "level": 41,
+      "move": "endure"
+    },
+    {
+      "level": 46,
+      "move": "mega_kick"
+    },
+    {
+      "level": 51,
+      "move": "reversal"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ultra_ball",
+  "category": "ball",
+  "price": 800,
+  "effects": [
+    {
+      "type": "catch",
+      "multiplier": 2.0
+    }
+  ]
+}

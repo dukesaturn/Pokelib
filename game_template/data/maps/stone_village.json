@@ -1,0 +1,88 @@
+{
+  "id": "stone_village",
+  "nameKey": "map.name.stone_village",
+  "width": 30,
+  "height": 22,
+  "rows": [
+    "cccccccccccccccccccccccccccccc",
+    "c...........P....ccccccccccccc",
+    "c.cc.......P...c.ccccccccccccc",
+    "c.c................ccmcccccccc",
+    "c.......................cccccc",
+    "c......................rcccccc",
+    "c.................r.....cccccc",
+    "c............................c",
+    "c............................c",
+    "c............................c",
+    "c............................c",
+    "c............................c",
+    "c............................c",
+    "c.....................P......c",
+    "c.P..........................c",
+    "c..................ffffff....c",
+    "c.....r............ffffff.cc.c",
+    "c...c..............ffffff..c.c",
+    "c............................c",
+    "c..P.....................P...c",
+    "c............................c",
+    "cccccccccccccc..cccccccccccccc"
+  ],
+  "buildings": [
+    {
+      "building": "stone_center",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "building": "stone_house",
+      "x": 16,
+      "y": 11
+    }
+  ],
+  "exits": [
+    {
+      "x": 14,
+      "y": 21,
+      "toMap": "emerald_forest",
+      "toX": 14,
+      "toY": 1
+    },
+    {
+      "x": 15,
+      "y": 21,
+      "toMap": "emerald_forest",
+      "toX": 15,
+      "toY": 1
+    },
+    {
+      "x": 21,
+      "y": 3,
+      "toMap": "crystal_cave",
+      "toX": 11,
+      "toY": 18
+    }
+  ],
+  "talkers": [
+    {
+      "id": "miner",
+      "text": "talk.stone_village.miner",
+      "x": 23,
+      "y": 6
+    },
+    {
+      "id": "elder",
+      "text": "talk.stone_village.elder",
+      "x": 12,
+      "y": 15
+    }
+  ],
+  "pickups": [
+    {
+      "id": "quarry_potion",
+      "item": "potion",
+      "quantity": 2,
+      "x": 27,
+      "y": 9
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "dragonair",
+  "dex": 148,
+  "malePercent": 50.0,
+  "abilities": [
+    "shed_skin"
+  ],
+  "hiddenAbilities": [
+    "marvel_scale"
+  ],
+  "types": [
+    "dragon"
+  ],
+  "heightDm": 40,
+  "weightHg": 165,
+  "eggGroups": [
+    "water1",
+    "dragon"
+  ],
+  "hatchSteps": 10200,
+  "baseStats": {
+    "hp": 61,
+    "attack": 84,
+    "defense": 65,
+    "spAttack": 70,
+    "spDefense": 70,
+    "speed": 70
+  },
+  "growthRate": "slow",
+  "baseExperience": 147,
+  "catchRate": 45,
+  "evYield": {
+    "attack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 8,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 15,
+      "move": "twister"
+    },
+    {
+      "level": 22,
+      "move": "dragon_rage"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 56,
+      "move": "outrage"
+    },
+    {
+      "level": 65,
+      "move": "hyper_beam"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "dragonite",
+      "level": 55
+    }
+  ]
+}

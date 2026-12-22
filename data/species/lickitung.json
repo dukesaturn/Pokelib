@@ -1,0 +1,89 @@
+{
+  "id": "lickitung",
+  "dex": 108,
+  "malePercent": 50.0,
+  "abilities": [
+    "own_tempo",
+    "oblivious"
+  ],
+  "hiddenAbilities": [
+    "cloud_nine"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 12,
+  "weightHg": 655,
+  "eggGroups": [
+    "monster"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 90,
+    "attack": 55,
+    "defense": 75,
+    "spAttack": 60,
+    "spDefense": 75,
+    "speed": 30
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 77,
+  "catchRate": 45,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "defense_curl"
+    },
+    {
+      "level": 18,
+      "move": "knock_off"
+    },
+    {
+      "level": 23,
+      "move": "stomp"
+    },
+    {
+      "level": 29,
+      "move": "wrap"
+    },
+    {
+      "level": 34,
+      "move": "disable"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 51,
+      "move": "refresh"
+    }
+  ],
+  "machines": [
+    "cut",
+    "earthquake",
+    "ice_beam",
+    "rock_smash",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "surf",
+    "thunderbolt",
+    "toxic"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ponyta",
+  "dex": 77,
+  "malePercent": 50.0,
+  "abilities": [
+    "run_away",
+    "flash_fire"
+  ],
+  "hiddenAbilities": [
+    "flame_body"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 10,
+  "weightHg": 300,
+  "eggGroups": [
+    "ground"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 85,
+    "defense": 55,
+    "spAttack": 65,
+    "spDefense": 65,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 82,
+  "catchRate": 190,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "tail_whip"
+    },
+    {
+      "level": 14,
+      "move": "ember"
+    },
+    {
+      "level": 19,
+      "move": "stomp"
+    },
+    {
+      "level": 25,
+      "move": "fire_spin"
+    },
+    {
+      "level": 31,
+      "move": "take_down"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "bounce"
+    },
+    {
+      "level": 53,
+      "move": "fire_blast"
+    }
+  ],
+  "machines": [
+    "solar_beam",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "rapidash",
+      "level": 40
+    }
+  ]
+}

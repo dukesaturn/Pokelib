@@ -1,0 +1,10 @@
+{
+  "id": "rage",
+  "type": "normal",
+  "category": "physical",
+  "power": 20,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": []
+}

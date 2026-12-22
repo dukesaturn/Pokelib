@@ -1,0 +1,64 @@
+{
+  "id": "weedle",
+  "dex": 13,
+  "malePercent": 50,
+  "abilities": [
+    "swarm"
+  ],
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "heightDm": 3,
+  "weightHg": 32,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 35,
+    "defense": 30,
+    "spAttack": 20,
+    "spDefense": 20,
+    "speed": 50
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 39,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison_sting"
+    },
+    {
+      "level": 1,
+      "move": "string_shot"
+    }
+  ],
+  "evolutions": [
+    {
+      "to": "kakuna",
+      "level": 7
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 5,
+      "weight": 20,
+      "timeOfDay": "day"
+    },
+    {
+      "map": "emerald_forest",
+      "kind": "grass",
+      "minLevel": 4,
+      "maxLevel": 7,
+      "weight": 30
+    }
+  ]
+}

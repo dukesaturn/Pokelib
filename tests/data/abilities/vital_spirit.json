@@ -1,0 +1,11 @@
+{
+  "id": "vital_spirit",
+  "effects": [
+    {
+      "type": "statusImmunity",
+      "statuses": [
+        "sleep"
+      ]
+    }
+  ]
+}

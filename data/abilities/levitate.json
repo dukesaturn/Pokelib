@@ -1,0 +1,9 @@
+{
+  "id": "levitate",
+  "effects": [
+    {
+      "type": "typeImmunity",
+      "moveType": "ground"
+    }
+  ]
+}

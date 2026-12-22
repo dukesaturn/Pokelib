@@ -1,0 +1,10 @@
+{
+  "id": "encore",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "effects": []
+}

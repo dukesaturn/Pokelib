@@ -1,0 +1,99 @@
+{
+  "id": "magmar",
+  "dex": 126,
+  "malePercent": 75.0,
+  "abilities": [
+    "flame_body"
+  ],
+  "hiddenAbilities": [
+    "vital_spirit"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 13,
+  "weightHg": 445,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 65,
+    "attack": 95,
+    "defense": 57,
+    "spAttack": 100,
+    "spDefense": 85,
+    "speed": 93
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 173,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "fire_punch"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "smog"
+    },
+    {
+      "level": 19,
+      "move": "fire_punch"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 33,
+      "move": "sunny_day"
+    },
+    {
+      "level": 41,
+      "move": "flamethrower"
+    },
+    {
+      "level": 49,
+      "move": "confuse_ray"
+    },
+    {
+      "level": 57,
+      "move": "fire_blast"
+    }
+  ],
+  "machines": [
+    "psychic",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 14,
+      "maxLevel": 17,
+      "weight": 8
+    }
+  ]
+}

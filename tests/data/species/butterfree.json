@@ -1,0 +1,70 @@
+{
+  "id": "butterfree",
+  "dex": 12,
+  "malePercent": 50,
+  "abilities": [
+    "keen_eye"
+  ],
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "heightDm": 11,
+  "weightHg": 320,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 45,
+    "defense": 50,
+    "spAttack": 90,
+    "spDefense": 80,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 178,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 1,
+    "spDefense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 10,
+      "move": "gust"
+    },
+    {
+      "level": 12,
+      "move": "poison_powder"
+    },
+    {
+      "level": 12,
+      "move": "stun_spore"
+    },
+    {
+      "level": 12,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 16,
+      "move": "quick_attack"
+    },
+    {
+      "level": 34,
+      "move": "psychic"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "toxic"
+  ],
+  "evolutions": []
+}

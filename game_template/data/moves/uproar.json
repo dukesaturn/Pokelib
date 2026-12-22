@@ -1,0 +1,10 @@
+{
+  "id": "uproar",
+  "type": "normal",
+  "category": "special",
+  "power": 90,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": []
+}

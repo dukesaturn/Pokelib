@@ -1,0 +1,91 @@
+{
+  "id": "magneton",
+  "dex": 82,
+  "genderless": true,
+  "abilities": [
+    "magnet_pull",
+    "sturdy"
+  ],
+  "hiddenAbilities": [
+    "analytic"
+  ],
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "heightDm": 10,
+  "weightHg": 600,
+  "eggGroups": [
+    "mineral"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 50,
+    "attack": 60,
+    "defense": 95,
+    "spAttack": 120,
+    "spDefense": 70,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 163,
+  "catchRate": 60,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "metal_sound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "thunder_shock"
+    },
+    {
+      "level": 11,
+      "move": "supersonic"
+    },
+    {
+      "level": 16,
+      "move": "sonic_boom"
+    },
+    {
+      "level": 21,
+      "move": "thunder_wave"
+    },
+    {
+      "level": 26,
+      "move": "spark"
+    },
+    {
+      "level": 44,
+      "move": "tri_attack"
+    },
+    {
+      "level": 53,
+      "move": "screech"
+    },
+    {
+      "level": 62,
+      "move": "zap_cannon"
+    }
+  ],
+  "machines": [
+    "flash",
+    "thunderbolt",
+    "toxic"
+  ]
+}

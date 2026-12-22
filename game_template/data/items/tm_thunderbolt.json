@@ -1,0 +1,11 @@
+{
+  "id": "tm_thunderbolt",
+  "category": "machine",
+  "price": 3000,
+  "effects": [
+    {
+      "type": "teachMove",
+      "move": "thunderbolt"
+    }
+  ]
+}

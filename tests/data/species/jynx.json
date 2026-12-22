@@ -1,0 +1,98 @@
+{
+  "id": "jynx",
+  "dex": 124,
+  "malePercent": 0.0,
+  "abilities": [
+    "oblivious",
+    "forewarn"
+  ],
+  "hiddenAbilities": [
+    "dry_skin"
+  ],
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "heightDm": 14,
+  "weightHg": 406,
+  "eggGroups": [
+    "humanshape"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 65,
+    "attack": 50,
+    "defense": 35,
+    "spAttack": 115,
+    "spDefense": 95,
+    "speed": 95
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 45,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "lovely_kiss"
+    },
+    {
+      "level": 1,
+      "move": "powder_snow"
+    },
+    {
+      "level": 9,
+      "move": "lovely_kiss"
+    },
+    {
+      "level": 13,
+      "move": "powder_snow"
+    },
+    {
+      "level": 21,
+      "move": "double_slap"
+    },
+    {
+      "level": 25,
+      "move": "ice_punch"
+    },
+    {
+      "level": 41,
+      "move": "fake_tears"
+    },
+    {
+      "level": 51,
+      "move": "body_slam"
+    },
+    {
+      "level": 67,
+      "move": "blizzard"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 12,
+      "maxLevel": 15,
+      "weight": 8
+    }
+  ]
+}

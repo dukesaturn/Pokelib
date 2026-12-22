@@ -1,0 +1,61 @@
+{
+  "id": "ninetales",
+  "dex": 38,
+  "malePercent": 25,
+  "abilities": [
+    "flame_body"
+  ],
+  "types": [
+    "fire"
+  ],
+  "heightDm": 11,
+  "weightHg": 199,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 73,
+    "attack": 76,
+    "defense": 75,
+    "spAttack": 81,
+    "spDefense": 100,
+    "speed": 100
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 177,
+  "catchRate": 75,
+  "evYield": {
+    "spDefense": 1,
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 1,
+      "move": "will_o_wisp"
+    },
+    {
+      "level": 30,
+      "move": "flamethrower"
+    },
+    {
+      "level": 45,
+      "move": "fire_blast"
+    }
+  ],
+  "machines": [
+    "toxic"
+  ],
+  "evolutions": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "smokescreen",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "accuracy",
+      "stages": -1
+    }
+  ]
+}

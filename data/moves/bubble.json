@@ -1,0 +1,18 @@
+{
+  "id": "bubble",
+  "type": "water",
+  "category": "special",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "speed",
+      "stages": -1,
+      "chance": 10
+    }
+  ]
+}

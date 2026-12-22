@@ -1,0 +1,17 @@
+{
+  "id": "heat_wave",
+  "type": "fire",
+  "category": "special",
+  "power": 95,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "target": "allOpponents",
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "burn",
+      "chance": 10
+    }
+  ]
+}

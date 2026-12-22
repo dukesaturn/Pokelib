@@ -1,0 +1,63 @@
+{
+  "id": "vaporeon",
+  "dex": 134,
+  "malePercent": 87.5,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 10,
+  "weightHg": 290,
+  "eggGroups": [
+    "field"
+  ],
+  "baseStats": {
+    "hp": 130,
+    "attack": 65,
+    "defense": 60,
+    "spAttack": 110,
+    "spDefense": 95,
+    "speed": 65
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 184,
+  "catchRate": 45,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick_attack"
+    },
+    {
+      "level": 1,
+      "move": "water_gun"
+    },
+    {
+      "level": 27,
+      "move": "bubble_beam"
+    },
+    {
+      "level": 36,
+      "move": "surf"
+    },
+    {
+      "level": 45,
+      "move": "hydro_pump"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "shadow_ball",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": []
+}

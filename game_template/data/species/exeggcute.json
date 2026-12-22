@@ -1,0 +1,102 @@
+{
+  "id": "exeggcute",
+  "dex": 102,
+  "malePercent": 50.0,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hiddenAbilities": [
+    "harvest"
+  ],
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "heightDm": 4,
+  "weightHg": 25,
+  "eggGroups": [
+    "plant"
+  ],
+  "hatchSteps": 5100,
+  "baseStats": {
+    "hp": 60,
+    "attack": 40,
+    "defense": 80,
+    "spAttack": 60,
+    "spDefense": 45,
+    "speed": 40
+  },
+  "growthRate": "slow",
+  "baseExperience": 65,
+  "catchRate": 90,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "barrage"
+    },
+    {
+      "level": 1,
+      "move": "uproar"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 7,
+      "move": "reflect"
+    },
+    {
+      "level": 19,
+      "move": "confusion"
+    },
+    {
+      "level": 25,
+      "move": "stun_spore"
+    },
+    {
+      "level": 31,
+      "move": "poison_powder"
+    },
+    {
+      "level": 37,
+      "move": "sleep_powder"
+    },
+    {
+      "level": 43,
+      "move": "solar_beam"
+    }
+  ],
+  "machines": [
+    "flash",
+    "psychic",
+    "solar_beam",
+    "strength",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "exeggutor",
+      "item": "leaf_stone"
+    }
+  ],
+  "encounters": [
+    {
+      "map": "marlow",
+      "kind": "grass",
+      "minLevel": 6,
+      "maxLevel": 9,
+      "weight": 8
+    },
+    {
+      "map": "coral_isle",
+      "kind": "grass",
+      "minLevel": 9,
+      "maxLevel": 12,
+      "weight": 25
+    }
+  ]
+}

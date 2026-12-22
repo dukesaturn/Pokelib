@@ -1,0 +1,10 @@
+{
+  "id": "false_swipe",
+  "type": "normal",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 40,
+  "priority": 0,
+  "effects": []
+}

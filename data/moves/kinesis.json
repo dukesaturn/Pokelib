@@ -1,0 +1,16 @@
+{
+  "id": "kinesis",
+  "type": "psychic",
+  "category": "status",
+  "power": 0,
+  "accuracy": 80,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "accuracy",
+      "stages": -1
+    }
+  ]
+}

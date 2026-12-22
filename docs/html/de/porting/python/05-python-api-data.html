@@ -1,0 +1,4524 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python-API: Daten, Werte und Enums · Pokélib</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇩🇪 Deutsch</summary><ul><li><a href="../../../en/porting/python/05-python-api-data.html">🇬🇧 English</a></li><li><a href="../../../it/porting/python/05-python-api-data.html">🇮🇹 Italiano</a></li><li><a href="../../../fr/porting/python/05-python-api-data.html">🇫🇷 Français</a></li><li><a href="../../../es/porting/python/05-python-api-data.html">🇪🇸 Español</a></li><li><a href="../../../pt/porting/python/05-python-api-data.html">🇵🇹 Português</a></li><li><strong>🇩🇪 Deutsch</strong></li><li><a href="../../../ja/porting/python/05-python-api-data.html">🇯🇵 日本語</a></li><li><a href="../../../zh/porting/python/05-python-api-data.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../00-index.html">Pokélib-Dokumentation</a></li>
+<li><a href="../../01-architecture.html">Architektur</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../core/00-index.html">core</a></li>
+<li><a href="../../core/01-json.html">JSON</a></li>
+<li><a href="../../core/02-primitives.html">Generische Primitive</a></li>
+<li><a href="../../core/03-resources.html">Resource Provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../porting/python/00-index.html">Pokélib-Dokumentation für Python</a></li>
+<li><a href="../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../porting/python/03-python-api-services.html">Python-API: Services</a></li>
+<li><a href="../../porting/python/04-python-api-model.html">Python-API: Modelle</a></li>
+<li><a class="cur" href="../../porting/python/05-python-api-data.html">Python-API: Daten, Werte und Enums</a></li>
+<li><a href="../../porting/python/06-python-examples.html">Python: Beispiele und Tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../../porting/python/guide/00-concepts.html">0. Wie die Bibliothek denkt</a></li>
+<li><a href="../../porting/python/guide/01-first-steps.html">1. Erste Schritte</a></li>
+<li><a href="../../porting/python/guide/02-events.html">2. Events: die Spielregeln</a></li>
+<li><a href="../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../porting/python/guide/04-trainers.html">4. Trainer, PC, Pokédex, Tausch und Eier</a></li>
+<li><a href="../../porting/python/guide/05-items.html">5. Items und Beutel</a></li>
+<li><a href="../../porting/python/guide/06-battles.html">6. Kämpfe</a></li>
+<li><a href="../../porting/python/guide/07-text-and-random.html">7. Text, Sprachen und Zufall</a></li>
+<li><a href="../../porting/python/guide/08-saving.html">8. Speichern und Laden</a></li>
+<li><a href="../../porting/python/guide/09-your-content.html">9. Deine Inhalte</a></li>
+<li><a href="../../porting/python/guide/10-world.html">10. Die Welt</a></li>
+<li><a href="../../porting/python/guide/11-places-and-people.html">11. Menschen, Orte und Geschichte</a></li>
+<li><a href="../../porting/python/guide/12-game-loop.html">12. Die Spielschleife</a></li>
+<li><a href="../../porting/python/guide/13-data-editor.html">13. Der Daten-Editor</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../porting/python/reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../porting/python/reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../porting/python/reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../porting/python/reference/04-world.html">4. Welt</a></li>
+<li><a href="../../porting/python/reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../porting/python/reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../porting/python/reference/07-events.html">7. Events</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../reference/00-index.html">0. Referenz</a></li>
+<li><a href="../../reference/01-context-data.html">1. Kontext, Daten, Texte und Spielstände</a></li>
+<li><a href="../../reference/02-pokemon-trainers.html">2. Pokémon und Trainer</a></li>
+<li><a href="../../reference/03-battle.html">3. Kampf</a></li>
+<li><a href="../../reference/04-world.html">4. Welt</a></li>
+<li><a href="../../reference/05-story-places.html">5. Geschichte und Orte</a></li>
+<li><a href="../../reference/06-models.html">6. Modelle</a></li>
+<li><a href="../../reference/07-events.html">7. Events</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="python-api-daten-werte-und-enums">Python-API: Daten, Werte und Enums</h1>
+<p>zurück zum <a href="01-python.html">Python-Leitfaden</a></p>
+<!-- Erzeugt von scripts/build_python_api.py aus porting/Python/pokelib/_native.pyi. Nicht von Hand ändern. -->
+
+<p>Die schreibgeschützten Daten (Arten, Attacken, Items, Karten, Konfiguration), die Ergebnisstrukturen, die die Services zurückgeben, die Enums und die freien Funktionen.</p>
+<p><strong>So liest du die Tabellen.</strong> Die Typen sind Python-Typen; <code>X or None</code> bedeutet den Wert oder <code>None</code>. Die Parameter kannst du mit den angegebenen Namen per Name übergeben. Mitglieder vom Typ <code>Property</code> liest du ohne Klammern; <code>Property (l/s)</code> kannst du zuweisen. Die Listen und Strukturen, die Properties zurückgeben, sind Kopien.</p>
+<h2 id="datenstrukturen-schreibgeschützt">Datenstrukturen (schreibgeschützt)</h2>
+<h3 id="abilitydata">AbilityData</h3>
+<p><strong>C++-Klasse:</strong> <code>AbilityData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>effects: list[TypeImmunityAbility or LowHpBoostAbility or ContactStatusAbility or StatusImmunityAbility or EncounterRateAbility or EntryStatStageAbility or ReflectStatusAbility]</code></td>
+<td>Property</td>
+<td><code>effects</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="addeveffect">AddEvEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>AddEvEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+<tr>
+<td><code>limit: int</code></td>
+<td>Property</td>
+<td><code>limit</code></td>
+</tr>
+<tr>
+<td><code>stat: Stat</code></td>
+<td>Property</td>
+<td><code>stat</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleconfig">BattleConfig</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleConfig</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>active_per_side: int</code></td>
+<td>Property</td>
+<td><code>activePerSide</code></td>
+</tr>
+<tr>
+<td><code>ai_heal_below_percent: int</code></td>
+<td>Property</td>
+<td><code>aiHealBelowPercent</code></td>
+</tr>
+<tr>
+<td><code>ai_switch_chance_percent: int</code></td>
+<td>Property</td>
+<td><code>aiSwitchChancePercent</code></td>
+</tr>
+<tr>
+<td><code>ai_switch_threat_multiplier: float</code></td>
+<td>Property</td>
+<td><code>aiSwitchThreatMultiplier</code></td>
+</tr>
+<tr>
+<td><code>bad_poison_damage_denominator: int</code></td>
+<td>Property</td>
+<td><code>badPoisonDamageDenominator</code></td>
+</tr>
+<tr>
+<td><code>burn_attack_multiplier: float</code></td>
+<td>Property</td>
+<td><code>burnAttackMultiplier</code></td>
+</tr>
+<tr>
+<td><code>burn_damage_denominator: int</code></td>
+<td>Property</td>
+<td><code>burnDamageDenominator</code></td>
+</tr>
+<tr>
+<td><code>catch_guaranteed_above: int</code></td>
+<td>Property</td>
+<td><code>catchGuaranteedAbove</code></td>
+</tr>
+<tr>
+<td><code>catch_other_status_bonus: float</code></td>
+<td>Property</td>
+<td><code>catchOtherStatusBonus</code></td>
+</tr>
+<tr>
+<td><code>catch_roll_range: int</code></td>
+<td>Property</td>
+<td><code>catchRollRange</code></td>
+</tr>
+<tr>
+<td><code>catch_shake_denominator: float</code></td>
+<td>Property</td>
+<td><code>catchShakeDenominator</code></td>
+</tr>
+<tr>
+<td><code>catch_shake_numerator: float</code></td>
+<td>Property</td>
+<td><code>catchShakeNumerator</code></td>
+</tr>
+<tr>
+<td><code>catch_shakes: int</code></td>
+<td>Property</td>
+<td><code>catchShakes</code></td>
+</tr>
+<tr>
+<td><code>catch_sleep_freeze_bonus: float</code></td>
+<td>Property</td>
+<td><code>catchSleepFreezeBonus</code></td>
+</tr>
+<tr>
+<td><code>confusion_max_turns: int</code></td>
+<td>Property</td>
+<td><code>confusionMaxTurns</code></td>
+</tr>
+<tr>
+<td><code>confusion_min_turns: int</code></td>
+<td>Property</td>
+<td><code>confusionMinTurns</code></td>
+</tr>
+<tr>
+<td><code>confusion_self_hit_percent: int</code></td>
+<td>Property</td>
+<td><code>confusionSelfHitPercent</code></td>
+</tr>
+<tr>
+<td><code>confusion_self_hit_power: int</code></td>
+<td>Property</td>
+<td><code>confusionSelfHitPower</code></td>
+</tr>
+<tr>
+<td><code>critical_multiplier: float</code></td>
+<td>Property</td>
+<td><code>criticalMultiplier</code></td>
+</tr>
+<tr>
+<td><code>critical_stage_denominators: list[int]</code></td>
+<td>Property</td>
+<td><code>criticalStageDenominators</code></td>
+</tr>
+<tr>
+<td><code>custom_statuses: list[str]</code></td>
+<td>Property</td>
+<td><code>customStatuses</code></td>
+</tr>
+<tr>
+<td><code>escape_attempt_bonus: int</code></td>
+<td>Property</td>
+<td><code>escapeAttemptBonus</code></td>
+</tr>
+<tr>
+<td><code>escape_roll_range: int</code></td>
+<td>Property</td>
+<td><code>escapeRollRange</code></td>
+</tr>
+<tr>
+<td><code>escape_speed_factor: int</code></td>
+<td>Property</td>
+<td><code>escapeSpeedFactor</code></td>
+</tr>
+<tr>
+<td><code>experience_divisor: int</code></td>
+<td>Property</td>
+<td><code>experienceDivisor</code></td>
+</tr>
+<tr>
+<td><code>grounded_except_type: str</code></td>
+<td>Property</td>
+<td><code>groundedExceptType</code></td>
+</tr>
+<tr>
+<td><code>infatuation_immobilize_percent: int</code></td>
+<td>Property</td>
+<td><code>infatuationImmobilizePercent</code></td>
+</tr>
+<tr>
+<td><code>paralysis_full_paralysis_percent: int</code></td>
+<td>Property</td>
+<td><code>paralysisFullParalysisPercent</code></td>
+</tr>
+<tr>
+<td><code>poison_damage_denominator: int</code></td>
+<td>Property</td>
+<td><code>poisonDamageDenominator</code></td>
+</tr>
+<tr>
+<td><code>random_damage_max_percent: int</code></td>
+<td>Property</td>
+<td><code>randomDamageMaxPercent</code></td>
+</tr>
+<tr>
+<td><code>random_damage_min_percent: int</code></td>
+<td>Property</td>
+<td><code>randomDamageMinPercent</code></td>
+</tr>
+<tr>
+<td><code>sleep_max_turns: int</code></td>
+<td>Property</td>
+<td><code>sleepMaxTurns</code></td>
+</tr>
+<tr>
+<td><code>sleep_min_turns: int</code></td>
+<td>Property</td>
+<td><code>sleepMinTurns</code></td>
+</tr>
+<tr>
+<td><code>spread_damage_multiplier: float</code></td>
+<td>Property</td>
+<td><code>spreadDamageMultiplier</code></td>
+</tr>
+<tr>
+<td><code>stab_multiplier: float</code></td>
+<td>Property</td>
+<td><code>stabMultiplier</code></td>
+</tr>
+<tr>
+<td><code>stat_stage_limit: int</code></td>
+<td>Property</td>
+<td><code>statStageLimit</code></td>
+</tr>
+<tr>
+<td><code>status_immune_types: dict[Status, list[int]]</code></td>
+<td>Property</td>
+<td><code>statusImmuneTypes</code></td>
+</tr>
+<tr>
+<td><code>struggle_move: str</code></td>
+<td>Property</td>
+<td><code>struggleMove</code></td>
+</tr>
+<tr>
+<td><code>terrains: list[TerrainData]</code></td>
+<td>Property</td>
+<td><code>terrains</code></td>
+</tr>
+<tr>
+<td><code>thaw_percent: int</code></td>
+<td>Property</td>
+<td><code>thawPercent</code></td>
+</tr>
+<tr>
+<td><code>trainer_experience_percent: int</code></td>
+<td>Property</td>
+<td><code>trainerExperiencePercent</code></td>
+</tr>
+<tr>
+<td><code>trap_damage_denominator: int</code></td>
+<td>Property</td>
+<td><code>trapDamageDenominator</code></td>
+</tr>
+<tr>
+<td><code>weathers: list[WeatherData]</code></td>
+<td>Property</td>
+<td><code>weathers</code></td>
+</tr>
+<tr>
+<td><code>find_status(id: str) -&gt; Status or None</code></td>
+<td>Methode</td>
+<td><code>findStatus</code></td>
+</tr>
+<tr>
+<td><code>find_terrain(id: str) -&gt; TerrainData or None</code></td>
+<td>Methode</td>
+<td><code>findTerrain</code></td>
+</tr>
+<tr>
+<td><code>find_weather(id: str) -&gt; WeatherData or None</code></td>
+<td>Methode</td>
+<td><code>findWeather</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleform">BattleForm</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleForm</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>hp_below_percent: int</code></td>
+<td>Property</td>
+<td><code>hpBelowPercent</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>Property</td>
+<td><code>speciesId</code></td>
+</tr>
+<tr>
+<td><code>trigger: FormTrigger</code></td>
+<td>Property</td>
+<td><code>trigger</code></td>
+</tr>
+<tr>
+<td><code>weather_id: str</code></td>
+<td>Property</td>
+<td><code>weatherId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="buildingdata">BuildingData</h3>
+<p><strong>C++-Klasse:</strong> <code>BuildingData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>door: Position</code></td>
+<td>Property</td>
+<td><code>door</code></td>
+</tr>
+<tr>
+<td><code>facade: list[str]</code></td>
+<td>Property</td>
+<td><code>facade</code></td>
+</tr>
+<tr>
+<td><code>has_interior: bool</code></td>
+<td>Property</td>
+<td><code>hasInterior</code></td>
+</tr>
+<tr>
+<td><code>height: int</code></td>
+<td>Property</td>
+<td><code>height</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>interior_entry: Position</code></td>
+<td>Property</td>
+<td><code>interiorEntry</code></td>
+</tr>
+<tr>
+<td><code>interior_map: str</code></td>
+<td>Property</td>
+<td><code>interiorMap</code></td>
+</tr>
+<tr>
+<td><code>kind: str</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>services: list[BuildingService]</code></td>
+<td>Property</td>
+<td><code>services</code></td>
+</tr>
+<tr>
+<td><code>shop_id: str</code></td>
+<td>Property</td>
+<td><code>shopId</code></td>
+</tr>
+<tr>
+<td><code>width: int</code></td>
+<td>Property</td>
+<td><code>width</code></td>
+</tr>
+<tr>
+<td><code>has_service(service: BuildingService) -&gt; bool</code></td>
+<td>Methode</td>
+<td><code>hasService</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="buildingplacement">BuildingPlacement</h3>
+<p><strong>C++-Klasse:</strong> <code>BuildingPlacement</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>building_id: str</code></td>
+<td>Property</td>
+<td><code>buildingId</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>door: Position</code></td>
+<td>Property</td>
+<td><code>door</code></td>
+</tr>
+<tr>
+<td><code>height: int</code></td>
+<td>Property</td>
+<td><code>height</code></td>
+</tr>
+<tr>
+<td><code>origin: Position</code></td>
+<td>Property</td>
+<td><code>origin</code></td>
+</tr>
+<tr>
+<td><code>width: int</code></td>
+<td>Property</td>
+<td><code>width</code></td>
+</tr>
+<tr>
+<td><code>covers(position: Position) -&gt; bool</code></td>
+<td>Methode</td>
+<td><code>covers</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="callmoveeffect">CallMoveEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>CallMoveEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>from_target: bool</code></td>
+<td>Property</td>
+<td><code>fromTarget</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="catcheffect">CatchEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>CatchEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guaranteed: bool</code></td>
+<td>Property</td>
+<td><code>guaranteed</code></td>
+</tr>
+<tr>
+<td><code>multiplier: float</code></td>
+<td>Property</td>
+<td><code>multiplier</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="chargeeffect">ChargeEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>ChargeEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>skip_weather: str</code></td>
+<td>Property</td>
+<td><code>skipWeather</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="clockconfig">ClockConfig</h3>
+<p><strong>C++-Klasse:</strong> <code>ClockConfig</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>game_seconds_per_second: int</code></td>
+<td>Property</td>
+<td><code>gameSecondsPerSecond</code></td>
+</tr>
+<tr>
+<td><code>start_hour: int</code></td>
+<td>Property</td>
+<td><code>startHour</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="contactstatusability">ContactStatusAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>ContactStatusAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+<tr>
+<td><code>status: Status</code></td>
+<td>Property</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="copymoveeffect">CopyMoveEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>CopyMoveEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pp: int</code></td>
+<td>Property</td>
+<td><code>pp</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="criticalstageeffect">CriticalStageEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>CriticalStageEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stage: int</code></td>
+<td>Property</td>
+<td><code>stage</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="curestatuseffect">CureStatusEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>CureStatusEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>status: Status or None</code></td>
+<td>Property</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defeatrule">DefeatRule</h3>
+<p><strong>C++-Klasse:</strong> <code>DefeatRule</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>building_id: str</code></td>
+<td>Property</td>
+<td><code>buildingId</code></td>
+</tr>
+<tr>
+<td><code>money_loss_max: int</code></td>
+<td>Property</td>
+<td><code>moneyLossMax</code></td>
+</tr>
+<tr>
+<td><code>money_loss_percent: int</code></td>
+<td>Property</td>
+<td><code>moneyLossPercent</code></td>
+</tr>
+<tr>
+<td><code>return_to: DefeatReturn</code></td>
+<td>Property</td>
+<td><code>returnTo</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="draineffect">DrainEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>DrainEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent_of_damage: int</code></td>
+<td>Property</td>
+<td><code>percentOfDamage</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="encountergroupoption">EncounterGroupOption</h3>
+<p><strong>C++-Klasse:</strong> <code>EncounterGroupOption</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>size: int</code></td>
+<td>Property</td>
+<td><code>size</code></td>
+</tr>
+<tr>
+<td><code>weight: int</code></td>
+<td>Property</td>
+<td><code>weight</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="encounterrateability">EncounterRateAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>EncounterRateAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent: int</code></td>
+<td>Property</td>
+<td><code>percent</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="entrystatstageability">EntryStatStageAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>EntryStatStageAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stages: int</code></td>
+<td>Property</td>
+<td><code>stages</code></td>
+</tr>
+<tr>
+<td><code>stat: StageStat</code></td>
+<td>Property</td>
+<td><code>stat</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="eventplacement">EventPlacement</h3>
+<p><strong>C++-Klasse:</strong> <code>EventPlacement</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>event_id: str</code></td>
+<td>Property</td>
+<td><code>eventId</code></td>
+</tr>
+<tr>
+<td><code>once: bool</code></td>
+<td>Property</td>
+<td><code>once</code></td>
+</tr>
+<tr>
+<td><code>trigger: EventTrigger</code></td>
+<td>Property</td>
+<td><code>trigger</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="evolution">Evolution</h3>
+<p><strong>C++-Klasse:</strong> <code>Evolution</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>friendship: int</code></td>
+<td>Property</td>
+<td><code>friendship</code></td>
+</tr>
+<tr>
+<td><code>held_item_id: str</code></td>
+<td>Property</td>
+<td><code>heldItemId</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>level: int</code></td>
+<td>Property</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>period_id: str</code></td>
+<td>Property</td>
+<td><code>periodId</code></td>
+</tr>
+<tr>
+<td><code>target_species_id: str</code></td>
+<td>Property</td>
+<td><code>targetSpeciesId</code></td>
+</tr>
+<tr>
+<td><code>trigger: EvolutionTrigger</code></td>
+<td>Property</td>
+<td><code>trigger</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="evolveeffect">EvolveEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>EvolveEffect</code></p>
+<p>—</p>
+<h3 id="fixeddamageeffect">FixedDamageEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>FixedDamageEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+<tr>
+<td><code>equals_level: bool</code></td>
+<td>Property</td>
+<td><code>equalsLevel</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="flincheffect">FlinchEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>FlinchEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="flypoint">FlyPoint</h3>
+<p><strong>C++-Klasse:</strong> <code>FlyPoint</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>map_id: str</code></td>
+<td>Property</td>
+<td><code>mapId</code></td>
+</tr>
+<tr>
+<td><code>position: Position</code></td>
+<td>Property</td>
+<td><code>position</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="friendshiptier">FriendshipTier</h3>
+<p><strong>C++-Klasse:</strong> <code>FriendshipTier</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>below: int</code></td>
+<td>Property</td>
+<td><code>below</code></td>
+</tr>
+<tr>
+<td><code>gain: int</code></td>
+<td>Property</td>
+<td><code>gain</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="gainlevelseffect">GainLevelsEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>GainLevelsEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>levels: int</code></td>
+<td>Property</td>
+<td><code>levels</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="gameconfig">GameConfig</h3>
+<p><strong>C++-Klasse:</strong> <code>GameConfig</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>base_friendship: int</code></td>
+<td>Property</td>
+<td><code>baseFriendship</code></td>
+</tr>
+<tr>
+<td><code>base_obedience_level: int</code></td>
+<td>Property</td>
+<td><code>baseObedienceLevel</code></td>
+</tr>
+<tr>
+<td><code>day_care_capacity: int</code></td>
+<td>Property</td>
+<td><code>dayCareCapacity</code></td>
+</tr>
+<tr>
+<td><code>default_hatch_steps: int</code></td>
+<td>Property</td>
+<td><code>defaultHatchSteps</code></td>
+</tr>
+<tr>
+<td><code>egg_check_steps: int</code></td>
+<td>Property</td>
+<td><code>eggCheckSteps</code></td>
+</tr>
+<tr>
+<td><code>egg_different_species_percent: int</code></td>
+<td>Property</td>
+<td><code>eggDifferentSpeciesPercent</code></td>
+</tr>
+<tr>
+<td><code>egg_inherited_ivs: int</code></td>
+<td>Property</td>
+<td><code>eggInheritedIvs</code></td>
+</tr>
+<tr>
+<td><code>egg_same_species_percent: int</code></td>
+<td>Property</td>
+<td><code>eggSameSpeciesPercent</code></td>
+</tr>
+<tr>
+<td><code>friendship_on_faint: int</code></td>
+<td>Property</td>
+<td><code>friendshipOnFaint</code></td>
+</tr>
+<tr>
+<td><code>friendship_on_hatch: int</code></td>
+<td>Property</td>
+<td><code>friendshipOnHatch</code></td>
+</tr>
+<tr>
+<td><code>friendship_on_level_up: list[FriendshipTier]</code></td>
+<td>Property</td>
+<td><code>friendshipOnLevelUp</code></td>
+</tr>
+<tr>
+<td><code>friendship_on_level_up_otherwise: int</code></td>
+<td>Property</td>
+<td><code>friendshipOnLevelUpOtherwise</code></td>
+</tr>
+<tr>
+<td><code>hall_of_fame_badge: str</code></td>
+<td>Property</td>
+<td><code>hallOfFameBadge</code></td>
+</tr>
+<tr>
+<td><code>hall_of_fame_money: int</code></td>
+<td>Property</td>
+<td><code>hallOfFameMoney</code></td>
+</tr>
+<tr>
+<td><code>hp_level_bonus: int</code></td>
+<td>Property</td>
+<td><code>hpLevelBonus</code></td>
+</tr>
+<tr>
+<td><code>max_ev_per_stat: int</code></td>
+<td>Property</td>
+<td><code>maxEvPerStat</code></td>
+</tr>
+<tr>
+<td><code>max_ev_total: int</code></td>
+<td>Property</td>
+<td><code>maxEvTotal</code></td>
+</tr>
+<tr>
+<td><code>max_item_stack: int</code></td>
+<td>Property</td>
+<td><code>maxItemStack</code></td>
+</tr>
+<tr>
+<td><code>max_iv: int</code></td>
+<td>Property</td>
+<td><code>maxIv</code></td>
+</tr>
+<tr>
+<td><code>max_level: int</code></td>
+<td>Property</td>
+<td><code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>max_moves: int</code></td>
+<td>Property</td>
+<td><code>maxMoves</code></td>
+</tr>
+<tr>
+<td><code>max_party_size: int</code></td>
+<td>Property</td>
+<td><code>maxPartySize</code></td>
+</tr>
+<tr>
+<td><code>nature_decrease_percent: int</code></td>
+<td>Property</td>
+<td><code>natureDecreasePercent</code></td>
+</tr>
+<tr>
+<td><code>nature_increase_percent: int</code></td>
+<td>Property</td>
+<td><code>natureIncreasePercent</code></td>
+</tr>
+<tr>
+<td><code>pc_box_count: int</code></td>
+<td>Property</td>
+<td><code>pcBoxCount</code></td>
+</tr>
+<tr>
+<td><code>pc_box_size: int</code></td>
+<td>Property</td>
+<td><code>pcBoxSize</code></td>
+</tr>
+<tr>
+<td><code>shiny_odds: int</code></td>
+<td>Property</td>
+<td><code>shinyOdds</code></td>
+</tr>
+<tr>
+<td><code>stat_base_multiplier: int</code></td>
+<td>Property</td>
+<td><code>statBaseMultiplier</code></td>
+</tr>
+<tr>
+<td><code>stat_ev_divisor: int</code></td>
+<td>Property</td>
+<td><code>statEvDivisor</code></td>
+</tr>
+<tr>
+<td><code>stat_flat_bonus: int</code></td>
+<td>Property</td>
+<td><code>statFlatBonus</code></td>
+</tr>
+<tr>
+<td><code>stat_level_divisor: int</code></td>
+<td>Property</td>
+<td><code>statLevelDivisor</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="healeffect">HealEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>HealEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent_of_max_hp: int</code></td>
+<td>Property</td>
+<td><code>percentOfMaxHp</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="healhpeffect">HealHpEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>HealHpEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+<tr>
+<td><code>full: bool</code></td>
+<td>Property</td>
+<td><code>full</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="helditemdata">HeldItemData</h3>
+<p><strong>C++-Klasse:</strong> <code>HeldItemData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>boost_category: str</code></td>
+<td>Property</td>
+<td><code>boostCategory</code></td>
+</tr>
+<tr>
+<td><code>boost_multiplier: float</code></td>
+<td>Property</td>
+<td><code>boostMultiplier</code></td>
+</tr>
+<tr>
+<td><code>boost_type: int or None</code></td>
+<td>Property</td>
+<td><code>boostType</code></td>
+</tr>
+<tr>
+<td><code>category_multiplier: float</code></td>
+<td>Property</td>
+<td><code>categoryMultiplier</code></td>
+</tr>
+<tr>
+<td><code>consume: bool</code></td>
+<td>Property</td>
+<td><code>consume</code></td>
+</tr>
+<tr>
+<td><code>contact_damage_percent: int</code></td>
+<td>Property</td>
+<td><code>contactDamagePercent</code></td>
+</tr>
+<tr>
+<td><code>damage_multiplier: float</code></td>
+<td>Property</td>
+<td><code>damageMultiplier</code></td>
+</tr>
+<tr>
+<td><code>heal_percent_max_hp: int</code></td>
+<td>Property</td>
+<td><code>healPercentMaxHp</code></td>
+</tr>
+<tr>
+<td><code>hp_below_percent: int</code></td>
+<td>Property</td>
+<td><code>hpBelowPercent</code></td>
+</tr>
+<tr>
+<td><code>recoil_percent: int</code></td>
+<td>Property</td>
+<td><code>recoilPercent</code></td>
+</tr>
+<tr>
+<td><code>share_experience_percent: int</code></td>
+<td>Property</td>
+<td><code>shareExperiencePercent</code></td>
+</tr>
+<tr>
+<td><code>stage_boost_stages: int</code></td>
+<td>Property</td>
+<td><code>stageBoostStages</code></td>
+</tr>
+<tr>
+<td><code>stage_boost_stat: StageStat or None</code></td>
+<td>Property</td>
+<td><code>stageBoostStat</code></td>
+</tr>
+<tr>
+<td><code>survive_at_full: bool</code></td>
+<td>Property</td>
+<td><code>surviveAtFull</code></td>
+</tr>
+<tr>
+<td><code>trigger: HeldTrigger or None</code></td>
+<td>Property</td>
+<td><code>trigger</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="infatuateeffect">InfatuateEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>InfatuateEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="inflictconfusioneffect">InflictConfusionEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>InflictConfusionEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+<tr>
+<td><code>target: EffectTarget</code></td>
+<td>Property</td>
+<td><code>target</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="inflictstatuseffect">InflictStatusEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>InflictStatusEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+<tr>
+<td><code>status: Status</code></td>
+<td>Property</td>
+<td><code>status</code></td>
+</tr>
+<tr>
+<td><code>target: EffectTarget</code></td>
+<td>Property</td>
+<td><code>target</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="itemdata">ItemData</h3>
+<p><strong>C++-Klasse:</strong> <code>ItemData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>category: ItemCategory</code></td>
+<td>Property</td>
+<td><code>category</code></td>
+</tr>
+<tr>
+<td><code>effects: list[HealHpEffect or CureStatusEffect or ReviveEffect or RestorePpEffect or GainLevelsEffect or CatchEffect or TeachMoveEffect or EvolveEffect or AddEvEffect or RaisePpEffect]</code></td>
+<td>Property</td>
+<td><code>effects</code></td>
+</tr>
+<tr>
+<td><code>held: HeldItemData or None</code></td>
+<td>Property</td>
+<td><code>held</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>max_stack: int</code></td>
+<td>Property</td>
+<td><code>maxStack</code></td>
+</tr>
+<tr>
+<td><code>price: int</code></td>
+<td>Property</td>
+<td><code>price</code></td>
+</tr>
+<tr>
+<td><code>repel: RepelData or None</code></td>
+<td>Property</td>
+<td><code>repel</code></td>
+</tr>
+<tr>
+<td><code>rod: RodData or None</code></td>
+<td>Property</td>
+<td><code>rod</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="learnsetentry">LearnsetEntry</h3>
+<p><strong>C++-Klasse:</strong> <code>LearnsetEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level: int</code></td>
+<td>Property</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>move_id: str</code></td>
+<td>Property</td>
+<td><code>moveId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="lowhpboostability">LowHpBoostAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>LowHpBoostAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>hp_below_percent: int</code></td>
+<td>Property</td>
+<td><code>hpBelowPercent</code></td>
+</tr>
+<tr>
+<td><code>move_type: int</code></td>
+<td>Property</td>
+<td><code>moveType</code></td>
+</tr>
+<tr>
+<td><code>multiplier: float</code></td>
+<td>Property</td>
+<td><code>multiplier</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="mapdata">MapData</h3>
+<p><strong>C++-Klasse:</strong> <code>MapData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>buildings: list[BuildingPlacement]</code></td>
+<td>Property</td>
+<td><code>buildings</code></td>
+</tr>
+<tr>
+<td><code>events: list[EventPlacement]</code></td>
+<td>Property</td>
+<td><code>events</code></td>
+</tr>
+<tr>
+<td><code>exits: list[MapExit]</code></td>
+<td>Property</td>
+<td><code>exits</code></td>
+</tr>
+<tr>
+<td><code>height: int</code></td>
+<td>Property</td>
+<td><code>height</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>pickups: list[PickupPlacement]</code></td>
+<td>Property</td>
+<td><code>pickups</code></td>
+</tr>
+<tr>
+<td><code>talkers: list[TalkerPlacement]</code></td>
+<td>Property</td>
+<td><code>talkers</code></td>
+</tr>
+<tr>
+<td><code>tiles: list[str]</code></td>
+<td>Property</td>
+<td><code>tiles</code></td>
+</tr>
+<tr>
+<td><code>trainers: list[TrainerPlacement]</code></td>
+<td>Property</td>
+<td><code>trainers</code></td>
+</tr>
+<tr>
+<td><code>width: int</code></td>
+<td>Property</td>
+<td><code>width</code></td>
+</tr>
+<tr>
+<td><code>building_covering(key: Position) -&gt; BuildingPlacement or None</code></td>
+<td>Methode</td>
+<td><code>buildingCovering</code></td>
+</tr>
+<tr>
+<td><code>building_with_door_at(key: Position) -&gt; BuildingPlacement or None</code></td>
+<td>Methode</td>
+<td><code>buildingWithDoorAt</code></td>
+</tr>
+<tr>
+<td><code>event_at(key: Position) -&gt; EventPlacement or None</code></td>
+<td>Methode</td>
+<td><code>eventAt</code></td>
+</tr>
+<tr>
+<td><code>exit_at(key: Position) -&gt; MapExit or None</code></td>
+<td>Methode</td>
+<td><code>exitAt</code></td>
+</tr>
+<tr>
+<td><code>find_trainer(key: str) -&gt; TrainerPlacement or None</code></td>
+<td>Methode</td>
+<td><code>findTrainer</code></td>
+</tr>
+<tr>
+<td><code>in_bounds(position: Position) -&gt; bool</code></td>
+<td>Methode</td>
+<td><code>inBounds</code></td>
+</tr>
+<tr>
+<td><code>pickup_at(key: Position) -&gt; PickupPlacement or None</code></td>
+<td>Methode</td>
+<td><code>pickupAt</code></td>
+</tr>
+<tr>
+<td><code>talker_at(key: Position) -&gt; TalkerPlacement or None</code></td>
+<td>Methode</td>
+<td><code>talkerAt</code></td>
+</tr>
+<tr>
+<td><code>tile_id_at(position: Position) -&gt; str</code></td>
+<td>Methode</td>
+<td><code>tileIdAt</code></td>
+</tr>
+<tr>
+<td><code>trainer_at(key: Position) -&gt; TrainerPlacement or None</code></td>
+<td>Methode</td>
+<td><code>trainerAt</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="mapexit">MapExit</h3>
+<p><strong>C++-Klasse:</strong> <code>MapExit</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>to: Position</code></td>
+<td>Property</td>
+<td><code>to</code></td>
+</tr>
+<tr>
+<td><code>to_map: str</code></td>
+<td>Property</td>
+<td><code>toMap</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="movedata">MoveData</h3>
+<p><strong>C++-Klasse:</strong> <code>MoveData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>accuracy: int</code></td>
+<td>Property</td>
+<td><code>accuracy</code></td>
+</tr>
+<tr>
+<td><code>category: MoveCategory</code></td>
+<td>Property</td>
+<td><code>category</code></td>
+</tr>
+<tr>
+<td><code>effects: list[InflictStatusEffect or StatStageEffect or DrainEffect or RecoilEffect or HealEffect or MultiHitEffect or CriticalStageEffect or FlinchEffect or RecoilMaxHpEffect or SetWeatherEffect or FixedDamageEffect or OneHitKoEffect or ProtectEffect or InflictConfusionEffect or ChargeEffect or TrapEffect or InfatuateEffect or SwitchOutEffect or ScreenEffect or TransformEffect or CopyMoveEffect or CallMoveEffect or SetTerrainEffect]</code></td>
+<td>Property</td>
+<td><code>effects</code></td>
+</tr>
+<tr>
+<td><code>hm: bool</code></td>
+<td>Property</td>
+<td><code>hm</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>never_misses: bool</code></td>
+<td>Property</td>
+<td><code>neverMisses</code></td>
+</tr>
+<tr>
+<td><code>power: int</code></td>
+<td>Property</td>
+<td><code>power</code></td>
+</tr>
+<tr>
+<td><code>pp: int</code></td>
+<td>Property</td>
+<td><code>pp</code></td>
+</tr>
+<tr>
+<td><code>priority: int</code></td>
+<td>Property</td>
+<td><code>priority</code></td>
+</tr>
+<tr>
+<td><code>target: MoveTarget</code></td>
+<td>Property</td>
+<td><code>target</code></td>
+</tr>
+<tr>
+<td><code>type: int</code></td>
+<td>Property</td>
+<td><code>type</code></td>
+</tr>
+<tr>
+<td><code>typeless: bool</code></td>
+<td>Property</td>
+<td><code>typeless</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="multihiteffect">MultiHitEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>MultiHitEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>max_hits: int</code></td>
+<td>Property</td>
+<td><code>maxHits</code></td>
+</tr>
+<tr>
+<td><code>min_hits: int</code></td>
+<td>Property</td>
+<td><code>minHits</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="nature">Nature</h3>
+<p><strong>C++-Klasse:</strong> <code>Nature</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>decrease: Stat or None</code></td>
+<td>Property</td>
+<td><code>decrease</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>increase: Stat or None</code></td>
+<td>Property</td>
+<td><code>increase</code></td>
+</tr>
+<tr>
+<td><code>is_neutral: bool</code></td>
+<td>Property</td>
+<td><code>isNeutral</code></td>
+</tr>
+<tr>
+<td><code>modifier_percent(stat: Stat, cfg: GameConfig) -&gt; int</code></td>
+<td>Methode</td>
+<td><code>modifierPercent</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="newgameconfig">NewGameConfig</h3>
+<p><strong>C++-Klasse:</strong> <code>NewGameConfig</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bag: list[BagEntry]</code></td>
+<td>Property</td>
+<td><code>bag</code></td>
+</tr>
+<tr>
+<td><code>facing: Direction</code></td>
+<td>Property</td>
+<td><code>facing</code></td>
+</tr>
+<tr>
+<td><code>flags: list[str]</code></td>
+<td>Property</td>
+<td><code>flags</code></td>
+</tr>
+<tr>
+<td><code>money: int</code></td>
+<td>Property</td>
+<td><code>money</code></td>
+</tr>
+<tr>
+<td><code>party: list[PokemonSpec]</code></td>
+<td>Property</td>
+<td><code>party</code></td>
+</tr>
+<tr>
+<td><code>start: Location or None</code></td>
+<td>Property</td>
+<td><code>start</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="onehitkoeffect">OneHitKoEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>OneHitKoEffect</code></p>
+<p>—</p>
+<h3 id="pickupplacement">PickupPlacement</h3>
+<p><strong>C++-Klasse:</strong> <code>PickupPlacement</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>quantity: int</code></td>
+<td>Property</td>
+<td><code>quantity</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="protecteffect">ProtectEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>ProtectEffect</code></p>
+<p>—</p>
+<h3 id="questdata">QuestData</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>description_key: str</code></td>
+<td>Property</td>
+<td><code>descriptionKey</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>objectives: list[QuestObjective]</code></td>
+<td>Property</td>
+<td><code>objectives</code></td>
+</tr>
+<tr>
+<td><code>rewards: QuestRewards</code></td>
+<td>Property</td>
+<td><code>rewards</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questitemreward">QuestItemReward</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestItemReward</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>QuestItemReward()</code></td>
+<td>Konstruktor</td>
+<td><code>QuestItemReward</code></td>
+</tr>
+<tr>
+<td><code>quantity: int</code></td>
+<td>Property (l/s)</td>
+<td><code>quantity</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="questobjective">QuestObjective</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestObjective</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questrewards">QuestRewards</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestRewards</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>flags: list[str]</code></td>
+<td>Property</td>
+<td><code>flags</code></td>
+</tr>
+<tr>
+<td><code>items: list[QuestItemReward]</code></td>
+<td>Property</td>
+<td><code>items</code></td>
+</tr>
+<tr>
+<td><code>money: int</code></td>
+<td>Property</td>
+<td><code>money</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="raiseppeffect">RaisePpEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>RaisePpEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>max_ups: int</code></td>
+<td>Property</td>
+<td><code>maxUps</code></td>
+</tr>
+<tr>
+<td><code>percent_per_up: int</code></td>
+<td>Property</td>
+<td><code>percentPerUp</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="recoileffect">RecoilEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>RecoilEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent_of_damage: int</code></td>
+<td>Property</td>
+<td><code>percentOfDamage</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="recoilmaxhpeffect">RecoilMaxHpEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>RecoilMaxHpEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent_of_max_hp: int</code></td>
+<td>Property</td>
+<td><code>percentOfMaxHp</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reflectstatusability">ReflectStatusAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>ReflectStatusAbility</code></p>
+<p>—</p>
+<h3 id="repeldata">RepelData</h3>
+<p><strong>C++-Klasse:</strong> <code>RepelData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>steps: int</code></td>
+<td>Property</td>
+<td><code>steps</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="restoreppeffect">RestorePpEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>RestorePpEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>all_moves: bool</code></td>
+<td>Property</td>
+<td><code>allMoves</code></td>
+</tr>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reviveeffect">ReviveEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>ReviveEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>percent_of_max_hp: int</code></td>
+<td>Property</td>
+<td><code>percentOfMaxHp</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="roddata">RodData</h3>
+<p><strong>C++-Klasse:</strong> <code>RodData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bite_chance: int</code></td>
+<td>Property</td>
+<td><code>biteChance</code></td>
+</tr>
+<tr>
+<td><code>encounter_kind: str</code></td>
+<td>Property</td>
+<td><code>encounterKind</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="screeneffect">ScreenEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>ScreenEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>category: MoveCategory</code></td>
+<td>Property</td>
+<td><code>category</code></td>
+</tr>
+<tr>
+<td><code>multiplier: float</code></td>
+<td>Property</td>
+<td><code>multiplier</code></td>
+</tr>
+<tr>
+<td><code>turns: int</code></td>
+<td>Property</td>
+<td><code>turns</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="setterraineffect">SetTerrainEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>SetTerrainEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>terrain_id: str</code></td>
+<td>Property</td>
+<td><code>terrainId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="setweathereffect">SetWeatherEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>SetWeatherEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>weather_id: str</code></td>
+<td>Property</td>
+<td><code>weatherId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="shopdata">ShopData</h3>
+<p><strong>C++-Klasse:</strong> <code>ShopData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>stock: list[ShopEntry]</code></td>
+<td>Property</td>
+<td><code>stock</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="shopentry">ShopEntry</h3>
+<p><strong>C++-Klasse:</strong> <code>ShopEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>price: int</code></td>
+<td>Property</td>
+<td><code>price</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="speciesdata">SpeciesData</h3>
+<p><strong>C++-Klasse:</strong> <code>SpeciesData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>abilities: list[str]</code></td>
+<td>Property</td>
+<td><code>abilities</code></td>
+</tr>
+<tr>
+<td><code>base_experience: int</code></td>
+<td>Property</td>
+<td><code>baseExperience</code></td>
+</tr>
+<tr>
+<td><code>base_stats: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>Property</td>
+<td><code>baseStats</code></td>
+</tr>
+<tr>
+<td><code>battle_forms: list[BattleForm]</code></td>
+<td>Property</td>
+<td><code>battleForms</code></td>
+</tr>
+<tr>
+<td><code>catch_rate: int</code></td>
+<td>Property</td>
+<td><code>catchRate</code></td>
+</tr>
+<tr>
+<td><code>dex_number: int</code></td>
+<td>Property</td>
+<td><code>dexNumber</code></td>
+</tr>
+<tr>
+<td><code>egg_groups: list[str]</code></td>
+<td>Property</td>
+<td><code>eggGroups</code></td>
+</tr>
+<tr>
+<td><code>encounters: list[SpeciesEncounter]</code></td>
+<td>Property</td>
+<td><code>encounters</code></td>
+</tr>
+<tr>
+<td><code>ev_yield: Annotated[list[int], 'FixedSize(6)']</code></td>
+<td>Property</td>
+<td><code>evYield</code></td>
+</tr>
+<tr>
+<td><code>evolutions: list[Evolution]</code></td>
+<td>Property</td>
+<td><code>evolutions</code></td>
+</tr>
+<tr>
+<td><code>form_of: str</code></td>
+<td>Property</td>
+<td><code>formOf</code></td>
+</tr>
+<tr>
+<td><code>growth_rate_id: str</code></td>
+<td>Property</td>
+<td><code>growthRateId</code></td>
+</tr>
+<tr>
+<td><code>hatch_steps: int</code></td>
+<td>Property</td>
+<td><code>hatchSteps</code></td>
+</tr>
+<tr>
+<td><code>height_dm: int</code></td>
+<td>Property</td>
+<td><code>heightDm</code></td>
+</tr>
+<tr>
+<td><code>hidden_abilities: list[str]</code></td>
+<td>Property</td>
+<td><code>hiddenAbilities</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>learnset: list[LearnsetEntry]</code></td>
+<td>Property</td>
+<td><code>learnset</code></td>
+</tr>
+<tr>
+<td><code>machine_moves: list[str]</code></td>
+<td>Property</td>
+<td><code>machineMoves</code></td>
+</tr>
+<tr>
+<td><code>male_percent: float or None</code></td>
+<td>Property</td>
+<td><code>malePercent</code></td>
+</tr>
+<tr>
+<td><code>types: list[int]</code></td>
+<td>Property</td>
+<td><code>types</code></td>
+</tr>
+<tr>
+<td><code>weight_hg: int</code></td>
+<td>Property</td>
+<td><code>weightHg</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="speciesencounter">SpeciesEncounter</h3>
+<p><strong>C++-Klasse:</strong> <code>SpeciesEncounter</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>kind: str</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>map_id: str</code></td>
+<td>Property</td>
+<td><code>mapId</code></td>
+</tr>
+<tr>
+<td><code>max_level: int</code></td>
+<td>Property</td>
+<td><code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>min_level: int</code></td>
+<td>Property</td>
+<td><code>minLevel</code></td>
+</tr>
+<tr>
+<td><code>periods: list[str]</code></td>
+<td>Property</td>
+<td><code>periods</code></td>
+</tr>
+<tr>
+<td><code>weight: int</code></td>
+<td>Property</td>
+<td><code>weight</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="standardevent">StandardEvent</h3>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>StandardEvent(id: str)</code></td>
+<td>Konstruktor</td>
+</tr>
+<tr>
+<td><code>id() -&gt; str</code></td>
+<td>Methode</td>
+</tr>
+<tr>
+<td><code>run(context: EventContext) -&gt; None</code></td>
+<td>Methode</td>
+</tr>
+</tbody>
+</table>
+<h3 id="statstageeffect">StatStageEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>StatStageEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_percent: int</code></td>
+<td>Property</td>
+<td><code>chancePercent</code></td>
+</tr>
+<tr>
+<td><code>stages: int</code></td>
+<td>Property</td>
+<td><code>stages</code></td>
+</tr>
+<tr>
+<td><code>stat: StageStat</code></td>
+<td>Property</td>
+<td><code>stat</code></td>
+</tr>
+<tr>
+<td><code>target: EffectTarget</code></td>
+<td>Property</td>
+<td><code>target</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="status">Status</h3>
+<p><strong>C++-Klasse:</strong> <code>Status</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Status()</code></td>
+<td>Konstruktor</td>
+<td><code>Status</code></td>
+</tr>
+<tr>
+<td><code>Status(id: str)</code></td>
+<td>Konstruktor</td>
+<td><code>Status</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>is_none: bool</code></td>
+<td>Property</td>
+<td><code>isNone</code></td>
+</tr>
+<tr>
+<td><code>BAD_POISON: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>BURN: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>FREEZE: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>NONE: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>PARALYSIS: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>POISON: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>SLEEP: Status</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="statusimmunityability">StatusImmunityAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>StatusImmunityAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>statuses: list[Status]</code></td>
+<td>Property</td>
+<td><code>statuses</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="switchouteffect">SwitchOutEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>SwitchOutEffect</code></p>
+<p>—</p>
+<h3 id="talkerplacement">TalkerPlacement</h3>
+<p><strong>C++-Klasse:</strong> <code>TalkerPlacement</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>sets_flags: list[str]</code></td>
+<td>Property</td>
+<td><code>setsFlags</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="teachmoveeffect">TeachMoveEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>TeachMoveEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>move_id: str</code></td>
+<td>Property</td>
+<td><code>moveId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="terraindata">TerrainData</h3>
+<p><strong>C++-Klasse:</strong> <code>TerrainData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>blocked_statuses: list[Status]</code></td>
+<td>Property</td>
+<td><code>blockedStatuses</code></td>
+</tr>
+<tr>
+<td><code>damage_multipliers: dict[int, float]</code></td>
+<td>Property</td>
+<td><code>damageMultipliers</code></td>
+</tr>
+<tr>
+<td><code>heal_denominator: int</code></td>
+<td>Property</td>
+<td><code>healDenominator</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>turns: int</code></td>
+<td>Property</td>
+<td><code>turns</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="tiledata">TileData</h3>
+<p><strong>C++-Klasse:</strong> <code>TileData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>becomes: str</code></td>
+<td>Property</td>
+<td><code>becomes</code></td>
+</tr>
+<tr>
+<td><code>break_with: str</code></td>
+<td>Property</td>
+<td><code>breakWith</code></td>
+</tr>
+<tr>
+<td><code>encounter: str</code></td>
+<td>Property</td>
+<td><code>encounter</code></td>
+</tr>
+<tr>
+<td><code>encounter_chance: int</code></td>
+<td>Property</td>
+<td><code>encounterChance</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>kind: TileKind</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>requires_move: str</code></td>
+<td>Property</td>
+<td><code>requiresMove</code></td>
+</tr>
+<tr>
+<td><code>symbol: str</code></td>
+<td>Property</td>
+<td><code>symbol</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="timeperiod">TimePeriod</h3>
+<p><strong>C++-Klasse:</strong> <code>TimePeriod</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>end_hour: int</code></td>
+<td>Property</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>start_hour: int</code></td>
+<td>Property</td>
+<td><code>startHour</code></td>
+</tr>
+<tr>
+<td><code>contains(hour: int) -&gt; bool</code></td>
+<td>Methode</td>
+<td><code>contains</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="trainerdata">TrainerData</h3>
+<p><strong>C++-Klasse:</strong> <code>TrainerData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>active_per_side: int or None</code></td>
+<td>Property</td>
+<td><code>activePerSide</code></td>
+</tr>
+<tr>
+<td><code>ai_id: str</code></td>
+<td>Property</td>
+<td><code>aiId</code></td>
+</tr>
+<tr>
+<td><code>bag: list[BagEntry]</code></td>
+<td>Property</td>
+<td><code>bag</code></td>
+</tr>
+<tr>
+<td><code>dialogue: dict[str, str]</code></td>
+<td>Property</td>
+<td><code>dialogue</code></td>
+</tr>
+<tr>
+<td><code>gender: Gender</code></td>
+<td>Property</td>
+<td><code>gender</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>obedience_level: int</code></td>
+<td>Property</td>
+<td><code>obedienceLevel</code></td>
+</tr>
+<tr>
+<td><code>party: list[PokemonSpec]</code></td>
+<td>Property</td>
+<td><code>party</code></td>
+</tr>
+<tr>
+<td><code>reward: int</code></td>
+<td>Property</td>
+<td><code>reward</code></td>
+</tr>
+<tr>
+<td><code>trainer_class: str</code></td>
+<td>Property</td>
+<td><code>trainerClass</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="trainerplacement">TrainerPlacement</h3>
+<p><strong>C++-Klasse:</strong> <code>TrainerPlacement</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>badge: str</code></td>
+<td>Property</td>
+<td><code>badge</code></td>
+</tr>
+<tr>
+<td><code>conditions: list[str]</code></td>
+<td>Property</td>
+<td><code>conditions</code></td>
+</tr>
+<tr>
+<td><code>facing: Direction</code></td>
+<td>Property</td>
+<td><code>facing</code></td>
+</tr>
+<tr>
+<td><code>sets_flags: list[str]</code></td>
+<td>Property</td>
+<td><code>setsFlags</code></td>
+</tr>
+<tr>
+<td><code>sight: int</code></td>
+<td>Property</td>
+<td><code>sight</code></td>
+</tr>
+<tr>
+<td><code>trainer_id: str</code></td>
+<td>Property</td>
+<td><code>trainerId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="transformeffect">TransformEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>TransformEffect</code></p>
+<p>—</p>
+<h3 id="trapeffect">TrapEffect</h3>
+<p><strong>C++-Klasse:</strong> <code>TrapEffect</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>max_turns: int</code></td>
+<td>Property</td>
+<td><code>maxTurns</code></td>
+</tr>
+<tr>
+<td><code>min_turns: int</code></td>
+<td>Property</td>
+<td><code>minTurns</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="typeimmunityability">TypeImmunityAbility</h3>
+<p><strong>C++-Klasse:</strong> <code>TypeImmunityAbility</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>move_type: int</code></td>
+<td>Property</td>
+<td><code>moveType</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="weatherdata">WeatherData</h3>
+<p><strong>C++-Klasse:</strong> <code>WeatherData</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>damage_multipliers: dict[int, float]</code></td>
+<td>Property</td>
+<td><code>damageMultipliers</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>immune_types: list[int]</code></td>
+<td>Property</td>
+<td><code>immuneTypes</code></td>
+</tr>
+<tr>
+<td><code>residual_denominator: int</code></td>
+<td>Property</td>
+<td><code>residualDenominator</code></td>
+</tr>
+<tr>
+<td><code>turns: int</code></td>
+<td>Property</td>
+<td><code>turns</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="worldconfig">WorldConfig</h3>
+<p><strong>C++-Klasse:</strong> <code>WorldConfig</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>building_kinds: list[str]</code></td>
+<td>Property</td>
+<td><code>buildingKinds</code></td>
+</tr>
+<tr>
+<td><code>clock: ClockConfig</code></td>
+<td>Property</td>
+<td><code>clock</code></td>
+</tr>
+<tr>
+<td><code>defeat: DefeatRule</code></td>
+<td>Property</td>
+<td><code>defeat</code></td>
+</tr>
+<tr>
+<td><code>encounter_groups: dict[str, list[EncounterGroupOption]]</code></td>
+<td>Property</td>
+<td><code>encounterGroups</code></td>
+</tr>
+<tr>
+<td><code>flags: list[str]</code></td>
+<td>Property</td>
+<td><code>flags</code></td>
+</tr>
+<tr>
+<td><code>fly_points: list[FlyPoint]</code></td>
+<td>Property</td>
+<td><code>flyPoints</code></td>
+</tr>
+<tr>
+<td><code>sell_percent: int</code></td>
+<td>Property</td>
+<td><code>sellPercent</code></td>
+</tr>
+<tr>
+<td><code>start_map: str</code></td>
+<td>Property</td>
+<td><code>startMap</code></td>
+</tr>
+<tr>
+<td><code>start_position: Position</code></td>
+<td>Property</td>
+<td><code>startPosition</code></td>
+</tr>
+<tr>
+<td><code>tiles: list[TileData]</code></td>
+<td>Property</td>
+<td><code>tiles</code></td>
+</tr>
+<tr>
+<td><code>time_of_day: list[TimePeriod]</code></td>
+<td>Property</td>
+<td><code>timeOfDay</code></td>
+</tr>
+<tr>
+<td><code>find_fly_point(id: str) -&gt; FlyPoint or None</code></td>
+<td>Methode</td>
+<td><code>findFlyPoint</code></td>
+</tr>
+<tr>
+<td><code>find_period(id: str) -&gt; TimePeriod or None</code></td>
+<td>Methode</td>
+<td><code>findPeriod</code></td>
+</tr>
+<tr>
+<td><code>find_tile(id: str) -&gt; TileData or None</code></td>
+<td>Methode</td>
+<td><code>findTile</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ergebnisse-und-ansichten">Ergebnisse und Ansichten</h2>
+<h3 id="battlechange">BattleChange</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleChange</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fighter: BattleFighter</code></td>
+<td>Property</td>
+<td><code>fighter</code></td>
+</tr>
+<tr>
+<td><code>kind: BattleChangeKind</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>type_id: str</code></td>
+<td>Property</td>
+<td><code>typeId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlefighter">BattleFighter</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleFighter</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fainted: bool</code></td>
+<td>Property</td>
+<td><code>fainted</code></td>
+</tr>
+<tr>
+<td><code>hp: int</code></td>
+<td>Property</td>
+<td><code>hp</code></td>
+</tr>
+<tr>
+<td><code>level: int</code></td>
+<td>Property</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>max_hp: int</code></td>
+<td>Property</td>
+<td><code>maxHp</code></td>
+</tr>
+<tr>
+<td><code>name: str</code></td>
+<td>Property</td>
+<td><code>name</code></td>
+</tr>
+<tr>
+<td><code>side: int</code></td>
+<td>Property</td>
+<td><code>side</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>species: str</code></td>
+<td>Property</td>
+<td><code>species</code></td>
+</tr>
+<tr>
+<td><code>status: str</code></td>
+<td>Property</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlefinished">BattleFinished</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleFinished</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>error: str</code></td>
+<td>Property</td>
+<td><code>error</code></td>
+</tr>
+<tr>
+<td><code>outcome: BattleOutcome</code></td>
+<td>Property</td>
+<td><code>outcome</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleitemoption">BattleItemOption</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleItemOption</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ball: bool</code></td>
+<td>Property</td>
+<td><code>ball</code></td>
+</tr>
+<tr>
+<td><code>count: int</code></td>
+<td>Property</td>
+<td><code>count</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>name: str</code></td>
+<td>Property</td>
+<td><code>name</code></td>
+</tr>
+<tr>
+<td><code>targets: list[BattleMemberOption]</code></td>
+<td>Property</td>
+<td><code>targets</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlememberoption">BattleMemberOption</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleMemberOption</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>detail: str</code></td>
+<td>Property</td>
+<td><code>detail</code></td>
+</tr>
+<tr>
+<td><code>index: int</code></td>
+<td>Property</td>
+<td><code>index</code></td>
+</tr>
+<tr>
+<td><code>label: str</code></td>
+<td>Property</td>
+<td><code>label</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlemenu">BattleMenu</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleMenu</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bench: list[BattleMemberOption]</code></td>
+<td>Property</td>
+<td><code>bench</code></td>
+</tr>
+<tr>
+<td><code>can_run: bool</code></td>
+<td>Property</td>
+<td><code>canRun</code></td>
+</tr>
+<tr>
+<td><code>can_switch: bool</code></td>
+<td>Property</td>
+<td><code>canSwitch</code></td>
+</tr>
+<tr>
+<td><code>forced_switch: bool</code></td>
+<td>Property</td>
+<td><code>forcedSwitch</code></td>
+</tr>
+<tr>
+<td><code>items: list[BattleItemOption]</code></td>
+<td>Property</td>
+<td><code>items</code></td>
+</tr>
+<tr>
+<td><code>moves: list[BattleMoveOption]</code></td>
+<td>Property</td>
+<td><code>moves</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlemoveoption">BattleMoveOption</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleMoveOption</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index: int</code></td>
+<td>Property</td>
+<td><code>index</code></td>
+</tr>
+<tr>
+<td><code>max_pp: int</code></td>
+<td>Property</td>
+<td><code>maxPp</code></td>
+</tr>
+<tr>
+<td><code>name: str</code></td>
+<td>Property</td>
+<td><code>name</code></td>
+</tr>
+<tr>
+<td><code>needs_target: bool</code></td>
+<td>Property</td>
+<td><code>needsTarget</code></td>
+</tr>
+<tr>
+<td><code>pp: int</code></td>
+<td>Property</td>
+<td><code>pp</code></td>
+</tr>
+<tr>
+<td><code>type_id: str</code></td>
+<td>Property</td>
+<td><code>typeId</code></td>
+</tr>
+<tr>
+<td><code>type_name: str</code></td>
+<td>Property</td>
+<td><code>typeName</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battleprompt">BattlePrompt</h3>
+<p><strong>C++-Klasse:</strong> <code>BattlePrompt</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fighters: list[BattleFighter]</code></td>
+<td>Property</td>
+<td><code>fighters</code></td>
+</tr>
+<tr>
+<td><code>menu: BattleMenu</code></td>
+<td>Property</td>
+<td><code>menu</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="battlestep">BattleStep</h3>
+<p><strong>C++-Klasse:</strong> <code>BattleStep</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>change: BattleChange or None</code></td>
+<td>Property</td>
+<td><code>change</code></td>
+</tr>
+<tr>
+<td><code>message: str</code></td>
+<td>Property</td>
+<td><code>message</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="completedquest">CompletedQuest</h3>
+<p><strong>C++-Klasse:</strong> <code>CompletedQuest</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>reward: QuestReward</code></td>
+<td>Property</td>
+<td><code>reward</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="confirmresult">ConfirmResult</h3>
+<p><strong>C++-Klasse:</strong> <code>ConfirmResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>event: TriggeredEvent or None</code></td>
+<td>Property</td>
+<td><code>event</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>outcome: ConfirmOutcome</code></td>
+<td>Property</td>
+<td><code>outcome</code></td>
+</tr>
+<tr>
+<td><code>quantity: int</code></td>
+<td>Property</td>
+<td><code>quantity</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="defeatresult">DefeatResult</h3>
+<p><strong>C++-Klasse:</strong> <code>DefeatResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at_last_center: bool</code></td>
+<td>Property</td>
+<td><code>atLastCenter</code></td>
+</tr>
+<tr>
+<td><code>destination: Location</code></td>
+<td>Property</td>
+<td><code>destination</code></td>
+</tr>
+<tr>
+<td><code>money_lost: int</code></td>
+<td>Property</td>
+<td><code>moneyLost</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="descriptivecontext">DescriptiveContext</h3>
+<p><strong>C++-Klasse:</strong> <code>DescriptiveContext</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>events: DescriptiveEventService</code></td>
+<td>Property</td>
+<td><code>events</code></td>
+</tr>
+<tr>
+<td><code>game: GameContext</code></td>
+<td>Property</td>
+<td><code>game</code></td>
+</tr>
+<tr>
+<td><code>player: Player</code></td>
+<td>Property</td>
+<td><code>player</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="dexentry">DexEntry</h3>
+<p><strong>C++-Klasse:</strong> <code>DexEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dex_number: int</code></td>
+<td>Property</td>
+<td><code>dexNumber</code></td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>Property</td>
+<td><code>speciesId</code></td>
+</tr>
+<tr>
+<td><code>status: DexStatus</code></td>
+<td>Property</td>
+<td><code>status</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="encounterentry">EncounterEntry</h3>
+<p><strong>C++-Klasse:</strong> <code>EncounterEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>max_level: int</code></td>
+<td>Property</td>
+<td><code>maxLevel</code></td>
+</tr>
+<tr>
+<td><code>min_level: int</code></td>
+<td>Property</td>
+<td><code>minLevel</code></td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>Property</td>
+<td><code>speciesId</code></td>
+</tr>
+<tr>
+<td><code>weight: int</code></td>
+<td>Property</td>
+<td><code>weight</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="eventcontext">EventContext</h3>
+<p><strong>C++-Klasse:</strong> <code>EventContext</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+<tr>
+<td><code>game: GameContext</code></td>
+<td>Property</td>
+<td><code>game</code></td>
+</tr>
+<tr>
+<td><code>index: int or None</code></td>
+<td>Property</td>
+<td><code>index</code></td>
+</tr>
+<tr>
+<td><code>player: Player</code></td>
+<td>Property</td>
+<td><code>player</code></td>
+</tr>
+<tr>
+<td><code>subject: str</code></td>
+<td>Property</td>
+<td><code>subject</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="eventnotice">EventNotice</h3>
+<p><strong>C++-Klasse:</strong> <code>EventNotice</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount: int</code></td>
+<td>Property</td>
+<td><code>amount</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>index: int or None</code></td>
+<td>Property</td>
+<td><code>index</code></td>
+</tr>
+<tr>
+<td><code>subject: str</code></td>
+<td>Property</td>
+<td><code>subject</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="historyentry">HistoryEntry</h3>
+<p><strong>C++-Klasse:</strong> <code>HistoryEntry</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>kind: HistoryKind</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>move_id: str</code></td>
+<td>Property</td>
+<td><code>moveId</code></td>
+</tr>
+<tr>
+<td><code>side: int</code></td>
+<td>Property</td>
+<td><code>side</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>target_uid: int</code></td>
+<td>Property</td>
+<td><code>targetUid</code></td>
+</tr>
+<tr>
+<td><code>turn: int</code></td>
+<td>Property</td>
+<td><code>turn</code></td>
+</tr>
+<tr>
+<td><code>uid: int</code></td>
+<td>Property</td>
+<td><code>uid</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="interactionresult">InteractionResult</h3>
+<p><strong>C++-Klasse:</strong> <code>InteractionResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>event_id: str</code></td>
+<td>Property</td>
+<td><code>eventId</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>item_id: str</code></td>
+<td>Property</td>
+<td><code>itemId</code></td>
+</tr>
+<tr>
+<td><code>kind: InteractionKind</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>quantity: int</code></td>
+<td>Property</td>
+<td><code>quantity</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="itemusecontext">ItemUseContext</h3>
+<p><strong>C++-Klasse:</strong> <code>ItemUseContext</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ItemUseContext(move_slot: int or None = None, replace_move_slot: int or None = None)</code></td>
+<td>Konstruktor</td>
+<td><code>ItemUseContext</code></td>
+</tr>
+<tr>
+<td><code>move_slot: int or None</code></td>
+<td>Property (l/s)</td>
+<td><code>moveSlot</code></td>
+</tr>
+<tr>
+<td><code>replace_move_slot: int or None</code></td>
+<td>Property (l/s)</td>
+<td><code>replaceMoveSlot</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="itemuseresult">ItemUseResult</h3>
+<p><strong>C++-Klasse:</strong> <code>ItemUseResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>evolved_into: str or None</code></td>
+<td>Property</td>
+<td><code>evolvedInto</code></td>
+</tr>
+<tr>
+<td><code>level_up: LevelUpResult or None</code></td>
+<td>Property</td>
+<td><code>levelUp</code></td>
+</tr>
+<tr>
+<td><code>messages: list[str]</code></td>
+<td>Property</td>
+<td><code>messages</code></td>
+</tr>
+<tr>
+<td><code>used: bool</code></td>
+<td>Property</td>
+<td><code>used</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="movecheck">MoveCheck</h3>
+<p><strong>C++-Klasse:</strong> <code>MoveCheck</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>allowed: bool</code></td>
+<td>Property</td>
+<td><code>allowed</code></td>
+</tr>
+<tr>
+<td><code>outcome: MoveOutcome</code></td>
+<td>Property</td>
+<td><code>outcome</code></td>
+</tr>
+<tr>
+<td><code>required_move: str</code></td>
+<td>Property</td>
+<td><code>requiredMove</code></td>
+</tr>
+<tr>
+<td><code>used_move: str</code></td>
+<td>Property</td>
+<td><code>usedMove</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="nativebattleai">NativeBattleAI</h3>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>choose_action(battle: Battle, side: int, slot: int) -&gt; BattleAction</code></td>
+<td>Methode</td>
+</tr>
+<tr>
+<td><code>choose_switch(battle: Battle, side: int) -&gt; int</code></td>
+<td>Methode</td>
+</tr>
+</tbody>
+</table>
+<h3 id="nativebattlecontroller">NativeBattleController</h3>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>choose_action(battle: Battle) -&gt; BattleAction</code></td>
+<td>Methode</td>
+</tr>
+<tr>
+<td><code>choose_switch(battle: Battle) -&gt; int</code></td>
+<td>Methode</td>
+</tr>
+</tbody>
+</table>
+<h3 id="nativebattleobserver">NativeBattleObserver</h3>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>on_event(event: BattleEvent) -&gt; None</code></td>
+<td>Methode</td>
+</tr>
+</tbody>
+</table>
+<h3 id="objectivestate">ObjectiveState</h3>
+<p><strong>C++-Klasse:</strong> <code>ObjectiveState</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>done: bool</code></td>
+<td>Property</td>
+<td><code>done</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="pclocation">PcLocation</h3>
+<p><strong>C++-Klasse:</strong> <code>PcLocation</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>box: int</code></td>
+<td>Property</td>
+<td><code>box</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="pcslotview">PcSlotView</h3>
+<p><strong>C++-Klasse:</strong> <code>PcSlotView</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>level: int</code></td>
+<td>Property</td>
+<td><code>level</code></td>
+</tr>
+<tr>
+<td><code>nickname: str</code></td>
+<td>Property</td>
+<td><code>nickname</code></td>
+</tr>
+<tr>
+<td><code>slot: int</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>species_id: str</code></td>
+<td>Property</td>
+<td><code>speciesId</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="pokemontraderesult">PokemonTradeResult</h3>
+<p><strong>C++-Klasse:</strong> <code>PokemonTradeResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>first_evolved_into: str or None</code></td>
+<td>Property</td>
+<td><code>firstEvolvedInto</code></td>
+</tr>
+<tr>
+<td><code>second_evolved_into: str or None</code></td>
+<td>Property</td>
+<td><code>secondEvolvedInto</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questprogress">QuestProgress</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestProgress</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>completed: list[CompletedQuest]</code></td>
+<td>Property</td>
+<td><code>completed</code></td>
+</tr>
+<tr>
+<td><code>empty: bool</code></td>
+<td>Property</td>
+<td><code>empty</code></td>
+</tr>
+<tr>
+<td><code>started: list[str]</code></td>
+<td>Property</td>
+<td><code>started</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questreward">QuestReward</h3>
+<p><strong>C++-Klasse:</strong> <code>QuestReward</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>items: list[QuestItemReward]</code></td>
+<td>Property</td>
+<td><code>items</code></td>
+</tr>
+<tr>
+<td><code>money: int</code></td>
+<td>Property</td>
+<td><code>money</code></td>
+</tr>
+<tr>
+<td><code>not_given: list[QuestItemReward]</code></td>
+<td>Property</td>
+<td><code>notGiven</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="saveslotinfo">SaveSlotInfo</h3>
+<p><strong>C++-Klasse:</strong> <code>SaveSlotInfo</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>error: str</code></td>
+<td>Property</td>
+<td><code>error</code></td>
+</tr>
+<tr>
+<td><code>file: Path</code></td>
+<td>Property</td>
+<td><code>file</code></td>
+</tr>
+<tr>
+<td><code>modified: float</code></td>
+<td>Property</td>
+<td><code>modified</code></td>
+</tr>
+<tr>
+<td><code>slot: str</code></td>
+<td>Property</td>
+<td><code>slot</code></td>
+</tr>
+<tr>
+<td><code>summary: SaveSummary</code></td>
+<td>Property</td>
+<td><code>summary</code></td>
+</tr>
+<tr>
+<td><code>valid: bool</code></td>
+<td>Property</td>
+<td><code>valid</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="savesummary">SaveSummary</h3>
+<p><strong>C++-Klasse:</strong> <code>SaveSummary</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>badges: int</code></td>
+<td>Property</td>
+<td><code>badges</code></td>
+</tr>
+<tr>
+<td><code>map_id: str</code></td>
+<td>Property</td>
+<td><code>mapId</code></td>
+</tr>
+<tr>
+<td><code>money: int</code></td>
+<td>Property</td>
+<td><code>money</code></td>
+</tr>
+<tr>
+<td><code>party_size: int</code></td>
+<td>Property</td>
+<td><code>partySize</code></td>
+</tr>
+<tr>
+<td><code>play_time_seconds: int</code></td>
+<td>Property</td>
+<td><code>playTimeSeconds</code></td>
+</tr>
+<tr>
+<td><code>player_name: str</code></td>
+<td>Property</td>
+<td><code>playerName</code></td>
+</tr>
+<tr>
+<td><code>pokedex_caught: int</code></td>
+<td>Property</td>
+<td><code>pokedexCaught</code></td>
+</tr>
+<tr>
+<td><code>version: int</code></td>
+<td>Property</td>
+<td><code>version</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="statuscounter">StatusCounter</h3>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>StatusCounter(value: int = 0)</code></td>
+<td>Konstruktor</td>
+</tr>
+<tr>
+<td><code>value: int</code></td>
+<td>Property (l/s)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="statusturn">StatusTurn</h3>
+<p><strong>C++-Klasse:</strong> <code>StatusTurn</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>StatusTurn(acts: bool = True, cure: bool = False, event: str = '')</code></td>
+<td>Konstruktor</td>
+<td><code>StatusTurn</code></td>
+</tr>
+<tr>
+<td><code>acts: bool</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>cure: bool</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>event: str</code></td>
+<td>Konstante</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="stepresult">StepResult</h3>
+<p><strong>C++-Klasse:</strong> <code>StepResult</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>event: TriggeredEvent or None</code></td>
+<td>Property</td>
+<td><code>event</code></td>
+</tr>
+<tr>
+<td><code>moved: bool</code></td>
+<td>Property</td>
+<td><code>moved</code></td>
+</tr>
+<tr>
+<td><code>outcome: StepOutcome</code></td>
+<td>Property</td>
+<td><code>outcome</code></td>
+</tr>
+<tr>
+<td><code>required_move: str</code></td>
+<td>Property</td>
+<td><code>requiredMove</code></td>
+</tr>
+<tr>
+<td><code>trainer_id: str or None</code></td>
+<td>Property</td>
+<td><code>trainerId</code></td>
+</tr>
+<tr>
+<td><code>wild: list[Pokemon]</code></td>
+<td>Property</td>
+<td><code>wild</code></td>
+</tr>
+<tr>
+<td><code>wild_encounter: bool</code></td>
+<td>Property</td>
+<td><code>wildEncounter</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="triggeredevent">TriggeredEvent</h3>
+<p><strong>C++-Klasse:</strong> <code>TriggeredEvent</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>text_key: str</code></td>
+<td>Property</td>
+<td><code>textKey</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="viewactor">ViewActor</h3>
+<p><strong>C++-Klasse:</strong> <code>ViewActor</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at: Position</code></td>
+<td>Property</td>
+<td><code>at</code></td>
+</tr>
+<tr>
+<td><code>facing: Direction</code></td>
+<td>Property</td>
+<td><code>facing</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="viewbuilding">ViewBuilding</h3>
+<p><strong>C++-Klasse:</strong> <code>ViewBuilding</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>door: Position</code></td>
+<td>Property</td>
+<td><code>door</code></td>
+</tr>
+<tr>
+<td><code>facade: list[str]</code></td>
+<td>Property</td>
+<td><code>facade</code></td>
+</tr>
+<tr>
+<td><code>height: int</code></td>
+<td>Property</td>
+<td><code>height</code></td>
+</tr>
+<tr>
+<td><code>id: str</code></td>
+<td>Property</td>
+<td><code>id</code></td>
+</tr>
+<tr>
+<td><code>kind: str</code></td>
+<td>Property</td>
+<td><code>kind</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>origin: Position</code></td>
+<td>Property</td>
+<td><code>origin</code></td>
+</tr>
+<tr>
+<td><code>width: int</code></td>
+<td>Property</td>
+<td><code>width</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="worldview">WorldView</h3>
+<p><strong>C++-Klasse:</strong> <code>WorldView</code></p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+<th>Art</th>
+<th>C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>buildings: list[ViewBuilding]</code></td>
+<td>Property</td>
+<td><code>buildings</code></td>
+</tr>
+<tr>
+<td><code>can_enter: bool</code></td>
+<td>Property</td>
+<td><code>canEnter</code></td>
+</tr>
+<tr>
+<td><code>can_heal: bool</code></td>
+<td>Property</td>
+<td><code>canHeal</code></td>
+</tr>
+<tr>
+<td><code>can_leave: bool</code></td>
+<td>Property</td>
+<td><code>canLeave</code></td>
+</tr>
+<tr>
+<td><code>exit: Position</code></td>
+<td>Property</td>
+<td><code>exit</code></td>
+</tr>
+<tr>
+<td><code>height: int</code></td>
+<td>Property</td>
+<td><code>height</code></td>
+</tr>
+<tr>
+<td><code>interior: bool</code></td>
+<td>Property</td>
+<td><code>interior</code></td>
+</tr>
+<tr>
+<td><code>map_id: str</code></td>
+<td>Property</td>
+<td><code>mapId</code></td>
+</tr>
+<tr>
+<td><code>name_key: str</code></td>
+<td>Property</td>
+<td><code>nameKey</code></td>
+</tr>
+<tr>
+<td><code>pickups: list[ViewActor]</code></td>
+<td>Property</td>
+<td><code>pickups</code></td>
+</tr>
+<tr>
+<td><code>player: ViewActor</code></td>
+<td>Property</td>
+<td><code>player</code></td>
+</tr>
+<tr>
+<td><code>room_kind: str</code></td>
+<td>Property</td>
+<td><code>roomKind</code></td>
+</tr>
+<tr>
+<td><code>talkers: list[ViewActor]</code></td>
+<td>Property</td>
+<td><code>talkers</code></td>
+</tr>
+<tr>
+<td><code>tiles: list[str]</code></td>
+<td>Property</td>
+<td><code>tiles</code></td>
+</tr>
+<tr>
+<td><code>trainers: list[ViewActor]</code></td>
+<td>Property</td>
+<td><code>trainers</code></td>
+</tr>
+<tr>
+<td><code>width: int</code></td>
+<td>Property</td>
+<td><code>width</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enums">Enums</h2>
+<p>Jedes Enum benutzt du als <code>Enum.MITGLIED</code>, zum Beispiel <code>Direction.UP</code>.</p>
+<ul>
+<li><strong>BattleActionType</strong>: <code>FIGHT</code>, <code>RUN</code>, <code>SWITCH</code>, <code>THROW_BALL</code>, <code>USE_ITEM</code></li>
+<li><strong>BattleChangeKind</strong>: <code>ATTACK</code>, <code>ENTER</code>, <code>FAINT</code>, <code>HEALTH</code>, <code>LEAVE</code></li>
+<li><strong>BattleKind</strong>: <code>TRAINER</code>, <code>WILD</code></li>
+<li><strong>BattleOutcome</strong>: <code>CAUGHT</code>, <code>ESCAPED</code>, <code>LOST</code>, <code>NONE</code>, <code>WON</code></li>
+<li><strong>BattleState</strong>: <code>AWAITING_ACTION</code>, <code>AWAITING_SWITCH</code>, <code>FINISHED</code></li>
+<li><strong>BuildingService</strong>: <code>HEAL</code>, <code>PC</code></li>
+<li><strong>ConfirmOutcome</strong>: <code>ENTERED_BUILDING</code>, <code>EVENT</code>, <code>LEFT_BUILDING</code>, <code>NOTHING</code>, <code>PICKUP</code>, <code>PICKUP_BAG_FULL</code>, <code>PICKUP_TO_PC</code>, <code>TALK</code></li>
+<li><strong>DefeatReturn</strong>: <code>BUILDING</code>, <code>LAST_CENTER</code>, <code>START</code></li>
+<li><strong>DescriptivePhase</strong>: <code>IDLE</code>, <code>PREPARED</code></li>
+<li><strong>DexStatus</strong>: <code>CAUGHT</code>, <code>SEEN</code>, <code>UNSEEN</code></li>
+<li><strong>Direction</strong>: <code>DOWN</code>, <code>LEFT</code>, <code>RIGHT</code>, <code>UP</code></li>
+<li><strong>EffectTarget</strong>: <code>SELF</code>, <code>TARGET</code></li>
+<li><strong>EventTrigger</strong>: <code>INTERACT</code>, <code>STEP</code></li>
+<li><strong>EvolutionTrigger</strong>: <code>FRIENDSHIP</code>, <code>ITEM</code>, <code>LEVEL</code>, <code>TRADE</code></li>
+<li><strong>FormTrigger</strong>: <code>HELD_ITEM</code>, <code>HP_BELOW</code>, <code>WEATHER</code></li>
+<li><strong>Gender</strong>: <code>FEMALE</code>, <code>GENDERLESS</code>, <code>MALE</code></li>
+<li><strong>HeldTrigger</strong>: <code>END_OF_TURN</code>, <code>HP_BELOW</code>, <code>STATUS</code></li>
+<li><strong>HistoryKind</strong>: <code>FAINTED</code>, <code>MOVE_USED</code>, <code>SWITCHED_IN</code></li>
+<li><strong>InteractionKind</strong>: <code>EVENT</code>, <code>NOTHING</code>, <code>PICKUP</code>, <code>PICKUP_BAG_FULL</code>, <code>TALK</code></li>
+<li><strong>ItemCategory</strong>: <code>BALL</code>, <code>BATTLE</code>, <code>BERRY</code>, <code>EVOLUTION</code>, <code>HIDDEN_MACHINE</code>, <code>KEY</code>, <code>MACHINE</code>, <code>MEDICINE</code>, <code>MISC</code></li>
+<li><strong>ItemDestination</strong>: <code>BAG</code>, <code>NONE</code>, <code>PC</code></li>
+<li><strong>MoveCategory</strong>: <code>PHYSICAL</code>, <code>SPECIAL</code>, <code>STATUS</code></li>
+<li><strong>MoveOutcome</strong>: <code>BLOCKED</code>, <code>MOVED</code>, <code>NEEDS_MOVE</code>, <code>WARPED</code></li>
+<li><strong>MoveTarget</strong>: <code>ALL_OPPONENTS</code>, <code>ALL_OTHERS</code>, <code>SELECTED</code>, <code>SELF</code></li>
+<li><strong>QuestStatus</strong>: <code>ACTIVE</code>, <code>AVAILABLE</code>, <code>COMPLETABLE</code>, <code>COMPLETED</code>, <code>UNAVAILABLE</code></li>
+<li><strong>ReceiveDestination</strong>: <code>NONE</code>, <code>PARTY</code>, <code>PC</code></li>
+<li><strong>StageStat</strong>: <code>ACCURACY</code>, <code>ATTACK</code>, <code>DEFENSE</code>, <code>EVASION</code>, <code>SPEED</code>, <code>SP_ATTACK</code>, <code>SP_DEFENSE</code></li>
+<li><strong>Stat</strong>: <code>ATTACK</code>, <code>DEFENSE</code>, <code>HP</code>, <code>SPEED</code>, <code>SP_ATTACK</code>, <code>SP_DEFENSE</code></li>
+<li><strong>StatusPhase</strong>: <code>AFTER_FLINCH</code>, <code>BEFORE_FLINCH</code></li>
+<li><strong>StepOutcome</strong>: <code>BLOCKED</code>, <code>ENTERED_BUILDING</code>, <code>LEFT_BUILDING</code>, <code>MOVED</code>, <code>NEEDS_MOVE</code></li>
+<li><strong>TileKind</strong>: <code>AIR</code>, <code>BLOCKED</code>, <code>BREAKABLE</code>, <code>WALKABLE</code>, <code>WATER</code></li>
+<li><strong>TradeResult</strong>: <code>BAG_FULL</code>, <code>INVALID_QUANTITY</code>, <code>NOT_ENOUGH_MONEY</code>, <code>NOT_HERE</code>, <code>NOT_IN_BAG</code>, <code>NOT_IN_STOCK</code>, <code>NOT_SELLABLE</code>, <code>OK</code></li>
+</ul>
+<h2 id="fehler">Fehler</h2>
+<p>Alle leiten von <code>RuntimeError</code> ab. <code>std::out_of_range</code> aus C++ wird zu <code>IndexError</code> und <code>std::invalid_argument</code> wird zu <code>ValueError</code>.</p>
+<ul>
+<li><code>DataError</code></li>
+<li><code>SaveError</code></li>
+<li><code>WorldError</code></li>
+</ul>
+<h2 id="funktionen">Funktionen</h2>
+<p>Freie Funktionen des Moduls <code>pokelib</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Mitglied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>building_service_from_id(id: str) -&gt; BuildingService or None</code></td>
+</tr>
+<tr>
+<td><code>building_service_id(value: BuildingService) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>create_game_context(*, data_override_directory: str or PathLike or None = None, language: str = 'en', random_seed: int or None = None) -&gt; GameContext</code></td>
+</tr>
+<tr>
+<td><code>defeat_return_from_id(id: str) -&gt; DefeatReturn or None</code></td>
+</tr>
+<tr>
+<td><code>defeat_return_id(value: DefeatReturn) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>describe_battle_event(arg0: BattleEvent, arg1: LocalizationService) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>direction_from_id(id: str) -&gt; Direction or None</code></td>
+</tr>
+<tr>
+<td><code>direction_id(value: Direction) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>event_trigger_from_id(id: str) -&gt; EventTrigger or None</code></td>
+</tr>
+<tr>
+<td><code>event_trigger_id(value: EventTrigger) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>gender_from_id(id: str) -&gt; Gender or None</code></td>
+</tr>
+<tr>
+<td><code>gender_from_roll(arg0: SpeciesData, arg1: int) -&gt; Gender</code></td>
+</tr>
+<tr>
+<td><code>gender_id(value: Gender) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>item_category_from_id(id: str) -&gt; ItemCategory or None</code></td>
+</tr>
+<tr>
+<td><code>item_category_id(value: ItemCategory) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>pickup_flag(map: str, pickup: str) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>species_allows_gender(arg0: SpeciesData, arg1: Gender) -&gt; bool</code></td>
+</tr>
+<tr>
+<td><code>stage_stat_from_id(id: str) -&gt; StageStat or None</code></td>
+</tr>
+<tr>
+<td><code>stage_stat_id(value: StageStat) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>stat_from_id(id: str) -&gt; Stat or None</code></td>
+</tr>
+<tr>
+<td><code>stat_id(value: Stat) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>status_from_id(id: str) -&gt; Status or None</code></td>
+</tr>
+<tr>
+<td><code>status_id(value: Status) -&gt; str</code></td>
+</tr>
+<tr>
+<td><code>tile_kind_from_id(id: str) -&gt; TileKind or None</code></td>
+</tr>
+<tr>
+<td><code>tile_kind_id(value: TileKind) -&gt; str</code></td>
+</tr>
+</tbody>
+</table>
+<div class="pager"><a href="../../porting/python/04-python-api-model.html">← Python-API: Modelle</a><a href="../../porting/python/06-python-examples.html">Python: Beispiele und Tests →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

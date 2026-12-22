@@ -1,0 +1,11 @@
+{
+  "id": "hyper_potion",
+  "category": "medicine",
+  "price": 1200,
+  "effects": [
+    {
+      "type": "healHp",
+      "amount": 120
+    }
+  ]
+}

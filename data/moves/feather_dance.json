@@ -1,0 +1,16 @@
+{
+  "id": "feather_dance",
+  "type": "flying",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 15,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "attack",
+      "stages": -2
+    }
+  ]
+}

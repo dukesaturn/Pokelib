@@ -1,0 +1,15 @@
+{
+  "id": "crabhammer",
+  "type": "water",
+  "category": "physical",
+  "power": 100,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "criticalStage",
+      "stage": 1
+    }
+  ]
+}

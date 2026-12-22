@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6. Modelli · Pokélib</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇮🇹 Italiano</summary><ul><li><a href="../../en/reference/06-models.html">🇬🇧 English</a></li><li><strong>🇮🇹 Italiano</strong></li><li><a href="../../fr/reference/06-models.html">🇫🇷 Français</a></li><li><a href="../../es/reference/06-models.html">🇪🇸 Español</a></li><li><a href="../../pt/reference/06-models.html">🇵🇹 Português</a></li><li><a href="../../de/reference/06-models.html">🇩🇪 Deutsch</a></li><li><a href="../../ja/reference/06-models.html">🇯🇵 日本語</a></li><li><a href="../../zh/reference/06-models.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../00-index.html">Documentazione di Pokélib</a></li>
+<li><a href="../01-architecture.html">Architettura</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../core/00-index.html">core</a></li>
+<li><a href="../core/01-json.html">JSON</a></li>
+<li><a href="../core/02-primitives.html">Primitive generiche</a></li>
+<li><a href="../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../porting/python/00-index.html">Documentazione di Pokélib per Python</a></li>
+<li><a href="../porting/python/01-python.html">Python</a></li>
+<li><a href="../porting/python/03-python-api-services.html">API Python: servizi</a></li>
+<li><a href="../porting/python/04-python-api-model.html">API Python: modelli</a></li>
+<li><a href="../porting/python/05-python-api-data.html">API Python: dati, valori ed enum</a></li>
+<li><a href="../porting/python/06-python-examples.html">Python: esempi e test</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a href="../porting/python/guide/00-concepts.html">0. Come ragiona la libreria</a></li>
+<li><a href="../porting/python/guide/01-first-steps.html">1. Primi passi</a></li>
+<li><a href="../porting/python/guide/02-events.html">2. Eventi: le regole del gioco</a></li>
+<li><a href="../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../porting/python/guide/04-trainers.html">4. Allenatori, PC, Pokédex, scambi e uova</a></li>
+<li><a href="../porting/python/guide/05-items.html">5. Strumenti e zaino</a></li>
+<li><a href="../porting/python/guide/06-battles.html">6. Lotte</a></li>
+<li><a href="../porting/python/guide/07-text-and-random.html">7. Testo, lingue e casualità</a></li>
+<li><a href="../porting/python/guide/08-saving.html">8. Salvare e caricare</a></li>
+<li><a href="../porting/python/guide/09-your-content.html">9. I tuoi contenuti</a></li>
+<li><a href="../porting/python/guide/10-world.html">10. Il mondo</a></li>
+<li><a href="../porting/python/guide/11-places-and-people.html">11. Persone, posti e storia</a></li>
+<li><a href="../porting/python/guide/12-game-loop.html">12. Il ciclo di gioco</a></li>
+<li><a href="../porting/python/guide/13-data-editor.html">13. L&#x27;editor dei dati</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../porting/python/reference/00-index.html">0. Reference</a></li>
+<li><a href="../porting/python/reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../porting/python/reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../porting/python/reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../porting/python/reference/04-world.html">4. Mondo</a></li>
+<li><a href="../porting/python/reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a href="../porting/python/reference/06-models.html">6. Modelli</a></li>
+<li><a href="../porting/python/reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../reference/00-index.html">0. Reference</a></li>
+<li><a href="../reference/01-context-data.html">1. Contesto, dati, testi e salvataggi</a></li>
+<li><a href="../reference/02-pokemon-trainers.html">2. Pokémon e allenatori</a></li>
+<li><a href="../reference/03-battle.html">3. Lotta</a></li>
+<li><a href="../reference/04-world.html">4. Mondo</a></li>
+<li><a href="../reference/05-story-places.html">5. Storia e posti</a></li>
+<li><a class="cur" href="../reference/06-models.html">6. Modelli</a></li>
+<li><a href="../reference/07-events.html">7. Eventi</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="6-modelli">6. Modelli</h1>
+<p><a href="00-index.html">← Reference</a></p>
+<p>I modelli sono gli oggetti che i servizi ti danno. Non si sostituiscono: li crea la libreria. Per aggiungere informazioni tue usa i flag, <code>GameState::setSetting</code> oppure una tua mappa che tieni a parte.</p>
+<p><strong>In questa pagina</strong></p>
+<table>
+<thead>
+<tr>
+<th>Voce</th>
+<th>A cosa serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#pokemon">Pokemon</a></td>
+<td>Un Pokémon vivo</td>
+</tr>
+<tr>
+<td><a href="#trainer-player-npc">Trainer, Player, Npc</a></td>
+<td>Allenatori e giocatore</td>
+</tr>
+<tr>
+<td><a href="#bag-pcstorage-daycare-pokedex">Bag, PcStorage, DayCare, Pokedex</a></td>
+<td>Zaino, PC, pensione e Pokédex</td>
+</tr>
+<tr>
+<td><a href="#gamestate">GameState</a></td>
+<td>La partita che si salva</td>
+</tr>
+<tr>
+<td><a href="#dati-di-gioco">Dati di gioco</a></td>
+<td>Sono in sola lettura e arrivano da <code>data()</code></td>
+</tr>
+<tr>
+<td><a href="#mondo">Mondo</a></td>
+<td>Posizione, direzioni e la vista della mappa</td>
+</tr>
+<tr>
+<td><a href="#lotta">Lotta</a></td>
+<td>Il lato 0 sei tu, il lato 1 è l'avversario</td>
+</tr>
+<tr>
+<td><a href="#errori">Errori</a></td>
+<td>Indici fuori dai limiti e quantità negative lanciano le eccezioni standard</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pokemon">Pokemon</h2>
+<p>Un Pokémon vivo. Si crea con <code>pokemonFactory()</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Metodi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>identità</td>
+<td><code>species</code>, <code>baseSpecies</code>, <code>nature</code>, <code>nickname</code>, <code>setNickname</code>, <code>gender</code>, <code>abilityId</code>, <code>shiny</code>, <code>ownerId</code>, <code>originalTrainerId</code>, <code>originalTrainerName</code>, <code>originalTrainerNumber</code></td>
+</tr>
+<tr>
+<td>crescita</td>
+<td><code>level</code>, <code>maxLevel</code>, <code>experience</code>, <code>experienceForNextLevel</code>, <code>gainExperience</code></td>
+</tr>
+<tr>
+<td>statistiche</td>
+<td><code>stats</code>, <code>stat</code>, <code>ivs</code>, <code>evs</code>, <code>ev</code>, <code>totalEvs</code>, <code>addEv</code></td>
+</tr>
+<tr>
+<td>salute</td>
+<td><code>hp</code>, <code>maxHp</code>, <code>isFainted</code>, <code>takeDamage</code>, <code>heal</code>, <code>revive</code>, <code>restoreFully</code></td>
+</tr>
+<tr>
+<td>stato</td>
+<td><code>status</code>, <code>canHaveStatus</code>, <code>setStatus</code>, <code>clearStatus</code></td>
+</tr>
+<tr>
+<td>mosse</td>
+<td><code>moves</code>, <code>knowsMove</code>, <code>canLearnByMachine</code>, <code>hasFreeMoveSlot</code>, <code>learnMove</code>, <code>replaceMove</code>, <code>canForgetMove</code>, <code>usePp</code>, <code>restorePp</code>, <code>raiseMaxPp</code>, <code>relearnableMoves</code></td>
+</tr>
+<tr>
+<td>mosse in attesa</td>
+<td><code>pendingMoves</code>, <code>learnPendingMove</code>, <code>discardPendingMove</code></td>
+</tr>
+<tr>
+<td>strumento e amicizia</td>
+<td><code>heldItemId</code>, <code>setHeldItem</code>, <code>friendship</code>, <code>changeFriendship</code></td>
+</tr>
+<tr>
+<td>uova</td>
+<td><code>isEgg</code>, <code>eggSteps</code>, <code>stepEgg</code></td>
+</tr>
+<tr>
+<td>evoluzione</td>
+<td><code>levelEvolution</code>, <code>itemEvolution</code>, <code>friendshipEvolution</code>, <code>tradeEvolution</code>, <code>evolveTo</code></td>
+</tr>
+<tr>
+<td>lotta</td>
+<td><code>transformInto</code>, <code>overrideMove</code>, <code>assumeForm</code>, <code>revertTransform</code>, <code>isTransformed</code>, <code>isBattleForm</code></td>
+</tr>
+<tr>
+<td>copia</td>
+<td><code>snapshot</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cosa puoi farci:</strong> schermata riepilogo, barra esperienza, "vuole imparare una mossa", ricordamosse.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">Pokemon</span><span class="o">&amp;</span><span class="w"> </span><span class="n">pokemon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">partyMember</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">pokemon</span><span class="p">.</span><span class="n">setNickname</span><span class="p">(</span><span class="s">"Fiamma"</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">pokemon</span><span class="p">.</span><span class="n">pendingMoves</span><span class="p">().</span><span class="n">empty</span><span class="p">())</span>
+<span class="w">    </span><span class="n">pokemon</span><span class="p">.</span><span class="n">learnPendingMove</span><span class="p">(</span><span class="n">pokemon</span><span class="p">.</span><span class="n">pendingMoves</span><span class="p">().</span><span class="n">front</span><span class="p">(),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+
+<p>I metodi del modello non eseguono eventi. Per evolvere o cambiare amicizia usa i servizi.</p>
+<h2 id="trainer-player-npc">Trainer, Player, Npc</h2>
+<p><code>Trainer</code> è la base.</p>
+<table>
+<thead>
+<tr>
+<th>Di tutti</th>
+<th>Metodi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>identità</td>
+<td><code>id</code>, <code>gender</code>, <code>setGender</code></td>
+</tr>
+<tr>
+<td>soldi e zaino</td>
+<td><code>money</code>, <code>addMoney</code>, <code>spendMoney</code>, <code>bag</code></td>
+</tr>
+<tr>
+<td>squadra</td>
+<td><code>party</code>, <code>partyMember</code>, <code>partyFull</code>, <code>addToParty</code>, <code>removeFromParty</code>, <code>swapParty</code>, <code>firstAbleIndex</code>, <code>ableCount</code>, <code>hasAblePokemon</code>, <code>healAll</code></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Solo <code>Player</code></th>
+<th>Metodi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nome, ID allenatore e raccolte</td>
+<td><code>name</code>, <code>trainerNumber</code>, <code>setTrainerNumber</code>, <code>pokedex</code>, <code>pc</code>, <code>dayCare</code></td>
+</tr>
+<tr>
+<td>ricevere</td>
+<td><code>receivePokemon</code>, <code>depositToPc</code>, <code>withdrawFromPc</code></td>
+</tr>
+<tr>
+<td>medaglie e flag</td>
+<td><code>addBadge</code>, <code>hasBadge</code>, <code>badges</code>, <code>flags</code>, <code>hasFlag</code>, <code>setFlag</code>, <code>clearFlag</code></td>
+</tr>
+<tr>
+<td>posizione</td>
+<td><code>location</code>, <code>setLocation</code>, <code>facing</code>, <code>setFacing</code>, <code>front</code>, <code>lastCenter</code>, <code>setLastCenter</code></td>
+</tr>
+<tr>
+<td>obbedienza e PC</td>
+<td><code>obedienceLevel</code>, <code>setObedienceLevel</code>, <code>pcItems</code> (strumenti messi nel PC)</td>
+</tr>
+<tr>
+<td>mondo</td>
+<td><code>visitedMaps</code>, <code>hasVisited</code>, <code>markVisited</code>, <code>repelSteps</code>, <code>setRepelSteps</code>, <code>tileChanges</code>, <code>changeTile</code></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Solo <code>Npc</code></th>
+<th>Metodi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dati</td>
+<td><code>nameKey</code>, <code>trainerClass</code>, <code>reward</code>, <code>aiId</code>, <code>activePerSide</code>, <code>dialogueKey</code></td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">player</span><span class="p">.</span><span class="n">swapParty</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">badge</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">badges</span><span class="p">())</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">badge</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<p><code>setFlag</code> del modello non controlla il nome. <code>story().set</code> sì.</p>
+<h2 id="bag-pcstorage-daycare-pokedex">Bag, PcStorage, DayCare, Pokedex</h2>
+<table>
+<thead>
+<tr>
+<th>Modello</th>
+<th>Metodi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Bag</code></td>
+<td><code>add</code>, <code>canAdd</code>, <code>remove</code>, <code>count</code>, <code>has</code>, <code>empty</code>, <code>pocket(categoria)</code>, <code>entries</code></td>
+</tr>
+<tr>
+<td><code>PcStorage</code></td>
+<td><code>boxCount</code>, <code>boxSize</code>, <code>count</code>, <code>countInBox</code>, <code>isFull</code>, <code>at</code>, <code>deposit</code>, <code>depositAt</code>, <code>withdraw</code></td>
+</tr>
+<tr>
+<td><code>DayCare</code></td>
+<td><code>pokemon</code>, <code>full</code>, <code>empty</code>, <code>hasEgg</code>, <code>egg</code>, <code>steps</code></td>
+</tr>
+<tr>
+<td><code>Pokedex</code></td>
+<td><code>status</code>, <code>markSeen</code>, <code>markCaught</code>, <code>seenCount</code>, <code>caughtCount</code>, <code>totalSpecies</code>, <code>entries</code></td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">BagEntry</span><span class="o">&amp;</span><span class="w"> </span><span class="n">entry</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">bag</span><span class="p">().</span><span class="n">pocket</span><span class="p">(</span><span class="n">ItemCategory</span><span class="o">::</span><span class="n">Ball</span><span class="p">))</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">entry</span><span class="p">.</span><span class="n">itemId</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" x"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">entry</span><span class="p">.</span><span class="n">quantity</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+<span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">caughtCount</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"/"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">pokedex</span><span class="p">().</span><span class="n">totalSpecies</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="gamestate">GameState</h2>
+<p>La partita intera: è ciò che si salva. È un contenitore che tiene insieme il giocatore, il tempo giocato, l'ora del mondo e le tue impostazioni, così salvare è una riga sola. Si crea con <code>newGame</code>. Per la spiegazione completa vedi <a href="../guide/00-concepts.html#gamestate-la-partita-intera">Come ragiona la libreria</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Metodo</th>
+<th>Fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player</code></td>
+<td>il giocatore</td>
+</tr>
+<tr>
+<td><code>playTimeSeconds</code>, <code>addPlayTime</code></td>
+<td>tempo giocato</td>
+</tr>
+<tr>
+<td><code>gameSeconds</code>, <code>setGameSeconds</code></td>
+<td>orologio di gioco</td>
+</tr>
+<tr>
+<td><code>setting</code>, <code>setSetting</code>, <code>clearSetting</code>, <code>settings</code></td>
+<td>dati tuoi, testo per testo</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span><span class="p">.</span><span class="n">setSetting</span><span class="p">(</span><span class="s">"difficulty"</span><span class="p">,</span><span class="w"> </span><span class="s">"hard"</span><span class="p">);</span>
+<span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">difficulty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="n">setting</span><span class="p">(</span><span class="s">"difficulty"</span><span class="p">,</span><span class="w"> </span><span class="s">"normal"</span><span class="p">);</span>
+</code></pre></div>
+
+<h2 id="dati-di-gioco">Dati di gioco</h2>
+<p>Sono in sola lettura e arrivano da <code>data()</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SpeciesData</code></td>
+<td>tipi, statistiche base, abilità, mosse per livello (<code>learnset</code>), mosse da MT/MN (<code>machineMoves</code>), evoluzioni, forme, incontri, uova</td>
+</tr>
+<tr>
+<td><code>MoveData</code></td>
+<td>tipo, categoria, potenza, precisione, PP, priorità, bersaglio, effetti</td>
+</tr>
+<tr>
+<td><code>AbilityData</code></td>
+<td>effetti</td>
+</tr>
+<tr>
+<td><code>ItemData</code></td>
+<td>categoria, prezzo, effetti, strumento tenuto, canna, repellente</td>
+</tr>
+<tr>
+<td><code>Nature</code></td>
+<td>statistica che sale e che scende</td>
+</tr>
+<tr>
+<td><code>GrowthRate</code></td>
+<td>esperienza per livello</td>
+</tr>
+<tr>
+<td><code>TypeChart</code></td>
+<td>tipi ed efficacia</td>
+</tr>
+<tr>
+<td><code>TrainerData</code></td>
+<td>squadra, zaino, premio, IA, dialoghi, <code>obedienceLevel</code> (per chi dà medaglie)</td>
+</tr>
+<tr>
+<td><code>ShopData</code>, <code>QuestData</code></td>
+<td>merce; condizioni, obiettivi e premi</td>
+</tr>
+<tr>
+<td><code>GameConfig</code>, <code>BattleConfig</code>, <code>WorldConfig</code>, <code>NewGameConfig</code></td>
+<td>le regole numeriche</td>
+</tr>
+</tbody>
+</table>
+<p>Gli effetti sono <code>std::variant</code>. Con <code>std::get_if</code> scopri cosa fa una mossa:</p>
+<div class="codehilite"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">MoveEffect</span><span class="o">&amp;</span><span class="w"> </span><span class="n">effect</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">data</span><span class="p">().</span><span class="n">move</span><span class="p">(</span><span class="s">"ember"</span><span class="p">).</span><span class="n">effects</span><span class="p">)</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">*</span><span class="w"> </span><span class="n">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">get_if</span><span class="o">&lt;</span><span class="n">InflictStatusEffect</span><span class="o">&gt;</span><span class="p">(</span><span class="o">&amp;</span><span class="n">effect</span><span class="p">))</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">statusId</span><span class="p">(</span><span class="n">status</span><span class="o">-&gt;</span><span class="n">status</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">status</span><span class="o">-&gt;</span><span class="n">chancePercent</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"%</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="mondo">Mondo</h2>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MapData</code></td>
+<td>caselle, edifici, uscite, allenatori, eventi, persone, oggetti</td>
+</tr>
+<tr>
+<td><code>TileData</code></td>
+<td>genere (<code>Walkable</code>, <code>Blocked</code>, <code>Water</code>, <code>Air</code>, <code>Breakable</code>), mossa richiesta, incontri</td>
+</tr>
+<tr>
+<td><code>BuildingData</code></td>
+<td>porta, interno, negozio, servizi, facciata</td>
+</tr>
+<tr>
+<td><code>Location</code></td>
+<td>mappa, posizione, edificio, punto di ritorno</td>
+</tr>
+<tr>
+<td><code>WorldView</code></td>
+<td>tutto ciò che serve per disegnare la scena</td>
+</tr>
+<tr>
+<td><code>TileChange</code></td>
+<td>una casella cambiata da Taglio o Spaccaroccia</td>
+</tr>
+</tbody>
+</table>
+<div class="codehilite"><pre><span></span><code><span class="n">WorldView</span><span class="w"> </span><span class="n">view</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">game</span><span class="p">.</span><span class="n">exploration</span><span class="p">().</span><span class="n">view</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">height</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">y</span><span class="p">)</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">width</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">x</span><span class="p">)</span>
+<span class="w">        </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">tiles</span><span class="p">[</span><span class="k">static_cast</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span><span class="o">&gt;</span><span class="p">(</span><span class="n">y</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">view</span><span class="p">.</span><span class="n">width</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">)]</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="p">;</span>
+</code></pre></div>
+
+<h2 id="lotta">Lotta</h2>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Battle</code></td>
+<td>lo stato, in sola lettura: <code>turn</code>, <code>trainer(lato)</code>, <code>active(lato, posto)</code>, <code>stage</code>, <code>weather</code>, <code>terrain</code>, <code>isTrapped</code>, <code>log</code>, <code>history</code></td>
+</tr>
+<tr>
+<td><code>BattleAction</code></td>
+<td><code>fight</code>, <code>switchTo</code>, <code>useItem</code>, <code>throwBall</code>, <code>run</code>, con <code>.from(posto)</code> e <code>.at(lato, posto)</code></td>
+</tr>
+<tr>
+<td><code>BattleSetup</code></td>
+<td>contro chi e con quali condizioni</td>
+</tr>
+<tr>
+<td><code>BattleEvent</code></td>
+<td>chiave e parametri: <code>key</code>, <code>has</code>, <code>number</code>, <code>text</code></td>
+</tr>
+<tr>
+<td><code>BattleHistory</code></td>
+<td>mosse usate, ingressi, KO</td>
+</tr>
+<tr>
+<td><code>BattleMenu</code>, <code>BattlePrompt</code>, <code>BattleStep</code></td>
+<td>ciò che dà una sessione</td>
+</tr>
+</tbody>
+</table>
+<p>Il lato 0 sei tu, il lato 1 è l'avversario.</p>
+<h2 id="errori">Errori</h2>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Quando</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DataError</code></td>
+<td>JSON sbagliato, id sconosciuto</td>
+</tr>
+<tr>
+<td><code>SaveError</code></td>
+<td>salvataggio illeggibile o non scrivibile</td>
+</tr>
+<tr>
+<td><code>WorldError</code></td>
+<td>azione non possibile nel mondo</td>
+</tr>
+</tbody>
+</table>
+<p>Indici fuori dai limiti e quantità negative lanciano le eccezioni standard.</p>
+<div class="pager"><a href="../reference/05-story-places.html">← 5. Storia e posti</a><a href="../reference/07-events.html">7. Eventi →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

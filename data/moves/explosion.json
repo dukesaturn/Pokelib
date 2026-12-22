@@ -1,0 +1,16 @@
+{
+  "id": "explosion",
+  "type": "normal",
+  "category": "physical",
+  "power": 250,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "target": "allOthers",
+  "effects": [
+    {
+      "type": "recoilMaxHp",
+      "percent": 100
+    }
+  ]
+}

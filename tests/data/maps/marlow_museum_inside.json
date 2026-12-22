@@ -1,0 +1,24 @@
+{
+  "id": "marlow_museum_inside",
+  "nameKey": "building.name.marlow_museum",
+  "width": 24,
+  "height": 16,
+  "rows": [
+    "WWWWWWWWWWWWWWWWWWWWWWWW",
+    "W______________________W",
+    "W______________________W",
+    "W__WWWW__WWWW__WWWW____W",
+    "W__WWWW__WWWW__WWWW____W",
+    "W__WWWW__WWWW__WWWW____W",
+    "W______________________W",
+    "W______________________W",
+    "W______________________W",
+    "W__WWWW________WWWW____W",
+    "W__WWWW________WWWW____W",
+    "W__WWWW________WWWW____W",
+    "W______________________W",
+    "W______________________W",
+    "W______________________W",
+    "WWWWWWWWWWWWWWWWWWWWWWWW"
+  ]
+}

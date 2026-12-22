@@ -1,0 +1,63 @@
+{
+  "id": "golbat",
+  "dex": 42,
+  "malePercent": 50,
+  "abilities": [
+    "inner_focus"
+  ],
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "heightDm": 16,
+  "weightHg": 550,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseStats": {
+    "hp": 75,
+    "attack": 80,
+    "defense": 70,
+    "spAttack": 65,
+    "spDefense": 75,
+    "speed": 90
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 159,
+  "catchRate": 90,
+  "evYield": {
+    "speed": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leech_life"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 21,
+      "move": "wing_attack"
+    },
+    {
+      "level": 36,
+      "move": "crunch"
+    }
+  ],
+  "machines": [
+    "shadow_ball",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "crobat",
+      "friendship": 220
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "torrent",
+  "effects": [
+    {
+      "type": "lowHpBoost",
+      "moveType": "water",
+      "hpBelowPercent": 34,
+      "multiplier": 1.5
+    }
+  ]
+}

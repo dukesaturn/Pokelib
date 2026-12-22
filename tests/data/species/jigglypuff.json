@@ -1,0 +1,99 @@
+{
+  "id": "jigglypuff",
+  "dex": 39,
+  "malePercent": 25.0,
+  "abilities": [
+    "cute_charm",
+    "competitive"
+  ],
+  "hiddenAbilities": [
+    "friend_guard"
+  ],
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "heightDm": 5,
+  "weightHg": 55,
+  "eggGroups": [
+    "fairy"
+  ],
+  "hatchSteps": 2550,
+  "baseStats": {
+    "hp": 115,
+    "attack": 45,
+    "defense": 20,
+    "spAttack": 45,
+    "spDefense": 25,
+    "speed": 20
+  },
+  "growthRate": "fast",
+  "baseExperience": 95,
+  "catchRate": 170,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 4,
+      "move": "defense_curl"
+    },
+    {
+      "level": 9,
+      "move": "pound"
+    },
+    {
+      "level": 19,
+      "move": "rollout"
+    },
+    {
+      "level": 24,
+      "move": "double_slap"
+    },
+    {
+      "level": 34,
+      "move": "body_slam"
+    },
+    {
+      "level": 39,
+      "move": "mimic"
+    },
+    {
+      "level": 44,
+      "move": "hyper_voice"
+    },
+    {
+      "level": 49,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "flash",
+    "ice_beam",
+    "psychic",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "wigglytuff",
+      "item": "moon_stone"
+    }
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 3,
+      "maxLevel": 6,
+      "weight": 8
+    }
+  ]
+}

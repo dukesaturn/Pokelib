@@ -1,0 +1,11 @@
+{
+  "id": "cut",
+  "type": "normal",
+  "category": "physical",
+  "power": 50,
+  "accuracy": 95,
+  "pp": 30,
+  "priority": 0,
+  "hm": true,
+  "effects": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tail_whip",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "statStage",
+      "stat": "defense",
+      "stages": -1
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "onix",
+  "dex": 95,
+  "malePercent": 50.0,
+  "abilities": [
+    "rock_head",
+    "sturdy"
+  ],
+  "hiddenAbilities": [
+    "weak_armor"
+  ],
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "heightDm": 88,
+  "weightHg": 2100,
+  "eggGroups": [
+    "mineral"
+  ],
+  "hatchSteps": 6375,
+  "baseStats": {
+    "hp": 35,
+    "attack": 45,
+    "defense": 160,
+    "spAttack": 30,
+    "spDefense": 45,
+    "speed": 70
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 77,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 8,
+      "move": "bind"
+    },
+    {
+      "level": 12,
+      "move": "rock_throw"
+    },
+    {
+      "level": 19,
+      "move": "harden"
+    },
+    {
+      "level": 23,
+      "move": "rage"
+    },
+    {
+      "level": 30,
+      "move": "dragon_breath"
+    },
+    {
+      "level": 34,
+      "move": "sandstorm"
+    },
+    {
+      "level": 41,
+      "move": "slam"
+    },
+    {
+      "level": 45,
+      "move": "iron_tail"
+    },
+    {
+      "level": 52,
+      "move": "sand_tomb"
+    },
+    {
+      "level": 56,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "rock_smash",
+    "strength",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 9,
+      "maxLevel": 12,
+      "weight": 8,
+      "timeOfDay": [
+        "evening",
+        "night"
+      ]
+    }
+  ]
+}

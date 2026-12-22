@@ -1,0 +1,11 @@
+{
+  "id": "max_potion",
+  "category": "medicine",
+  "price": 2500,
+  "effects": [
+    {
+      "type": "healHp",
+      "full": true
+    }
+  ]
+}

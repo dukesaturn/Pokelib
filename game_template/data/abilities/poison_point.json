@@ -1,0 +1,10 @@
+{
+  "id": "poison_point",
+  "effects": [
+    {
+      "type": "contactStatus",
+      "status": "poison",
+      "chance": 30
+    }
+  ]
+}

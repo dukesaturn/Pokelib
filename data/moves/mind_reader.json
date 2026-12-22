@@ -1,0 +1,10 @@
+{
+  "id": "mind_reader",
+  "type": "normal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 5,
+  "priority": 0,
+  "effects": []
+}

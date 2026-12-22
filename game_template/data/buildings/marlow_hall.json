@@ -1,0 +1,11 @@
+{
+  "id": "marlow_hall",
+  "nameKey": "building.name.marlow_hall",
+  "kind": "hall",
+  "width": 12,
+  "height": 8,
+  "door": {
+    "x": 6,
+    "y": 7
+  }
+}

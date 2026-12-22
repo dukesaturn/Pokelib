@@ -1,0 +1,16 @@
+{
+  "id": "toxic",
+  "type": "poison",
+  "category": "status",
+  "power": 0,
+  "accuracy": 90,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictStatus",
+      "status": "badPoison",
+      "chance": 100
+    }
+  ]
+}

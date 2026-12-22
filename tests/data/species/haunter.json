@@ -1,0 +1,65 @@
+{
+  "id": "haunter",
+  "dex": 93,
+  "malePercent": 50,
+  "abilities": [
+    "levitate"
+  ],
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "heightDm": 16,
+  "weightHg": 1,
+  "eggGroups": [
+    "amorphous"
+  ],
+  "baseStats": {
+    "hp": 45,
+    "attack": 50,
+    "defense": 45,
+    "spAttack": 115,
+    "spDefense": 55,
+    "speed": 95
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 142,
+  "catchRate": 90,
+  "evYield": {
+    "spAttack": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "will_o_wisp"
+    },
+    {
+      "level": 28,
+      "move": "shadow_ball"
+    },
+    {
+      "level": 35,
+      "move": "sludge_bomb"
+    }
+  ],
+  "machines": [
+    "psychic",
+    "shadow_ball",
+    "thunderbolt",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "gengar",
+      "trade": true
+    }
+  ]
+}

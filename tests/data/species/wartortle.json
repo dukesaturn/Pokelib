@@ -1,0 +1,67 @@
+{
+  "id": "wartortle",
+  "dex": 8,
+  "malePercent": 87.5,
+  "abilities": [
+    "torrent"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 10,
+  "weightHg": 225,
+  "eggGroups": [
+    "monster",
+    "water_1"
+  ],
+  "baseStats": {
+    "hp": 59,
+    "attack": 63,
+    "defense": 80,
+    "spAttack": 65,
+    "spDefense": 80,
+    "speed": 58
+  },
+  "growthRate": "medium_slow",
+  "baseExperience": 142,
+  "catchRate": 45,
+  "evYield": {
+    "defense": 1,
+    "spDefense": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail_whip"
+    },
+    {
+      "level": 7,
+      "move": "water_gun"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "harden"
+    }
+  ],
+  "machines": [
+    "ice_beam",
+    "rock_smash",
+    "strength",
+    "surf",
+    "toxic"
+  ],
+  "evolutions": [
+    {
+      "to": "blastoise",
+      "level": 36
+    }
+  ]
+}

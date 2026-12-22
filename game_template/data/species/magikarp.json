@@ -1,0 +1,87 @@
+{
+  "id": "magikarp",
+  "dex": 129,
+  "malePercent": 50,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "water"
+  ],
+  "heightDm": 9,
+  "weightHg": 100,
+  "eggGroups": [
+    "water_2",
+    "dragon"
+  ],
+  "baseStats": {
+    "hp": 20,
+    "attack": 10,
+    "defense": 55,
+    "spAttack": 15,
+    "spDefense": 20,
+    "speed": 80
+  },
+  "growthRate": "slow",
+  "baseExperience": 40,
+  "catchRate": 255,
+  "evYield": {
+    "speed": 1
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 15,
+      "move": "tackle"
+    }
+  ],
+  "evolutions": [
+    {
+      "to": "gyarados",
+      "level": 20
+    }
+  ],
+  "encounters": [
+    {
+      "map": "route_1",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 10,
+      "weight": 100,
+      "timeOfDay": null
+    },
+    {
+      "map": "dawnbrook",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 8,
+      "weight": 100,
+      "timeOfDay": null
+    },
+    {
+      "map": "route_1",
+      "kind": "fishing_old",
+      "minLevel": 5,
+      "maxLevel": 12,
+      "weight": 100,
+      "timeOfDay": null
+    },
+    {
+      "map": "coral_isle",
+      "kind": "water",
+      "minLevel": 5,
+      "maxLevel": 10,
+      "weight": 30
+    },
+    {
+      "map": "crystal_cave",
+      "kind": "water",
+      "minLevel": 6,
+      "maxLevel": 10,
+      "weight": 30
+    }
+  ]
+}

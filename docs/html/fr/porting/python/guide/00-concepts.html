@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0. Comment raisonne la bibliothèque · Pokélib</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../../../index.html"><span class="ball"></span>Pokélib docs</a><details class="lang"><summary>🇫🇷 Français</summary><ul><li><a href="../../../../en/porting/python/guide/00-concepts.html">🇬🇧 English</a></li><li><a href="../../../../it/porting/python/guide/00-concepts.html">🇮🇹 Italiano</a></li><li><strong>🇫🇷 Français</strong></li><li><a href="../../../../es/porting/python/guide/00-concepts.html">🇪🇸 Español</a></li><li><a href="../../../../pt/porting/python/guide/00-concepts.html">🇵🇹 Português</a></li><li><a href="../../../../de/porting/python/guide/00-concepts.html">🇩🇪 Deutsch</a></li><li><a href="../../../../ja/porting/python/guide/00-concepts.html">🇯🇵 日本語</a></li><li><a href="../../../../zh/porting/python/guide/00-concepts.html">🇨🇳 简体中文</a></li></ul></details></header>
+<div class="layout">
+<nav><ul>
+<li><a href="../../../00-index.html">Documentation de Pokélib</a></li>
+<li><a href="../../../01-architecture.html">Architecture</a></li>
+</ul>
+<details class="l0" open><summary>core</summary>
+<ul>
+<li><a href="../../../core/00-index.html">core</a></li>
+<li><a href="../../../core/01-json.html">JSON</a></li>
+<li><a href="../../../core/02-primitives.html">Primitives génériques</a></li>
+<li><a href="../../../core/03-resources.html">Resource provider</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>guide</summary>
+<ul>
+<li><a href="../../../guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../../guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../../guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../../guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../../guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../../guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../../guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../../guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../../guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../../guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../../guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../../guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../../guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l0" open><summary>porting</summary>
+<details class="l1" open><summary>python</summary>
+<ul>
+<li><a href="../../../porting/python/00-index.html">Documentation de Pokélib pour Python</a></li>
+<li><a href="../../../porting/python/01-python.html">Python</a></li>
+<li><a href="../../../porting/python/03-python-api-services.html">API Python : services</a></li>
+<li><a href="../../../porting/python/04-python-api-model.html">API Python : modèles</a></li>
+<li><a href="../../../porting/python/05-python-api-data.html">API Python : données, valeurs et enums</a></li>
+<li><a href="../../../porting/python/06-python-examples.html">Python : exemples et tests</a></li>
+</ul>
+<details class="l2" open><summary>guide</summary>
+<ul>
+<li><a class="cur" href="../../../porting/python/guide/00-concepts.html">0. Comment raisonne la bibliothèque</a></li>
+<li><a href="../../../porting/python/guide/01-first-steps.html">1. Premiers pas</a></li>
+<li><a href="../../../porting/python/guide/02-events.html">2. Événements : les règles du jeu</a></li>
+<li><a href="../../../porting/python/guide/03-pokemon.html">3. Pokémon</a></li>
+<li><a href="../../../porting/python/guide/04-trainers.html">4. Dresseurs, PC, Pokédex, échanges et œufs</a></li>
+<li><a href="../../../porting/python/guide/05-items.html">5. Objets et sac</a></li>
+<li><a href="../../../porting/python/guide/06-battles.html">6. Combats</a></li>
+<li><a href="../../../porting/python/guide/07-text-and-random.html">7. Texte, langues et hasard</a></li>
+<li><a href="../../../porting/python/guide/08-saving.html">8. Sauvegarder et charger</a></li>
+<li><a href="../../../porting/python/guide/09-your-content.html">9. Tes contenus</a></li>
+<li><a href="../../../porting/python/guide/10-world.html">10. Le monde</a></li>
+<li><a href="../../../porting/python/guide/11-places-and-people.html">11. Personnages, lieux et histoire</a></li>
+<li><a href="../../../porting/python/guide/12-game-loop.html">12. La boucle de jeu</a></li>
+<li><a href="../../../porting/python/guide/13-data-editor.html">13. L&#x27;éditeur de données</a></li>
+</ul>
+</details>
+<details class="l2" open><summary>reference</summary>
+<ul>
+<li><a href="../../../porting/python/reference/00-index.html">0. Référence</a></li>
+<li><a href="../../../porting/python/reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../../porting/python/reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../../porting/python/reference/03-battle.html">3. Combat</a></li>
+<li><a href="../../../porting/python/reference/04-world.html">4. Monde</a></li>
+<li><a href="../../../porting/python/reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../../porting/python/reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../../porting/python/reference/07-events.html">7. Événements</a></li>
+</ul>
+</details>
+</details>
+</details>
+<details class="l0" open><summary>reference</summary>
+<ul>
+<li><a href="../../../reference/00-index.html">0. Référence</a></li>
+<li><a href="../../../reference/01-context-data.html">1. Contexte, données, textes et sauvegardes</a></li>
+<li><a href="../../../reference/02-pokemon-trainers.html">2. Pokémon et dresseurs</a></li>
+<li><a href="../../../reference/03-battle.html">3. Combat</a></li>
+<li><a href="../../../reference/04-world.html">4. Monde</a></li>
+<li><a href="../../../reference/05-story-places.html">5. Histoire et lieux</a></li>
+<li><a href="../../../reference/06-models.html">6. Modèles</a></li>
+<li><a href="../../../reference/07-events.html">7. Événements</a></li>
+</ul>
+</details></nav>
+<main>
+<h1 id="0-comment-raisonne-la-bibliothèque">0. Comment raisonne la bibliothèque</h1>
+<p><a href="../../../../it/porting/python/guide/00-concepts.html">Italiano</a> · <a href="../../../../en/porting/python/guide/00-concepts.html">English</a> · <a href="../00-index.html">Index</a> · <a href="01-first-steps.html">Premiers pas</a></p>
+<p>Ce chapitre ne t'apprend pas une fonction : il t'explique <strong>comment la bibliothèque est faite</strong>, quelles sont ses pièces et comment elles se parlent. Si tu le lis une fois, tous les autres chapitres deviennent évidents. Si tu sautes tout et que tu te demandes ensuite « mais cette donnée, elle vit où ? » ou « mais qui exécute cette règle ? », la réponse est ici.</p>
+<p>Il est volontairement long. Chaque section peut se lire seule.</p>
+<h2 id="la-carte-en-une-page">La carte en une page</h2>
+<p>Pokélib est faite de <strong>cinq familles de choses</strong>. Tout le reste est un cas particulier de l'une d'elles.</p>
+<table>
+<thead>
+<tr>
+<th>Famille</th>
+<th>Exemples</th>
+<th>À quoi elle sert</th>
+<th>Qui la crée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Contexte</strong></td>
+<td><code>GameContext</code></td>
+<td>l'unique point d'entrée : c'est de lui que tu obtiens tout le reste</td>
+<td>toi, avec <code>create_game_context()</code></td>
+</tr>
+<tr>
+<td><strong>Données</strong></td>
+<td><code>DataRepository</code>, les fichiers JSON</td>
+<td>décrivent le <em>monde possible</em> : quelles espèces, capacités, cartes existent</td>
+<td>la bibliothèque, en lisant <code>data/</code></td>
+</tr>
+<tr>
+<td><strong>Modèles</strong></td>
+<td><code>Pokemon</code>, <code>Player</code>, <code>Bag</code>, <code>PcStorage</code>, <code>Pokedex</code>, <code>GameState</code></td>
+<td>décrivent le <em>monde réel de la partie</em> : ce Pokémon, ce sac</td>
+<td>les services (parfois toi)</td>
+</tr>
+<tr>
+<td><strong>Services</strong></td>
+<td><code>ShopService</code>, <code>CenterService</code>, <code>BattleEngine</code>...</td>
+<td><strong>savent faire les choses</strong> : vérifient si c'est possible et ont les actions pures</td>
+<td>le contexte</td>
+</tr>
+<tr>
+<td><strong>Événements</strong></td>
+<td><code>GameEvent</code> et les 46 classes standard</td>
+<td><strong>décident de ce qui se passe</strong> quand quelque chose arrive, en appelant les services</td>
+<td>la bibliothèque (et toi, si tu les remplaces)</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart TD
+    tu[&quot;Ton jeu&quot;] --&gt;|&quot;appelle&quot;| ctx[&quot;GameContext&quot;]
+    ctx --&gt; srv[&quot;Services&lt;br/&gt;(vérifications + actions)&quot;]
+    srv --&gt;|&quot;lit&quot;| dati[&quot;Données JSON&lt;br/&gt;(lecture seule)&quot;]
+    srv --&gt;|&quot;modifie&quot;| mod[&quot;Modèles&lt;br/&gt;(Player, Pokemon, GameState...)&quot;]
+    srv --&gt;|&quot;déclenche&quot;| ev[&quot;Événements&lt;br/&gt;(la règle)&quot;]
+    ev --&gt;|&quot;appelle les actions des&quot;| srv
+    ev -.-&gt;|&quot;prévient&quot;| oss[&quot;Observateurs&lt;br/&gt;(ton jeu)&quot;]
+</pre>
+<p>La phrase à retenir est celle-ci :</p>
+<blockquote>
+<p><strong>Les services exposent la logique. Les événements l'exécutent, quand le moment arrive.</strong></p>
+</blockquote>
+<p>Le reste du chapitre la développe.</p>
+<h2 id="1-données-et-partie-sont-deux-mondes-différents">1. Données et partie sont deux mondes différents</h2>
+<p>C'est la distinction la plus importante et la plus oubliée.</p>
+<ul>
+<li>Les <strong>données</strong> sont tout ce qui est écrit dans les fichiers JSON : « l'espèce Salamèche existe, elle a ces statistiques de base, elle apprend Flammèche au niveau 7 ». Elles sont les mêmes pour tous les joueurs, ne changent pas pendant qu'on joue, se lisent avec <code>game.data</code> et <strong>ne se sauvegardent pas</strong> (elles sont déjà dans les fichiers du jeu).</li>
+<li>La <strong>partie</strong> est tout ce qui appartient à <em>ce</em> joueur : « il a un Salamèche de niveau 12 qui s'appelle Flamme, il a 3 potions, il a battu Flint ». Elle change à chaque pas, se crée avec <code>new_game</code>, et <strong>se sauvegarde</strong>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="c1"># donnée : toujours la même</span>
+<span class="n">espece</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">species</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">)</span>
+<span class="c1"># partie : c'est TON Salamèche</span>
+<span class="n">flamme</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">pokemon_factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">"charmander"</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+</code></pre></div>
+
+<p>Conséquences pratiques :</p>
+<ul>
+<li>Ajouter une espèce = écrire un JSON. Pas besoin de recompiler ni de toucher à la sauvegarde.</li>
+<li>Une sauvegarde ne contient pas les statistiques de Salamèche : elle contient seulement « un Salamèche de niveau 12 avec ces IV ». C'est pourquoi, si tu <strong>retires</strong> une espèce des données après avoir publié le jeu, les anciennes sauvegardes qui la contiennent sont refusées (voir <a href="08-saving.html">Sauvegarder et charger</a>).</li>
+<li>Tous les modèles de partie conservent une référence aux données. C'est pourquoi le contexte doit <strong>vivre plus longtemps</strong> que chaque <code>Pokemon</code>, <code>Player</code> ou <code>GameState</code> qu'il a produit. En pratique : crée le contexte au début du programme et détruis-le à la fin.</li>
+</ul>
+<h2 id="2-gamecontext--la-porte-dentrée">2. <code>GameContext</code> : la porte d'entrée</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">()</span>
+</code></pre></div>
+
+<p><code>create_game_context()</code> fait trois choses, toutes d'un coup :</p>
+<ol>
+<li>il trouve les données (celles incorporées dans la bibliothèque, ou un dossier d'override à toi : voir <a href="09-your-content.html">Tes contenus</a>) ;</li>
+<li>il les <strong>lit et les valide toutes</strong> : si un fichier est faux (une capacité qui n'existe pas, un niveau négatif), la création échoue tout de suite avec une <code>DataError</code> qui dit le fichier et le champ. Un jeu en cours d'exécution ne rencontre jamais de données à moitié valides ;</li>
+<li>il construit tous les services et enregistre les 46 événements standard.</li>
+</ol>
+<p>Tu peux passer des options :</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span> <span class="o">=</span> <span class="n">pokelib</span><span class="o">.</span><span class="n">create_game_context</span><span class="p">(</span>
+    <span class="n">language</span><span class="o">=</span><span class="s2">"fr"</span><span class="p">,</span>
+    <span class="n">random_seed</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span>
+    <span class="n">data_override_directory</span><span class="o">=</span><span class="s2">"mon_jeu/data"</span><span class="p">,</span>
+<span class="p">)</span>
+</code></pre></div>
+
+<p><code>GameContext</code> n'est qu'une <strong>liste d'accesseurs</strong> : <code>data</code>, <code>localization</code>, <code>random</code>, <code>pokemon_factory</code>, <code>item_service</code>, <code>trainer_factory</code>, <code>battle_engine</code>, <code>battle_sessions</code>, <code>clock</code>, <code>world</code>, <code>exploration</code>, <code>events</code>, <code>shops</code>, <code>center</code>, <code>quests</code>, <code>save_service</code>, <code>pokedex</code>, <code>obedience</code>, <code>friendship</code>, <code>evolutions</code>, <code>gifts</code> et ainsi de suite. Il ne contient pas de règles : les règles sont dans les services et dans les événements.</p>
+<p>Pourquoi ne peux-tu pas construire les services toi-même ? Parce que c'est la bibliothèque qui les crée et qui les garde cohérents entre eux, et qu'elle peut changer leur fonctionnement interne sans que ton code s'en aperçoive. C'est pour cela que <strong>tu ne peux pas remplacer un service à l'intérieur de la bibliothèque</strong> : <code>create_game_context</code> les crée lui-même. Ce que tu peux remplacer, ce sont les <strong>événements</strong>, qui sont le bon endroit pour changer les règles (voir <a href="02-events.html">Événements</a>).</p>
+<h2 id="3-les-services--deux-niveaux">3. Les services : deux niveaux</h2>
+<p>Chaque service (<code>ShopService</code>, <code>CenterService</code>, <code>FriendshipService</code>...) est un objet avec des méthodes sur <strong>deux niveaux</strong> :</p>
+<table>
+<thead>
+<tr>
+<th>Niveau</th>
+<th>Ce qu'il fait</th>
+<th>Exemple</th>
+<th>Un événement part ?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vérifications</strong></td>
+<td>répond « est-ce possible ? » sans rien changer</td>
+<td><code>shops.can_buy(...)</code>, <code>center.can_heal(...)</code>, <code>center.can_use_pc(...)</code></td>
+<td>non</td>
+</tr>
+<tr>
+<td><strong>Actions pures</strong></td>
+<td>change les modèles, sans vérifier ni prévenir</td>
+<td><code>shops.settle_purchase(...)</code>, <code>center.restore(...)</code>, <code>center.fetch(...)</code></td>
+<td>non</td>
+</tr>
+<tr>
+<td><strong>Point d'entrée</strong></td>
+<td>vérifie, puis <strong>déclenche l'événement</strong></td>
+<td><code>shops.buy(...)</code>, <code>center.heal(...)</code>, <code>center.withdraw(...)</code></td>
+<td><strong>oui</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Le point d'entrée est ce que ton jeu appelle d'ordinaire. Il fait toujours la même chose en trois temps :</p>
+<pre class="mermaid">flowchart LR
+    a[&quot;buy(player, &#x27;potion&#x27;, 3)&quot;] --&gt; b{&quot;can_buy ?&quot;}
+    b -- non --&gt; c[&quot;renvoie un résultat qui dit pourquoi non&lt;br/&gt;il ne se passe rien&quot;]
+    b -- oui --&gt; d[&quot;déclenche l&#x27;événement&lt;br/&gt;shop_bought&quot;]
+    d --&gt; e[&quot;l&#x27;événement appelle&lt;br/&gt;shops.settle_purchase&quot;]
+    e --&gt; f[&quot;argent et sac changent&quot;]
+</pre>
+<p>Pourquoi toute cette structure plutôt qu'une seule fonction qui fait tout ? Pour trois raisons :</p>
+<ol>
+<li><strong>Changer une règle sans réécrire les vérifications.</strong> Tu veux qu'acheter donne une remise de 10 % ? Remplace l'événement <code>shop_bought</code> : les vérifications (« as-tu assez d'argent ? ») restent celles de la bibliothèque.</li>
+<li><strong>Réutiliser les actions.</strong> Ton événement peut appeler <code>settle_purchase</code> pour faire le travail standard puis ajouter autre chose (un son, une statistique).</li>
+<li><strong>Observer.</strong> Comme tout ce qui est important passe par un événement, ton jeu peut tout remarquer avec un seul point d'écoute (section 6).</li>
+</ol>
+<p>Si en revanche tu appelles directement les actions pures, ou les méthodes des modèles (<code>player.deposit_to_pc(...)</code>, <code>pokemon.evolve_to(...)</code>), <strong>l'événement ne part pas</strong>. C'est utile quand tu veux faire quelque chose « en cachette », et c'est la cause la plus courante de « pourquoi mon événement ne part pas ? » : la liste est <a href="02-events.html#pourquoi-mon-événement-ne-part-pas-">ici</a>.</p>
+<h3 id="les-familles-de-services">Les familles de services</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Accesseur</th>
+<th>S'occupe de</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>données</td>
+<td><code>data</code></td>
+<td>lire espèces, capacités, objets, cartes, dresseurs</td>
+</tr>
+<tr>
+<td>textes</td>
+<td><code>localization</code></td>
+<td>traduire les clés dans la langue choisie</td>
+</tr>
+<tr>
+<td>hasard</td>
+<td><code>random</code></td>
+<td>l'unique source de nombres aléatoires (reproductible avec un seed)</td>
+</tr>
+<tr>
+<td>fabriques</td>
+<td><code>pokemon_factory</code>, <code>trainer_factory</code></td>
+<td>créer Pokémon, joueurs, adversaires</td>
+</tr>
+<tr>
+<td>objets</td>
+<td><code>item_service</code></td>
+<td>utiliser des objets sur les Pokémon</td>
+</tr>
+<tr>
+<td>combat</td>
+<td><code>battle_engine</code>, <code>battle_sessions</code>, <code>battle_ais</code>, <code>status_effects</code></td>
+<td>faire combattre, par blocs ou à images ; ce que font les statuts</td>
+</tr>
+<tr>
+<td>monde</td>
+<td><code>world</code>, <code>exploration</code>, <code>encounters</code>, <code>interactions</code></td>
+<td>se déplacer, portes, rencontres, parler, ramasser</td>
+</tr>
+<tr>
+<td>temps</td>
+<td><code>clock</code>, <code>time_of_day</code></td>
+<td>heure du monde et plages horaires</td>
+</tr>
+<tr>
+<td>lieux et personnages</td>
+<td><code>shops</code>, <code>center</code>, <code>quests</code>, <code>trainer_encounters</code></td>
+<td>boutiques, Centres et PC, quêtes, défis</td>
+</tr>
+<tr>
+<td>créatures</td>
+<td><code>evolutions</code>, <code>friendship</code>, <code>breeding</code>, <code>pokemon_trade</code>, <code>gifts</code>, <code>pokedex</code>, <code>obedience</code></td>
+<td>évolutions, amitié, œufs, échanges, cadeaux, Pokédex, obéissance</td>
+</tr>
+<tr>
+<td>histoire</td>
+<td><code>story</code>, <code>events</code>, <code>descriptive_events</code></td>
+<td>drapeaux, événements, scènes</td>
+</tr>
+<tr>
+<td>défaite et sauvegarde</td>
+<td><code>defeat</code>, <code>save_service</code>, <code>save_slots(...)</code></td>
+<td>ce qui se passe si tu perds, écriture sur fichier</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-les-modèles--les-objets-de-la-partie">4. Les modèles : les objets de la partie</h2>
+<p>Les modèles sont des <strong>objets avec des données et un peu de comportement</strong> ; ils n'ont pas de règles de jeu complexes. <code>Pokemon</code> sait calculer ses statistiques et apprendre une capacité, mais il ne sait pas <em>quand</em> évoluer : cela, c'est <code>evolutions</code> qui le décide.</p>
+<pre class="mermaid">flowchart TD
+    gs[&quot;GameState&lt;br/&gt;la partie entière&quot;] --&gt; pl[&quot;Player&lt;br/&gt;le joueur&quot;]
+    gs --&gt; tempo[&quot;temps de jeu&lt;br/&gt;heure du monde&quot;]
+    gs --&gt; imp[&quot;tes réglages&quot;]
+    pl --&gt; party[&quot;équipe : Pokemon (max 6)&quot;]
+    pl --&gt; bag[&quot;Bag : sac&quot;]
+    pl --&gt; pc[&quot;PcStorage : les boîtes&quot;]
+    pl --&gt; pci[&quot;pc_items : objets dans le PC&quot;]
+    pl --&gt; dex[&quot;Pokedex&quot;]
+    pl --&gt; dc[&quot;DayCare : pension&quot;]
+    pl --&gt; misc[&quot;argent, badges, drapeaux,&lt;br/&gt;position, obéissance...&quot;]
+</pre>
+<h3 id="player-et-trainer"><code>Player</code> et <code>Trainer</code></h3>
+<p><code>Trainer</code> est la base : un id, de l'argent, un sac, une équipe. <code>Player</code> ajoute ce qui ne sert qu'au protagoniste : nom, PC, Pokédex, pension, badges, drapeaux d'histoire, position sur la carte, cartes visitées, dernier Centre Pokémon, repousses, tuiles modifiées (les buissons coupés), niveau d'obéissance et objets dans le PC. Les adversaires (<code>Npc</code>) sont un <code>Trainer</code> plus les données de leur JSON.</p>
+<p>Le joueur a aussi un <strong>id</strong> (<code>player.id</code>), qui est la chaîne passée à <code>new_game</code>. Il sert à reconnaître qui est le dresseur d'origine d'un Pokémon (<code>pokemon.original_trainer_id</code>), ce qui compte pour les échanges et l'obéissance.</p>
+<h3 id="le-sac-le-pc-et-les-objets-dans-le-pc">Le sac, le PC et les objets dans le PC</h3>
+<p>Il y a <strong>deux</strong> endroits où se trouvent les objets :</p>
+<table>
+<thead>
+<tr>
+<th>Où</th>
+<th>Ce que c'est</th>
+<th>Limite</th>
+<th>Comment y arriver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player.bag</code></td>
+<td>le sac que tu utilises tous les jours</td>
+<td>un maximum par pile (<code>max_stack</code>), selon les données</td>
+<td><code>bag.add</code>, <code>bag.can_add</code></td>
+</tr>
+<tr>
+<td><code>player.pc_items</code></td>
+<td>le dépôt d'objets du PC</td>
+<td>même limite par pile</td>
+<td><code>center.receive_item</code> quand le sac est plein</td>
+</tr>
+</tbody>
+</table>
+<p>Quand tu ramasses un objet par terre, l'événement <code>item_found</code> appelle <code>center.receive_item</code>, qui te dit où il est allé (<code>pokelib.ItemDestination.BAG</code>, <code>Pc</code> ou <code>None</code>) : d'abord dans le sac, et seulement s'il n'y rentre pas dans le PC. S'il ne rentre nulle part, l'objet <strong>reste sur la carte</strong>.</p>
+<p>Les <strong>Pokémon</strong>, eux, vont dans l'équipe (maximum <code>max_party_size</code>) puis dans les boîtes du PC. <code>center.box_contents(player, box)</code> te donne une vue prête à dessiner ; <code>center.current_box</code>, <code>select_box</code> et <code>open_storage</code> gèrent quelle boîte est ouverte. Ouvrir le PC (<code>pc_opened</code>) choisit la boîte qui a de la place.</p>
+<h3 id="gamestate--la-partie-entière"><code>GameState</code> : la partie entière</h3>
+<p><code>GameState</code> est <strong>la chose qui se sauvegarde et se charge</strong>. C'est un conteneur qui rassemble tout ce qui définit « cette partie, maintenant » :</p>
+<table>
+<thead>
+<tr>
+<th>Contient</th>
+<th>Comment l'utiliser</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>le <strong>joueur</strong></td>
+<td><code>state.player</code></td>
+<td>équipe, sac, PC, argent, badges, drapeaux, position, Pokédex...</td>
+</tr>
+<tr>
+<td>le <strong>temps de jeu</strong></td>
+<td><code>state.play_time_seconds</code></td>
+<td>secondes réelles ; c'est <code>clock.advance</code> qui l'augmente</td>
+</tr>
+<tr>
+<td>l'<strong>heure du monde</strong></td>
+<td><code>state.game_seconds</code></td>
+<td>secondes de jeu depuis le début ; on en tire jour, heure, minute et plage horaire</td>
+</tr>
+<tr>
+<td><strong>tes réglages</strong></td>
+<td><code>state.set_setting</code>, <code>state.setting</code>, <code>state.clear_setting</code></td>
+<td>un petit dictionnaire texte → texte, sauvegardé avec le reste</td>
+</tr>
+</tbody>
+</table>
+<p>Pourquoi existe-t-il, s'il y a déjà <code>Player</code> ? Parce que le joueur <strong>ne suffit pas</strong> à décrire une partie : le temps de jeu et l'heure du monde n'appartiennent pas au personnage mais au monde, et les réglages (vitesse du texte, difficulté, langue) n'appartiennent ni à l'un ni à l'autre. Tout garder dans un seul objet signifie que <strong>sauvegarder tient en une ligne</strong> et que tu ne peux pas oublier un morceau.</p>
+<p>Comment le créer :</p>
+<div class="codehilite"><pre><span></span><code><span class="n">state</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">new_game</span><span class="p">(</span><span class="s2">"player"</span><span class="p">,</span> <span class="s2">"Rouge"</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>new_game</code> crée un <code>Player</code>, exécute l'événement <code>new_game</code> (qui lui donne équipe, sac, argent et position de départ depuis <code>config/newgame.json</code>) et l'enveloppe dans un <code>GameState</code>. Ne le construis pas à la main, sauf si tu écris un test.</p>
+<p>Qui l'utilise, et qui non :</p>
+<table>
+<thead>
+<tr>
+<th>Si tu appelles...</th>
+<th>Il te faut...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exploration.step</code>, <code>confirm</code></td>
+<td><code>GameState&amp;</code> (parce que parfois ça avance l'horloge et que les pas comptent)</td>
+</tr>
+<tr>
+<td><code>clock.advance</code>, <code>skip_minutes</code>, <code>set_time</code>, <code>day</code>, <code>hour</code>, <code>period</code></td>
+<td><code>GameState&amp;</code></td>
+</tr>
+<tr>
+<td><code>save_service.save_game</code>, <code>load_state</code>, <code>serialize</code>, <code>deserialize_state</code></td>
+<td><code>GameState</code></td>
+</tr>
+<tr>
+<td><code>shops</code>, <code>center</code>, <code>quests</code>, <code>battle_engine</code>, <code>evolutions</code>...</td>
+<td>seulement <code>Player&amp;</code> : tu l'obtiens avec <code>state.player</code></td>
+</tr>
+</tbody>
+</table>
+<p>La règle pratique : <strong>si une fonction a besoin du temps du monde ou de sauvegarder, elle veut <code>GameState</code> ; sinon elle veut <code>Player</code>.</strong></p>
+<p>L'horloge fonctionne ainsi : tu appelles <code>clock.advance(state, secondesReelles)</code> à chaque image ou à chaque pas. Cela augmente le temps de jeu et fait défiler l'heure du monde (aussi vite que le dit <code>gameSecondsPerSecond</code> dans <code>world.json</code>). Quand la plage horaire change (aube, jour, soir, nuit), l'événement <code>time_of_day_changed</code> part.</p>
+<div class="codehilite"><pre><span></span><code><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># une seconde s'est écoulée</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">hour</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">minute</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">game</span><span class="o">.</span><span class="n">clock</span><span class="o">.</span><span class="n">period</span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>  <span class="c1"># "dawn", "day", "evening", "night"</span>
+<span class="n">state</span><span class="o">.</span><span class="n">set_setting</span><span class="p">(</span><span class="s2">"vitesse_texte"</span><span class="p">,</span> <span class="s2">"haute"</span><span class="p">)</span>  <span class="c1"># donnée à toi, se sauvegarde toute seule</span>
+</code></pre></div>
+
+<p>Les réglages sont <strong>uniquement du texte</strong> : si tu as besoin d'un nombre, convertis-le toi-même. La clé ne peut pas être vide.</p>
+<h3 id="un-modèle-nexécute-pas-dévénements">Un modèle n'exécute pas d'événements</h3>
+<p>Répétons-le parce que c'est source de confusion : les méthodes des modèles (<code>add_money</code>, <code>receive_pokemon</code>, <code>evolve_to</code>, <code>set_flag</code>...) font <strong>seulement</strong> ce que dit leur nom. Aucun événement, aucune vérification de règles. Pour avoir aussi les règles, passe par les services. Exemple :</p>
+<table>
+<thead>
+<tr>
+<th>Si tu fais directement</th>
+<th>Il se passe</th>
+<th>Si tu passes par le service</th>
+<th>Il se passe en plus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>player.receive_pokemon(p)</code></td>
+<td>le Pokémon est dans l'équipe</td>
+<td><code>gifts.give(player, pokemon)</code></td>
+<td>événement <code>pokemon_received</code>, Pokédex</td>
+</tr>
+<tr>
+<td><code>pokemon.evolve_to("charmeleon")</code></td>
+<td>change d'espèce</td>
+<td><code>evolutions.evolve(player, i)</code></td>
+<td>événement <code>evolution</code>, Pokédex</td>
+</tr>
+<tr>
+<td><code>player.set_flag("x")</code></td>
+<td>le drapeau est là</td>
+<td><code>story.set(player, "x")</code></td>
+<td>événement <code>story_flag_set</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-les-événements--où-vivent-les-règles">5. Les événements : où vivent les règles</h2>
+<p>Un <strong>événement</strong> est une classe avec un id et une méthode <code>run</code>. Par exemple la défaite, la victoire, acheter, se soigner, entrer dans une carte.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">GameEvent</span><span class="p">(</span><span class="n">ABC</span><span class="p">):</span>
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">id</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="o">...</span>
+
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+        <span class="o">...</span>
+</code></pre></div>
+
+<p><code>EventContext</code> te donne tout ce qu'il faut : <code>game</code> (le contexte, pour appeler les services), <code>player</code>, et trois informations sur <em>ce qui</em> s'est passé :</p>
+<table>
+<thead>
+<tr>
+<th>Champ</th>
+<th>Ce qu'il contient</th>
+<th>Exemple</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>subject</code></td>
+<td>le protagoniste de l'événement, sous forme de texte</td>
+<td>l'id de l'objet acheté, de la carte, de l'espèce</td>
+</tr>
+<tr>
+<td><code>index</code></td>
+<td>une position, d'ordinaire dans l'équipe (<code>None</code> si inutile)</td>
+<td>quel Pokémon a gagné un niveau</td>
+</tr>
+<tr>
+<td><code>amount</code></td>
+<td>un nombre</td>
+<td>combien d'objets, le niveau d'obéissance, la case du PC</td>
+</tr>
+</tbody>
+</table>
+<p>La bibliothèque enregistre <strong>46 événements standard</strong>, tous enregistrés à la création du contexte (tu peux en construire un avec <code>pokelib.StandardEvent(id)</code>). Ils sont divisés en deux groupes :</p>
+<ul>
+<li><strong>avec une règle standard</strong> (31) : ils font ce que ferait un jeu Pokémon. <code>shop_bought</code> paie et livre ; <code>defeat</code> retire de l'argent, soigne et te ramène au Centre ; <code>item_found</code> met l'objet dans le sac ou, s'il est plein, dans le PC ; <code>badge_earned</code> augmente le niveau d'obéissance ; <code>pc_opened</code> ouvre la boîte qui a de la place.</li>
+<li><strong>vides</strong> (15) : ils existent pour être remplis par toi. <code>talk</code>, <code>shiny_found</code>, <code>map_exit</code>, <code>game_saved</code>... il n'y a pas de « règle standard » Pokémon pour ceux-là, donc de série ils <strong>ne font rien</strong>, mais ils sont enregistrés et observables.</li>
+</ul>
+<p>Un événement standard <strong>ne touche pas directement aux modèles : il appelle les actions du service</strong>. Par exemple <code>ShopBoughtEvent</code> tient en une ligne : <code>shops.settle_purchase(...)</code>. C'est ce qui permet d'écrire un événement à toi qui <em>ajoute</em> quelque chose en gardant la règle de base, ou qui <em>remplace</em> tout.</p>
+<p>Vois le chapitre <a href="02-events.html">2. Événements</a> pour des exemples complets de remplacement.</p>
+<h3 id="les-statuts-sont-des-services-pas-des-événements">Les statuts sont des services, pas des événements</h3>
+<p>Poison, brûlure, sommeil et les autres ont un comportement qui <strong>doit répondre à des questions</strong> pendant le tour : « peut-il bouger ? », « quelle vitesse a-t-il ? », « combien de PV perd-il en fin de tour ? ». Un événement ne renvoie rien, donc ici la règle se trouve dans une classe <code>StatusEffect</code> enregistrée par id, qu'on obtient avec <code>game.status_effects</code>. Les six standard (<code>BurnStatusEffect</code>, <code>FreezeStatusEffect</code>, <code>ParalysisStatusEffect</code>, <code>PoisonStatusEffect</code>, <code>BadPoisonStatusEffect</code>, <code>SleepStatusEffect</code>) sont dans <code>include/pokelib/status/</code> et tu peux les remplacer avec <code>replace</code>, ou en ajouter de nouvelles. Les chiffres (fractions de dégâts, probabilités, durées) restent dans le JSON. Les événements <code>status_applied</code> et <code>status_cured</code> ne servent qu'à <strong>observer</strong>. Le chapitre <a href="06-battles.html#les-statuts">Combats</a> explique comment écrire le tien.</p>
+<h2 id="6-observer--comment-ton-jeu-remarque-tout">6. Observer : comment ton jeu remarque tout</h2>
+<p>Ton jeu a besoin de réagir : changer de musique si tu entres dans une grotte, afficher un message quand tu obtiens un badge, lancer un son quand un Pokémon gagne un niveau. Tu n'as pas à remplacer les événements pour cela : <strong>tu t'abonnes</strong>.</p>
+<div class="codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">on_notice</span><span class="p">(</span><span class="n">notification</span><span class="p">,</span> <span class="n">player</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">notification</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"map_enter"</span><span class="p">:</span>
+        <span class="n">changer_musique</span><span class="p">(</span><span class="n">notification</span><span class="o">.</span><span class="n">subject</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">notification</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"badge_earned"</span><span class="p">:</span>
+        <span class="n">afficher_badge</span><span class="p">(</span><span class="n">notification</span><span class="o">.</span><span class="n">subject</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">notification</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="s2">"level_up"</span><span class="p">:</span>
+        <span class="n">son</span><span class="p">(</span><span class="s2">"level"</span><span class="p">)</span>
+
+
+<span class="n">abonnement</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">add_observer</span><span class="p">(</span><span class="n">on_notice</span><span class="p">)</span>
+
+<span class="n">game</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">remove_observer</span><span class="p">(</span><span class="n">abonnement</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>EventNotice</code> a <code>id</code>, <code>subject</code>, <code>index</code> et <code>amount</code> : les mêmes données que l'événement. Ta fonction est appelée <strong>après</strong> que l'événement a exécuté sa logique, donc les modèles sont déjà à jour.</p>
+<p>Trois choses à savoir :</p>
+<ol>
+<li>Cela vaut pour <strong>tous</strong> les événements, même les 15 vides. C'est pour cela qu'ils existent : ils ne font rien, mais ils te préviennent.</li>
+<li>Un observateur <strong>ne change pas</strong> l'issue : il regarde seulement. Si tu veux changer ce qui se passe, remplace l'événement.</li>
+<li>La fonction tourne <strong>sur le thread qui a lancé l'événement</strong>. Si tu utilises <code>battle_sessions</code>, le combat tourne sur un thread à lui et les événements du combat (<code>level_up</code>, <code>pokemon_fainted</code>, <code>victory</code>...) arrivent de là. Dans un jeu à images, donc, <strong>ne dessine pas dans l'observateur</strong> : mets le message dans une file et vide-la dans la boucle principale.</li>
+</ol>
+<h2 id="7-comment-un-pas-devient-un-jeu">7. Comment un pas devient un jeu</h2>
+<p>Assemblons les pièces avec un exemple concret : le joueur appuie sur la flèche haut et arrive sur une tuile de hautes herbes.</p>
+<pre class="mermaid">sequenceDiagram
+    participant G as Ton jeu
+    participant E as exploration
+    participant W as world
+    participant V as events
+    participant B as breeding
+    G-&gt;&gt;E: step(state, Up)
+    E-&gt;&gt;W: move(player, Up)
+    W--&gt;&gt;E: le joueur s&#x27;est déplacé
+    E-&gt;&gt;V: run &quot;step_taken&quot;
+    V-&gt;&gt;B: pension et œufs avancent
+    E-&gt;&gt;E: vérifie les dresseurs qui te voient
+    E-&gt;&gt;E: tire les rencontres sauvages
+    E--&gt;&gt;G: StepResult { wild: [...] }
+    G-&gt;&gt;G: lance le combat
+</pre>
+<p>Qui fait quoi :</p>
+<ul>
+<li><strong><code>exploration.step</code></strong> est un <em>coordinateur</em> : il n'a pas de règles à lui, il met en file mouvement, événements, dresseurs et rencontres.</li>
+<li><strong><code>world.move</code></strong> est un service : il sait si la tuile est praticable (et dit <code>NeedsMove</code> s'il faut Surf), mais ne prévient personne.</li>
+<li><strong><code>step_taken</code></strong> est un événement : il contient la règle « chaque pas fait avancer pension et œufs » et l'exécute en appelant <code>breeding</code>.</li>
+<li><strong>Ton jeu</strong> décide quoi faire du résultat : dessiner, lancer le combat, afficher un message.</li>
+</ul>
+<p>Le même schéma vaut pour tout ce qui se passe. Quand tu cherches où se trouve une règle, demande-toi : <em>est-ce une vérification (service), une action (service) ou une décision sur quand la faire (événement) ?</em></p>
+<h2 id="8-les-combats--par-blocs-ou-à-images">8. Les combats : par blocs ou à images</h2>
+<p>Un combat peut être piloté de deux façons :</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Comment</th>
+<th>Quand</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>par blocs</strong></td>
+<td><code>battle_engine.run(combat, controller)</code> : revient quand le combat est fini</td>
+<td>jeux en texte, tests, outils en ligne de commande</td>
+</tr>
+<tr>
+<td><strong>à images</strong></td>
+<td><code>battle_sessions.trainer(...)</code> ou <code>.wild(...)</code> : le combat tourne sur un thread interne et tu l'écoutes</td>
+<td>jeux avec graphismes qui ne peuvent pas se bloquer</td>
+</tr>
+</tbody>
+</table>
+<p>Dans les deux cas, le choix des capacités est fait par un <code>BattleController</code> : ce peut être une IA (<code>create_ai_controller</code>), une classe à toi qui lit les menus, un faux controller dans les tests. À la fin du combat, le résultat (<code>BattleOutcome</code>) passe par <code>defeat.resolve</code> si tu as perdu, et les événements <code>victory</code>, <code>wild_victory</code>, <code>caught</code>, <code>fled</code> attribuent récompenses, évolutions et badges. Détails dans le chapitre <a href="06-battles.html">6. Combats</a>.</p>
+<h2 id="9-les-données-sous-le-capot">9. Les données sous le capot</h2>
+<p>Par souci d'exhaustivité, voici ce qui arrive aux fichiers JSON :</p>
+<ol>
+<li>quand on compile la bibliothèque, CMake lit tous les <code>data/**/*.json</code> et les <strong>incorpore dans le module natif</strong> : pas besoin de distribuer des dossiers ;</li>
+<li><code>data/</code> est la <strong>base</strong> : espèces, capacités, talents, objets, types, règles et textes. Il ne contient pas de contenus de jeu (cartes, boutiques, quêtes, dresseurs, starters) à part une carte vide <code>start</code> que le chargement exige ; ceux-là, tu les ajoutes toi dans le dossier d'override. Un monde complet à prendre pour exemple se trouve dans <code>tests/data/</code> ;</li>
+<li>à l'exécution, si tu as indiqué un dossier d'override, la bibliothèque regarde d'abord là, puis parmi les données incorporées. Tu peux donc <strong>remplacer un seul fichier</strong> (une espèce, une carte) et hériter de tout le reste ;</li>
+<li><code>DataRepository</code> lit, <strong>valide</strong> et transforme les JSON en objets typés.</li>
+</ol>
+<p>La validation est sévère exprès. Chaque référence doit exister (une espèce qui cite une capacité, une carte qui cite un dresseur, une boutique qui vend un objet), chaque nombre doit rester dans les limites. Une erreur te dit toujours <strong>le fichier et le champ</strong>. Un exemple tiré du guide des contenus : une espèce ne peut avoir <code>"machines": ["thunderbolt"]</code> que s'il existe une CT ou CS qui enseigne <code>thunderbolt</code>.</p>
+<p>Les textes ne sont pas dans les JSON de contenus : chaque nom ou dialogue est une <strong>clé</strong> (<code>species.name.charmander</code>) qui se traduit avec <code>localization</code> selon la langue. Ainsi, une nouvelle langue est un fichier de plus, pas une modification du code.</p>
+<h2 id="10-erreurs-et-règles-dor">10. Erreurs et règles d'or</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Ce qui se passe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>un fichier de données est faux</td>
+<td><code>DataError</code> à la création du contexte, avec fichier et champ</td>
+</tr>
+<tr>
+<td>une sauvegarde est fausse ou trafiquée</td>
+<td><code>SaveError</code>, et <strong>rien n'est chargé à moitié</strong></td>
+</tr>
+<tr>
+<td>tu passes un argument impossible à un modèle (<code>level</code> -1, indice hors équipe)</td>
+<td><code>ValueError</code> ou <code>IndexError</code></td>
+</tr>
+<tr>
+<td>un service ne peut pas faire l'action (argent insuffisant, équipe pleine)</td>
+<td>la méthode renvoie un résultat (<code>TradeResult</code>, <code>false</code>...) qui dit pourquoi, <strong>sans exception</strong> : c'est une situation normale de jeu</td>
+</tr>
+</tbody>
+</table>
+<p>Les règles d'or :</p>
+<ol>
+<li><strong>Passe par les services</strong>, pas par les modèles, quand tu veux que les règles s'appliquent.</li>
+<li><strong>Change les règles avec les événements</strong>, pas en essayant de remplacer les services.</li>
+<li><strong>Ton contexte vit plus longtemps que tout ce qu'il a créé.</strong></li>
+<li><strong>Un seul thread touche à la partie à la fois.</strong> La bibliothèque n'est pas pensée pour être appelée par plusieurs threads en même temps ; la seule exception est le combat de <code>battle_sessions</code>, qui tourne sur un thread à lui mais te dit quand tu peux lire les résultats.</li>
+<li><strong>Pas de texte dans le code</strong> : chaque inscription passe par <code>localization</code>.</li>
+<li><strong>Tu sais où chercher</strong> : « que se passe-t-il quand X » → chapitre <a href="02-events.html">Événements</a> ; « comment est fait Y » → <a href="../reference/00-index.html">référence</a> ; « comment je crée des contenus » → <a href="09-your-content.html">Tes contenus</a>.</li>
+</ol>
+<p>Suite : <a href="01-first-steps.html">1. Premiers pas</a></p>
+<div class="pager"><a href="../../../porting/python/06-python-examples.html">← Python : exemples et tests</a><a href="../../../porting/python/guide/01-first-steps.html">1. Premiers pas →</a></div>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({startOnLoad: true, theme: dark ? "dark" : "default"});
+</script>
+</body>
+</html>

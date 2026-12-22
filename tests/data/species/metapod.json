@@ -1,0 +1,46 @@
+{
+  "id": "metapod",
+  "dex": 11,
+  "malePercent": 50,
+  "abilities": [
+    "run_away"
+  ],
+  "types": [
+    "bug"
+  ],
+  "heightDm": 7,
+  "weightHg": 99,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseStats": {
+    "hp": 50,
+    "attack": 20,
+    "defense": 55,
+    "spAttack": 25,
+    "spDefense": 25,
+    "speed": 30
+  },
+  "growthRate": "medium_fast",
+  "baseExperience": 72,
+  "catchRate": 120,
+  "evYield": {
+    "defense": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 7,
+      "move": "harden"
+    }
+  ],
+  "evolutions": [
+    {
+      "to": "butterfree",
+      "level": 10
+    }
+  ]
+}

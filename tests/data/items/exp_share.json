@@ -1,0 +1,8 @@
+{
+  "id": "exp_share",
+  "category": "battle",
+  "price": 3000,
+  "held": {
+    "shareExperience": 50
+  }
+}

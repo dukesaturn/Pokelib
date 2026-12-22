@@ -1,0 +1,15 @@
+{
+  "id": "dynamic_punch",
+  "type": "fighting",
+  "category": "physical",
+  "power": 100,
+  "accuracy": 50,
+  "pp": 5,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "inflictConfusion",
+      "chance": 100
+    }
+  ]
+}

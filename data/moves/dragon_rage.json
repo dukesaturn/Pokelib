@@ -1,0 +1,15 @@
+{
+  "id": "dragon_rage",
+  "type": "dragon",
+  "category": "special",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 10,
+  "priority": 0,
+  "effects": [
+    {
+      "type": "fixedDamage",
+      "amount": 40
+    }
+  ]
+}

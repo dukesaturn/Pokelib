@@ -1,0 +1,15 @@
+{
+  "id": "chesto_berry",
+  "category": "berry",
+  "price": 100,
+  "effects": [
+    {
+      "type": "cureStatus",
+      "status": "sleep"
+    }
+  ],
+  "held": {
+    "trigger": "status",
+    "consume": true
+  }
+}

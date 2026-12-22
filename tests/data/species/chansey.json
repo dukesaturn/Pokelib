@@ -1,0 +1,102 @@
+{
+  "id": "chansey",
+  "dex": 113,
+  "malePercent": 0.0,
+  "abilities": [
+    "natural_cure",
+    "serene_grace"
+  ],
+  "hiddenAbilities": [
+    "healer"
+  ],
+  "types": [
+    "normal"
+  ],
+  "heightDm": 11,
+  "weightHg": 346,
+  "eggGroups": [
+    "fairy"
+  ],
+  "hatchSteps": 10200,
+  "baseStats": {
+    "hp": 250,
+    "attack": 5,
+    "defense": 5,
+    "spAttack": 35,
+    "spDefense": 105,
+    "speed": 50
+  },
+  "growthRate": "fast",
+  "baseExperience": 395,
+  "catchRate": 30,
+  "evYield": {
+    "hp": 2
+  },
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "tail_whip"
+    },
+    {
+      "level": 13,
+      "move": "soft_boiled"
+    },
+    {
+      "level": 17,
+      "move": "double_slap"
+    },
+    {
+      "level": 23,
+      "move": "minimize"
+    },
+    {
+      "level": 29,
+      "move": "sing"
+    },
+    {
+      "level": 35,
+      "move": "egg_bomb"
+    },
+    {
+      "level": 41,
+      "move": "defense_curl"
+    },
+    {
+      "level": 49,
+      "move": "light_screen"
+    },
+    {
+      "level": 57,
+      "move": "double_edge"
+    }
+  ],
+  "machines": [
+    "earthquake",
+    "flash",
+    "ice_beam",
+    "psychic",
+    "rock_smash",
+    "shadow_ball",
+    "solar_beam",
+    "strength",
+    "thunderbolt",
+    "toxic"
+  ],
+  "encounters": [
+    {
+      "map": "dawnbrook",
+      "kind": "grass",
+      "minLevel": 12,
+      "maxLevel": 15,
+      "weight": 8
+    }
+  ]
+}

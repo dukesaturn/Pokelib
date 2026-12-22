@@ -1,0 +1,10 @@
+{
+  "id": "water_sport",
+  "type": "water",
+  "category": "status",
+  "power": 0,
+  "accuracy": 0,
+  "pp": 15,
+  "priority": 0,
+  "effects": []
+}
