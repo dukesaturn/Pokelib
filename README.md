@@ -1,4 +1,8 @@
 <p align="center">
+  <img alt="AI-Generated" src="https://img.shields.io/badge/AI-Generated-red?logo=github">
+</p>
+
+<p align="center">
   <img src="assets/logo.png" alt="Pokélib logo" width="600">
 </p>
 
