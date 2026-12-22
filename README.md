@@ -461,3 +461,9 @@ The same pages exist in [Italian](docs/md/it/00-index.md), [French](docs/md/fr/0
 | `docs/` | Markdown sources (`md/`) and generated HTML (`html/`) |
 
 CMake options, all `ON` by default: `POKELIB_BUILD_TESTS`, `POKELIB_BUILD_EXAMPLES`, `POKELIB_BUILD_TOOLS`, `POKELIB_INSTALL`.
+
+## License
+
+Pokélib is released under the [MIT License](LICENSE).
+
+The license does not cover third-party material: Pokémon names, characters, models and logo belong to their owners, and the assets of the template keep their own terms, listed in [`game_template/assets/CREDITS.md`](game_template/assets/CREDITS.md).

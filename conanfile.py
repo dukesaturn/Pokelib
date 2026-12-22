@@ -5,6 +5,7 @@ from conan.tools.cmake import CMakeToolchain, CMakeDeps, cmake_layout
 class PokelibConan(ConanFile):
     name = "pokelib"
     version = "0.1.0"
+    license = "MIT"
     settings = "os", "compiler", "build_type", "arch"
 
     def requirements(self):
