@@ -347,7 +347,7 @@ set PYTHONPATH=%CD%\build\Release\python
 
 ### Documentation generator
 
-Compiles the Markdown of `docs/md/` (one folder per language) into a static HTML site in `docs/html/`. It only needs Python. Run it again after changing a page; do not edit `docs/html/` by hand.
+Compiles the Markdown of `docs/md/` (one folder per language) into a static HTML site in `docs/html/`. It only needs Python. Run it again after changing a page; do not edit `docs/html/` by hand. The same site is published on [GitHub Pages](https://dukesaturn.github.io/Pokelib/) at every push to `main` that changes the documentation.
 
 <details>
 <summary><b>Linux</b></summary>
